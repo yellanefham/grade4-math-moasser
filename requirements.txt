@@ -1,0 +1,4 @@
+﻿# Production Server: Zero external dependencies (uses standard library http.server, secrets, hmac, hashlib)
+# Test & QA Dependencies:
+playwright>=1.50.0
+pytest>=8.0.0

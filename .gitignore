@@ -1,0 +1,16 @@
+﻿# Binaries and large archives
+cloudflared.exe
+*.zip
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local testing and scratch files
+scratch/
+audit_results.json
+test_playwright_suite.py
+.env

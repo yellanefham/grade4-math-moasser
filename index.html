@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smile Kids • Grade 4 • All Subjects Learning Platform</title>
+  <meta name="description" content="Creative, interactive learning and assessment platform for Grade 4 (Term 1 2027). Mathematics, Science, and English Connect Plus.">
+  
+    <!-- Google Fonts: Cairo, Fredoka, Baloo 2 &amp; Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&amp;family=Cairo:wght@400;600;700;800;900&amp;family=Fredoka:wght@400;500;600;700;800&amp;family=Outfit:wght@500;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+  <!-- Strict Content Security Policy -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://formspree.io; base-uri 'self'; form-action 'self';">
+
+  <!-- Self-Hosted Tailwind CSS Engine (Zero External Supply-Chain Dependency) -->
+  <script src="assets/vendor/tailwind.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            fredoka: ['Fredoka', 'Baloo 2', 'Cairo', 'system-ui', 'sans-serif'],
+            baloo: ['Baloo 2', 'Cairo', 'system-ui', 'sans-serif'],
+            outfit: ['Outfit', 'Fredoka', 'Cairo', 'system-ui', 'sans-serif'],
+            arabic: ['Cairo', 'Baloo 2', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'Consolas', 'Courier New', 'Cairo', 'monospace']
+          },
+          boxShadow: {
+            'xs': '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
+            '2xs': '0 1px 1px 0 rgba(0, 0, 0, 0.03)'
+          },
+          backdropBlur: {
+            'xs': '2px'
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Self-Hosted Canvas Confetti -->
+  <script src="assets/vendor/confetti.browser.min.js"></script>
+
+  <!-- Custom CSS &amp; Pinned Favicon -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="assets/img/smile_kids_logo.png">
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 flex flex-col antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Top App Navigation Header -->
+  <header class="luxe-header">
+    <!-- Top Glowing Ambient Shimmer Ribbon -->
+    <div class="luxe-top-edge"></div>
+
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-16 sm:min-h-20 py-2 sm:py-2.5">
+        
+        <!-- Brand Title &amp; Book Badge with Smile Kids Logo -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink min-w-0">
+          <div class="logo-frame shrink-0">
+            <div class="logo-frame-inner bg-white">
+              <img src="assets/img/smile_kids_logo.png" alt="Smile Kids" class="h-9 sm:h-12 md:h-14 w-auto object-contain p-0.5">
+            </div>
+          </div>
+          <div class="luxe-grade-medallion hidden md:flex" title="Grade 4">
+            <span>4</span>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5 sm:gap-2.5">
+              <h1 id="app-brand-title" class="text-base sm:text-xl md:text-2xl font-black text-slate-900 font-fredoka leading-snug tracking-tight">
+                <span class="luxe-title-gradient">Grade 4</span>
+              </h1>
+              <span id="app-badge-term" class="luxe-term-badge hidden md:inline-flex">✨ Term 1 (2027)</span>
+            </div>
+            <p id="app-sub-title" class="text-[11px] sm:text-xs font-arabic text-slate-500 hidden sm:flex items-center gap-1.5 font-medium truncate mt-0.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0 animate-pulse"></span>
+              <span>Grade 4 • Term 1 2027 Official Learning Platform</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Side: Language Toggle, Student Profile &amp; Audio Toggle -->
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          
+          <!-- Bilingual Language Switcher -->
+          <div class="luxe-lang-switcher">
+            <button type="button" id="lang-btn-en" onclick="setLanguage('en')" class="luxe-lang-btn active">🇬🇧 EN</button>
+            <button type="button" id="lang-btn-ar" onclick="setLanguage('ar')" class="luxe-lang-btn">🇪🇬 عربي</button>
+          </div>
+
+          <!-- Student Login Badge / Prompt -->
+          <div id="student-badge" class="hidden"></div>
+          
+          <button type="button" id="student-login-prompt" onclick="openLoginModal()" class="luxe-btn-vip">
+            <span>👤</span> <span id="student-login-text" class="hidden sm:inline">Student Login</span>
+          </button>
+
+          <!-- Audio Toggle Button -->
+          <button type="button" id="audio-toggle-btn" onclick="toggleAudio()" class="luxe-audio-btn" title="Toggle Sound">
+            <span id="audio-icon">🔊</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Grade 4 Subject Selector Bar (Positioned ABOVE Lesson &amp; Examples Bar) -->
+      <div class="py-2 px-3 sm:px-4 bg-slate-100/90 border-t border-slate-200/80 rounded-2xl mb-1 mt-0.5 shadow-inner">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-0.5">
+            <span class="text-[11px] font-black uppercase tracking-wider text-slate-600 hidden sm:inline font-fredoka shrink-0">
+              📚 Subjects:
+            </span>
+            <div id="subject-selector-dock" class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              <button type="button" onclick="switchSubject('math')" id="subj-tab-math" class="subject-tab active flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-black transition-all bg-indigo-600 text-white shadow-sm cursor-pointer">
+                <span>📐</span>
+                <span id="subj-text-math">Mathematics • ماث</span>
+              </button>
+              <button type="button" onclick="switchSubject('science')" id="subj-tab-science" class="subject-tab flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-black transition-all bg-white text-slate-700 hover:bg-emerald-50 hover:text-emerald-700 border border-slate-200 cursor-pointer">
+                <span>🔬</span>
+                <span id="subj-text-science">Science • علوم</span>
+              </button>
+              <button type="button" onclick="switchSubject('english')" id="subj-tab-english" class="subject-tab flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-black transition-all bg-white text-slate-700 hover:bg-sky-50 hover:text-sky-700 border border-slate-200 cursor-pointer">
+                <span>📚</span>
+                <span id="subj-text-english">English Connect Plus • كونكت بلس</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hidden sm:flex items-center gap-1.5 text-[11px] font-bold text-slate-500 shrink-0">
+            <span class="px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-900 border border-amber-200 font-mono">Grade 4 Term 1 (2027)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs (Luxe Segmented Dock: Lesson &amp; Examples, Formative Practice, Quizzes) -->
+      <div class="py-2 sm:py-2.5 border-t border-slate-100/80">
+        <nav class="luxe-nav-dock">
+          <button type="button" onclick="switchView('lesson')" data-view="lesson" class="nav-tab active">
+            <span>📖</span>
+            <span id="nav-text-lesson">Lesson &amp; Examples</span>
+          </button>
+
+          <button type="button" onclick="switchView('practice')" data-view="practice" class="nav-tab">
+            <span>🌟</span>
+            <span id="nav-text-practice">Formative Practice</span>
+          </button>
+
+          <button type="button" onclick="switchView('quiz')" data-view="quiz" class="nav-tab">
+            <span>⏱️</span>
+            <span id="nav-text-quiz">Graded Lesson Quiz</span>
+          </button>
+
+          <button type="button" onclick="switchView('assessment')" data-view="assessment" class="nav-tab">
+            <span>🏆</span>
+            <span id="nav-text-assessment">Unit 1 Assessment <span class="hidden md:inline font-normal text-[11px] text-purple-600">(30 Questions • 30 Min)</span></span>
+          </button>
+
+          <!-- Teacher Portal: Strictly Hidden from Students -->
+          <button type="button" id="nav-tab-teacher" onclick="switchView('teacher')" data-view="teacher" class="hidden nav-tab">
+            <span>👩&#8205;🏫</span>
+            <span id="nav-text-teacher">Teacher Portal</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Interactive Place Value Manipulator Banner Tool (Math) -->
+  <section id="math-banner-section" class="bg-gradient-to-b from-indigo-900 to-indigo-950 text-white py-6 border-b border-indigo-800 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-4">
+        <div>
+          <div class="flex items-center gap-2">
+            <span id="pv-banner-badge" class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-amber-400 text-indigo-950 uppercase tracking-wide">Interactive Manipulator</span>
+            <span id="pv-banner-sub" class="text-xs text-indigo-200">Grade 4 Math Tool</span>
+          </div>
+          <h2 id="pv-banner-title" class="text-lg sm:text-xl font-black mt-1 font-fredoka">Place Value &amp; Period Explorer</h2>
+          <p id="pv-banner-desc" class="text-xs text-indigo-200">Type any number up to 10 digits or choose an authentic book example to see it partitioned into periods!</p>
+        </div>
+
+        <!-- Quick Book Presets -->
+        <div id="pv-presets-container" class="flex flex-wrap gap-1.5 sm:gap-2">
+          <button type="button" data-preset="384402" class="px-2.5 py-1 rounded-lg bg-indigo-800/80 hover:bg-indigo-700 border border-indigo-600 text-xs font-semibold text-emerald-300 transition-all flex items-center gap-1">
+            <span>🚀</span> <span id="pv-preset-text-1">Earth-Moon</span> <span dir="ltr" class="font-mono font-bold">(384,402)</span>
+          </button>
+          <button type="button" data-preset="102334404" class="px-2.5 py-1 rounded-lg bg-indigo-800/80 hover:bg-indigo-700 border border-indigo-600 text-xs font-semibold text-blue-300 transition-all flex items-center gap-1">
+            <span>🇪🇬</span> <span id="pv-preset-text-2">Egypt Pop.</span> <span dir="ltr" class="font-mono font-bold">(102,334,404)</span>
+          </button>
+          <button type="button" data-preset="7794798739" class="px-2.5 py-1 rounded-lg bg-indigo-800/80 hover:bg-indigo-700 border border-indigo-600 text-xs font-semibold text-purple-300 transition-all flex items-center gap-1">
+            <span>🌍</span> <span id="pv-preset-text-3">World Pop.</span> <span dir="ltr" class="font-mono font-bold">(7,794,798,739)</span>
+          </button>
+          <button type="button" data-preset="1000000000" class="px-2.5 py-1 rounded-lg bg-indigo-800/80 hover:bg-indigo-700 border border-indigo-600 text-xs font-semibold text-amber-300 transition-all flex items-center gap-1">
+            <span>⭐</span> <span id="pv-preset-text-4">1 Milliard</span> <span dir="ltr" class="font-mono font-bold hidden sm:inline">(1,000,000,000)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Input &amp; Dynamic Chart -->
+      <div class="bg-indigo-950/60 rounded-2xl p-4 border border-indigo-800/60">
+        <div class="flex flex-col sm:flex-row items-center gap-3 mb-4">
+          <div class="w-full sm:w-80">
+            <label id="pv-label-input" for="pv-number-input" class="block text-[11px] font-bold text-indigo-300 uppercase mb-1">Enter a Number (up to 10 digits):</label>
+            <input type="text" id="pv-number-input" maxlength="10" value="7794798739" dir="ltr" class="w-full px-3.5 py-2 rounded-xl bg-indigo-900 border-2 border-indigo-500 text-white font-mono font-bold text-lg tracking-wider focus:outline-none focus:border-amber-400 transition-all shadow-inner text-center">
+          </div>
+
+          <div class="flex-1 w-full bg-indigo-900/70 p-3 rounded-xl border border-indigo-700 text-xs space-y-1">
+            <div class="flex items-center gap-2">
+              <span id="pv-label-standard" class="font-bold text-indigo-300 text-[11px] uppercase shrink-0">Standard Form:</span>
+              <span id="pv-formatted-display" dir="ltr" class="font-mono font-bold text-amber-300 text-sm tracking-wide inline-block">7,794,798,739</span>
+            </div>
+            <div class="flex items-start gap-2">
+              <span id="pv-label-word" class="font-bold text-indigo-300 text-[11px] uppercase shrink-0">Word Form:</span>
+              <span id="pv-words-display" class="font-medium text-slate-100 text-[11px] capitalize italic inline-block">Seven milliard, seven hundred ninety-four million, seven hundred ninety-eight thousand, seven hundred thirty-nine</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10-Place Dynamic Grid (Strict Left-to-Right layout in all languages) -->
+        <div class="pv-table-container overflow-x-auto rounded-xl border border-indigo-700" dir="ltr">
+          <table class="pv-table w-full min-w-[640px] text-center border-collapse text-xs" dir="ltr">
+            <thead>
+              <tr>
+                <th scope="col" id="pv-th-milliards" colspan="1" class="py-1.5 px-2 border-r border-indigo-700 bg-purple-900 text-purple-200 font-bold text-[11px]">Milliard</th>
+                <th scope="col" id="pv-th-millions" colspan="3" class="py-1.5 px-2 border-r border-indigo-700 bg-blue-900 text-blue-200 font-bold text-[11px]">Millions</th>
+                <th scope="col" id="pv-th-thousands" colspan="3" class="py-1.5 px-2 border-r border-indigo-700 bg-emerald-900 text-emerald-200 font-bold text-[11px]">Thousands</th>
+                <th scope="col" id="pv-th-ones" colspan="3" class="py-1.5 px-2 bg-amber-900 text-amber-200 font-bold text-[11px]">Ones (Units)</th>
+              </tr>
+              <tr class="bg-indigo-900/90 text-indigo-200 text-[10px] uppercase font-mono">
+                <th scope="col" id="pv-sub-milliards" class="py-1 px-1 border-r border-indigo-800">Milliards</th>
+                <th scope="col" id="pv-sub-hmil" class="py-1 px-1 border-r border-indigo-800">H-Mil</th>
+                <th scope="col" id="pv-sub-tmil" class="py-1 px-1 border-r border-indigo-800">T-Mil</th>
+                <th scope="col" id="pv-sub-mil" class="py-1 px-1 border-r border-indigo-800">Mil</th>
+                <th scope="col" id="pv-sub-hthou" class="py-1 px-1 border-r border-indigo-800">H-Thou</th>
+                <th scope="col" id="pv-sub-tthou" class="py-1 px-1 border-r border-indigo-800">T-Thou</th>
+                <th scope="col" id="pv-sub-thou" class="py-1 px-1 border-r border-indigo-800">Thou</th>
+                <th scope="col" id="pv-sub-h" class="py-1 px-1 border-r border-indigo-800">H</th>
+                <th scope="col" id="pv-sub-t" class="py-1 px-1 border-r border-indigo-800">T</th>
+                <th scope="col" id="pv-sub-o" class="py-1 px-1">O</th>
+              </tr>
+            </thead>
+            <tbody class="font-mono text-base font-bold bg-indigo-950 text-white divide-y divide-indigo-800">
+              <tr>
+                <td id="pv-cell-milliards" class="py-2.5 border-r border-indigo-800 text-purple-300">-</td>
+                <td id="pv-cell-hmil" class="py-2.5 border-r border-indigo-800 text-blue-300">-</td>
+                <td id="pv-cell-tmil" class="py-2.5 border-r border-indigo-800 text-blue-300">-</td>
+                <td id="pv-cell-mil" class="py-2.5 border-r border-indigo-800 text-blue-300">-</td>
+                <td id="pv-cell-hthou" class="py-2.5 border-r border-indigo-800 text-emerald-300">-</td>
+                <td id="pv-cell-tthou" class="py-2.5 border-r border-indigo-800 text-emerald-300">-</td>
+                <td id="pv-cell-thou" class="py-2.5 border-r border-indigo-800 text-emerald-300">-</td>
+                <td id="pv-cell-h" class="py-2.5 border-r border-indigo-800 text-amber-300">-</td>
+                <td id="pv-cell-t" class="py-2.5 border-r border-indigo-800 text-amber-300">-</td>
+                <td id="pv-cell-o" class="py-2.5 text-amber-300">-</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science Subject Explorer Banner -->
+  <section id="science-banner-section" class="hidden bg-gradient-to-b from-emerald-900 to-teal-950 text-white py-6 border-b border-emerald-800 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-400 text-teal-950 uppercase tracking-wide">Official Science Curriculum</span>
+            <span class="text-xs text-emerald-200">Grade 4 • Living Systems (Unit 1)</span>
+          </div>
+          <h2 id="science-banner-title" class="text-lg sm:text-xl font-black mt-1 font-fredoka">Living Systems: Adaptation &amp; Survival Explorer</h2>
+          <p id="science-banner-desc" class="text-xs text-emerald-200">Explore animal adaptations, plant survival strategies in harsh biomes, echolocation, and internal body systems!</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 sm:gap-2">
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-800/80 border border-emerald-600 text-xs font-semibold text-emerald-200">🐧 Penguin Feet</span>
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-800/80 border border-emerald-600 text-xs font-semibold text-amber-200">🦊 Fennec &amp; Arctic Fox</span>
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-800/80 border border-emerald-600 text-xs font-semibold text-teal-200">🌿 Acacia &amp; Kapok</span>
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-800/80 border border-emerald-600 text-xs font-semibold text-purple-200">🦇 Echolocation</span>
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-800/80 border border-emerald-600 text-xs font-semibold text-sky-200">🫁 Digestion &amp; Respiration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- English Connect Plus Subject Explorer Banner -->
+  <section id="english-banner-section" class="hidden bg-gradient-to-b from-sky-900 to-indigo-950 text-white py-6 border-b border-sky-800 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-sky-400 text-indigo-950 uppercase tracking-wide">Official Connect Plus 4</span>
+            <span class="text-xs text-sky-200">Grade 4 • Community, Health &amp; Technology</span>
+          </div>
+          <h2 id="english-banner-title" class="text-lg sm:text-xl font-black mt-1 font-fredoka">Connect Plus 4 Interactive Learning Hub</h2>
+          <p id="english-banner-desc" class="text-xs text-sky-200">Master hospital &amp; healthcare vocabulary, cyber safety &amp; robotics, zero conditionals, modals (must/mustn't), and punctuation!</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 sm:gap-2">
+          <span class="px-2.5 py-1 rounded-lg bg-sky-800/80 border border-sky-600 text-xs font-semibold text-sky-200">🏥 Hospital &amp; Doctors</span>
+          <span class="px-2.5 py-1 rounded-lg bg-sky-800/80 border border-sky-600 text-xs font-semibold text-indigo-200">💻 Cyber Safety</span>
+          <span class="px-2.5 py-1 rounded-lg bg-sky-800/80 border border-sky-600 text-xs font-semibold text-amber-200">🤖 Robots &amp; AI</span>
+          <span class="px-2.5 py-1 rounded-lg bg-sky-800/80 border border-sky-600 text-xs font-semibold text-purple-200">✍️ Zero Conditional</span>
+          <span class="px-2.5 py-1 rounded-lg bg-sky-800/80 border border-sky-600 text-xs font-semibold text-emerald-200">✅ Must &amp; Mustn't</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Application Body -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <!-- 1. Lesson View -->
+    <section id="lesson-view" class="space-y-6">
+            <div id="lesson-content-stage">
+        <div class="p-12 text-center text-slate-400 flex flex-col items-center justify-center gap-3">
+          <div class="w-10 h-10 border-4 border-indigo-600 border-t-transparent rounded-full animate-spin"></div>
+          <span class="text-xs font-semibold">Loading Smile Kids Math Content...</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Formative Practice View -->
+    <section id="practice-view" class="hidden space-y-6">
+      <div id="practice-content-stage"></div>
+    </section>
+
+    <!-- 3. Graded Quiz View -->
+    <section id="quiz-view" class="hidden space-y-6">
+      <div id="quiz-content-stage"></div>
+    </section>
+
+    <!-- 4. Unit Assessment View -->
+    <section id="assessment-view" class="hidden space-y-6">
+      <div id="assessment-content-stage"></div>
+    </section>
+
+    <!-- 5. Teacher Portal View -->
+    <section id="teacher-view" class="hidden space-y-6">
+      <div id="teacher-content-stage"></div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4 space-y-2">
+      <p id="footer-book-title" class="font-semibold text-slate-700">Grade 4 • Term 1 (2027) Official Learning Platform (All Subjects)</p>
+      <p><span id="footer-submission-label">Automatic Grade Submission Target:</span> <strong class="text-indigo-600 font-mono"><!--email_off-->nabila.fakhry@gmail.com<!--/email_off--></strong></p>
+      <p class="text-[11px] text-slate-400">Designed for Grade 4 Students • Zero-Build Portable Web Application</p>
+      
+      <!-- Discrete Teacher Access Link -->
+      <div class="pt-3 border-t border-slate-100 flex items-center justify-center gap-4">
+        <button type="button" onclick="openTeacherPinModal()" class="text-[11px] text-slate-400 hover:text-indigo-600 font-semibold transition-colors flex items-center gap-1.5">
+          <span>🔒</span>
+          <span id="footer-teacher-link">Teacher Portal Access (Teacher PIN)</span>
+        </button>
+        <span id="teacher-logout-btn-container" class="hidden">
+          <button type="button" onclick="handleTeacherLogout()" class="text-[11px] text-rose-500 hover:underline font-bold">
+            (Lock Teacher Portal)
+          </button>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mandatory Student Identification &amp; Login Modal -->
+  <div id="login-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full shadow-2xl border border-slate-100 transform transition-all">
+      <div class="text-center mb-4">
+        <div class="inline-flex logo-frame mb-3">
+          <div class="logo-frame-inner bg-white">
+            <img src="assets/img/smile_kids_logo.png" alt="Smile Kids" class="h-16 w-auto object-contain p-1">
+          </div>
+        </div>
+        <h3 id="login-modal-title" class="text-xl font-black text-slate-900 font-fredoka">Student Login</h3>
+        <p id="login-modal-desc" class="text-xs text-slate-500 mt-1">
+          Sign in with your username and password to access graded quizzes and send scores to teacher <strong><!--email_off-->nabila.fakhry@gmail.com<!--/email_off--></strong>.
+        </p>
+      </div>
+
+      <!-- Auth Switch Tabs -->
+      <div class="flex border-b border-slate-200 mb-5">
+        <button type="button" id="tab-btn-login" onclick="switchAuthTab('login')" class="flex-1 py-2 text-xs text-center border-b-2 border-indigo-600 text-indigo-700 font-bold transition-all">
+          🔐 Sign In
+        </button>
+        <button type="button" id="tab-btn-register" onclick="switchAuthTab('register')" class="flex-1 py-2 text-xs text-center border-b-2 border-transparent text-slate-500 hover:text-indigo-600 transition-all">
+          ✨ New Student (Register)
+        </button>
+      </div>
+
+      <!-- Error Message Box -->
+      <div id="login-error-msg" class="hidden mb-4 p-3 rounded-xl text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200"></div>
+
+      <!-- 1. LOGIN FORM -->
+      <form id="auth-login-form" onsubmit="handleStudentLogin(event)" class="space-y-4">
+        <div>
+          <label for="auth-login-username" class="block text-xs font-bold text-slate-700 mb-1">Username <span class="text-rose-500">*</span></label>
+          <div class="relative">
+            <input type="text" id="auth-login-username" required placeholder="Enter username" autocomplete="username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 font-medium">
+            <span class="absolute right-3 top-2.5 text-slate-400 text-sm">👤</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label for="auth-login-password" class="block text-xs font-bold text-slate-700">Password <span class="text-rose-500">*</span></label>
+            <button type="button" onclick="togglePasswordVisibility('auth-login-password', 'eye-icon-login')" class="text-[11px] text-indigo-600 hover:underline">
+              <span id="eye-icon-login">👁️</span> Show
+            </button>
+          </div>
+          <div class="relative">
+            <input type="password" id="auth-login-password" required placeholder="Enter password" autocomplete="current-password" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 font-medium">
+          </div>
+        </div>
+
+        <div class="flex gap-3 pt-2">
+          <button type="button" onclick="closeLoginModal()" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-300 text-xs font-bold text-slate-600 hover:bg-slate-100 transition-all">
+            Cancel
+          </button>
+          <button type="submit" class="flex-1 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-1.5">
+            <span>Log In →</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- 2. REGISTRATION FORM (NEW STUDENTS) -->
+      <form id="auth-register-form" onsubmit="handleStudentRegister(event)" class="space-y-3.5 hidden">
+        <div>
+          <label for="auth-reg-name" class="block text-xs font-bold text-slate-700 mb-1">Full Name <span class="text-rose-500">*</span></label>
+          <input type="text" id="auth-reg-name" required placeholder="Enter student full name" autocomplete="name" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 font-medium">
+        </div>
+
+        <div>
+          <label for="auth-reg-contact" class="block text-xs font-bold text-slate-700 mb-1">Phone or Email (Optional)</label>
+          <input type="text" id="auth-reg-contact" placeholder="e.g. 01012345678 or student@example.com" autocomplete="tel" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 font-medium">
+        </div>
+
+        <div>
+          <label for="auth-reg-username" class="block text-xs font-bold text-slate-700 mb-1">Choose Username <span class="text-rose-500">*</span></label>
+          <input type="text" id="auth-reg-username" required placeholder="Choose a username" autocomplete="username" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 font-medium">
+        </div>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label for="auth-reg-password" class="block text-xs font-bold text-slate-700">Choose Password <span class="text-rose-500">*</span></label>
+            <button type="button" onclick="togglePasswordVisibility('auth-reg-password', 'eye-icon-reg')" class="text-[11px] text-indigo-600 hover:underline">
+              <span id="eye-icon-reg">👁️</span> Show
+            </button>
+          </div>
+          <input type="password" id="auth-reg-password" required placeholder="Create a password" autocomplete="new-password" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 font-medium">
+        </div>
+
+        <div class="flex gap-3 pt-2">
+          <button type="button" onclick="closeLoginModal()" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-300 text-xs font-bold text-slate-600 hover:bg-slate-100 transition-all">
+            Cancel
+          </button>
+          <button type="submit" class="flex-1 py-2.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-md hover:shadow-lg transition-all">
+            Create Account &amp; Enter
+          </button>
+        </div>
+      </form>
+
+      <div class="mt-4 pt-3 border-t border-slate-100 text-center">
+        <p class="text-[11px] text-slate-400">Teacher: <span class="font-mono text-indigo-600"><!--email_off-->nabila.fakhry@gmail.com<!--/email_off--></span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Secure Teacher PIN Modal (Protected Access) -->
+  <div id="teacher-pin-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4 hidden">
+    <div class="bg-white rounded-3xl p-6 sm:p-8 max-w-sm w-full shadow-2xl border border-slate-100 transform transition-all">
+      <div class="text-center mb-4">
+        <div class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center text-2xl mx-auto mb-2 shadow-inner">
+          <span>👩&#8205;🏫</span>
+        </div>
+        <h3 class="text-xl font-black text-slate-900 font-fredoka">Teacher Security Access</h3>
+        <p class="text-xs text-slate-500 mt-1">
+          Enter Teacher PIN or Passcode to access the Student Gradebook and scores.
+        </p>
+      </div>
+
+      <div id="teacher-pin-error" class="hidden mb-4 p-3 rounded-xl text-xs font-semibold bg-rose-50 text-rose-700 border border-rose-200 text-center">
+        Incorrect Teacher PIN! Please try again.
+      </div>
+
+      <form onsubmit="handleTeacherPinSubmit(event)" class="space-y-4">
+        <div>
+          <label for="teacher-pin-input" class="block text-xs font-bold text-slate-700 mb-1">Teacher PIN / Passcode</label>
+          <input type="password" id="teacher-pin-input" required placeholder="Enter PIN / Passcode" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-center font-mono font-bold text-lg tracking-widest focus:outline-none focus:ring-2 focus:ring-purple-500">
+        </div>
+
+        <div class="flex gap-2 pt-2">
+          <button type="button" onclick="closeTeacherPinModal()" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-300 text-xs font-bold text-slate-600 hover:bg-slate-100 transition-all">
+            Cancel
+          </button>
+          <button type="submit" class="flex-1 py-2.5 px-4 rounded-xl bg-purple-600 hover:bg-purple-700 text-white text-xs font-bold shadow-md hover:shadow-lg transition-all">
+            Unlock Portal →
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Audio Toggle Helper Script -->
+  <script>
+    function toggleAudio() {
+      if (typeof state !== 'undefined') {
+        state.soundEnabled = !state.soundEnabled;
+        const icon = document.getElementById('audio-icon');
+        if (icon) {
+          icon.innerText = state.soundEnabled ? '🔊' : '🔇';
+        }
+      }
+    }
+  </script>
+
+  <!-- Application Logic Scripts -->
+  <script src="js/curriculum-data.js?v=2.2"></script>
+  <script src="js/science-data.js?v=2.2"></script>
+  <script src="js/english-data.js?v=2.2"></script>
+  <script src="js/app.js?v=2.2"></script>
+</body>
+</html>
