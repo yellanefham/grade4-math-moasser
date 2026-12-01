@@ -16672,6 +16672,578 @@ window.CURRICULUM_DATA_EN = {
           }
         ]
       }
+    },
+{
+      "id": "u9-l1",
+      "number": "Review",
+      "title": "Term 1 Summary",
+      "subtitle": "Place value, rounding, properties, perimeter, factors and measurement",
+      "concept": "Term 1 Review",
+      "parts": [
+        {
+          "id": "part-u9-1-1",
+          "title": "Part 1: Place Value and Forms of a Number",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Place value is the name of the place where a digit sits. The value of a digit depends on its position in the number.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example: 4,578,621</h4><div class=\"text-sm text-sky-800\"><p>The place value of the digit 7 is ten thousands, and its value is 70,000.</p></div></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Forms of 30,250</h4><div class=\"text-sm text-indigo-800\"><p>Standard form: 30,250</p><p>Expanded form: 30,000 + 200 + 50</p><p>Analytical form: (3 × 10,000) + (2 × 100) + (5 × 10)</p><p>Word form: thirty thousand, two hundred fifty.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 263)",
+            "problem": "What is the value of the digit 7 in 4,578,621?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "The digit 7 is in the ten-thousands place."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "7 × 10,000 = 70,000"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-1",
+              "question": "The value of the digit 5 in 35,248 is .....",
+              "options": [
+                "5,000",
+                "500",
+                "50,000",
+                "50"
+              ],
+              "correctIndex": 0,
+              "explanation": "The digit 5 is in the thousands place."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-2",
+          "title": "Part 2: Comparing, Greatest and Smallest Numbers",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">The number with more digits is greater. If the number of digits is equal, compare the digits starting from the left.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Greatest and smallest number</h4><div class=\"text-sm text-emerald-800\"><p>The greatest number from the digits 2, 1, 5 and 3 is 5,321 (descending order). The smallest is 1,235 (ascending order).</p><p>The smallest 7-digit number is 1,000,000 and the smallest 10-digit number is 1,000,000,000.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Comparing</h4><div class=\"text-sm text-amber-800\"><p>2,637 > 981 because the first has more digits.</p><p>23,765 > 23,456 because 7 hundreds is more than 4 hundreds.</p><p>When a digit moves one place to the left, its value becomes 10 times greater.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 263)",
+            "problem": "Compare: 23,765 ..... 23,456",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Same number of digits, so compare from the left."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "The thousands are equal, and hundreds 7 > 4."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "So 23,765 > 23,456."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-2",
+              "question": "The greatest number made from the digits 4, 9, 2, 7 is .....",
+              "options": [
+                "9,742",
+                "2,479",
+                "9,247",
+                "9,724"
+              ],
+              "correctIndex": 0,
+              "explanation": "Arrange the digits in descending order: 9, 7, 4, 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-3",
+          "title": "Part 3: Rounding Rules",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Look at the digit to the right of the place we are rounding to.</p><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">The rule</h4><div class=\"text-sm text-rose-800\"><p>Less than 5 (0 to 4): keep the digit and replace everything to its right with zeros.</p><p>5 or more (5 to 9): add 1 to the digit and replace everything to its right with zeros.</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>4,347 ≈ 4,300 (to the nearest hundred).</p><p>846,289 ≈ 850,000 (to the nearest ten thousand).</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 264)",
+            "problem": "Round 846,289 to the nearest ten thousand.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "The digit in the ten-thousands place is 4, and the digit to its right is 6."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "6 is more than 5, so add 1: the 4 becomes 5, then zeros."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "846,289 ≈ 850,000"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-3",
+              "question": "4,347 rounded to the nearest hundred is .....",
+              "options": [
+                "4,300",
+                "4,400",
+                "4,350",
+                "4,000"
+              ],
+              "correctIndex": 0,
+              "explanation": "The digit to the right of hundreds is 4 (less than 5)."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-4",
+          "title": "Part 4: Properties of Addition and Multiplication",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">These properties make calculating easier.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">The properties</h4><div class=\"text-sm text-indigo-800\"><p><b>Commutative:</b> 3 + 5 = 5 + 3 and 3 × 5 = 5 × 3</p><p><b>Associative:</b> (2 + 5) + 7 = 2 + (5 + 7) and (2 × 5) × 7 = 2 × (5 × 7)</p><p><b>Identity:</b> zero for addition, one for multiplication.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Careful</h4><div class=\"text-sm text-rose-800\"><p>The properties of addition do not apply to subtraction. Any number times zero is zero: 28 × 0 = 0.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 263)",
+            "problem": "Use the associative property: (2 × 5) × 7",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "(2 × 5) × 7 = 2 × (5 × 7)"
+              },
+              {
+                "item": "Step 2",
+                "explanation": "2 × 35 = 70"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-4",
+              "question": "The identity element for multiplication is .....",
+              "options": [
+                "1",
+                "0",
+                "10",
+                "2"
+              ],
+              "correctIndex": 0,
+              "explanation": "Any number × 1 = the number itself."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-5",
+          "title": "Part 5: Perimeter and Area",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use these formulas for the rectangle and the square.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Rectangle</h4><div class=\"text-sm text-emerald-800\"><p>Perimeter = (length + width) × 2</p><p>Area = length × width</p><p>Length = area ÷ width</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Square</h4><div class=\"text-sm text-sky-800\"><p>Perimeter = side × 4</p><p>Side = perimeter ÷ 4</p><p>Area = side × side</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 264)",
+            "problem": "A rectangle is 8 cm long and 5 cm wide. Find its perimeter and area.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Perimeter = (8 + 5) × 2 = 26 cm"
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Area = 8 × 5 = 40 cm²"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-5",
+              "question": "The perimeter of a square with side 6 cm is .....",
+              "options": [
+                "24 cm",
+                "12 cm",
+                "36 cm",
+                "18 cm"
+              ],
+              "correctIndex": 0,
+              "explanation": "6 × 4 = 24."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-6",
+          "title": "Part 6: Factors, Multiples and Prime Numbers",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Factors divide a number with no remainder. Multiples come from multiplying the number by 0, 1, 2 and so on.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>Factors of 6: 1, 2, 3, 6.</p><p>Multiples of 2: 0, 2, 4, 6, 8 ...</p><p>Factors of 6 are 1, 2, 3, 6 and factors of 10 are 1, 2, 5, 10, so the greatest common factor (GCF) of the two numbers is 2.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Prime numbers</h4><div class=\"text-sm text-amber-800\"><p>A prime number is greater than 1 and has exactly two factors: 1 and itself, like 2, 3, 5, 7. The number 2 is the only even prime, and the smallest odd prime is 3.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 265)",
+            "problem": "Find the greatest common factor of 6 and 10.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Factors of 6: 1, 2, 3, 6"
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Factors of 10: 1, 2, 5, 10"
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Common factors are 1 and 2, and the greatest is 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-6",
+              "question": "The only even prime number is .....",
+              "options": [
+                "2",
+                "4",
+                "0",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 has exactly two factors: 1 and 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-7",
+          "title": "Part 7: Solving Equations",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use a bar model to choose the operation.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Addition and subtraction</h4><div class=\"text-sm text-indigo-800\"><p>If the unknown is the whole, add: n = 250 + 100 = 350.</p><p>If the unknown is a part, subtract: a = 300 - 200 = 100.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Multiplication</h4><div class=\"text-sm text-emerald-800\"><p>If the unknown is the product: 3 × 2 = b, so b = 6.</p><p>If the unknown is a factor, divide: 5 × d = 10, so d = 10 ÷ 5 = 2.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 265)",
+            "problem": "Find d in 5 × d = 10",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "d is a factor, so divide."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "d = 10 ÷ 5 = 2"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-7",
+              "question": "If the whole bar is 300 and the parts are 200 and a, then a = .....",
+              "options": [
+                "100",
+                "500",
+                "200",
+                "150"
+              ],
+              "correctIndex": 0,
+              "explanation": "Part = whole - other part = 300 - 200."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-8",
+          "title": "Part 8: Units, Multiplication and Division",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">These are important relationships to remember.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Relationships between units</h4><div class=\"text-sm text-sky-800\"><p>1 L = 1,000 mL. 1 ton = 1,000 kg. 1 kg = 1,000 g.</p><p>1 km = 1,000 m. 1 m = 100 cm. 1 cm = 10 mm.</p><p>1 week = 7 days. 1 day = 24 hours. 1 hour = 60 minutes. 1 minute = 60 seconds.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Multiplying and dividing</h4><div class=\"text-sm text-amber-800\"><p>24 × 3: multiply the ones 4 × 3 = 12, write 2 and carry 1, then 2 × 3 = 6 and add 1 to make 72.</p><p>849 ÷ 4 = 212 (remainder 1). Steps: divide, multiply, subtract, bring down the next digit, repeat.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 266)",
+            "problem": "Work out 849 ÷ 4",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "8 ÷ 4 = 2, 2 × 4 = 8, 8 - 8 = 0"
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Bring down 4: 4 ÷ 4 = 1, then bring down 9: 9 ÷ 4 = 2 remainder 1"
+              },
+              {
+                "item": "Step 3",
+                "explanation": "849 ÷ 4 = 212 (remainder 1)"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-8",
+              "question": "In 849 ÷ 4 = 212 (remainder 1), the number 4 is the .....",
+              "options": [
+                "divisor",
+                "dividend",
+                "quotient",
+                "remainder"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 is the number we divide by."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Term 1 Summary",
+        "questions": [
+          {
+            "id": "fp-u9-1-1",
+            "question": "The value of the digit 3 in 3,456,789 is .....",
+            "explanation": "The digit 3 is in the millions place.",
+            "options": [
+              "300,000",
+              "30,000",
+              "3,000,000",
+              "3,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u9-1-2",
+            "question": "The smallest 7-digit number is .....",
+            "explanation": "The smallest 7-digit number is one million.",
+            "options": [
+              "1,000,000",
+              "100,000",
+              "10,000,000",
+              "999,999"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u9-1-3",
+            "question": "Which sign makes the comparison correct: 5,342 ..... 5,432",
+            "explanation": "The thousands are equal, and hundreds 3 < 4.",
+            "options": [
+              ">",
+              "<",
+              "=",
+              "+"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u9-1-4",
+            "question": "846,289 rounded to the nearest ten thousand is .....",
+            "explanation": "The digit to the right of ten thousands is 6, so add 1.",
+            "options": [
+              "800,000",
+              "846,000",
+              "840,000",
+              "850,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u9-1-5",
+            "question": "7,261 rounded to the nearest hundred is .....",
+            "explanation": "The digit to the right of hundreds is 6, so add 1.",
+            "options": [
+              "7,300",
+              "7,200",
+              "7,000",
+              "7,260"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u9-1-6",
+            "question": "(3 × 10,000) + (2 × 100) + (5 × 10) = .....",
+            "explanation": "30,000 + 200 + 50 = 30,250.",
+            "options": [
+              "3,250",
+              "30,250",
+              "32,050",
+              "30,025"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u9-1-7",
+            "question": "The area of a rectangle 9 cm long and 4 cm wide = ..... cm²",
+            "explanation": "9 × 4 = 36.",
+            "options": [
+              "26",
+              "13",
+              "36",
+              "18"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u9-1-8",
+            "question": "The perimeter of a rectangle 10 cm long and 6 cm wide = ..... cm",
+            "explanation": "(10 + 6) × 2 = 32.",
+            "options": [
+              "16",
+              "60",
+              "22",
+              "32"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u9-1-9",
+            "question": "The greatest common factor of 8 and 12 is .....",
+            "explanation": "Factors of 8: 1, 2, 4, 8. Factors of 12: 1, 2, 3, 4, 6, 12. The greatest common factor is 4.",
+            "options": [
+              "4",
+              "2",
+              "24",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u9-1-10",
+            "question": "The value of d in 5 × d = 30 is .....",
+            "explanation": "d = 30 ÷ 5 = 6.",
+            "options": [
+              "25",
+              "6",
+              "150",
+              "35"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Term 1 Summary",
+        "description": "10 questions on the El Moasser Term 1 summary.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u9-1-1",
+            "number": 1,
+            "governorate": "Summary p. 264",
+            "question": "Which of these numbers is prime?",
+            "points": 1,
+            "explanation": "7 has exactly two factors: 1 and 7.",
+            "options": [
+              "7",
+              "9",
+              "15",
+              "21"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u9-1-2",
+            "number": 2,
+            "governorate": "Summary p. 264",
+            "question": "Which of these is a factor of 18?",
+            "points": 1,
+            "explanation": "18 ÷ 6 = 3 with no remainder.",
+            "options": [
+              "4",
+              "6",
+              "5",
+              "7"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u9-1-3",
+            "number": 3,
+            "governorate": "Summary p. 264",
+            "question": "Which of these is a common multiple of 2 and 3?",
+            "points": 1,
+            "explanation": "6 = 2 × 3 = 3 × 2.",
+            "options": [
+              "5",
+              "8",
+              "6",
+              "9"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u9-1-4",
+            "number": 4,
+            "governorate": "Summary p. 265",
+            "question": "3 litres = ..... mL",
+            "points": 1,
+            "explanation": "3 × 1,000 = 3,000.",
+            "options": [
+              "300",
+              "30",
+              "30,000",
+              "3,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u9-1-5",
+            "number": 5,
+            "governorate": "Summary p. 265",
+            "question": "2 hours = ..... minutes",
+            "points": 1,
+            "explanation": "2 × 60 = 120.",
+            "options": [
+              "120",
+              "100",
+              "200",
+              "160"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u9-1-6",
+            "number": 6,
+            "governorate": "Summary p. 265",
+            "question": "24 × 3 = .....",
+            "points": 1,
+            "explanation": "4 × 3 = 12, then 2 × 3 = 6 plus 1 carried: 72.",
+            "options": [
+              "62",
+              "72",
+              "92",
+              "68"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u9-1-7",
+            "number": 7,
+            "governorate": "Summary p. 265",
+            "question": "849 ÷ 4 = .....",
+            "points": 1,
+            "explanation": "4 × 212 = 848 and the remainder is 1.",
+            "options": [
+              "212 R 2",
+              "213 R 1",
+              "212 R 1",
+              "221 R 1"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u9-1-8",
+            "number": 8,
+            "governorate": "Summary p. 264",
+            "question": "In a bar model the parts are 250 and 100 and the whole is n. The value of n = .....",
+            "points": 1,
+            "explanation": "Whole = 250 + 100 = 350.",
+            "options": [
+              "150",
+              "350",
+              "450",
+              "2,500"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u9-1-9",
+            "number": 9,
+            "governorate": "Summary p. 263",
+            "question": "A square has perimeter 36 cm. Its side = ..... cm",
+            "points": 1,
+            "explanation": "36 ÷ 4 = 9.",
+            "options": [
+              "9",
+              "6",
+              "12",
+              "144"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u9-1-10",
+            "number": 10,
+            "governorate": "Summary p. 263",
+            "question": "28 × 0 = .....",
+            "points": 1,
+            "explanation": "Any number × 0 = 0.",
+            "options": [
+              "28",
+              "1",
+              "280",
+              "0"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -38523,6 +39095,578 @@ window.CURRICULUM_DATA_AR = {
               "40"
             ],
             "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u9-l1",
+      "number": "ملخص",
+      "title": "ملخص منهج الفصل الدراسي الأول",
+      "subtitle": "القيمة المكانية والتقريب والخواص والمحيط والعوامل والقياس",
+      "concept": "مراجعة الفصل الدراسي الأول",
+      "parts": [
+        {
+          "id": "part-u9-1-1",
+          "title": "الجزء 1: القيمة المكانية وصيغ كتابة العدد",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">القيمة المكانية هي اسم الخانة التي يوجد بها الرقم، وقيمة الرقم تعتمد على موقعه في العدد.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: 4,578,621</h4><div class=\"text-sm text-sky-800\"><p>القيمة المكانية للرقم 7 هي عشرات الألوف، وقيمة الرقم 7 تساوي 70,000.</p></div></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">صيغ العدد 30,250</h4><div class=\"text-sm text-indigo-800\"><p>الصيغة القياسية: 30,250</p><p>الصيغة الممتدة: ⁦30,000 + 200 + 50⁩</p><p>الصيغة التحليلية: ⁦(3 × 10,000) + (2 × 100) + (5 × 10)⁩</p><p>الصيغة اللفظية: ثلاثون ألفًا ومائتان وخمسون.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 263)",
+            "problem": "ما قيمة الرقم 7 في العدد 4,578,621؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "الرقم 7 في خانة عشرات الألوف."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦7 × 10,000 = 70,000⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-1",
+              "question": "قيمة الرقم 5 في العدد 35,248 تساوي ⁦.....⁩",
+              "options": [
+                "5,000",
+                "500",
+                "50,000",
+                "50"
+              ],
+              "correctIndex": 0,
+              "explanation": "الرقم 5 في خانة الآلاف."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-2",
+          "title": "الجزء 2: المقارنة وأكبر وأصغر عدد",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">الأكثر أرقامًا هو الأكبر. وإذا تساوى عدد الأرقام نقارن الأرقام بدءًا من اليسار.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أكبر وأصغر عدد</h4><div class=\"text-sm text-emerald-800\"><p>أكبر عدد من الأرقام 2 و 1 و 5 و 3 هو 5,321 (ترتيب تنازلي). أصغر عدد هو 1,235 (ترتيب تصاعدي).</p><p>أصغر عدد من 7 أرقام هو 1,000,000 ، وأصغر عدد من 10 أرقام هو 1,000,000,000.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">مقارنة</h4><div class=\"text-sm text-amber-800\"><p>2,637 > 981 لأن الأول أكثر أرقامًا.</p><p>23,765 > 23,456 لأن 7 مئات أكبر من 4 مئات.</p><p>عندما يتحرك الرقم خانة إلى اليسار تزداد قيمته 10 أضعاف.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 263)",
+            "problem": "قارن: ⁦23,765 ..... 23,456⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "عدد الأرقام متساوٍ، فنقارن من اليسار."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "الآلاف متساوية، والمئات 7 > 4."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "إذن 23,765 > 23,456."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-2",
+              "question": "أكبر عدد يمكن تكوينه من الأرقام 4 ، 9 ، 2 ، 7 هو ⁦.....⁩",
+              "options": [
+                "9,742",
+                "2,479",
+                "9,247",
+                "9,724"
+              ],
+              "correctIndex": 0,
+              "explanation": "نرتب الأرقام تنازليًا: 9 ثم 7 ثم 4 ثم 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-3",
+          "title": "الجزء 3: قواعد التقريب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">ننظر إلى الرقم على يمين الخانة المطلوب التقريب إليها.</p><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">القاعدة</h4><div class=\"text-sm text-rose-800\"><p>أقل من 5 (0 إلى 4): لا نغير الرقم ونستبدل ما على يمينه بأصفار.</p><p>5 فأكثر (5 إلى 9): نضيف 1 للرقم ونستبدل ما على يمينه بأصفار.</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>4,347 ≈ 4,300 (لأقرب مائة).</p><p>846,289 ≈ 850,000 (لأقرب عشرات ألوف).</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 264)",
+            "problem": "قرّب 846,289 لأقرب عشرات ألوف.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "الرقم في خانة عشرات الألوف هو 4، والرقم على يمينه 6."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "6 أكبر من 5، فنضيف 1: 4 تصبح 5، ثم أصفار."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "846,289 ≈ 850,000"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-3",
+              "question": "تقريب 4,347 لأقرب مائة يساوي ⁦.....⁩",
+              "options": [
+                "4,300",
+                "4,400",
+                "4,350",
+                "4,000"
+              ],
+              "correctIndex": 0,
+              "explanation": "الرقم على يمين المئات هو 4 (أقل من 5)."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-4",
+          "title": "الجزء 4: خواص الجمع والضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">هذه الخواص تسهّل الحساب.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">الخواص</h4><div class=\"text-sm text-indigo-800\"><p><b>الإبدال:</b> ⁦3 + 5 = 5 + 3⁩ و ⁦3 × 5 = 5 × 3⁩</p><p><b>الدمج:</b> ⁦(2 + 5) + 7 = 2 + (5 + 7)⁩ و ⁦(2 × 5) × 7 = 2 × (5 × 7)⁩</p><p><b>العنصر المحايد:</b> الصفر في الجمع، والواحد في الضرب.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">انتبه</h4><div class=\"text-sm text-rose-800\"><p>خواص الجمع لا تنطبق على الطرح. وعند ضرب أي عدد في صفر يكون الناتج صفرًا: ⁦28 × 0 = 0.⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 263)",
+            "problem": "احسب بالدمج: ⁦(2 × 5) × 7⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦(2 × 5) × 7 = 2 × (5 × 7)⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦2 × 35 = 70⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-4",
+              "question": "العنصر المحايد في عملية الضرب هو ⁦.....⁩",
+              "options": [
+                "1",
+                "0",
+                "10",
+                "2"
+              ],
+              "correctIndex": 0,
+              "explanation": "أي عدد ⁦× 1 =⁩ العدد نفسه."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-5",
+          "title": "الجزء 5: المحيط والمساحة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم القوانين التالية للمستطيل والمربع.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">المستطيل</h4><div class=\"text-sm text-emerald-800\"><p>المحيط ⁦= (⁩الطول ⁦+⁩ العرض⁦) × 2⁩</p><p>المساحة ⁦=⁩ الطول ⁦×⁩ العرض</p><p>الطول ⁦=⁩ المساحة ⁦÷⁩ العرض</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">المربع</h4><div class=\"text-sm text-sky-800\"><p>المحيط ⁦=⁩ طول الضلع ⁦× 4⁩</p><p>طول الضلع ⁦=⁩ المحيط ⁦÷ 4⁩</p><p>المساحة ⁦=⁩ طول الضلع ⁦×⁩ نفسه</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 264)",
+            "problem": "مستطيل طوله 8 سم وعرضه 5 سم. أوجد محيطه ومساحته.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "المحيط ⁦= (8 + 5) × 2 = 26⁩ سم"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "المساحة ⁦= 8 × 5 = 40⁩ سم²"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-5",
+              "question": "محيط مربع طول ضلعه 6 سم يساوي ⁦.....⁩",
+              "options": [
+                "24 سم",
+                "12 سم",
+                "36 سم",
+                "18 سم"
+              ],
+              "correctIndex": 0,
+              "explanation": "⁦6 × 4 = 24.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-6",
+          "title": "الجزء 6: العوامل والمضاعفات والأعداد الأولية",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">العوامل أعداد يقسم كل منها العدد دون باقٍ، والمضاعفات نحصل عليها بضرب العدد في 0 و 1 و 2 وهكذا.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>عوامل العدد 6: 1 ، 2 ، 3 ، 6.</p><p>مضاعفات العدد 2: 0 ، 2 ، 4 ، 6 ، ⁦8 ...⁩</p><p>عوامل 6 هي 1 ، 2 ، 3 ، 6 وعوامل 10 هي 1 ، 2 ، 5 ، 10، فالعامل المشترك الأكبر (ع.م.أ) للعددين هو 2.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">الأعداد الأولية</h4><div class=\"text-sm text-amber-800\"><p>العدد الأولي أكبر من 1 وله عاملان فقط: 1 والعدد نفسه، مثل 2 ، 3 ، 5 ، 7. العدد 2 هو العدد الأولي الزوجي الوحيد، وأصغر عدد أولي فردي هو 3.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 265)",
+            "problem": "أوجد العامل المشترك الأكبر للعددين 6 و 10.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "عوامل 6: 1 ، 2 ، 3 ، 6"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "عوامل 10: 1 ، 2 ، 5 ، 10"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "العوامل المشتركة 1 و 2 ، وأكبرها 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-6",
+              "question": "العدد الأولي الزوجي الوحيد هو ⁦.....⁩",
+              "options": [
+                "2",
+                "4",
+                "0",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 له عاملان فقط: 1 و 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-7",
+          "title": "الجزء 7: حل المعادلات",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم النموذج الشريطي لنحدد العملية.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">جمع وطرح</h4><div class=\"text-sm text-indigo-800\"><p>إذا كان المجهول هو الكل نجمع: ⁦n = 250 + 100 = 350.⁩</p><p>إذا كان المجهول هو جزء نطرح: ⁦a = 300 - 200 = 100.⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">ضرب</h4><div class=\"text-sm text-emerald-800\"><p>المجهول هو حاصل الضرب: ⁦3 × 2 = b⁩ ، إذن ⁦b = 6.⁩</p><p>المجهول أحد العوامل نقسم: ⁦5 × d = 10⁩ ، إذن ⁦d = 10 ÷ 5 = 2.⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 265)",
+            "problem": "أوجد قيمة d في المعادلة ⁦5 × d = 10⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "d أحد العوامل، فنقسم."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦d = 10 ÷ 5 = 2⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-7",
+              "question": "إذا كان ⁦a - 200 = 100⁩ في نموذج شريطي كله 300 فإن ⁦a = .....⁩",
+              "options": [
+                "100",
+                "500",
+                "200",
+                "150"
+              ],
+              "correctIndex": 0,
+              "explanation": "الجزء ⁦=⁩ الكل - الجزء الآخر ⁦= 300 - 200.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u9-1-8",
+          "title": "الجزء 8: وحدات القياس والضرب والقسمة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">هذه علاقات مهمة يجب حفظها.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">العلاقة بين الوحدات</h4><div class=\"text-sm text-sky-800\"><p>لتر ⁦= 1,000⁩ ملل. طن ⁦= 1,000⁩ كجم. كجم ⁦= 1,000⁩ جم.</p><p>كم ⁦= 1,000⁩ م. م ⁦= 100⁩ سم. سم ⁦= 10⁩ مم.</p><p>الأسبوع ⁦= 7⁩ أيام. اليوم ⁦= 24⁩ ساعة. الساعة ⁦= 60⁩ دقيقة. الدقيقة ⁦= 60⁩ ثانية.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">الضرب والقسمة</h4><div class=\"text-sm text-amber-800\"><p>⁦24 × 3⁩: نضرب الآحاد ⁦4 × 3 = 12⁩ ونكتب 2 ونحمل 1، ثم ⁦2 × 3 = 6⁩ ونضيف 1 فيكون 72.</p><p>⁦849 ÷ 4 = 212 (⁩والباقي 1). الخطوات: اقسم، اضرب، اطرح، أنزل الرقم التالي، كرر.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 266)",
+            "problem": "احسب ⁦849 ÷ 4⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦8 ÷ 4 = 2⁩ ، ⁦2 × 4 = 8⁩ ، ⁦8 - 8 = 0⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "ننزل 4: ⁦4 ÷ 4 = 1⁩ ثم ننزل 9: ⁦9 ÷ 4 = 2⁩ والباقي 1"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦849 ÷ 4 = 212 (⁩والباقي 1)"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u9-1-8",
+              "question": "في ⁦849 ÷ 4 = 212 (⁩والباقي 1) العدد 4 هو ⁦.....⁩",
+              "options": [
+                "المقسوم عليه",
+                "المقسوم",
+                "خارج القسمة",
+                "باقي القسمة"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 هو العدد الذي نقسم عليه."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: ملخص الفصل الأول",
+        "questions": [
+          {
+            "id": "fp-u9-1-1",
+            "question": "قيمة الرقم 3 في العدد 3,456,789 تساوي ⁦.....⁩",
+            "explanation": "الرقم 3 في خانة الملايين.",
+            "options": [
+              "300,000",
+              "30,000",
+              "3,000,000",
+              "3,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u9-1-2",
+            "question": "أصغر عدد مكون من 7 أرقام هو ⁦.....⁩",
+            "explanation": "أصغر عدد من 7 أرقام هو المليون.",
+            "options": [
+              "1,000,000",
+              "100,000",
+              "10,000,000",
+              "999,999"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u9-1-3",
+            "question": "أي العلامات تجعل المقارنة صحيحة: ⁦5,342 ..... 5,432⁩",
+            "explanation": "الآلاف متساوية، والمئات 3 < 4.",
+            "options": [
+              ">",
+              "<",
+              "⁦=⁩",
+              "⁦+⁩"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u9-1-4",
+            "question": "تقريب 846,289 لأقرب عشرات ألوف يساوي ⁦.....⁩",
+            "explanation": "الرقم على يمين عشرات الألوف هو 6 فنضيف 1.",
+            "options": [
+              "800,000",
+              "846,000",
+              "840,000",
+              "850,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u9-1-5",
+            "question": "تقريب 7,261 لأقرب مائة يساوي ⁦.....⁩",
+            "explanation": "الرقم على يمين المئات هو 6 فنضيف 1.",
+            "options": [
+              "7,300",
+              "7,200",
+              "7,000",
+              "7,260"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u9-1-6",
+            "question": "⁦(3 × 10,000) + (2 × 100) + (5 × 10) = .....⁩",
+            "explanation": "⁦30,000 + 200 + 50 = 30,250.⁩",
+            "options": [
+              "3,250",
+              "30,250",
+              "32,050",
+              "30,025"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u9-1-7",
+            "question": "مساحة مستطيل طوله 9 سم وعرضه 4 سم ⁦= .....⁩ سم²",
+            "explanation": "⁦9 × 4 = 36.⁩",
+            "options": [
+              "26",
+              "13",
+              "36",
+              "18"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u9-1-8",
+            "question": "محيط مستطيل طوله 10 سم وعرضه 6 سم ⁦= .....⁩ سم",
+            "explanation": "⁦(10 + 6) × 2 = 32.⁩",
+            "options": [
+              "16",
+              "60",
+              "22",
+              "32"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u9-1-9",
+            "question": "العامل المشترك الأكبر للعددين 8 و 12 هو ⁦.....⁩",
+            "explanation": "عوامل 8: 1 ، 2 ، 4 ، 8 وعوامل 12: 1 ، 2 ، 3 ، 4 ، 6 ، 12. أكبر عامل مشترك 4.",
+            "options": [
+              "4",
+              "2",
+              "24",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u9-1-10",
+            "question": "قيمة d في المعادلة ⁦5 × d = 30⁩ هي ⁦.....⁩",
+            "explanation": "⁦d = 30 ÷ 5 = 6.⁩",
+            "options": [
+              "25",
+              "6",
+              "150",
+              "35"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار ملخص الفصل الأول",
+        "description": "10 أسئلة على ملخص منهج الفصل الدراسي الأول من سلاح التلميذ.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u9-1-1",
+            "number": 1,
+            "governorate": "ملخص ص 264",
+            "question": "أي الأعداد التالية عدد أولي؟",
+            "points": 1,
+            "explanation": "7 له عاملان فقط: 1 و 7.",
+            "options": [
+              "7",
+              "9",
+              "15",
+              "21"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u9-1-2",
+            "number": 2,
+            "governorate": "ملخص ص 264",
+            "question": "أي مما يلي عامل من عوامل العدد 18؟",
+            "points": 1,
+            "explanation": "⁦18 ÷ 6 = 3⁩ بدون باقٍ.",
+            "options": [
+              "4",
+              "6",
+              "5",
+              "7"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u9-1-3",
+            "number": 3,
+            "governorate": "ملخص ص 264",
+            "question": "أي الأعداد التالية مضاعف مشترك للعددين 2 و 3؟",
+            "points": 1,
+            "explanation": "⁦6 = 2 × 3 = 3 × 2.⁩",
+            "options": [
+              "5",
+              "8",
+              "6",
+              "9"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u9-1-4",
+            "number": 4,
+            "governorate": "ملخص ص 265",
+            "question": "3 لتر ⁦= .....⁩ ملل",
+            "points": 1,
+            "explanation": "⁦3 × 1,000 = 3,000.⁩",
+            "options": [
+              "300",
+              "30",
+              "30,000",
+              "3,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u9-1-5",
+            "number": 5,
+            "governorate": "ملخص ص 265",
+            "question": "ساعتان ⁦= .....⁩ دقيقة",
+            "points": 1,
+            "explanation": "⁦2 × 60 = 120.⁩",
+            "options": [
+              "120",
+              "100",
+              "200",
+              "160"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u9-1-6",
+            "number": 6,
+            "governorate": "ملخص ص 265",
+            "question": "⁦24 × 3 = .....⁩",
+            "points": 1,
+            "explanation": "⁦4 × 3 = 12⁩ ثم ⁦2 × 3 = 6⁩ مع 1 محمولة: 72.",
+            "options": [
+              "62",
+              "72",
+              "92",
+              "68"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u9-1-7",
+            "number": 7,
+            "governorate": "ملخص ص 265",
+            "question": "⁦849 ÷ 4 = .....⁩",
+            "points": 1,
+            "explanation": "⁦4 × 212 = 848⁩ والباقي 1.",
+            "options": [
+              "212 والباقي 2",
+              "213 والباقي 1",
+              "212 والباقي 1",
+              "221 والباقي 1"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u9-1-8",
+            "number": 8,
+            "governorate": "ملخص ص 264",
+            "question": "في نموذج شريطي: الجزآن 250 و 100 والكل n. قيمة ⁦n = .....⁩",
+            "points": 1,
+            "explanation": "الكل ⁦= 250 + 100 = 350.⁩",
+            "options": [
+              "150",
+              "350",
+              "450",
+              "2,500"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u9-1-9",
+            "number": 9,
+            "governorate": "ملخص ص 263",
+            "question": "مربع محيطه 36 سم، طول ضلعه ⁦= .....⁩ سم",
+            "points": 1,
+            "explanation": "⁦36 ÷ 4 = 9.⁩",
+            "options": [
+              "9",
+              "6",
+              "12",
+              "144"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u9-1-10",
+            "number": 10,
+            "governorate": "ملخص ص 263",
+            "question": "⁦28 × 0 = .....⁩",
+            "points": 1,
+            "explanation": "أي عدد ⁦×⁩ صفر ⁦=⁩ صفر.",
+            "options": [
+              "28",
+              "1",
+              "280",
+              "0"
+            ],
+            "correctIndex": 3
           }
         ]
       }
