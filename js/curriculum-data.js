@@ -7028,6 +7028,1618 @@ window.CURRICULUM_DATA_EN = {
           }
         ]
       }
+    },
+{
+      "id": "u4-l1",
+      "number": "Lesson 1",
+      "title": "Finding the Perimeter",
+      "subtitle": "Perimeter of rectangles and squares, and real-life uses",
+      "concept": "Unit 4 - Area and Perimeter",
+      "parts": [
+        {
+          "id": "part-u4-1-1",
+          "title": "Part 1: What Is Perimeter? Perimeter of a Rectangle",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A rectangle is a four-sided shape in which each pair of opposite sides is equal in length. Ahmed has a rectangular garden 6 meters long and 4 meters wide, and he wants to build a fence around it. To find the length of the fence we measure the outer line that surrounds the garden. This is called the <b>perimeter</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Rectangle perimeter formulas (length = L, width = W)</h4><div class=\"text-sm text-sky-800\"><p>1) Perimeter = L + W + L + W</p><p>2) Perimeter = (L × 2) + (W × 2)</p><p>3) Perimeter = 2 × (L + W)</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: Ahmed's garden</h4><div class=\"text-sm text-emerald-800\"><p>Perimeter = 2 × (4 + 6) = 2 × 10 = 20</p><p>So the fence Ahmed needs is 20 meters long.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>• The perimeter of any shape = the sum of the lengths of its sides.</p><p>• Perimeter is measured in units of length: km, m, dm, cm ...</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 126)",
+            "problem": "A rectangle is 6 m long and 4 m wide. Find its perimeter.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Write the formula: Perimeter = 2 × (length + width)."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Substitute: 2 × (6 + 4) = 2 × 10."
+              },
+              {
+                "item": "Result",
+                "explanation": "Perimeter = 20 m."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-1-1",
+              "question": "A rectangle is 9 cm long and 4 cm wide. Its perimeter = ..... cm",
+              "options": [
+                "13",
+                "26",
+                "36",
+                "18"
+              ],
+              "correctIndex": 1,
+              "explanation": "2 × (9 + 4) = 2 × 13 = 26 cm."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-1-2",
+          "title": "Part 2: Perimeter of a Square",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A square is a rectangle whose four sides are equal, so it is a special case of a rectangle.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Square perimeter formula (side = S)</h4><div class=\"text-sm text-violet-800\"><p>Perimeter = S + S + S + S = S × 4</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-emerald-800\"><p>a) A square with side 3 dm: perimeter = 3 × 4 = 12 dm.</p><p>b) A square with side 5 m: perimeter = 5 × 4 = 20 m.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Note</h4><div class=\"text-sm text-amber-800\"><p>You can also use the rectangle formulas for a square. The answer is the same.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 127)",
+            "problem": "Find the perimeter of a square with side 5 m.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Write the formula: Perimeter = side × 4."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Substitute: 5 × 4."
+              },
+              {
+                "item": "Result",
+                "explanation": "Perimeter = 20 m."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-1-2",
+              "question": "A square has side 11 cm. Its perimeter = ..... cm",
+              "options": [
+                "22",
+                "33",
+                "44",
+                "121"
+              ],
+              "correctIndex": 2,
+              "explanation": "11 × 4 = 44 cm."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-1-3",
+          "title": "Part 3: Real-Life Uses of Perimeter",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">A rectangular playground</h4><div class=\"text-sm text-sky-800\"><p>The playground is 100 m long and 50 m wide. A player who runs one full lap around it covers: 2 × (50 + 100) = 2 × 150 = 300 meters.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">A table with perimeter 12 meters</h4><div class=\"text-sm text-emerald-800\"><p>Half the perimeter = 12 ÷ 2 = 6 m. Choose two numbers that add up to 6 as the dimensions: 5 and 1, or 4 and 2, or 3 and 3 (a square).</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">A square window with side 3 meters</h4><div class=\"text-sm text-rose-800\"><p>Aluminum needed for the frame = 3 × 4 = 12 meters.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 128)",
+            "problem": "A playground is 100 m long and 50 m wide. How many meters does a player cover running one full lap around it?",
+            "steps": [
+              {
+                "item": "Idea",
+                "explanation": "One full lap around the playground = its perimeter."
+              },
+              {
+                "item": "Calculation",
+                "explanation": "2 × (50 + 100) = 2 × 150 = 300."
+              },
+              {
+                "item": "Result",
+                "explanation": "The player covers 300 meters."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-1-3",
+              "question": "A table is a rectangle with perimeter 12 m. Which dimensions are possible?",
+              "options": [
+                "5 m and 2 m",
+                "4 m and 2 m",
+                "6 m and 2 m",
+                "3 m and 4 m"
+              ],
+              "correctIndex": 1,
+              "explanation": "Half the perimeter = 6, and 4 + 2 = 6."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 1 (Finding the Perimeter)",
+        "questions": [
+          {
+            "id": "fp-u4-1-1",
+            "question": "The perimeter of any shape = ..... ",
+            "options": [
+              "the sum of the lengths of its sides",
+              "the product of its sides",
+              "the length of one side",
+              "the space inside it"
+            ],
+            "correctIndex": 0,
+            "explanation": "Perimeter is the sum of the lengths of the sides of a shape."
+          },
+          {
+            "id": "fp-u4-1-2",
+            "question": "A unit used to measure perimeter is ..... ",
+            "options": [
+              "centimeter",
+              "square centimeter",
+              "square meter",
+              "square kilometer"
+            ],
+            "correctIndex": 0,
+            "explanation": "Perimeter is measured in units of length, such as the centimeter."
+          },
+          {
+            "id": "fp-u4-1-3",
+            "question": "The perimeter of a rectangle = ..... ",
+            "options": [
+              "L × W",
+              "2 × (L + W)",
+              "L + W",
+              "L × 4"
+            ],
+            "correctIndex": 1,
+            "explanation": "Perimeter = 2 × (length + width)."
+          },
+          {
+            "id": "fp-u4-1-4",
+            "question": "The perimeter of a square = side length × ..... ",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "8"
+            ],
+            "correctIndex": 2,
+            "explanation": "A square has four equal sides."
+          },
+          {
+            "id": "fp-u4-1-5",
+            "question": "A square has side 11 cm, so its perimeter = ..... cm",
+            "options": [
+              "22",
+              "44",
+              "121",
+              "33"
+            ],
+            "correctIndex": 1,
+            "explanation": "11 × 4 = 44 cm."
+          },
+          {
+            "id": "fp-u4-1-6",
+            "question": "A rectangle has dimensions 5 m and 2 m, so its perimeter = ..... m",
+            "options": [
+              "10",
+              "7",
+              "14",
+              "20"
+            ],
+            "correctIndex": 2,
+            "explanation": "2 × (5 + 2) = 14 m."
+          },
+          {
+            "id": "fp-u4-1-7",
+            "question": "A square garden has side 12 meters, so its perimeter = ..... m",
+            "options": [
+              "24",
+              "36",
+              "144",
+              "48"
+            ],
+            "correctIndex": 3,
+            "explanation": "12 × 4 = 48 m."
+          },
+          {
+            "id": "fp-u4-1-8",
+            "question": "Yassin drew a rectangular picture 9 cm long and 4 cm wide, so its perimeter = ..... cm",
+            "options": [
+              "13",
+              "36",
+              "26",
+              "18"
+            ],
+            "correctIndex": 2,
+            "explanation": "2 × (9 + 4) = 26 cm."
+          },
+          {
+            "id": "fp-u4-1-9",
+            "question": "Which is smaller: the perimeter of a square with side 8 cm, or the perimeter of a rectangle with dimensions 5 cm and 4 cm?",
+            "options": [
+              "The square (32 cm)",
+              "The rectangle (18 cm)",
+              "They are equal",
+              "Cannot compare"
+            ],
+            "correctIndex": 1,
+            "explanation": "The square's perimeter is 8 × 4 = 32 and the rectangle's is 2 × (5 + 4) = 18. The smaller one is the rectangle."
+          },
+          {
+            "id": "fp-u4-1-10",
+            "question": "Marwan said the perimeter of a rectangle 50 cm long and 40 cm wide is 90 cm. The correct perimeter = ..... cm",
+            "options": [
+              "90",
+              "180",
+              "2,000",
+              "200"
+            ],
+            "correctIndex": 1,
+            "explanation": "Marwan only added the length and width, which is half the perimeter. Perimeter = 2 × (50 + 40) = 180 cm."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 1 Quiz (Finding the Perimeter)",
+        "description": "Questions from governorate exams — El Moasser p. 131.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-1-1",
+            "number": 1,
+            "governorate": "Qena 2026",
+            "question": "A rectangle has length L and width W, so its perimeter = ..... ",
+            "options": [
+              "L + W",
+              "L × W",
+              "(L + W) × 2",
+              "(L × 2) + W"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "Perimeter of a rectangle = (L + W) × 2."
+          },
+          {
+            "id": "q-u4-1-2",
+            "number": 2,
+            "governorate": "Giza 2026",
+            "question": "The perimeter of a square with side (S) is ..... ",
+            "options": [
+              "S + S",
+              "S × S",
+              "S + 4",
+              "S × 4"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "Perimeter of a square = side × 4."
+          },
+          {
+            "id": "q-u4-1-3",
+            "number": 3,
+            "governorate": "Cairo 2026",
+            "question": "A rectangle is 7 cm long and 5 cm wide, so its perimeter = ..... cm",
+            "options": [
+              "12",
+              "24",
+              "35",
+              "70"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "2 × (7 + 5) = 24 cm."
+          },
+          {
+            "id": "q-u4-1-4",
+            "number": 4,
+            "governorate": "Menoufia 2026",
+            "question": "A square has side 5 cm, so its perimeter = ..... cm",
+            "options": [
+              "20",
+              "28",
+              "30",
+              "35"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5 × 4 = 20 cm."
+          },
+          {
+            "id": "q-u4-1-5",
+            "number": 5,
+            "governorate": "Port Said 2026",
+            "question": "A rectangle has dimensions 40 cm and 10 cm, so its perimeter = ..... cm",
+            "options": [
+              "50",
+              "100",
+              "400",
+              "402"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "2 × (40 + 10) = 100 cm."
+          },
+          {
+            "id": "q-u4-1-6",
+            "number": 6,
+            "governorate": "Sharqia 2026",
+            "question": "The perimeter of the rectangle with dimensions 5 cm and 3 cm = ..... cm",
+            "options": [
+              "16",
+              "17",
+              "18",
+              "25"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 × (5 + 3) = 16 cm."
+          },
+          {
+            "id": "q-u4-1-7",
+            "number": 7,
+            "governorate": "Luxor 2026",
+            "question": "A square has side 8 units, so its perimeter = ..... units",
+            "options": [
+              "8 + 4",
+              "8 × 8",
+              "8 × 4",
+              "8 − 4"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "Perimeter of a square = 8 × 4."
+          },
+          {
+            "id": "q-u4-1-8",
+            "number": 8,
+            "governorate": "Menoufia 2026",
+            "question": "A rectangular plot is 6 m long and 4 m wide, so its perimeter = ..... m",
+            "options": [
+              "20",
+              "30",
+              "40",
+              "50"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 × (6 + 4) = 20 m."
+          },
+          {
+            "id": "q-u4-1-9",
+            "number": 9,
+            "governorate": "Ismailia 2026",
+            "question": "A square garden has side 20 meters. The perimeter of the garden = ..... m",
+            "options": [
+              "40",
+              "60",
+              "80",
+              "400"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "20 × 4 = 80 m."
+          },
+          {
+            "id": "q-u4-1-10",
+            "number": 10,
+            "governorate": "Gharbia 2026",
+            "question": "A rectangular sports hall is 7 meters long and 4 meters wide. Its perimeter = ..... m",
+            "options": [
+              "11",
+              "28",
+              "22",
+              "44"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "2 × (7 + 4) = 22 m."
+          }
+        ]
+      }
+    },
+{
+      "id": "u4-l2",
+      "number": "Lesson 2",
+      "title": "Finding the Area",
+      "subtitle": "Area of rectangles and squares, and the difference between perimeter and area",
+      "concept": "Unit 4 - Area and Perimeter",
+      "parts": [
+        {
+          "id": "part-u4-2-1",
+          "title": "Part 1: What Is Area? Area of a Rectangle",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Mahmoud tiled the floor of a room with square tiles, each with a side of one unit. The number of tiles he used is the <b>area</b>: the number of square units that cover the shape.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Rectangle area formula (length = L, width = W)</h4><div class=\"text-sm text-sky-800\"><p>Area = length × width = L × W</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: Mahmoud's room</h4><div class=\"text-sm text-emerald-800\"><p>Length 5 units and width 3 units: Area = 5 × 3 = 15 square units, so he used 15 tiles.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>Area is measured in square units such as: km², m², dm², cm².</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 132)",
+            "problem": "A room is 5 units long and 3 units wide. How many square tiles (side 1 unit) cover its floor?",
+            "steps": [
+              {
+                "item": "Idea",
+                "explanation": "Number of tiles = area = length × width."
+              },
+              {
+                "item": "Calculation",
+                "explanation": "5 × 3 = 15."
+              },
+              {
+                "item": "Result",
+                "explanation": "Area = 15 square units, so 15 tiles."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-2-1",
+              "question": "A rectangle is 9 cm long and 5 cm wide. Its area = ..... cm²",
+              "options": [
+                "14",
+                "45",
+                "36",
+                "28"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 × 5 = 45 cm²."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-2-2",
+          "title": "Part 2: Area of a Square",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Square area formula (side = S)</h4><div class=\"text-sm text-violet-800\"><p>Area = side × itself = S × S</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-emerald-800\"><p>A square with side 3 units: Area = 3 × 3 = 9 square units.</p><p>A square with side 6 m: Area = 6 × 6 = 36 m².</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 133)",
+            "problem": "Find the area of a square with side 6 m.",
+            "steps": [
+              {
+                "item": "Formula",
+                "explanation": "Area = side × itself."
+              },
+              {
+                "item": "Calculation",
+                "explanation": "6 × 6 = 36."
+              },
+              {
+                "item": "Result",
+                "explanation": "Area = 36 m²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-2-2",
+              "question": "A square has side 5 dm. Its area = ..... dm²",
+              "options": [
+                "10",
+                "20",
+                "25",
+                "15"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 5 = 25 dm²."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-2-3",
+          "title": "Part 3: Perimeter or Area?",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">When do we find the perimeter?</h4><div class=\"text-sm text-rose-800\"><p>When we need the length of the outer border around a shape (a fence, a rope, a frame).</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">When do we find the area?</h4><div class=\"text-sm text-sky-800\"><p>When we need the space inside a shape (tiling, covering, painting).</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Do not forget the units</h4><div class=\"text-sm text-amber-800\"><p>Units of perimeter: km, m, dm, cm. Units of area: km², m², dm², cm².</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 133)",
+            "problem": "A piece of cloth is a rectangle 9 m × 2 m. What are its perimeter and area?",
+            "steps": [
+              {
+                "item": "Perimeter",
+                "explanation": "2 × (9 + 2) = 22 m (the length of the outer border)."
+              },
+              {
+                "item": "Area",
+                "explanation": "9 × 2 = 18 m² (the space inside the shape)."
+              },
+              {
+                "item": "Result",
+                "explanation": "Perimeter 22 m, area 18 m²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-2-3",
+              "question": "To find the length of the fence around a garden, we calculate the ..... ",
+              "options": [
+                "area",
+                "perimeter",
+                "volume",
+                "mass"
+              ],
+              "correctIndex": 1,
+              "explanation": "The length of the outer border is the perimeter."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 2 (Finding the Area)",
+        "questions": [
+          {
+            "id": "fp-u4-2-1",
+            "question": "Area is measured in ..... units",
+            "options": [
+              "length",
+              "square",
+              "mass",
+              "time"
+            ],
+            "correctIndex": 1,
+            "explanation": "Area is measured in square units such as cm²."
+          },
+          {
+            "id": "fp-u4-2-2",
+            "question": "The area of a rectangle = ..... ",
+            "options": [
+              "L + W",
+              "2 × (L + W)",
+              "L × W",
+              "L × 4"
+            ],
+            "correctIndex": 2,
+            "explanation": "Area = length × width."
+          },
+          {
+            "id": "fp-u4-2-3",
+            "question": "The area of a square with side 6 m = ..... m²",
+            "options": [
+              "24",
+              "12",
+              "36",
+              "66"
+            ],
+            "correctIndex": 2,
+            "explanation": "6 × 6 = 36 m²."
+          },
+          {
+            "id": "fp-u4-2-4",
+            "question": "The area of a rectangle 5 meters long and 3 meters wide = ..... m²",
+            "options": [
+              "8",
+              "16",
+              "15",
+              "30"
+            ],
+            "correctIndex": 2,
+            "explanation": "5 × 3 = 15 m²."
+          },
+          {
+            "id": "fp-u4-2-5",
+            "question": "A room has a square floor with side 4 meters. The area of its floor = ..... m²",
+            "options": [
+              "8",
+              "16",
+              "12",
+              "20"
+            ],
+            "correctIndex": 1,
+            "explanation": "4 × 4 = 16 m²."
+          },
+          {
+            "id": "fp-u4-2-6",
+            "question": "A square picture has side 8 cm. The area of the glass piece that covers it = ..... cm²",
+            "options": [
+              "32",
+              "16",
+              "64",
+              "88"
+            ],
+            "correctIndex": 2,
+            "explanation": "8 × 8 = 64 cm²."
+          },
+          {
+            "id": "fp-u4-2-7",
+            "question": "A table measures 8 meters by 6 meters. The area of the glass piece needed for it = ..... m²",
+            "options": [
+              "28",
+              "48",
+              "14",
+              "42"
+            ],
+            "correctIndex": 1,
+            "explanation": "8 × 6 = 48 m²."
+          },
+          {
+            "id": "fp-u4-2-8",
+            "question": "Rahaf's painting is a square with side 30 cm, and Mohamed's painting is a 40 cm × 20 cm rectangle. Which has the larger area?",
+            "options": [
+              "Rahaf's painting (900 cm²)",
+              "Mohamed's painting (800 cm²)",
+              "They are equal",
+              "Cannot tell"
+            ],
+            "correctIndex": 0,
+            "explanation": "Rahaf's area is 30 × 30 = 900 cm² and Mohamed's is 40 × 20 = 800 cm²."
+          },
+          {
+            "id": "fp-u4-2-9",
+            "question": "Ahmed said the area of a rectangle 20 m long and 10 m wide is 60 m². The correct area = ..... m²",
+            "options": [
+              "60",
+              "200",
+              "30",
+              "400"
+            ],
+            "correctIndex": 1,
+            "explanation": "Ahmed used the perimeter formula. Area = 20 × 10 = 200 m²."
+          },
+          {
+            "id": "fp-u4-2-10",
+            "question": "A rectangular paper is 15 cm long and 10 cm wide. Mahmoud cut out a square of area 64 cm². The area of the remaining part = ..... cm²",
+            "options": [
+              "86",
+              "150",
+              "214",
+              "74"
+            ],
+            "correctIndex": 0,
+            "explanation": "The paper's area is 15 × 10 = 150 cm², and the rest is 150 − 64 = 86 cm²."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 2 Quiz (Finding the Area)",
+        "description": "Questions from governorate exams — El Moasser pp. 135-136.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-2-1",
+            "number": 1,
+            "governorate": "El Moasser p. 135",
+            "question": "A unit used to measure area is ..... ",
+            "options": [
+              "centimeter",
+              "square centimeter",
+              "meter",
+              "decimeter"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "Area is measured in square units, such as the square centimeter."
+          },
+          {
+            "id": "q-u4-2-2",
+            "number": 2,
+            "governorate": "Ismailia 2026",
+            "question": "A rectangle has length L and width W, so its area = ..... ",
+            "options": [
+              "L + W",
+              "L × W",
+              "2 × (L + W)",
+              "L + (2 × W)"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "Area = length × width."
+          },
+          {
+            "id": "q-u4-2-3",
+            "number": 3,
+            "governorate": "Suez 2026",
+            "question": "A square has side 3 cm, so its area = ..... cm²",
+            "options": [
+              "6",
+              "9",
+              "12",
+              "16"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "3 × 3 = 9 cm²."
+          },
+          {
+            "id": "q-u4-2-4",
+            "number": 4,
+            "governorate": "Cairo 2026",
+            "question": "A rectangle is 8 cm long and 4 cm wide, so its area = ..... cm²",
+            "options": [
+              "24",
+              "28",
+              "32",
+              "35"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "8 × 4 = 32 cm²."
+          },
+          {
+            "id": "q-u4-2-5",
+            "number": 5,
+            "governorate": "Giza 2026",
+            "question": "A square has side 7 meters, so its area = ..... m²",
+            "options": [
+              "10",
+              "14",
+              "28",
+              "49"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "7 × 7 = 49 m²."
+          },
+          {
+            "id": "q-u4-2-6",
+            "number": 6,
+            "governorate": "Red Sea 2026",
+            "question": "A rectangle is 6 cm long and 2 cm wide, so its area = ..... cm²",
+            "options": [
+              "6 + (2 × 2)",
+              "2 × (6 + 2)",
+              "6 × 2",
+              "6 + 2"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "Area = 6 × 2 = 12 cm²."
+          },
+          {
+            "id": "q-u4-2-7",
+            "number": 7,
+            "governorate": "Sohag 2026",
+            "question": "A square has side 8 cm, so its area = ..... cm²",
+            "options": [
+              "16",
+              "32",
+              "64",
+              "36"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "8 × 8 = 64 cm²."
+          },
+          {
+            "id": "q-u4-2-8",
+            "number": 8,
+            "governorate": "Ismailia 2026",
+            "question": "A rectangle is 7 m long and 5 m wide, so its area = ..... m²",
+            "options": [
+              "12",
+              "24",
+              "28",
+              "35"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "7 × 5 = 35 m²."
+          },
+          {
+            "id": "q-u4-2-9",
+            "number": 9,
+            "governorate": "El Moasser p. 135",
+            "question": "A square has side L, so its area = ..... ",
+            "options": [
+              "2 × L",
+              "L × L",
+              "3 × L",
+              "4 × L"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "Area of a square = L × L."
+          },
+          {
+            "id": "q-u4-2-10",
+            "number": 10,
+            "governorate": "El Moasser p. 135",
+            "question": "A rectangle is 9 cm long and 5 cm wide, so its area = ..... cm²",
+            "options": [
+              "14",
+              "28",
+              "36",
+              "45"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "9 × 5 = 45 cm²."
+          }
+        ]
+      }
+    },
+{
+      "id": "u4-l3",
+      "number": "Lesson 3",
+      "title": "Unknown Dimensions",
+      "subtitle": "Finding an unknown side of a rectangle or square from its perimeter or area",
+      "concept": "Unit 4 - Area and Perimeter",
+      "parts": [
+        {
+          "id": "part-u4-3-1",
+          "title": "Part 1: Finding an Unknown Dimension from the Perimeter",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">If the unknown dimension is the length (L)</h4><div class=\"text-sm text-sky-800\"><p>Half the perimeter = perimeter ÷ 2</p><p>Length = half the perimeter − width</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">If the unknown dimension is the width (W)</h4><div class=\"text-sm text-emerald-800\"><p>Width = half the perimeter − length</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Example</h4><div class=\"text-sm text-amber-800\"><p>A rectangle has perimeter 18 cm and width 3 cm. Half the perimeter = 18 ÷ 2 = 9 cm, and the length = 9 − 3 = 6 cm.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 138)",
+            "problem": "A rectangle has perimeter 22 m and width 5 m. Find its length.",
+            "steps": [
+              {
+                "item": "Half the perimeter",
+                "explanation": "22 ÷ 2 = 11 m."
+              },
+              {
+                "item": "Length",
+                "explanation": "11 − 5 = 6 m."
+              },
+              {
+                "item": "Check",
+                "explanation": "2 × (6 + 5) = 22 m ✔"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-3-1",
+              "question": "A rectangle has perimeter 24 cm and width 4 cm. Its length = ..... cm",
+              "options": [
+                "8",
+                "20",
+                "12",
+                "6"
+              ],
+              "correctIndex": 0,
+              "explanation": "Half the perimeter is 12, and the length is 12 − 4 = 8 cm."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-3-2",
+          "title": "Part 2: Finding an Unknown Dimension from the Area",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">If the unknown dimension is the length</h4><div class=\"text-sm text-sky-800\"><p>Length = area ÷ width</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">If the unknown dimension is the width</h4><div class=\"text-sm text-emerald-800\"><p>Width = area ÷ length</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Example</h4><div class=\"text-sm text-amber-800\"><p>A rectangle has area 16 cm² and width 2 cm: Length = 16 ÷ 2 = 8 cm. A rectangle has area 18 m² and length 9 m: Width = 18 ÷ 9 = 2 m.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 138)",
+            "problem": "A rectangle has area 30 cm² and width 5 cm. Find its length.",
+            "steps": [
+              {
+                "item": "Formula",
+                "explanation": "Length = area ÷ width."
+              },
+              {
+                "item": "Calculation",
+                "explanation": "30 ÷ 5 = 6."
+              },
+              {
+                "item": "Result",
+                "explanation": "Length = 6 cm."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-3-2",
+              "question": "A rectangle has area 30 m² and length 6 m. Its width = ..... m",
+              "options": [
+                "24",
+                "36",
+                "5",
+                "180"
+              ],
+              "correctIndex": 2,
+              "explanation": "30 ÷ 6 = 5 m."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-3-3",
+          "title": "Part 3: The Unknown Side of a Square",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">From the perimeter</h4><div class=\"text-sm text-violet-800\"><p>Side = perimeter ÷ 4. Example: a square has perimeter 12 cm, so its side = 12 ÷ 4 = 3 cm.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">From the area</h4><div class=\"text-sm text-emerald-800\"><p>We look for a number that gives the area when multiplied by itself. Example: a square has area 25 cm², so its side is 5 cm because 5 × 5 = 25.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 139)",
+            "problem": "A square has perimeter 36 cm. Find its side and its area.",
+            "steps": [
+              {
+                "item": "Side",
+                "explanation": "36 ÷ 4 = 9 cm."
+              },
+              {
+                "item": "Area",
+                "explanation": "9 × 9 = 81 cm²."
+              },
+              {
+                "item": "Result",
+                "explanation": "Side 9 cm and area 81 cm²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-3-3",
+              "question": "A square has area 64 m². Its side = ..... m",
+              "options": [
+                "8",
+                "16",
+                "32",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 × 8 = 64."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 3 (Unknown Dimensions)",
+        "questions": [
+          {
+            "id": "fp-u4-3-1",
+            "question": "A rectangle has perimeter 18 cm and width 3 cm. Half the perimeter = ..... cm",
+            "options": [
+              "9",
+              "6",
+              "15",
+              "36"
+            ],
+            "correctIndex": 0,
+            "explanation": "Half the perimeter = 18 ÷ 2 = 9 cm."
+          },
+          {
+            "id": "fp-u4-3-2",
+            "question": "A rectangle has perimeter 18 cm and width 3 cm. Its length = ..... cm",
+            "options": [
+              "15",
+              "6",
+              "9",
+              "27"
+            ],
+            "correctIndex": 1,
+            "explanation": "Length = half the perimeter − width = 9 − 3 = 6 cm."
+          },
+          {
+            "id": "fp-u4-3-3",
+            "question": "A rectangle has area 16 cm² and width 2 cm. Its length = ..... cm",
+            "options": [
+              "14",
+              "32",
+              "8",
+              "18"
+            ],
+            "correctIndex": 2,
+            "explanation": "Length = area ÷ width = 16 ÷ 2 = 8 cm."
+          },
+          {
+            "id": "fp-u4-3-4",
+            "question": "A rectangle has area 18 m² and length 9 m. Its width = ..... m",
+            "options": [
+              "9",
+              "2",
+              "27",
+              "162"
+            ],
+            "correctIndex": 1,
+            "explanation": "Width = 18 ÷ 9 = 2 m."
+          },
+          {
+            "id": "fp-u4-3-5",
+            "question": "A square has perimeter 12 cm. Its side = ..... cm",
+            "options": [
+              "3",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 0,
+            "explanation": "Side = perimeter ÷ 4 = 12 ÷ 4 = 3 cm."
+          },
+          {
+            "id": "fp-u4-3-6",
+            "question": "A square has area 25 cm². Its side = ..... cm",
+            "options": [
+              "5",
+              "12",
+              "6",
+              "10"
+            ],
+            "correctIndex": 0,
+            "explanation": "5 × 5 = 25, so the side is 5 cm."
+          },
+          {
+            "id": "fp-u4-3-7",
+            "question": "A rectangle has area 28 cm² and width 4 cm. Its length and perimeter are ..... ",
+            "options": [
+              "7 cm and 22 cm",
+              "7 cm and 11 cm",
+              "24 cm and 56 cm",
+              "32 cm and 72 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "Length = 28 ÷ 4 = 7 cm, and perimeter = 2 × (4 + 7) = 22 cm."
+          },
+          {
+            "id": "fp-u4-3-8",
+            "question": "A square has perimeter 36 cm. Its side and area are ..... ",
+            "options": [
+              "9 cm and 81 cm²",
+              "9 cm and 36 cm²",
+              "8 cm and 64 cm²",
+              "32 cm and 1,024 cm²"
+            ],
+            "correctIndex": 0,
+            "explanation": "Side = 36 ÷ 4 = 9 cm, and area = 9 × 9 = 81 cm²."
+          },
+          {
+            "id": "fp-u4-3-9",
+            "question": "Ibrahim said a rectangle with area 24 cm² and length 6 cm has width 18 cm. The correct width = ..... cm",
+            "options": [
+              "4",
+              "18",
+              "30",
+              "144"
+            ],
+            "correctIndex": 0,
+            "explanation": "Width = area ÷ length = 24 ÷ 6 = 4 cm. Ibrahim subtracted instead of dividing."
+          },
+          {
+            "id": "fp-u4-3-10",
+            "question": "A rectangular garden has perimeter 116 meters and length 50 meters. Its width = ..... m",
+            "options": [
+              "8",
+              "66",
+              "58",
+              "108"
+            ],
+            "correctIndex": 0,
+            "explanation": "Half the perimeter = 58, and the width = 58 − 50 = 8 m."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 3 Quiz (Unknown Dimensions)",
+        "description": "Questions from governorate exams — El Moasser pp. 141-143.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-3-1",
+            "number": 1,
+            "governorate": "Cairo 2026",
+            "question": "A square has perimeter 36 cm, so its side = ..... cm",
+            "options": [
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "Side = 36 ÷ 4 = 9 cm."
+          },
+          {
+            "id": "q-u4-3-2",
+            "number": 2,
+            "governorate": "Assiut 2026",
+            "question": "A rectangle has area 54 cm² and length 9 cm, so its width = ..... cm",
+            "options": [
+              "8",
+              "7",
+              "6",
+              "5"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "Width = 54 ÷ 9 = 6 cm."
+          },
+          {
+            "id": "q-u4-3-3",
+            "number": 3,
+            "governorate": "Sohag 2026",
+            "question": "A square has area 100 cm², so its side = ..... cm",
+            "options": [
+              "8",
+              "9",
+              "10",
+              "20"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "10 × 10 = 100, so the side is 10 cm."
+          },
+          {
+            "id": "q-u4-3-4",
+            "number": 4,
+            "governorate": "Alexandria 2025",
+            "question": "A rectangle has perimeter 20 cm and width 4 cm, so its length = ..... cm",
+            "options": [
+              "5",
+              "6",
+              "9",
+              "12"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "Half the perimeter = 10, and the length = 10 − 4 = 6 cm."
+          },
+          {
+            "id": "q-u4-3-5",
+            "number": 5,
+            "governorate": "Qena 2026",
+            "question": "A square has perimeter 12 cm, so its area = ..... cm²",
+            "options": [
+              "3",
+              "9",
+              "48",
+              "144"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "Side = 12 ÷ 4 = 3 cm, and area = 3 × 3 = 9 cm²."
+          },
+          {
+            "id": "q-u4-3-6",
+            "number": 6,
+            "governorate": "Fayoum 2026",
+            "question": "A square garden has perimeter 16 m, so its side = ..... m",
+            "options": [
+              "4",
+              "8",
+              "16",
+              "18"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "16 ÷ 4 = 4 m."
+          },
+          {
+            "id": "q-u4-3-7",
+            "number": 7,
+            "governorate": "Menoufia 2026",
+            "question": "A rectangle has area 36 cm² and width 4 cm, so its length = ..... cm",
+            "options": [
+              "9",
+              "8",
+              "7",
+              "6"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "Length = 36 ÷ 4 = 9 cm."
+          },
+          {
+            "id": "q-u4-3-8",
+            "number": 8,
+            "governorate": "El Moasser p. 141",
+            "question": "A square has perimeter 28 cm, so its side = ..... cm",
+            "options": [
+              "6",
+              "7",
+              "9",
+              "16"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "28 ÷ 4 = 7 cm."
+          },
+          {
+            "id": "q-u4-3-9",
+            "number": 9,
+            "governorate": "El Moasser p. 141",
+            "question": "A square has area 64 cm², so its side = ..... cm",
+            "options": [
+              "4",
+              "8",
+              "12",
+              "16"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "8 × 8 = 64, so the side is 8 cm."
+          },
+          {
+            "id": "q-u4-3-10",
+            "number": 10,
+            "governorate": "El Moasser p. 141",
+            "question": "A rectangle has perimeter 24 m and width 4 m, so its length = ..... m",
+            "options": [
+              "12",
+              "20",
+              "8",
+              "6"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "Half the perimeter = 12, and the length = 12 − 4 = 8 m."
+          }
+        ]
+      }
+    },
+{
+      "id": "u4-l4",
+      "number": "Lesson 4",
+      "title": "Composite Geometric Shapes",
+      "subtitle": "Perimeter and area of composite shapes by splitting or subtracting",
+      "concept": "Unit 4 - Area and Perimeter",
+      "parts": [
+        {
+          "id": "part-u4-4-1",
+          "title": "Part 1: Recognizing Composite Shapes",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A <b>composite shape</b> is a shape made up of simple geometric shapes such as squares and rectangles.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Perimeter of a composite shape</h4><div class=\"text-sm text-sky-800\"><p>Perimeter = the sum of the lengths of its sides. Example: Marwan's garden: 8 + 8 + 10 + 4 + 2 + 4 = 36 meters.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 144)",
+            "problem": "Marwan's garden has sides 8, 8, 10, 4, 2 and 4 m. Find its perimeter.",
+            "steps": [
+              {
+                "item": "Rule",
+                "explanation": "The perimeter of any shape = the sum of the lengths of its sides."
+              },
+              {
+                "item": "Calculation",
+                "explanation": "8 + 8 + 10 + 4 + 2 + 4."
+              },
+              {
+                "item": "Result",
+                "explanation": "Perimeter = 36 m."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-4-1",
+              "question": "The perimeter of a composite shape = ..... ",
+              "options": [
+                "the sum of the lengths of its outer sides",
+                "its area",
+                "twice its area",
+                "its longest side"
+              ],
+              "correctIndex": 0,
+              "explanation": "Perimeter is the sum of the lengths of the sides."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-4-2",
+          "title": "Part 2: Area of a Composite Shape",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Method 1: Splitting</h4><div class=\"text-sm text-emerald-800\"><p>Split the shape into a square and a rectangle, find the area of each, then add. Area of the square = 8 × 8 = 64 m², area of the rectangle = 4 × 2 = 8 m², so the area of the garden = 64 + 8 = 72 m².</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Method 2: Subtracting</h4><div class=\"text-sm text-violet-800\"><p>Complete the shape into a large rectangle (8 × 10 = 80 m²), then subtract the small rectangle that was added (8 m²): 80 − 8 = 72 m².</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>The area of a composite shape does not change when it is split in different ways.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser pp. 144-145)",
+            "problem": "Find the area of Marwan's garden by splitting.",
+            "steps": [
+              {
+                "item": "Square",
+                "explanation": "8 × 8 = 64 m²."
+              },
+              {
+                "item": "Rectangle",
+                "explanation": "4 × 2 = 8 m²."
+              },
+              {
+                "item": "Result",
+                "explanation": "72 m²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-4-2",
+              "question": "A square has side 8 m and a rectangle is 4 m × 2 m. The sum of their areas = ..... m²",
+              "options": [
+                "72",
+                "64",
+                "80",
+                "12"
+              ],
+              "correctIndex": 0,
+              "explanation": "64 + 8 = 72 m²."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-4-3",
+          "title": "Part 3: Combining Shapes and Applications",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Combining two shapes</h4><div class=\"text-sm text-rose-800\"><p>Two shapes can be combined into one composite shape in more than one way. The area of the new shape = the sum of the areas of the two shapes.</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example</h4><div class=\"text-sm text-sky-800\"><p>Two shapes with areas 21 cm² and 10 cm²: area of the composite shape = 21 + 10 = 31 cm².</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 145)",
+            "problem": "Two shapes with areas 21 cm² and 10 cm² are combined into one shape. What is the area of the composite shape?",
+            "steps": [
+              {
+                "item": "Idea",
+                "explanation": "Add the areas of the two shapes."
+              },
+              {
+                "item": "Calculation",
+                "explanation": "21 + 10."
+              },
+              {
+                "item": "Result",
+                "explanation": "31 cm²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-4-3",
+              "question": "Two shapes have areas 27 m² and 5 m². The area of the composite shape = ..... m²",
+              "options": [
+                "22",
+                "32",
+                "135",
+                "35"
+              ],
+              "correctIndex": 1,
+              "explanation": "27 + 5 = 32 m²."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 4 (Composite Geometric Shapes)",
+        "questions": [
+          {
+            "id": "fp-u4-4-1",
+            "question": "A composite shape is made up of ..... ",
+            "options": [
+              "simple geometric shapes such as squares and rectangles",
+              "a circle only",
+              "a straight line",
+              "a triangle only"
+            ],
+            "correctIndex": 0,
+            "explanation": "A composite shape is made up of simple geometric shapes."
+          },
+          {
+            "id": "fp-u4-4-2",
+            "question": "Marwan's garden is made of a square with side 8 m and a 4 m × 2 m rectangle. Its area = ..... m²",
+            "options": [
+              "72",
+              "64",
+              "80",
+              "12"
+            ],
+            "correctIndex": 0,
+            "explanation": "64 + 8 = 72 m²."
+          },
+          {
+            "id": "fp-u4-4-3",
+            "question": "A large 8 m × 10 m rectangle has a smaller rectangle of area 8 m² removed. The area of the remaining shape = ..... m²",
+            "options": [
+              "80",
+              "72",
+              "88",
+              "18"
+            ],
+            "correctIndex": 1,
+            "explanation": "80 − 8 = 72 m²."
+          },
+          {
+            "id": "fp-u4-4-4",
+            "question": "The perimeter of a composite shape with sides 8, 9, 3, 7, 5 and 2 cm = ..... cm",
+            "options": [
+              "34",
+              "28",
+              "44",
+              "24"
+            ],
+            "correctIndex": 0,
+            "explanation": "Perimeter = sum of the sides = 8 + 9 + 3 + 7 + 5 + 2 = 34 cm."
+          },
+          {
+            "id": "fp-u4-4-5",
+            "question": "A large rectangle of area 72 m² has a small rectangle of area 35 m² removed. The area of the shape = ..... m²",
+            "options": [
+              "107",
+              "37",
+              "47",
+              "27"
+            ],
+            "correctIndex": 1,
+            "explanation": "72 − 35 = 37 m²."
+          },
+          {
+            "id": "fp-u4-4-6",
+            "question": "A composite shape is made of two rectangles with areas 21 cm² and 10 cm². Its area = ..... cm²",
+            "options": [
+              "31",
+              "11",
+              "210",
+              "41"
+            ],
+            "correctIndex": 0,
+            "explanation": "21 + 10 = 31 cm²."
+          },
+          {
+            "id": "fp-u4-4-7",
+            "question": "When a composite shape is split in different ways, its area ..... ",
+            "options": [
+              "does not change",
+              "increases",
+              "decreases",
+              "doubles"
+            ],
+            "correctIndex": 0,
+            "explanation": "The area of a composite shape does not change when it is split in a different way."
+          },
+          {
+            "id": "fp-u4-4-8",
+            "question": "Mona found the area of a shape to be 87 cm², and Ola found 66 cm² (45 + 21). Who is correct?",
+            "options": [
+              "Ola, because she split the shape correctly",
+              "Mona",
+              "Both",
+              "Neither"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ola split the shape correctly. Mona made a mistake in the dimensions of the second rectangle."
+          },
+          {
+            "id": "fp-u4-4-9",
+            "question": "Two shapes with areas 27 m² and 5 m² are combined. The area of the new shape = ..... m²",
+            "options": [
+              "22",
+              "135",
+              "32",
+              "31"
+            ],
+            "correctIndex": 2,
+            "explanation": "27 + 5 = 32 m²."
+          },
+          {
+            "id": "fp-u4-4-10",
+            "question": "A composite shape is made of a square with side 3 cm and a 9 cm × 2 cm rectangle. Its area = ..... cm²",
+            "options": [
+              "27",
+              "11",
+              "54",
+              "18"
+            ],
+            "correctIndex": 0,
+            "explanation": "9 + 18 = 27 cm²."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 4 Quiz (Composite Geometric Shapes)",
+        "description": "Problems on composite shapes — El Moasser pp. 147-148.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-4-1",
+            "number": 1,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "A composite shape is made of a 10 cm × 3 cm rectangle and a 4 cm × 2 cm rectangle. Its area = ..... cm²",
+            "options": [
+              "38",
+              "30",
+              "14",
+              "34"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30 + 8 = 38 cm²."
+          },
+          {
+            "id": "q-u4-4-2",
+            "number": 2,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "A composite shape is made of a 6 cm × 5 cm rectangle and a 3 cm × 1 cm rectangle. Its area = ..... cm²",
+            "options": [
+              "33",
+              "30",
+              "36",
+              "39"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30 + 3 = 33 cm²."
+          },
+          {
+            "id": "q-u4-4-3",
+            "number": 3,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "A large 8 m × 10 m rectangle has a 3 m × 5 m rectangle removed. The area of the shape = ..... m²",
+            "options": [
+              "65",
+              "80",
+              "95",
+              "15"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "80 − 15 = 65 m²."
+          },
+          {
+            "id": "q-u4-4-4",
+            "number": 4,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "A composite shape is made of a 7 cm × 5 cm rectangle and a 3 cm × 2 cm rectangle. Its area = ..... cm²",
+            "options": [
+              "41",
+              "35",
+              "6",
+              "29"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "35 + 6 = 41 cm²."
+          },
+          {
+            "id": "q-u4-4-5",
+            "number": 5,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "The perimeter of Marwan's garden, with sides 8, 8, 10, 4, 2 and 4 m = ..... m",
+            "options": [
+              "36",
+              "32",
+              "40",
+              "72"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 + 8 + 10 + 4 + 2 + 4 = 36 m."
+          },
+          {
+            "id": "q-u4-4-6",
+            "number": 6,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "A large 8 cm × 9 cm rectangle has a part of area 12 cm² removed. The area of the remaining part = ..... cm²",
+            "options": [
+              "60",
+              "84",
+              "72",
+              "20"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "72 − 12 = 60 cm²."
+          },
+          {
+            "id": "q-u4-4-7",
+            "number": 7,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "Rami's room is 5 m × 4 m, and his father's room is 7 m × 4 m. The area of his father's room is larger than Rami's by ..... m²",
+            "options": [
+              "8",
+              "2",
+              "28",
+              "20"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "28 − 20 = 8 m²."
+          },
+          {
+            "id": "q-u4-4-8",
+            "number": 8,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "Sherif wants to put a fence around a plot with sides 8, 9, 6, 14, 15 and 6 m. The length of the fence = ..... m",
+            "options": [
+              "58",
+              "52",
+              "64",
+              "42"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 + 9 + 6 + 14 + 15 + 6 = 58 m."
+          },
+          {
+            "id": "q-u4-4-9",
+            "number": 9,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "A composite shape is made of a 4 cm × 2 cm rectangle and a 2 cm × 1 cm rectangle. Its area = ..... cm²",
+            "options": [
+              "10",
+              "8",
+              "12",
+              "6"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 + 2 = 10 cm²."
+          },
+          {
+            "id": "q-u4-4-10",
+            "number": 10,
+            "governorate": "El Moasser pp. 147-148",
+            "question": "A composite shape is made of a 2 m × 3 m rectangle and a 2 m × 6 m rectangle. Its area = ..... m²",
+            "options": [
+              "18",
+              "12",
+              "6",
+              "36"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "6 + 12 = 18 m²."
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -7959,6 +9571,240 @@ window.CURRICULUM_DATA_EN = {
         "correctIndex": 0,
         "points": 1,
         "explanation": "2 liters = 2,000 mL; 2,000 − 1,200 = 800 mL."
+      }
+    ]
+  },
+  "unit4Assessment": {
+    "id": "unit4Assessment",
+    "title": "Unit 4 Test (Area and Perimeter)",
+    "subtitle": "Comprehensive test on Unit 4 — from El Moasser test pp. 150-151",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u4t-1",
+        "number": 1,
+        "governorate": "Menoufia 2026",
+        "question": "The suitable unit for measuring the area of a house is ..... ",
+        "options": [
+          "cm",
+          "kg",
+          "m²",
+          "mL"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "Area is measured in square units such as the square meter."
+      },
+      {
+        "id": "u4t-2",
+        "number": 2,
+        "governorate": "Alexandria 2026",
+        "question": "The perimeter of a square = side length × ..... ",
+        "options": [
+          "2",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "A square has four equal sides."
+      },
+      {
+        "id": "u4t-3",
+        "number": 3,
+        "governorate": "Sharqia 2026",
+        "question": "A rectangle has dimensions 9 cm and 8 cm, so its area = ..... cm²",
+        "options": [
+          "39",
+          "72",
+          "210",
+          "270"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "9 × 8 = 72 cm²."
+      },
+      {
+        "id": "u4t-4",
+        "number": 4,
+        "governorate": "Qalyubia 2026",
+        "question": "A rectangle has perimeter 20 cm and width 3 cm, so its length = ..... cm",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "7"
+        ],
+        "correctIndex": 3,
+        "points": 1,
+        "explanation": "Half the perimeter is 10, and the length = 10 − 3 = 7 cm."
+      },
+      {
+        "id": "u4t-5",
+        "number": 5,
+        "governorate": "Giza 2026",
+        "question": "A square has perimeter 44 cm, so its side = ..... cm",
+        "options": [
+          "4",
+          "11",
+          "22",
+          "88"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "44 ÷ 4 = 11 cm."
+      },
+      {
+        "id": "u4t-6",
+        "number": 6,
+        "governorate": "Dakahlia 2026",
+        "question": "A rectangle has length (L) and width (W), so its perimeter = ..... ",
+        "options": [
+          "L × W",
+          "L + W",
+          "(L + W) + 2",
+          "(L + W) × 2"
+        ],
+        "correctIndex": 3,
+        "points": 1,
+        "explanation": "Perimeter = (length + width) × 2."
+      },
+      {
+        "id": "u4t-7",
+        "number": 7,
+        "governorate": "Menoufia 2025",
+        "question": "A composite shape is made of a square with side 6 cm and a square with side 5 cm, so its area = ..... cm²",
+        "options": [
+          "64",
+          "61",
+          "42",
+          "26"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "36 + 25 = 61 cm²."
+      },
+      {
+        "id": "u4t-8",
+        "number": 8,
+        "governorate": "Cairo 2026",
+        "question": "A square has side 4 cm, so its area = ..... cm²",
+        "options": [
+          "12",
+          "16",
+          "25",
+          "40"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "4 × 4 = 16 cm²."
+      },
+      {
+        "id": "u4t-9",
+        "number": 9,
+        "governorate": "Menoufia 2025",
+        "question": "An L-shaped composite shape has a total horizontal side of 8 cm, and the vertical part is 2 cm wide. The unknown horizontal side opposite it = ..... cm",
+        "options": [
+          "6",
+          "7",
+          "10",
+          "16"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "8 − 2 = 6 cm (the total length minus the width of the vertical part)."
+      },
+      {
+        "id": "u4t-10",
+        "number": 10,
+        "governorate": "Ismailia 2026",
+        "question": "A window is a square with side 40 cm. The perimeter of the window = ..... cm",
+        "options": [
+          "80",
+          "120",
+          "160",
+          "1,600"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "40 × 4 = 160 cm."
+      },
+      {
+        "id": "u4t-11",
+        "number": 11,
+        "governorate": "Sharqia 2026",
+        "question": "A rectangle has area 30 cm² and length 10 cm, so its width = ..... cm",
+        "options": [
+          "3",
+          "20",
+          "40",
+          "300"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "30 ÷ 10 = 3 cm."
+      },
+      {
+        "id": "u4t-12",
+        "number": 12,
+        "governorate": "Ismailia 2026",
+        "question": "A picture frame is a square with area 3,600 cm². The side of the frame = ..... cm",
+        "options": [
+          "6",
+          "60",
+          "600",
+          "1,800"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "60 × 60 = 3,600, so the side is 60 cm."
+      },
+      {
+        "id": "u4t-13",
+        "number": 13,
+        "governorate": "El Moasser p. 150",
+        "question": "Which has the larger area: a 7 cm × 3 cm rectangle, or a square with side 5 cm?",
+        "options": [
+          "The rectangle (21 cm²)",
+          "The square (25 cm²)",
+          "They are equal",
+          "Cannot tell"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "The rectangle's area is 21 cm² and the square's is 25 cm², so the square is larger."
+      },
+      {
+        "id": "u4t-14",
+        "number": 14,
+        "governorate": "El Moasser p. 150",
+        "question": "A rectangular paper has dimensions 5 cm and 11 cm. Its perimeter = ..... cm",
+        "options": [
+          "16",
+          "32",
+          "55",
+          "27"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "2 × (5 + 11) = 32 cm."
+      },
+      {
+        "id": "u4t-15",
+        "number": 15,
+        "governorate": "El Moasser p. 150",
+        "question": "A rectangle has dimensions 8 cm and 6 cm. Its perimeter = ..... cm",
+        "options": [
+          "14",
+          "28",
+          "48",
+          "24"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "2 × (8 + 6) = 28 cm."
       }
     ]
   },
@@ -9288,6 +11134,240 @@ window.CURRICULUM_DATA_EN = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "11 kg = 11,000 g; 11,000 − 250 = 10,750 g."
+        }
+      ]
+    },
+{
+      "id": "cp-u4-concept-1",
+      "title": "Concept Checkpoint (Area and Perimeter)",
+      "subtitle": "Lessons 1 to 4: Perimeter, Area, Unknown Dimensions and Composite Shapes",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u4-c1-1",
+          "number": 1,
+          "governorate": "Cairo 2026",
+          "question": "A square has perimeter 36 cm, so its side = ..... cm",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "36 ÷ 4 = 9 cm."
+        },
+        {
+          "id": "cp-u4-c1-2",
+          "number": 2,
+          "governorate": "Qena 2026",
+          "question": "A rectangle has length L and width W, so its perimeter = ..... ",
+          "options": [
+            "L + W",
+            "L × W",
+            "(L + W) × 2",
+            "(L × 2) + W"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "Perimeter = (L + W) × 2."
+        },
+        {
+          "id": "cp-u4-c1-3",
+          "number": 3,
+          "governorate": "Cairo 2026",
+          "question": "A rectangle is 7 cm long and 5 cm wide, so its perimeter = ..... cm",
+          "options": [
+            "12",
+            "24",
+            "35",
+            "70"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "2 × (7 + 5) = 24 cm."
+        },
+        {
+          "id": "cp-u4-c1-4",
+          "number": 4,
+          "governorate": "Menoufia 2026",
+          "question": "A square has side 5 cm, so its perimeter = ..... cm",
+          "options": [
+            "20",
+            "28",
+            "30",
+            "35"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "5 × 4 = 20 cm."
+        },
+        {
+          "id": "cp-u4-c1-5",
+          "number": 5,
+          "governorate": "Cairo 2026",
+          "question": "A rectangle is 8 cm long and 4 cm wide, so its area = ..... cm²",
+          "options": [
+            "24",
+            "28",
+            "32",
+            "35"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "8 × 4 = 32 cm²."
+        },
+        {
+          "id": "cp-u4-c1-6",
+          "number": 6,
+          "governorate": "Giza 2026",
+          "question": "A square has side 7 meters, so its area = ..... m²",
+          "options": [
+            "10",
+            "14",
+            "28",
+            "49"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "7 × 7 = 49 m²."
+        },
+        {
+          "id": "cp-u4-c1-7",
+          "number": 7,
+          "governorate": "Sohag 2026",
+          "question": "A square has side 8 cm, so its area = ..... cm²",
+          "options": [
+            "16",
+            "32",
+            "64",
+            "36"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "8 × 8 = 64 cm²."
+        },
+        {
+          "id": "cp-u4-c1-8",
+          "number": 8,
+          "governorate": "Ismailia 2026",
+          "question": "A rectangle is 7 m long and 5 m wide, so its area = ..... m²",
+          "options": [
+            "12",
+            "24",
+            "28",
+            "35"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "7 × 5 = 35 m²."
+        },
+        {
+          "id": "cp-u4-c1-9",
+          "number": 9,
+          "governorate": "Assiut 2026",
+          "question": "A rectangle has area 54 cm² and length 9 cm, so its width = ..... cm",
+          "options": [
+            "8",
+            "7",
+            "6",
+            "5"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "54 ÷ 9 = 6 cm."
+        },
+        {
+          "id": "cp-u4-c1-10",
+          "number": 10,
+          "governorate": "Sohag 2026",
+          "question": "A square has area 100 cm², so its side = ..... cm",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "20"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "10 × 10 = 100."
+        },
+        {
+          "id": "cp-u4-c1-11",
+          "number": 11,
+          "governorate": "Alexandria 2025",
+          "question": "A rectangle has perimeter 20 cm and width 4 cm, so its length = ..... cm",
+          "options": [
+            "5",
+            "6",
+            "9",
+            "12"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "10 − 4 = 6 cm."
+        },
+        {
+          "id": "cp-u4-c1-12",
+          "number": 12,
+          "governorate": "Qena 2026",
+          "question": "A square has perimeter 12 cm, so its area = ..... cm²",
+          "options": [
+            "3",
+            "9",
+            "48",
+            "144"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "The side is 3 cm and the area is 9 cm²."
+        },
+        {
+          "id": "cp-u4-c1-13",
+          "number": 13,
+          "governorate": "Fayoum 2026",
+          "question": "A square garden has perimeter 16 m, so its side = ..... m",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "18"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "16 ÷ 4 = 4 m."
+        },
+        {
+          "id": "cp-u4-c1-14",
+          "number": 14,
+          "governorate": "Menoufia 2026",
+          "question": "A rectangle has area 36 cm² and width 4 cm, so its length = ..... cm",
+          "options": [
+            "9",
+            "8",
+            "7",
+            "6"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "36 ÷ 4 = 9 cm."
+        },
+        {
+          "id": "cp-u4-c1-15",
+          "number": 15,
+          "governorate": "El Moasser p. 145",
+          "question": "A composite shape is made of two rectangles with areas 21 cm² and 10 cm². Its area = ..... cm²",
+          "options": [
+            "31",
+            "11",
+            "210",
+            "41"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "21 + 10 = 31 cm²."
         }
       ]
     }
@@ -16316,6 +18396,1618 @@ window.CURRICULUM_DATA_AR = {
           }
         ]
       }
+    },
+{
+      "id": "u4-l1",
+      "number": "الدرس 1",
+      "title": "إيجاد المحيط",
+      "subtitle": "محيط المستطيل والمربع وتطبيقاته الحياتية",
+      "concept": "الوحدة الرابعة - المساحة والمحيط",
+      "parts": [
+        {
+          "id": "part-u4-1-1",
+          "title": "الجزء 1: ما هو المحيط؟ محيط المستطيل",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">المستطيل شكل رباعي كل ضلعين متقابلين فيه متساويان في الطول. لدى أحمد حديقة مستطيلة طولها 6 أمتار وعرضها 4 أمتار، ويريد بناء سور حولها. لإيجاد طول السور نحسب طول الخط الخارجي الذي يحد الحديقة، ويسمى <b>المحيط</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">قوانين محيط المستطيل (الطول = ل، العرض = ع)</h4><div class=\"text-sm text-sky-800\"><p>1) المحيط = ل + ع + ل + ع</p><p>2) المحيط = (ل × 2) + (ع × 2)</p><p>3) المحيط = 2 × (ل + ع)</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: حديقة أحمد</h4><div class=\"text-sm text-emerald-800\"><p>المحيط = 2 × (4 + 6) = 2 × 10 = 20</p><p>إذن طول السور الذي يحتاجه أحمد = 20 مترًا.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• محيط أي شكل = مجموع أطوال أضلاعه.</p><p>• يقاس المحيط بوحدات الطول: كم، م، ديسم، سم ...</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 126)",
+            "problem": "مستطيل طوله 6 م وعرضه 4 م. احسب محيطه.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نكتب القانون: المحيط = 2 × (الطول + العرض)."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نعوض: 2 × (6 + 4) = 2 × 10."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المحيط = 20 م."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-1-1",
+              "question": "مستطيل طوله 9 سم وعرضه 4 سم. محيطه = ..... سم",
+              "options": [
+                "13",
+                "26",
+                "36",
+                "18"
+              ],
+              "correctIndex": 1,
+              "explanation": "2 × (9 + 4) = 2 × 13 = 26 سم."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-1-2",
+          "title": "الجزء 2: محيط المربع",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">المربع مستطيل أضلاعه الأربعة متساوية في الطول، لذلك هو حالة خاصة من المستطيل.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">قانون محيط المربع (طول الضلع = ض)</h4><div class=\"text-sm text-violet-800\"><p>المحيط = ض + ض + ض + ض = ض × 4</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>أ) مربع طول ضلعه 3 ديسم: المحيط = 3 × 4 = 12 ديسم.</p><p>ب) مربع طول ضلعه 5 م: المحيط = 5 × 4 = 20 م.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">ملاحظة</h4><div class=\"text-sm text-amber-800\"><p>يمكنك استخدام قوانين محيط المستطيل مع المربع أيضًا، والناتج واحد.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 127)",
+            "problem": "احسب محيط مربع طول ضلعه 5 م.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نكتب القانون: المحيط = طول الضلع × 4."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نعوض: 5 × 4."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المحيط = 20 م."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-1-2",
+              "question": "مربع طول ضلعه 11 سم. محيطه = ..... سم",
+              "options": [
+                "22",
+                "33",
+                "44",
+                "121"
+              ],
+              "correctIndex": 2,
+              "explanation": "11 × 4 = 44 سم."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-1-3",
+          "title": "الجزء 3: تطبيقات حياتية على المحيط",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">ملعب مستطيل</h4><div class=\"text-sm text-sky-800\"><p>طول الملعب 100 م وعرضه 50 م. اللاعب الذي يجري دورة كاملة حوله يقطع: 2 × (50 + 100) = 2 × 150 = 300 مترًا.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">منضدة محيطها 12 مترًا</h4><div class=\"text-sm text-emerald-800\"><p>نصف المحيط = 12 ÷ 2 = 6 م. نختار عددين مجموعهما 6 فيكونان بعدي المستطيل: 5 و1، أو 4 و2، أو 3 و3 (مربع).</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">شباك مربع طول ضلعه 3 أمتار</h4><div class=\"text-sm text-rose-800\"><p>الألومنيوم اللازم للإطار = 3 × 4 = 12 مترًا.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 128)",
+            "problem": "ملعب مستطيل طوله 100 م وعرضه 50 م. كم مترًا يقطعها اللاعب إذا جرى حوله دورة كاملة؟",
+            "steps": [
+              {
+                "item": "الفكرة",
+                "explanation": "دورة كاملة حول الملعب = محيط الملعب."
+              },
+              {
+                "item": "الحساب",
+                "explanation": "2 × (50 + 100) = 2 × 150 = 300."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "يقطع اللاعب 300 متر."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-1-3",
+              "question": "منضدة مستطيلة محيطها 12 م. أي الأبعاد الآتية ممكنة؟",
+              "options": [
+                "5 م و2 م",
+                "4 م و2 م",
+                "6 م و2 م",
+                "3 م و4 م"
+              ],
+              "correctIndex": 1,
+              "explanation": "نصف المحيط = 6، و4 + 2 = 6."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 1 (إيجاد المحيط)",
+        "questions": [
+          {
+            "id": "fp-u4-1-1",
+            "question": "محيط أي شكل = ..... ",
+            "options": [
+              "مجموع أطوال أضلاعه",
+              "حاصل ضرب أضلاعه",
+              "طول ضلع واحد",
+              "الفراغ داخله"
+            ],
+            "correctIndex": 0,
+            "explanation": "المحيط هو مجموع أطوال أضلاع الشكل."
+          },
+          {
+            "id": "fp-u4-1-2",
+            "question": "من وحدات قياس المحيط ..... ",
+            "options": [
+              "السنتيمتر",
+              "السنتيمتر المربع",
+              "المتر المربع",
+              "الكيلومتر المربع"
+            ],
+            "correctIndex": 0,
+            "explanation": "المحيط يقاس بوحدات الطول مثل السنتيمتر."
+          },
+          {
+            "id": "fp-u4-1-3",
+            "question": "محيط المستطيل = ..... ",
+            "options": [
+              "ل × ع",
+              "2 × (ل + ع)",
+              "ل + ع",
+              "ل × 4"
+            ],
+            "correctIndex": 1,
+            "explanation": "المحيط = 2 × (الطول + العرض)."
+          },
+          {
+            "id": "fp-u4-1-4",
+            "question": "محيط المربع = طول الضلع × ..... ",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "8"
+            ],
+            "correctIndex": 2,
+            "explanation": "للمربع أربعة أضلاع متساوية."
+          },
+          {
+            "id": "fp-u4-1-5",
+            "question": "مربع طول ضلعه 11 سم، فإن محيطه = ..... سم",
+            "options": [
+              "22",
+              "44",
+              "121",
+              "33"
+            ],
+            "correctIndex": 1,
+            "explanation": "11 × 4 = 44 سم."
+          },
+          {
+            "id": "fp-u4-1-6",
+            "question": "مستطيل بعداه 5 م و2 م، فإن محيطه = ..... م",
+            "options": [
+              "10",
+              "7",
+              "14",
+              "20"
+            ],
+            "correctIndex": 2,
+            "explanation": "2 × (5 + 2) = 14 م."
+          },
+          {
+            "id": "fp-u4-1-7",
+            "question": "حديقة مربعة طول ضلعها 12 مترًا، فإن محيطها = ..... م",
+            "options": [
+              "24",
+              "36",
+              "144",
+              "48"
+            ],
+            "correctIndex": 3,
+            "explanation": "12 × 4 = 48 م."
+          },
+          {
+            "id": "fp-u4-1-8",
+            "question": "رسم ياسين صورة مستطيلة طولها 9 سم وعرضها 4 سم، فإن محيطها = ..... سم",
+            "options": [
+              "13",
+              "36",
+              "26",
+              "18"
+            ],
+            "correctIndex": 2,
+            "explanation": "2 × (9 + 4) = 26 سم."
+          },
+          {
+            "id": "fp-u4-1-9",
+            "question": "أيهما أصغر: محيط مربع طول ضلعه 8 سم، أم محيط مستطيل بعداه 5 سم و4 سم؟",
+            "options": [
+              "المربع (32 سم)",
+              "المستطيل (18 سم)",
+              "متساويان",
+              "لا يمكن المقارنة"
+            ],
+            "correctIndex": 1,
+            "explanation": "محيط المربع 8 × 4 = 32، ومحيط المستطيل 2 × (5 + 4) = 18، والأصغر هو المستطيل."
+          },
+          {
+            "id": "fp-u4-1-10",
+            "question": "قال مروان: محيط مستطيل طوله 50 سم وعرضه 40 سم يساوي 90 سم. الصواب أن المحيط = ..... سم",
+            "options": [
+              "90",
+              "180",
+              "2,000",
+              "200"
+            ],
+            "correctIndex": 1,
+            "explanation": "مروان جمع الطول والعرض فقط وهذا نصف المحيط. المحيط = 2 × (50 + 40) = 180 سم."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 1 (إيجاد المحيط)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 131.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-1-1",
+            "number": 1,
+            "governorate": "قنا 2026",
+            "question": "مستطيل طوله L وعرضه W، فإن محيطه = ..... ",
+            "options": [
+              "L + W",
+              "L × W",
+              "(L + W) × 2",
+              "(L × 2) + W"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "محيط المستطيل = (الطول + العرض) × 2."
+          },
+          {
+            "id": "q-u4-1-2",
+            "number": 2,
+            "governorate": "الجيزة 2026",
+            "question": "محيط المربع الذي طول ضلعه (S) هو ..... ",
+            "options": [
+              "S + S",
+              "S × S",
+              "S + 4",
+              "S × 4"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "محيط المربع = طول الضلع × 4."
+          },
+          {
+            "id": "q-u4-1-3",
+            "number": 3,
+            "governorate": "القاهرة 2026",
+            "question": "مستطيل طوله 7 سم وعرضه 5 سم، فإن محيطه = ..... سم",
+            "options": [
+              "12",
+              "24",
+              "35",
+              "70"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "2 × (7 + 5) = 24 سم."
+          },
+          {
+            "id": "q-u4-1-4",
+            "number": 4,
+            "governorate": "المنوفية 2026",
+            "question": "مربع طول ضلعه 5 سم، فإن محيطه = ..... سم",
+            "options": [
+              "20",
+              "28",
+              "30",
+              "35"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5 × 4 = 20 سم."
+          },
+          {
+            "id": "q-u4-1-5",
+            "number": 5,
+            "governorate": "بورسعيد 2026",
+            "question": "مستطيل أبعاده 40 سم و10 سم، فإن محيطه = ..... سم",
+            "options": [
+              "50",
+              "100",
+              "400",
+              "402"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "2 × (40 + 10) = 100 سم."
+          },
+          {
+            "id": "q-u4-1-6",
+            "number": 6,
+            "governorate": "الشرقية 2026",
+            "question": "محيط المستطيل الذي بعداه 5 سم و3 سم = ..... سم",
+            "options": [
+              "16",
+              "17",
+              "18",
+              "25"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 × (5 + 3) = 16 سم."
+          },
+          {
+            "id": "q-u4-1-7",
+            "number": 7,
+            "governorate": "الأقصر 2026",
+            "question": "مربع طول ضلعه 8 وحدات، فإن محيطه = ..... وحدة",
+            "options": [
+              "8 + 4",
+              "8 × 8",
+              "8 × 4",
+              "8 − 4"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "محيط المربع = 8 × 4."
+          },
+          {
+            "id": "q-u4-1-8",
+            "number": 8,
+            "governorate": "المنوفية 2026",
+            "question": "قطعة أرض مستطيلة طولها 6 م وعرضها 4 م، فإن محيطها = ..... م",
+            "options": [
+              "20",
+              "30",
+              "40",
+              "50"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 × (6 + 4) = 20 م."
+          },
+          {
+            "id": "q-u4-1-9",
+            "number": 9,
+            "governorate": "الإسماعيلية 2026",
+            "question": "حديقة مربعة طول ضلعها 20 مترًا. محيط الحديقة = ..... م",
+            "options": [
+              "40",
+              "60",
+              "80",
+              "400"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "20 × 4 = 80 م."
+          },
+          {
+            "id": "q-u4-1-10",
+            "number": 10,
+            "governorate": "الغربية 2026",
+            "question": "صالة ألعاب رياضية مستطيلة طولها 7 أمتار وعرضها 4 أمتار. محيطها = ..... م",
+            "options": [
+              "11",
+              "28",
+              "22",
+              "44"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "2 × (7 + 4) = 22 م."
+          }
+        ]
+      }
+    },
+{
+      "id": "u4-l2",
+      "number": "الدرس 2",
+      "title": "إيجاد المساحة",
+      "subtitle": "مساحة المستطيل والمربع، والفرق بين المحيط والمساحة",
+      "concept": "الوحدة الرابعة - المساحة والمحيط",
+      "parts": [
+        {
+          "id": "part-u4-2-1",
+          "title": "الجزء 1: ما هي المساحة؟ مساحة المستطيل",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">قام محمود بتبليط أرضية غرفة ببلاطات مربعة طول ضلع كل منها وحدة واحدة. عدد البلاطات التي استخدمها يساوي <b>المساحة</b>، أي عدد الوحدات المربعة التي تغطي الشكل.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">قانون مساحة المستطيل (الطول = ل، العرض = ع)</h4><div class=\"text-sm text-sky-800\"><p>المساحة = الطول × العرض = ل × ع</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: غرفة محمود</h4><div class=\"text-sm text-emerald-800\"><p>الطول 5 وحدات والعرض 3 وحدات: المساحة = 5 × 3 = 15 وحدة مربعة، أي استخدم 15 بلاطة.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>تقاس المساحة بالوحدات المربعة مثل: كم²، م²، ديسم²، سم².</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 132)",
+            "problem": "غرفة طولها 5 وحدات وعرضها 3 وحدات. كم بلاطة مربعة (ضلعها وحدة) تغطي أرضيتها؟",
+            "steps": [
+              {
+                "item": "الفكرة",
+                "explanation": "عدد البلاطات = المساحة = الطول × العرض."
+              },
+              {
+                "item": "الحساب",
+                "explanation": "5 × 3 = 15."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المساحة = 15 وحدة مربعة، أي 15 بلاطة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-2-1",
+              "question": "مستطيل طوله 9 سم وعرضه 5 سم. مساحته = ..... سم²",
+              "options": [
+                "14",
+                "45",
+                "36",
+                "28"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 × 5 = 45 سم²."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-2-2",
+          "title": "الجزء 2: مساحة المربع",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">قانون مساحة المربع (طول الضلع = ض)</h4><div class=\"text-sm text-violet-800\"><p>المساحة = طول الضلع × نفسه = ض × ض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>مربع طول ضلعه 3 وحدات: المساحة = 3 × 3 = 9 وحدات مربعة.</p><p>مربع طول ضلعه 6 م: المساحة = 6 × 6 = 36 م².</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 133)",
+            "problem": "احسب مساحة مربع طول ضلعه 6 م.",
+            "steps": [
+              {
+                "item": "القانون",
+                "explanation": "المساحة = طول الضلع × نفسه."
+              },
+              {
+                "item": "الحساب",
+                "explanation": "6 × 6 = 36."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المساحة = 36 م²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-2-2",
+              "question": "مربع طول ضلعه 5 دم. مساحته = ..... دم²",
+              "options": [
+                "10",
+                "20",
+                "25",
+                "15"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 5 = 25 ديسم²."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-2-3",
+          "title": "الجزء 3: المحيط أم المساحة؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">متى نحسب المحيط؟</h4><div class=\"text-sm text-rose-800\"><p>عندما نحتاج طول الإطار الخارجي حول الشكل (سور، حبل، إطار).</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">متى نحسب المساحة؟</h4><div class=\"text-sm text-sky-800\"><p>عندما نحتاج الفراغ داخل الشكل (تبليط، تغطية، تلوين).</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لا تنسَ الوحدات</h4><div class=\"text-sm text-amber-800\"><p>وحدات المحيط: كم، م، ديسم، سم. أما وحدات المساحة فهي: كم²، م²، ديسم²، سم².</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 133)",
+            "problem": "قطعة قماش مستطيلة 9 م × 2 م. ما محيطها وما مساحتها؟",
+            "steps": [
+              {
+                "item": "المحيط",
+                "explanation": "2 × (9 + 2) = 22 م (طول الإطار الخارجي)."
+              },
+              {
+                "item": "المساحة",
+                "explanation": "9 × 2 = 18 م² (الفراغ داخل الشكل)."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المحيط 22 م، والمساحة 18 م²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-2-3",
+              "question": "نحتاج لمعرفة طول السور الذي يحيط بحديقة، فنحسب ..... ",
+              "options": [
+                "المساحة",
+                "المحيط",
+                "الحجم",
+                "الكتلة"
+              ],
+              "correctIndex": 1,
+              "explanation": "طول الإطار الخارجي هو المحيط."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 2 (إيجاد المساحة)",
+        "questions": [
+          {
+            "id": "fp-u4-2-1",
+            "question": "تقاس المساحة بوحدات ..... ",
+            "options": [
+              "الطول",
+              "مربعة",
+              "الكتلة",
+              "الزمن"
+            ],
+            "correctIndex": 1,
+            "explanation": "المساحة تقاس بالوحدات المربعة مثل سم²."
+          },
+          {
+            "id": "fp-u4-2-2",
+            "question": "مساحة المستطيل = ..... ",
+            "options": [
+              "ل + ع",
+              "2 × (ل + ع)",
+              "ل × ع",
+              "ل × 4"
+            ],
+            "correctIndex": 2,
+            "explanation": "المساحة = الطول × العرض."
+          },
+          {
+            "id": "fp-u4-2-3",
+            "question": "مساحة مربع طول ضلعه 6 م = ..... م²",
+            "options": [
+              "24",
+              "12",
+              "36",
+              "66"
+            ],
+            "correctIndex": 2,
+            "explanation": "6 × 6 = 36 م²."
+          },
+          {
+            "id": "fp-u4-2-4",
+            "question": "مساحة مستطيل طوله 5 أمتار وعرضه 3 أمتار = ..... م²",
+            "options": [
+              "8",
+              "16",
+              "15",
+              "30"
+            ],
+            "correctIndex": 2,
+            "explanation": "5 × 3 = 15 م²."
+          },
+          {
+            "id": "fp-u4-2-5",
+            "question": "غرفة أرضيتها مربعة الشكل طول ضلعها 4 أمتار. مساحة أرضيتها = ..... م²",
+            "options": [
+              "8",
+              "16",
+              "12",
+              "20"
+            ],
+            "correctIndex": 1,
+            "explanation": "4 × 4 = 16 م²."
+          },
+          {
+            "id": "fp-u4-2-6",
+            "question": "صورة مربعة طول ضلعها 8 سم. مساحة قطعة الزجاج التي تغطيها = ..... سم²",
+            "options": [
+              "32",
+              "16",
+              "64",
+              "88"
+            ],
+            "correctIndex": 2,
+            "explanation": "8 × 8 = 64 سم²."
+          },
+          {
+            "id": "fp-u4-2-7",
+            "question": "طاولة قياسها 8 أمتار في 6 أمتار. مساحة قطعة الزجاج اللازمة لها = ..... م²",
+            "options": [
+              "28",
+              "48",
+              "14",
+              "42"
+            ],
+            "correctIndex": 1,
+            "explanation": "8 × 6 = 48 م²."
+          },
+          {
+            "id": "fp-u4-2-8",
+            "question": "لوحة رهف مربعة طول ضلعها 30 سم، ولوحة محمد مستطيلة 40 سم × 20 سم. أيهما أكبر مساحة؟",
+            "options": [
+              "لوحة رهف (900 سم²)",
+              "لوحة محمد (800 سم²)",
+              "متساويتان",
+              "لا يمكن المعرفة"
+            ],
+            "correctIndex": 0,
+            "explanation": "مساحة لوحة رهف 30 × 30 = 900 سم²، ومساحة لوحة محمد 40 × 20 = 800 سم²."
+          },
+          {
+            "id": "fp-u4-2-9",
+            "question": "قال أحمد: مساحة مستطيل طوله 20 م وعرضه 10 م تساوي 60 م². الصواب أن المساحة = ..... م²",
+            "options": [
+              "60",
+              "200",
+              "30",
+              "400"
+            ],
+            "correctIndex": 1,
+            "explanation": "أحمد استخدم قانون المحيط. المساحة = 20 × 10 = 200 م²."
+          },
+          {
+            "id": "fp-u4-2-10",
+            "question": "ورقة مستطيلة طولها 15 سم وعرضها 10 سم، قص منها محمود مربعًا مساحته 64 سم². مساحة الجزء المتبقي = ..... سم²",
+            "options": [
+              "86",
+              "150",
+              "214",
+              "74"
+            ],
+            "correctIndex": 0,
+            "explanation": "مساحة الورقة 15 × 10 = 150 سم²، والمتبقي 150 − 64 = 86 سم²."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 2 (إيجاد المساحة)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 135-136.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-2-1",
+            "number": 1,
+            "governorate": "سلاح التلميذ ص 135",
+            "question": "من وحدات قياس المساحة ..... ",
+            "options": [
+              "السنتيمتر",
+              "السنتيمتر المربع",
+              "المتر",
+              "الديسيمتر"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "المساحة تقاس بالوحدات المربعة، مثل السنتيمتر المربع."
+          },
+          {
+            "id": "q-u4-2-2",
+            "number": 2,
+            "governorate": "الإسماعيلية 2026",
+            "question": "مستطيل طوله L وعرضه W، فإن مساحته = ..... ",
+            "options": [
+              "L + W",
+              "L × W",
+              "2 × (L + W)",
+              "L + (2 × W)"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "المساحة = الطول × العرض."
+          },
+          {
+            "id": "q-u4-2-3",
+            "number": 3,
+            "governorate": "السويس 2026",
+            "question": "مربع طول ضلعه 3 سم، فإن مساحته = ..... سم²",
+            "options": [
+              "6",
+              "9",
+              "12",
+              "16"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "3 × 3 = 9 سم²."
+          },
+          {
+            "id": "q-u4-2-4",
+            "number": 4,
+            "governorate": "القاهرة 2026",
+            "question": "مستطيل طوله 8 سم وعرضه 4 سم، فإن مساحته = ..... سم²",
+            "options": [
+              "24",
+              "28",
+              "32",
+              "35"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "8 × 4 = 32 سم²."
+          },
+          {
+            "id": "q-u4-2-5",
+            "number": 5,
+            "governorate": "الجيزة 2026",
+            "question": "مربع طول ضلعه 7 أمتار، فإن مساحته = ..... م²",
+            "options": [
+              "10",
+              "14",
+              "28",
+              "49"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "7 × 7 = 49 م²."
+          },
+          {
+            "id": "q-u4-2-6",
+            "number": 6,
+            "governorate": "البحر الأحمر 2026",
+            "question": "مستطيل طوله 6 سم وعرضه 2 سم، فإن مساحته = ..... سم²",
+            "options": [
+              "6 + (2 × 2)",
+              "2 × (6 + 2)",
+              "6 × 2",
+              "6 + 2"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "المساحة = 6 × 2 = 12 سم²."
+          },
+          {
+            "id": "q-u4-2-7",
+            "number": 7,
+            "governorate": "سوهاج 2026",
+            "question": "مربع طول ضلعه 8 سم، فإن مساحته = ..... سم²",
+            "options": [
+              "16",
+              "32",
+              "64",
+              "36"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "8 × 8 = 64 سم²."
+          },
+          {
+            "id": "q-u4-2-8",
+            "number": 8,
+            "governorate": "الإسماعيلية 2026",
+            "question": "مستطيل طوله 7 م وعرضه 5 م، فإن مساحته = ..... م²",
+            "options": [
+              "12",
+              "24",
+              "28",
+              "35"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "7 × 5 = 35 م²."
+          },
+          {
+            "id": "q-u4-2-9",
+            "number": 9,
+            "governorate": "سلاح التلميذ ص 135",
+            "question": "مربع طول ضلعه L، فإن مساحته = ..... ",
+            "options": [
+              "2 × L",
+              "L × L",
+              "3 × L",
+              "4 × L"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "مساحة المربع = L × L."
+          },
+          {
+            "id": "q-u4-2-10",
+            "number": 10,
+            "governorate": "سلاح التلميذ ص 135",
+            "question": "مستطيل طوله 9 سم وعرضه 5 سم، فإن مساحته = ..... سم²",
+            "options": [
+              "14",
+              "28",
+              "36",
+              "45"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "9 × 5 = 45 سم²."
+          }
+        ]
+      }
+    },
+{
+      "id": "u4-l3",
+      "number": "الدرس 3",
+      "title": "أبعاد مجهولة",
+      "subtitle": "إيجاد البعد المجهول للمستطيل والمربع بمعلومية المحيط أو المساحة",
+      "concept": "الوحدة الرابعة - المساحة والمحيط",
+      "parts": [
+        {
+          "id": "part-u4-3-1",
+          "title": "الجزء 1: إيجاد البعد المجهول بمعلومية المحيط",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">إذا كان البعد المجهول هو الطول ل</h4><div class=\"text-sm text-sky-800\"><p>نصف المحيط = المحيط ÷ 2</p><p>الطول = نصف المحيط − العرض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إذا كان البعد المجهول هو العرض ع</h4><div class=\"text-sm text-emerald-800\"><p>العرض = نصف المحيط − الطول</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-amber-800\"><p>مستطيل محيطه 18 سم وعرضه 3 سم. نصف المحيط = 18 ÷ 2 = 9 سم، والطول = 9 − 3 = 6 سم.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 138)",
+            "problem": "مستطيل محيطه 22 م وعرضه 5 م. أوجد طوله.",
+            "steps": [
+              {
+                "item": "نصف المحيط",
+                "explanation": "22 ÷ 2 = 11 م."
+              },
+              {
+                "item": "الطول",
+                "explanation": "11 − 5 = 6 م."
+              },
+              {
+                "item": "التحقق",
+                "explanation": "2 × (6 + 5) = 22 م ✔"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-3-1",
+              "question": "مستطيل محيطه 24 سم وعرضه 4 سم. طوله = ..... سم",
+              "options": [
+                "8",
+                "20",
+                "12",
+                "6"
+              ],
+              "correctIndex": 0,
+              "explanation": "نصف المحيط 12، والطول 12 − 4 = 8 سم."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-3-2",
+          "title": "الجزء 2: إيجاد البعد المجهول بمعلومية المساحة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">إذا كان البعد المجهول هو الطول</h4><div class=\"text-sm text-sky-800\"><p>الطول = المساحة ÷ العرض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إذا كان البعد المجهول هو العرض</h4><div class=\"text-sm text-emerald-800\"><p>العرض = المساحة ÷ الطول</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-amber-800\"><p>مستطيل مساحته 16 سم² وعرضه 2 سم: الطول = 16 ÷ 2 = 8 سم. ومستطيل مساحته 18 م² وطوله 9 م: العرض = 18 ÷ 9 = 2 م.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 138)",
+            "problem": "مستطيل مساحته 30 سم² وعرضه 5 سم. أوجد طوله.",
+            "steps": [
+              {
+                "item": "القانون",
+                "explanation": "الطول = المساحة ÷ العرض."
+              },
+              {
+                "item": "الحساب",
+                "explanation": "30 ÷ 5 = 6."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "الطول = 6 سم."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-3-2",
+              "question": "مستطيل مساحته 30 م² وطوله 6 م. عرضه = ..... م",
+              "options": [
+                "24",
+                "36",
+                "5",
+                "180"
+              ],
+              "correctIndex": 2,
+              "explanation": "30 ÷ 6 = 5 م."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-3-3",
+          "title": "الجزء 3: طول ضلع المربع المجهول",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">بمعلومية المحيط</h4><div class=\"text-sm text-violet-800\"><p>طول الضلع = المحيط ÷ 4. مثال: مربع محيطه 12 سم، ضلعه = 12 ÷ 4 = 3 سم.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">بمعلومية المساحة</h4><div class=\"text-sm text-emerald-800\"><p>نبحث عن عدد إذا ضربناه في نفسه كان الناتج المساحة. مثال: مساحة المربع 25 سم²، فالضلع 5 سم لأن 5 × 5 = 25.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 139)",
+            "problem": "مربع محيطه 36 سم. أوجد طول ضلعه ومساحته.",
+            "steps": [
+              {
+                "item": "الضلع",
+                "explanation": "36 ÷ 4 = 9 سم."
+              },
+              {
+                "item": "المساحة",
+                "explanation": "9 × 9 = 81 سم²."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "الضلع 9 سم والمساحة 81 سم²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-3-3",
+              "question": "مربع مساحته 64 م². طول ضلعه = ..... م",
+              "options": [
+                "8",
+                "16",
+                "32",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 × 8 = 64."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 3 (أبعاد مجهولة)",
+        "questions": [
+          {
+            "id": "fp-u4-3-1",
+            "question": "مستطيل محيطه 18 سم وعرضه 3 سم. نصف المحيط = ..... سم",
+            "options": [
+              "9",
+              "6",
+              "15",
+              "36"
+            ],
+            "correctIndex": 0,
+            "explanation": "نصف المحيط = 18 ÷ 2 = 9 سم."
+          },
+          {
+            "id": "fp-u4-3-2",
+            "question": "مستطيل محيطه 18 سم وعرضه 3 سم. طوله = ..... سم",
+            "options": [
+              "15",
+              "6",
+              "9",
+              "27"
+            ],
+            "correctIndex": 1,
+            "explanation": "الطول = نصف المحيط − العرض = 9 − 3 = 6 سم."
+          },
+          {
+            "id": "fp-u4-3-3",
+            "question": "مستطيل مساحته 16 سم² وعرضه 2 سم. طوله = ..... سم",
+            "options": [
+              "14",
+              "32",
+              "8",
+              "18"
+            ],
+            "correctIndex": 2,
+            "explanation": "الطول = المساحة ÷ العرض = 16 ÷ 2 = 8 سم."
+          },
+          {
+            "id": "fp-u4-3-4",
+            "question": "مستطيل مساحته 18 م² وطوله 9 م. عرضه = ..... م",
+            "options": [
+              "9",
+              "2",
+              "27",
+              "162"
+            ],
+            "correctIndex": 1,
+            "explanation": "العرض = 18 ÷ 9 = 2 م."
+          },
+          {
+            "id": "fp-u4-3-5",
+            "question": "مربع محيطه 12 سم. طول ضلعه = ..... سم",
+            "options": [
+              "3",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 0,
+            "explanation": "طول الضلع = المحيط ÷ 4 = 12 ÷ 4 = 3 سم."
+          },
+          {
+            "id": "fp-u4-3-6",
+            "question": "مربع مساحته 25 سم². طول ضلعه = ..... سم",
+            "options": [
+              "5",
+              "12",
+              "6",
+              "10"
+            ],
+            "correctIndex": 0,
+            "explanation": "5 × 5 = 25، إذن طول الضلع 5 سم."
+          },
+          {
+            "id": "fp-u4-3-7",
+            "question": "مستطيل مساحته 28 سم² وعرضه 4 سم. طوله ومحيطه هما ..... ",
+            "options": [
+              "7 سم و22 سم",
+              "7 سم و11 سم",
+              "24 سم و56 سم",
+              "32 سم و72 سم"
+            ],
+            "correctIndex": 0,
+            "explanation": "الطول = 28 ÷ 4 = 7 سم، والمحيط = 2 × (4 + 7) = 22 سم."
+          },
+          {
+            "id": "fp-u4-3-8",
+            "question": "مربع محيطه 36 سم. طول ضلعه ومساحته هما ..... ",
+            "options": [
+              "9 سم و81 سم²",
+              "9 سم و36 سم²",
+              "8 سم و64 سم²",
+              "32 سم و1,024 سم²"
+            ],
+            "correctIndex": 0,
+            "explanation": "الضلع = 36 ÷ 4 = 9 سم، والمساحة = 9 × 9 = 81 سم²."
+          },
+          {
+            "id": "fp-u4-3-9",
+            "question": "قال إبراهيم: مستطيل مساحته 24 سم² وطوله 6 سم، فعرضه 18 سم. الصواب أن العرض = ..... سم",
+            "options": [
+              "4",
+              "18",
+              "30",
+              "144"
+            ],
+            "correctIndex": 0,
+            "explanation": "العرض = المساحة ÷ الطول = 24 ÷ 6 = 4 سم. إبراهيم طرح بدل أن يقسم."
+          },
+          {
+            "id": "fp-u4-3-10",
+            "question": "حديقة مستطيلة محيطها 116 مترًا وطولها 50 مترًا. عرضها = ..... م",
+            "options": [
+              "8",
+              "66",
+              "58",
+              "108"
+            ],
+            "correctIndex": 0,
+            "explanation": "نصف المحيط = 58، والعرض = 58 − 50 = 8 م."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 3 (أبعاد مجهولة)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 141-143.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-3-1",
+            "number": 1,
+            "governorate": "القاهرة 2026",
+            "question": "مربع محيطه 36 سم، فإن طول ضلعه = ..... سم",
+            "options": [
+              "6",
+              "7",
+              "8",
+              "9"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "طول الضلع = 36 ÷ 4 = 9 سم."
+          },
+          {
+            "id": "q-u4-3-2",
+            "number": 2,
+            "governorate": "أسيوط 2026",
+            "question": "مستطيل مساحته 54 سم² وطوله 9 سم، فإن عرضه = ..... سم",
+            "options": [
+              "8",
+              "7",
+              "6",
+              "5"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "العرض = 54 ÷ 9 = 6 سم."
+          },
+          {
+            "id": "q-u4-3-3",
+            "number": 3,
+            "governorate": "سوهاج 2026",
+            "question": "مربع مساحته 100 سم²، فإن طول ضلعه = ..... سم",
+            "options": [
+              "8",
+              "9",
+              "10",
+              "20"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "10 × 10 = 100، إذن الضلع 10 سم."
+          },
+          {
+            "id": "q-u4-3-4",
+            "number": 4,
+            "governorate": "الإسكندرية 2025",
+            "question": "مستطيل محيطه 20 سم وعرضه 4 سم، فإن طوله = ..... سم",
+            "options": [
+              "5",
+              "6",
+              "9",
+              "12"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "نصف المحيط = 10، والطول = 10 − 4 = 6 سم."
+          },
+          {
+            "id": "q-u4-3-5",
+            "number": 5,
+            "governorate": "قنا 2026",
+            "question": "مربع محيطه 12 سم، فإن مساحته = ..... سم²",
+            "options": [
+              "3",
+              "9",
+              "48",
+              "144"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "الضلع = 12 ÷ 4 = 3 سم، والمساحة = 3 × 3 = 9 سم²."
+          },
+          {
+            "id": "q-u4-3-6",
+            "number": 6,
+            "governorate": "الفيوم 2026",
+            "question": "حديقة مربعة الشكل محيطها 16 م، فإن طول ضلعها = ..... م",
+            "options": [
+              "4",
+              "8",
+              "16",
+              "18"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "16 ÷ 4 = 4 م."
+          },
+          {
+            "id": "q-u4-3-7",
+            "number": 7,
+            "governorate": "المنوفية 2026",
+            "question": "مستطيل مساحته 36 سم² وعرضه 4 سم، فإن طوله = ..... سم",
+            "options": [
+              "9",
+              "8",
+              "7",
+              "6"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "الطول = 36 ÷ 4 = 9 سم."
+          },
+          {
+            "id": "q-u4-3-8",
+            "number": 8,
+            "governorate": "سلاح التلميذ ص 141",
+            "question": "مربع محيطه 28 سم، فإن طول ضلعه = ..... سم",
+            "options": [
+              "6",
+              "7",
+              "9",
+              "16"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "28 ÷ 4 = 7 سم."
+          },
+          {
+            "id": "q-u4-3-9",
+            "number": 9,
+            "governorate": "سلاح التلميذ ص 141",
+            "question": "مربع مساحته 64 سم²، فإن طول ضلعه = ..... سم",
+            "options": [
+              "4",
+              "8",
+              "12",
+              "16"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "8 × 8 = 64، إذن الضلع 8 سم."
+          },
+          {
+            "id": "q-u4-3-10",
+            "number": 10,
+            "governorate": "سلاح التلميذ ص 141",
+            "question": "مستطيل محيطه 24 م وعرضه 4 م، فإن طوله = ..... م",
+            "options": [
+              "12",
+              "20",
+              "8",
+              "6"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "نصف المحيط = 12، والطول = 12 − 4 = 8 م."
+          }
+        ]
+      }
+    },
+{
+      "id": "u4-l4",
+      "number": "الدرس 4",
+      "title": "الأشكال الهندسية المركبة",
+      "subtitle": "محيط ومساحة الأشكال المركبة بالتقسيم أو الطرح",
+      "concept": "الوحدة الرابعة - المساحة والمحيط",
+      "parts": [
+        {
+          "id": "part-u4-4-1",
+          "title": "الجزء 1: التعرف على الأشكال المركبة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>الشكل المركب</b> هو شكل يتكون من أشكال هندسية بسيطة مثل المربعات والمستطيلات.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">محيط الشكل المركب</h4><div class=\"text-sm text-sky-800\"><p>المحيط = مجموع أطوال أضلاعه. مثال: حديقة مروان: 8 + 8 + 10 + 4 + 2 + 4 = 36 مترًا.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 144)",
+            "problem": "حديقة مروان أضلاعها 8 و8 و10 و4 و2 و4 م. أوجد محيطها.",
+            "steps": [
+              {
+                "item": "القاعدة",
+                "explanation": "محيط أي شكل = مجموع أطوال أضلاعه."
+              },
+              {
+                "item": "الحساب",
+                "explanation": "8 + 8 + 10 + 4 + 2 + 4."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المحيط = 36 م."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-4-1",
+              "question": "محيط الشكل المركب = ..... ",
+              "options": [
+                "مجموع أطوال أضلاعه الخارجية",
+                "مساحته",
+                "ضعف مساحته",
+                "ضلعه الأكبر"
+              ],
+              "correctIndex": 0,
+              "explanation": "المحيط هو مجموع أطوال الأضلاع."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-4-2",
+          "title": "الجزء 2: مساحة الشكل المركب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الطريقة الأولى: التقسيم</h4><div class=\"text-sm text-emerald-800\"><p>نقسم الشكل إلى مربع ومستطيل، ونحسب مساحة كل شكل، ثم نجمع. مساحة المربع 8 × 8 = 64 م²، ومساحة المستطيل 4 × 2 = 8 م²، فتكون مساحة الحديقة 64 + 8 = 72 م².</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">الطريقة الثانية: الطرح</h4><div class=\"text-sm text-violet-800\"><p>نكمل الشكل ليصبح مستطيلًا كبيرًا (8 × 10 = 80 م²)، ثم نطرح المستطيل الصغير المضاف (8 م²): 80 − 8 = 72 م².</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>مساحة الشكل المركب لا تتغير عند تقسيمه بطرق مختلفة.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 144-145)",
+            "problem": "أوجد مساحة حديقة مروان بالتقسيم.",
+            "steps": [
+              {
+                "item": "المربع",
+                "explanation": "8 × 8 = 64 م²."
+              },
+              {
+                "item": "المستطيل",
+                "explanation": "4 × 2 = 8 م²."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "72 م²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-4-2",
+              "question": "مربع ضلعه 8 م ومستطيل 4 م × 2 م. مجموع مساحتيهما = ..... م²",
+              "options": [
+                "72",
+                "64",
+                "80",
+                "12"
+              ],
+              "correctIndex": 0,
+              "explanation": "64 + 8 = 72 م²."
+            }
+          ]
+        },
+        {
+          "id": "part-u4-4-3",
+          "title": "الجزء 3: دمج الأشكال والتطبيقات",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">دمج شكلين</h4><div class=\"text-sm text-rose-800\"><p>يمكن دمج شكلين لتكوين شكل مركب واحد بأكثر من طريقة. مساحة الشكل الناتج = مجموع مساحتي الشكلين.</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>شكلان مساحتاهما 21 سم² و10 سم²: مساحة الشكل المركب = 21 + 10 = 31 سم².</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 145)",
+            "problem": "شكلان مساحتاهما 21 سم² و10 سم² دُمجا في شكل واحد. ما مساحة الشكل المركب؟",
+            "steps": [
+              {
+                "item": "الفكرة",
+                "explanation": "نجمع مساحتي الشكلين."
+              },
+              {
+                "item": "الحساب",
+                "explanation": "21 + 10."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "31 سم²."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u4-4-3",
+              "question": "شكلان مساحتاهما 27 م² و5 م². مساحة الشكل المركب = ..... م²",
+              "options": [
+                "22",
+                "32",
+                "135",
+                "35"
+              ],
+              "correctIndex": 1,
+              "explanation": "27 + 5 = 32 م²."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 4 (الأشكال الهندسية المركبة)",
+        "questions": [
+          {
+            "id": "fp-u4-4-1",
+            "question": "الشكل المركب هو شكل يتكون من ..... ",
+            "options": [
+              "أشكال هندسية بسيطة مثل المربعات والمستطيلات",
+              "دائرة فقط",
+              "خط مستقيم",
+              "مثلث فقط"
+            ],
+            "correctIndex": 0,
+            "explanation": "الشكل المركب يتكون من أشكال هندسية بسيطة."
+          },
+          {
+            "id": "fp-u4-4-2",
+            "question": "حديقة مروان تتكون من مربع ضلعه 8 م ومستطيل 4 م × 2 م. مساحتها = ..... م²",
+            "options": [
+              "72",
+              "64",
+              "80",
+              "12"
+            ],
+            "correctIndex": 0,
+            "explanation": "64 + 8 = 72 م²."
+          },
+          {
+            "id": "fp-u4-4-3",
+            "question": "مستطيل كبير 8 م × 10 م أُزيل منه مستطيل صغير مساحته 8 م². مساحة الشكل المتبقي = ..... م²",
+            "options": [
+              "80",
+              "72",
+              "88",
+              "18"
+            ],
+            "correctIndex": 1,
+            "explanation": "80 − 8 = 72 م²."
+          },
+          {
+            "id": "fp-u4-4-4",
+            "question": "محيط شكل مركب أطوال أضلاعه 8 و9 و3 و7 و5 و2 سم = ..... سم",
+            "options": [
+              "34",
+              "28",
+              "44",
+              "24"
+            ],
+            "correctIndex": 0,
+            "explanation": "المحيط = مجموع الأضلاع = 8 + 9 + 3 + 7 + 5 + 2 = 34 سم."
+          },
+          {
+            "id": "fp-u4-4-5",
+            "question": "شكل مركب: مستطيل كبير مساحته 72 م² أُزيل منه مستطيل صغير مساحته 35 م². مساحة الشكل = ..... م²",
+            "options": [
+              "107",
+              "37",
+              "47",
+              "27"
+            ],
+            "correctIndex": 1,
+            "explanation": "72 − 35 = 37 م²."
+          },
+          {
+            "id": "fp-u4-4-6",
+            "question": "شكل مركب من مستطيلين مساحتاهما 21 سم² و10 سم². مساحته = ..... سم²",
+            "options": [
+              "31",
+              "11",
+              "210",
+              "41"
+            ],
+            "correctIndex": 0,
+            "explanation": "21 + 10 = 31 سم²."
+          },
+          {
+            "id": "fp-u4-4-7",
+            "question": "عند تقسيم الشكل المركب بطرق مختلفة، فإن مساحته ..... ",
+            "options": [
+              "لا تتغير",
+              "تزيد",
+              "تنقص",
+              "تتضاعف"
+            ],
+            "correctIndex": 0,
+            "explanation": "مساحة الشكل المركب لا تتغير بتغير طريقة التقسيم."
+          },
+          {
+            "id": "fp-u4-4-8",
+            "question": "حسبت منى مساحة شكل 87 سم²، وحسبت علا 66 سم² (45 + 21). أيهما على صواب؟",
+            "options": [
+              "علا، لأنها قسمت الشكل بصورة صحيحة",
+              "منى",
+              "كلتاهما",
+              "لا أحد منهما"
+            ],
+            "correctIndex": 0,
+            "explanation": "علا قسمت الشكل صحيحًا، ومنى أخطأت في تحديد أبعاد المستطيل الثاني."
+          },
+          {
+            "id": "fp-u4-4-9",
+            "question": "دمجنا شكلين مساحتاهما 27 م² و5 م². مساحة الشكل الناتج = ..... م²",
+            "options": [
+              "22",
+              "135",
+              "32",
+              "31"
+            ],
+            "correctIndex": 2,
+            "explanation": "27 + 5 = 32 م²."
+          },
+          {
+            "id": "fp-u4-4-10",
+            "question": "شكل مركب من مربع ضلعه 3 سم ومستطيل 9 سم × 2 سم. مساحته = ..... سم²",
+            "options": [
+              "27",
+              "11",
+              "54",
+              "18"
+            ],
+            "correctIndex": 0,
+            "explanation": "9 + 18 = 27 سم²."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 4 (الأشكال الهندسية المركبة)",
+        "description": "مسائل على الأشكال المركبة — سلاح التلميذ ص 147-148.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u4-4-1",
+            "number": 1,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "شكل مركب من مستطيل 10 سم × 3 سم ومستطيل 4 سم × 2 سم. مساحته = ..... سم²",
+            "options": [
+              "38",
+              "30",
+              "14",
+              "34"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30 + 8 = 38 سم²."
+          },
+          {
+            "id": "q-u4-4-2",
+            "number": 2,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "شكل مركب من مستطيل 6 سم × 5 سم ومستطيل 3 سم × 1 سم. مساحته = ..... سم²",
+            "options": [
+              "33",
+              "30",
+              "36",
+              "39"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30 + 3 = 33 سم²."
+          },
+          {
+            "id": "q-u4-4-3",
+            "number": 3,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "مستطيل كبير 8 م × 10 م أُزيل منه مستطيل صغير 3 م × 5 م. مساحة الشكل = ..... م²",
+            "options": [
+              "65",
+              "80",
+              "95",
+              "15"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "80 − 15 = 65 م²."
+          },
+          {
+            "id": "q-u4-4-4",
+            "number": 4,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "شكل مركب من مستطيل 7 سم × 5 سم ومستطيل 3 سم × 2 سم. مساحته = ..... سم²",
+            "options": [
+              "41",
+              "35",
+              "6",
+              "29"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "35 + 6 = 41 سم²."
+          },
+          {
+            "id": "q-u4-4-5",
+            "number": 5,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "محيط حديقة مروان التي أطوال أضلاعها 8 و8 و10 و4 و2 و4 م = ..... م",
+            "options": [
+              "36",
+              "32",
+              "40",
+              "72"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 + 8 + 10 + 4 + 2 + 4 = 36 م."
+          },
+          {
+            "id": "q-u4-4-6",
+            "number": 6,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "مستطيل كبير 8 سم × 9 سم أُزيل منه جزء مساحته 12 سم². مساحة الجزء المتبقي = ..... سم²",
+            "options": [
+              "60",
+              "84",
+              "72",
+              "20"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "72 − 12 = 60 سم²."
+          },
+          {
+            "id": "q-u4-4-7",
+            "number": 7,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "غرفة رامي 5 م × 4 م، وغرفة والده 7 م × 4 م. تزيد مساحة غرفة الوالد على غرفة رامي بمقدار ..... م²",
+            "options": [
+              "8",
+              "2",
+              "28",
+              "20"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "28 − 20 = 8 م²."
+          },
+          {
+            "id": "q-u4-4-8",
+            "number": 8,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "أراد شريف إحاطة قطعة أرض أطوال أضلاعها 8 و9 و6 و14 و15 و6 م بسور. طول السور = ..... م",
+            "options": [
+              "58",
+              "52",
+              "64",
+              "42"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 + 9 + 6 + 14 + 15 + 6 = 58 م."
+          },
+          {
+            "id": "q-u4-4-9",
+            "number": 9,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "شكل مركب من مستطيل 4 سم × 2 سم ومستطيل 2 سم × 1 سم. مساحته = ..... سم²",
+            "options": [
+              "10",
+              "8",
+              "12",
+              "6"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 + 2 = 10 سم²."
+          },
+          {
+            "id": "q-u4-4-10",
+            "number": 10,
+            "governorate": "سلاح التلميذ ص 147-148",
+            "question": "شكل مركب من مستطيل 2 م × 3 م ومستطيل 2 م × 6 م. مساحته = ..... م²",
+            "options": [
+              "18",
+              "12",
+              "6",
+              "36"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "6 + 12 = 18 م²."
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -17245,6 +20937,240 @@ window.CURRICULUM_DATA_AR = {
         "correctIndex": 0,
         "points": 1,
         "explanation": "لتران = 2,000 ملل؛ 2,000 − 1,200 = 800 ملل."
+      }
+    ]
+  },
+  "unit4Assessment": {
+    "id": "unit4Assessment",
+    "title": "اختبار الوحدة الرابعة (المساحة والمحيط)",
+    "subtitle": "اختبار شامل على الوحدة الرابعة — من اختبار سلاح التلميذ ص 150-151",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u4t-1",
+        "number": 1,
+        "governorate": "المنوفية 2026",
+        "question": "الوحدة المناسبة لقياس مساحة المنزل هي ..... ",
+        "options": [
+          "سم",
+          "كجم",
+          "م²",
+          "ملل"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "المساحة تقاس بالوحدات المربعة مثل المتر المربع."
+      },
+      {
+        "id": "u4t-2",
+        "number": 2,
+        "governorate": "الإسكندرية 2026",
+        "question": "محيط المربع = طول الضلع × ..... ",
+        "options": [
+          "2",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "للمربع أربعة أضلاع متساوية."
+      },
+      {
+        "id": "u4t-3",
+        "number": 3,
+        "governorate": "الشرقية 2026",
+        "question": "مستطيل أبعاده 9 سم و8 سم، فإن مساحته = ..... سم²",
+        "options": [
+          "39",
+          "72",
+          "210",
+          "270"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "9 × 8 = 72 سم²."
+      },
+      {
+        "id": "u4t-4",
+        "number": 4,
+        "governorate": "القليوبية 2026",
+        "question": "مستطيل محيطه 20 سم وعرضه 3 سم، فإن طوله = ..... سم",
+        "options": [
+          "2",
+          "3",
+          "4",
+          "7"
+        ],
+        "correctIndex": 3,
+        "points": 1,
+        "explanation": "نصف المحيط 10، والطول = 10 − 3 = 7 سم."
+      },
+      {
+        "id": "u4t-5",
+        "number": 5,
+        "governorate": "الجيزة 2026",
+        "question": "مربع محيطه 44 سم، فإن طول ضلعه = ..... سم",
+        "options": [
+          "4",
+          "11",
+          "22",
+          "88"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "44 ÷ 4 = 11 سم."
+      },
+      {
+        "id": "u4t-6",
+        "number": 6,
+        "governorate": "الدقهلية 2026",
+        "question": "مستطيل طوله (L) وعرضه (W)، فإن محيطه = ..... ",
+        "options": [
+          "L × W",
+          "L + W",
+          "(L + W) + 2",
+          "(L + W) × 2"
+        ],
+        "correctIndex": 3,
+        "points": 1,
+        "explanation": "المحيط = (الطول + العرض) × 2."
+      },
+      {
+        "id": "u4t-7",
+        "number": 7,
+        "governorate": "المنوفية 2025",
+        "question": "شكل مركب من مربع ضلعه 6 سم ومربع ضلعه 5 سم، فإن مساحته = ..... سم²",
+        "options": [
+          "64",
+          "61",
+          "42",
+          "26"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "36 + 25 = 61 سم²."
+      },
+      {
+        "id": "u4t-8",
+        "number": 8,
+        "governorate": "القاهرة 2026",
+        "question": "مربع طول ضلعه 4 سم، فإن مساحته = ..... سم²",
+        "options": [
+          "12",
+          "16",
+          "25",
+          "40"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "4 × 4 = 16 سم²."
+      },
+      {
+        "id": "u4t-9",
+        "number": 9,
+        "governorate": "المنوفية 2025",
+        "question": "شكل مركب على هيئة حرف L، طول ضلعه الأفقي الكلي 8 سم، وعرض الجزء الرأسي 2 سم. طول الضلع الأفقي المجهول المقابل له = ..... سم",
+        "options": [
+          "6",
+          "7",
+          "10",
+          "16"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "8 − 2 = 6 سم (الطول الكلي ناقص عرض الجزء الرأسي)."
+      },
+      {
+        "id": "u4t-10",
+        "number": 10,
+        "governorate": "الإسماعيلية 2026",
+        "question": "شباك على شكل مربع طول ضلعه 40 سم. محيط الشباك = ..... سم",
+        "options": [
+          "80",
+          "120",
+          "160",
+          "1,600"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "40 × 4 = 160 سم."
+      },
+      {
+        "id": "u4t-11",
+        "number": 11,
+        "governorate": "الشرقية 2026",
+        "question": "مستطيل مساحته 30 سم² وطوله 10 سم، فإن عرضه = ..... سم",
+        "options": [
+          "3",
+          "20",
+          "40",
+          "300"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "30 ÷ 10 = 3 سم."
+      },
+      {
+        "id": "u4t-12",
+        "number": 12,
+        "governorate": "الإسماعيلية 2026",
+        "question": "برواز على شكل مربع مساحته 3,600 سم². طول ضلع البرواز = ..... سم",
+        "options": [
+          "6",
+          "60",
+          "600",
+          "1,800"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "60 × 60 = 3,600، إذن الضلع 60 سم."
+      },
+      {
+        "id": "u4t-13",
+        "number": 13,
+        "governorate": "سلاح التلميذ ص 150",
+        "question": "أيهما أكبر مساحة: مستطيل 7 سم × 3 سم، أم مربع طول ضلعه 5 سم؟",
+        "options": [
+          "المستطيل (21 سم²)",
+          "المربع (25 سم²)",
+          "متساويان",
+          "لا يمكن المعرفة"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "مساحة المستطيل 21 سم² ومساحة المربع 25 سم²، والأكبر هو المربع."
+      },
+      {
+        "id": "u4t-14",
+        "number": 14,
+        "governorate": "سلاح التلميذ ص 150",
+        "question": "ورقة مستطيلة بعداها 5 سم و11 سم. محيطها = ..... سم",
+        "options": [
+          "16",
+          "32",
+          "55",
+          "27"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "2 × (5 + 11) = 32 سم."
+      },
+      {
+        "id": "u4t-15",
+        "number": 15,
+        "governorate": "سلاح التلميذ ص 150",
+        "question": "مستطيل بعداه 8 سم و6 سم. محيطه = ..... سم",
+        "options": [
+          "14",
+          "28",
+          "48",
+          "24"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "2 × (8 + 6) = 28 سم."
       }
     ]
   },
@@ -18574,6 +22500,240 @@ window.CURRICULUM_DATA_AR = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "11 كجم = 11,000 جم؛ 11,000 − 250 = 10,750 جم."
+        }
+      ]
+    },
+{
+      "id": "cp-u4-concept-1",
+      "title": "تقييم المفهوم (المساحة والمحيط)",
+      "subtitle": "الدروس 1 إلى 4: المحيط والمساحة والأبعاد المجهولة والأشكال المركبة",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u4-c1-1",
+          "number": 1,
+          "governorate": "القاهرة 2026",
+          "question": "مربع محيطه 36 سم، فإن طول ضلعه = ..... سم",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "36 ÷ 4 = 9 سم."
+        },
+        {
+          "id": "cp-u4-c1-2",
+          "number": 2,
+          "governorate": "قنا 2026",
+          "question": "مستطيل طوله L وعرضه W، فإن محيطه = ..... ",
+          "options": [
+            "L + W",
+            "L × W",
+            "(L + W) × 2",
+            "(L × 2) + W"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "المحيط = (L + W) × 2."
+        },
+        {
+          "id": "cp-u4-c1-3",
+          "number": 3,
+          "governorate": "القاهرة 2026",
+          "question": "مستطيل طوله 7 سم وعرضه 5 سم، فإن محيطه = ..... سم",
+          "options": [
+            "12",
+            "24",
+            "35",
+            "70"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "2 × (7 + 5) = 24 سم."
+        },
+        {
+          "id": "cp-u4-c1-4",
+          "number": 4,
+          "governorate": "المنوفية 2026",
+          "question": "مربع طول ضلعه 5 سم، فإن محيطه = ..... سم",
+          "options": [
+            "20",
+            "28",
+            "30",
+            "35"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "5 × 4 = 20 سم."
+        },
+        {
+          "id": "cp-u4-c1-5",
+          "number": 5,
+          "governorate": "القاهرة 2026",
+          "question": "مستطيل طوله 8 سم وعرضه 4 سم، فإن مساحته = ..... سم²",
+          "options": [
+            "24",
+            "28",
+            "32",
+            "35"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "8 × 4 = 32 سم²."
+        },
+        {
+          "id": "cp-u4-c1-6",
+          "number": 6,
+          "governorate": "الجيزة 2026",
+          "question": "مربع طول ضلعه 7 أمتار، فإن مساحته = ..... م²",
+          "options": [
+            "10",
+            "14",
+            "28",
+            "49"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "7 × 7 = 49 م²."
+        },
+        {
+          "id": "cp-u4-c1-7",
+          "number": 7,
+          "governorate": "سوهاج 2026",
+          "question": "مربع طول ضلعه 8 سم، فإن مساحته = ..... سم²",
+          "options": [
+            "16",
+            "32",
+            "64",
+            "36"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "8 × 8 = 64 سم²."
+        },
+        {
+          "id": "cp-u4-c1-8",
+          "number": 8,
+          "governorate": "الإسماعيلية 2026",
+          "question": "مستطيل طوله 7 م وعرضه 5 م، فإن مساحته = ..... م²",
+          "options": [
+            "12",
+            "24",
+            "28",
+            "35"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "7 × 5 = 35 م²."
+        },
+        {
+          "id": "cp-u4-c1-9",
+          "number": 9,
+          "governorate": "أسيوط 2026",
+          "question": "مستطيل مساحته 54 سم² وطوله 9 سم، فإن عرضه = ..... سم",
+          "options": [
+            "8",
+            "7",
+            "6",
+            "5"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "54 ÷ 9 = 6 سم."
+        },
+        {
+          "id": "cp-u4-c1-10",
+          "number": 10,
+          "governorate": "سوهاج 2026",
+          "question": "مربع مساحته 100 سم²، فإن طول ضلعه = ..... سم",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "20"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "10 × 10 = 100."
+        },
+        {
+          "id": "cp-u4-c1-11",
+          "number": 11,
+          "governorate": "الإسكندرية 2025",
+          "question": "مستطيل محيطه 20 سم وعرضه 4 سم، فإن طوله = ..... سم",
+          "options": [
+            "5",
+            "6",
+            "9",
+            "12"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "10 − 4 = 6 سم."
+        },
+        {
+          "id": "cp-u4-c1-12",
+          "number": 12,
+          "governorate": "قنا 2026",
+          "question": "مربع محيطه 12 سم، فإن مساحته = ..... سم²",
+          "options": [
+            "3",
+            "9",
+            "48",
+            "144"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "الضلع 3 سم، المساحة 9 سم²."
+        },
+        {
+          "id": "cp-u4-c1-13",
+          "number": 13,
+          "governorate": "الفيوم 2026",
+          "question": "حديقة مربعة محيطها 16 م، فإن طول ضلعها = ..... م",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "18"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "16 ÷ 4 = 4 م."
+        },
+        {
+          "id": "cp-u4-c1-14",
+          "number": 14,
+          "governorate": "المنوفية 2026",
+          "question": "مستطيل مساحته 36 سم² وعرضه 4 سم، فإن طوله = ..... سم",
+          "options": [
+            "9",
+            "8",
+            "7",
+            "6"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "36 ÷ 4 = 9 سم."
+        },
+        {
+          "id": "cp-u4-c1-15",
+          "number": 15,
+          "governorate": "سلاح التلميذ ص 145",
+          "question": "شكل مركب من مستطيلين مساحتاهما 21 سم² و10 سم². مساحته = ..... سم²",
+          "options": [
+            "31",
+            "11",
+            "210",
+            "41"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "21 + 10 = 31 سم²."
         }
       ]
     }
