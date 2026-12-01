@@ -57,7 +57,7 @@ const I18N = {
     navLesson: 'Lesson & Examples',
     navPractice: 'Formative Practice',
     navQuiz: 'Graded Lesson Quiz',
-    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-7)</span>',
+    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-8)</span>',
     navTeacher: 'Teacher Portal',
     pvBannerBadge: 'Interactive Manipulator',
     pvBannerSub: 'Grade 4 Math Tool',
@@ -109,7 +109,7 @@ const I18N = {
     navLesson: 'الشرح والأمثلة المحلولة',
     navPractice: 'التمارين والتدريب المرحلي',
     navQuiz: 'اختبارات الدروس المعتمدة',
-    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى السابعة)</span>',
+    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى الثامنة)</span>',
     navTeacher: 'بوابة المعلمة',
     pvBannerBadge: 'أداة تفاعلية تعليمية',
     pvBannerSub: 'رياضيات الصف الرابع',
@@ -1585,6 +1585,28 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
       accentBar: "bg-gradient-to-r from-indigo-500 to-indigo-700",
       activeBorder: "border-indigo-500"
     },
+    "u8-l1": {
+      name: "sky",
+      icon: "🧮",
+      activeBg: "bg-gradient-to-br from-sky-50/90 via-white to-sky-100/70 border-sky-500 shadow-sky-100",
+      activeRing: "ring-2 ring-sky-500",
+      activeIconBg: "bg-gradient-to-br from-sky-500 to-sky-700 text-white shadow-md shadow-sky-200",
+      inactiveIconBg: "bg-sky-50 text-sky-600 group-hover:bg-sky-600 group-hover:text-white",
+      badgeClass: "bg-sky-100 text-sky-800 border-sky-200",
+      accentBar: "bg-gradient-to-r from-sky-500 to-sky-700",
+      activeBorder: "border-sky-500"
+    },
+    "u8-l2": {
+      name: "rose",
+      icon: "📝",
+      activeBg: "bg-gradient-to-br from-rose-50/90 via-white to-rose-100/70 border-rose-500 shadow-rose-100",
+      activeRing: "ring-2 ring-rose-500",
+      activeIconBg: "bg-gradient-to-br from-rose-500 to-rose-700 text-white shadow-md shadow-rose-200",
+      inactiveIconBg: "bg-rose-50 text-rose-600 group-hover:bg-rose-600 group-hover:text-white",
+      badgeClass: "bg-rose-100 text-rose-800 border-rose-200",
+      accentBar: "bg-gradient-to-r from-rose-500 to-rose-700",
+      activeBorder: "border-rose-500"
+    },
     // Science Curriculum Themes
     "sci-u1-m1": {
       name: "emerald",
@@ -1681,7 +1703,7 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
                   ? (isAr ? 'وحدات منهج العلوم: الأجهزة الحية والتكيف' : 'Science Modules: Living Systems & Adaptations')
                   : (state.currentSubject === 'english'
                     ? (isAr ? 'وحدات منهج كونكت بلس 4: المجتمع والتكنولوجيا والقواعد' : 'Connect Plus 4 Units: Community, Tech & Grammar')
-                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى السابعة)' : 'Math Curriculum Lesson Modules (Units 1-7)'))}
+                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى الثامنة)' : 'Math Curriculum Lesson Modules (Units 1-8)'))}
               </h3>
               <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
                 ${lessons.length} ${isAr ? 'بطاقات تفاعلية' : 'Interactive Blocks'}
@@ -2396,7 +2418,8 @@ function renderAssessmentLanding() {
     unit4Assessment: state.lang === 'ar' ? 'تقييم الوحدة الرابعة الشامل' : 'Unit 4 Comprehensive Assessment',
     unit5Assessment: state.lang === 'ar' ? 'تقييم الوحدة الخامسة الشامل' : 'Unit 5 Comprehensive Assessment',
     unit6Assessment: state.lang === 'ar' ? 'تقييم الوحدة السادسة الشامل' : 'Unit 6 Comprehensive Assessment',
-    unit7Assessment: state.lang === 'ar' ? 'تقييم الوحدة السابعة الشامل' : 'Unit 7 Comprehensive Assessment'
+    unit7Assessment: state.lang === 'ar' ? 'تقييم الوحدة السابعة الشامل' : 'Unit 7 Comprehensive Assessment',
+    unit8Assessment: state.lang === 'ar' ? 'تقييم الوحدة الثامنة الشامل' : 'Unit 8 Comprehensive Assessment'
   };
   const assessments = Object.keys(unitLabels)
     .filter(key => curr[key] && curr[key].questions && curr[key].questions.length)
