@@ -11433,6 +11433,1618 @@ window.CURRICULUM_DATA_EN = {
           }
         ]
       }
+    },
+{
+      "id": "u6-l1-2",
+      "number": "Lessons 1 & 2",
+      "title": "Factors of Numbers and Prime Numbers",
+      "subtitle": "Finding factors, divisibility rules, prime and composite numbers",
+      "concept": "Unit 6 - Concept 1: Understanding Factors",
+      "parts": [
+        {
+          "id": "part-u6-1-1",
+          "title": "Part 1: What Are the Factors of a Number?",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Ahmed wants to arrange 12 squares to make a rectangle. He found 3 different ways: 1 × 12 = 12, 2 × 6 = 12 and 3 × 4 = 12. Each number in these equations is called a <b>factor</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Factors of a number</h4><div class=\"text-sm text-sky-800\"><p>The factors of a number are the numbers that can be multiplied together to make that number.</p><p>The factors of 12 are: 1, 2, 3, 4, 6, 12.</p><p>The pairs (1 and 12), (2 and 6) and (3 and 4) are called the <b>factor pairs</b> of 12.</p></div></div><div class=\"bg-white border-2 border-emerald-200 rounded-xl p-4 text-center\"><p class=\"font-bold text-emerald-800 mb-2\">T-chart for 12</p><div class=\"inline-block text-center\" dir=\"ltr\"><div class=\"font-bold text-lg\">12</div><table class=\"mx-auto border-t-2 border-gray-700 text-base\"><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">1</td><td class=\"px-4 text-sky-700 font-bold\">12</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">2</td><td class=\"px-4 text-sky-700 font-bold\">6</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">3</td><td class=\"px-4 text-sky-700 font-bold\">4</td></tr></table></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Common mistake</h4><div class=\"text-sm text-rose-800\"><p>A repeated factor is written only once. The factors of 16 are 1, 2, 4, 8, 16 (not 1, 2, 4, 4, 8, 16).</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 186)",
+            "problem": "Write the factors of 18 using a factor tree, a T-chart and a rainbow arc.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Find the multiplication pairs: 1 × 18 = 18, 2 × 9 = 18, 3 × 6 = 18."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Write the factors in order from smallest to largest."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The factors of 18 are: 1, 2, 3, 6, 9, 18."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-1-1",
+              "question": "The factors of 15 are .....",
+              "options": [
+                "1, 3, 5",
+                "1, 3, 5, 15",
+                "3, 5, 15",
+                "1, 5, 15"
+              ],
+              "correctIndex": 1,
+              "explanation": "1 × 15 = 15 and 3 × 5 = 15, so the factors are 1, 3, 5, 15."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-1-2",
+          "title": "Part 2: How Do We Find Factors? (Divisibility Rules)",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Some rules help us decide whether a number is a factor of another number without dividing.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">The rules</h4><div class=\"text-sm text-indigo-800\"><p>• <b>2</b> is a factor of every even number (ones digit 0, 2, 4, 6 or 8).</p><p>• <b>3</b> is a factor if the sum of the digits appears when you skip count by 3. Example: 63, because 6 + 3 = 9.</p><p>• <b>5</b> is a factor of a number whose ones digit is 0 or 5.</p><p>• <b>6</b> is a factor if the number is even and the sum of its digits appears when you skip count by 3. Example: 42.</p><p>• <b>9</b> is a factor if the sum of the digits appears when you skip count by 9. Example: 45, because 4 + 5 = 9.</p><p>• <b>10</b> is a factor of a number whose ones digit is 0.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>Every number with 0 in the ones place has the factors 2, 5 and 10.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 187)",
+            "problem": "Is 6 a factor of 84? Explain your answer.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "84 is even."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "The sum of its digits is 8 + 4 = 12, which appears when you skip count by 3."
+              },
+              {
+                "item": "Answer",
+                "explanation": "Yes, 6 is a factor of 84."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-1-2",
+              "question": "Is 9 a factor of 99?",
+              "options": [
+                "Yes, because the digit sum 18 appears when you skip count by 9",
+                "No, because the ones digit is not 0",
+                "No, because 99 is odd",
+                "Yes, because 99 is even"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 + 9 = 18 is a multiple of 9, so 9 is a factor of 99."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-1-3",
+          "title": "Part 3: Prime and Composite Numbers",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use the factors of a number to tell whether it is prime or composite.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Prime number</h4><div class=\"text-sm text-emerald-800\"><p>A number greater than 1 that has <b>exactly two factors</b>: 1 and itself.</p><p>Example: 7 has the factors 1, 7.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Composite number</h4><div class=\"text-sm text-violet-800\"><p>A number greater than 1 that has <b>more than two factors</b>.</p><p>Example: 6 has the factors 1, 2, 3, 6.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice</h4><div class=\"text-sm text-amber-800\"><p>• 1 is neither prime nor composite, because it has only one factor.</p><p>• Prime numbers less than 100: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.</p><p>• The smallest prime number is 2, and the smallest odd prime number is 3.</p><p>• 2 is the only even prime number. All other prime numbers are odd.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 188)",
+            "problem": "Decide which of these are prime and which are composite: 5, 8, 11.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "5 has exactly two factors (1, 5), so it is prime."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "8 has more than two factors (1, 2, 4, 8), so it is composite."
+              },
+              {
+                "item": "Answer",
+                "explanation": "11 has exactly two factors (1, 11), so it is prime."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-1-3",
+              "question": "The number 48 is .....",
+              "options": [
+                "prime",
+                "composite",
+                "a number with two factors",
+                "a number with no factors"
+              ],
+              "correctIndex": 1,
+              "explanation": "48 has more than two factors (1, 2, 3, 4, 6, 8, ...), so it is composite."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lessons 1 & 2 (Factors and Prime Numbers)",
+        "questions": [
+          {
+            "id": "fp-u6-1-1",
+            "question": "The factors of 12 are .....",
+            "explanation": "1×12, 2×6 and 3×4, so the factors are 1, 2, 3, 4, 6, 12.",
+            "options": [
+              "1, 2, 3, 4, 6, 12",
+              "1, 2, 3, 6, 12",
+              "1, 2, 4, 6, 12",
+              "2, 3, 4, 6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-1-2",
+            "question": "The number of factors of 16 =",
+            "explanation": "The factors of 16 are 1, 2, 4, 8, 16 (the factor 4 is written once).",
+            "options": [
+              "4",
+              "6",
+              "5",
+              "8"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-1-3",
+            "question": "Which of these is a factor of 20?",
+            "explanation": "4 × 5 = 20.",
+            "options": [
+              "3",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-1-4",
+            "question": "Which of these is a factor of 45?",
+            "explanation": "9 × 5 = 45.",
+            "options": [
+              "2",
+              "4",
+              "10",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u6-1-5",
+            "question": "6 is a factor of .....",
+            "explanation": "84 is even and the sum of its digits, 12, appears when you skip count by 3.",
+            "options": [
+              "25",
+              "84",
+              "53",
+              "95"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-1-6",
+            "question": "Which of these numbers is prime?",
+            "explanation": "11 has exactly two factors, 1 and 11.",
+            "options": [
+              "9",
+              "15",
+              "11",
+              "21"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-1-7",
+            "question": "The smallest odd prime number is .....",
+            "explanation": "The smallest prime is 2, which is even. The smallest odd prime is 3.",
+            "options": [
+              "3",
+              "1",
+              "2",
+              "5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-1-8",
+            "question": "Which of these numbers is composite?",
+            "explanation": "21 has more than two factors: 1, 3, 7, 21.",
+            "options": [
+              "2",
+              "21",
+              "13",
+              "19"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-1-9",
+            "question": "Which of these is a factor pair of 12?",
+            "explanation": "3 × 4 = 12.",
+            "options": [
+              "3 and 4",
+              "2 and 5",
+              "1 and 6",
+              "4 and 4"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-1-10",
+            "question": "The only even prime number is .....",
+            "explanation": "2 is the only even prime number.",
+            "options": [
+              "1",
+              "3",
+              "4",
+              "2"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lessons 1 & 2 (Factors and Prime Numbers)",
+        "description": "10 questions in the style of the Selah El Telmeez practice for Lessons 1 and 2.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-1-1",
+            "number": 1,
+            "governorate": "Beheira 2026",
+            "question": "The numbers 1, 2, 5, 10 are the factors of .....",
+            "points": 1,
+            "explanation": "1 × 10 and 2 × 5 give 10, so these are the factors of 10.",
+            "options": [
+              "10",
+              "13",
+              "17",
+              "18"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-1-2",
+            "number": 2,
+            "governorate": "Cairo 2026",
+            "question": "The number ..... is a factor of 21",
+            "points": 1,
+            "explanation": "3 × 7 = 21.",
+            "options": [
+              "2",
+              "3",
+              "5",
+              "6"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-1-3",
+            "number": 3,
+            "governorate": "Gharbia 2026",
+            "question": "The smallest two-digit prime number is .....",
+            "points": 1,
+            "explanation": "10 has many factors, and 11 is the smallest two-digit prime.",
+            "options": [
+              "2",
+              "3",
+              "10",
+              "11"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-1-4",
+            "number": 4,
+            "governorate": "Beni Suef 2026",
+            "question": "4 is NOT a factor of .....",
+            "points": 1,
+            "explanation": "25 is odd, so 4 does not divide it. 8, 12 and 16 are multiples of 4.",
+            "options": [
+              "8",
+              "12",
+              "25",
+              "16"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-1-5",
+            "number": 5,
+            "governorate": "Assiut 2025",
+            "question": "The number 13 has ..... only",
+            "points": 1,
+            "explanation": "13 is prime, so its factors are 1 and 13.",
+            "options": [
+              "one factor",
+              "two factors",
+              "3 factors",
+              "4 factors"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-1-6",
+            "number": 6,
+            "governorate": "Minya 2026",
+            "question": "The number ..... is composite",
+            "points": 1,
+            "explanation": "12 has the factors 1, 2, 3, 4, 6, 12, while 17, 13 and 11 are prime.",
+            "options": [
+              "17",
+              "13",
+              "12",
+              "11"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-1-7",
+            "number": 7,
+            "governorate": "Dakahlia 2026",
+            "question": "All of these are prime numbers EXCEPT .....",
+            "points": 1,
+            "explanation": "24 has many factors, while 19, 17 and 13 are prime.",
+            "options": [
+              "24",
+              "19",
+              "17",
+              "13"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-1-8",
+            "number": 8,
+            "governorate": "Fayoum 2026",
+            "question": "The only even prime number is .....",
+            "points": 1,
+            "explanation": "2 is the only even prime number.",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-1-9",
+            "number": 9,
+            "governorate": "Gharbia 2026",
+            "question": "The prime number between 12 and 16 is .....",
+            "points": 1,
+            "explanation": "14 and 15 are not prime, and 17 is outside the range, so 13.",
+            "options": [
+              "13",
+              "14",
+              "15",
+              "17"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-1-10",
+            "number": 10,
+            "governorate": "Dakahlia 2026",
+            "question": "Which of these is NOT a factor pair of 12?",
+            "points": 1,
+            "explanation": "3 × 5 = 15, not 12.",
+            "options": [
+              "2, 6",
+              "1, 12",
+              "3, 4",
+              "3, 5"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u6-l3",
+      "number": "Lesson 3",
+      "title": "Greatest Common Factor (GCF)",
+      "subtitle": "Common factors and finding the greatest common factor of two numbers",
+      "concept": "Unit 6 - Concept 1: Understanding Factors",
+      "parts": [
+        {
+          "id": "part-u6-3-1",
+          "title": "Part 1: Common Factors and the Greatest Common Factor",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">The factors that two or more numbers share are called <b>common factors</b>. The biggest one is the <b>greatest common factor</b>, written GCF.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Steps to find the GCF</h4><div class=\"text-sm text-sky-800\"><p>1) Write the factors of each number.</p><p>2) Find the common factors.</p><p>3) Choose the greatest one.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: 24 and 40</h4><div class=\"text-sm text-emerald-800\"><p>Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.</p><p>Factors of 40: 1, 2, 4, 5, 8, 10, 20, 40.</p><p>Common factors: 1, 2, 4, 8.</p><p>So the GCF of 24 and 40 is <b>8</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 192)",
+            "problem": "Find the greatest common factor (GCF) of 24 and 40.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24. Factors of 40: 1, 2, 4, 5, 8, 10, 20, 40."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "The common factors are 1, 2, 4, 8."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The GCF of 24 and 40 is 8."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-3-1",
+              "question": "The greatest common factor (GCF) of 6 and 8 is .....",
+              "options": [
+                "1",
+                "2",
+                "4",
+                "24"
+              ],
+              "correctIndex": 1,
+              "explanation": "Factors of 6: 1, 2, 3, 6. Factors of 8: 1, 2, 4, 8. The common factors are 1 and 2, and the greatest is 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-3-2",
+          "title": "Part 2: Useful Facts About the GCF",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">From the examples we notice the following:</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice</h4><div class=\"text-sm text-amber-800\"><p>• The common factor of all numbers is <b>1</b>.</p><p>• The GCF of any two prime numbers is 1, like 19 and 23.</p><p>• If one number is a factor of the other, the GCF is the smaller number, like 11 and 22: GCF = 11.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-violet-800\"><p>• 21 and 35: the factors of 21 are 1, 3, 7, 21 and the factors of 35 are 1, 5, 7, 35, so GCF = 7.</p><p>• 11 and 22: GCF = 11.</p><p>• 19 and 23: GCF = 1.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 192)",
+            "problem": "Write the factors of each number and find the GCF of each pair: (21, 35), (11, 22) and (19, 23).",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "21 and 35: the common factors are 1 and 7, so GCF = 7."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "11 and 22: the common factors are 1 and 11, so GCF = 11."
+              },
+              {
+                "item": "Answer",
+                "explanation": "19 and 23: the only common factor is 1, so GCF = 1."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-3-2",
+              "question": "The greatest common factor of 3 and 9 is .....",
+              "options": [
+                "1",
+                "3",
+                "6",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "3 is a factor of 9, so the GCF is the smaller number, 3."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-3-3",
+          "title": "Part 3: Real-Life Uses of the GCF",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use the GCF to split things into equal groups, using the greatest number of groups possible.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Problem</h4><div class=\"text-sm text-emerald-800\"><p>A trader has 18 kg of oranges and 27 kg of apples. He wants to put each kind into bags that have the same mass.</p><p>The GCF of 18 and 27 is 9, so the greatest number of bags for each kind = 9 bags.</p><p>Oranges in each bag: 18 ÷ 9 = 2 kg.</p><p>Apples in each bag: 27 ÷ 9 = 3 kg.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 193)",
+            "problem": "A trader has 18 kg of oranges and 27 kg of apples and wants to put them in bags with the same mass. What is the greatest number of bags? How much of each fruit goes in a bag?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "The GCF of 18 and 27 is 9, so the greatest number of bags = 9."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Oranges in each bag: 18 ÷ 9 = 2 kg."
+              },
+              {
+                "item": "Answer",
+                "explanation": "Apples in each bag: 27 ÷ 9 = 3 kg."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-3-3",
+              "question": "Sherine has 25 blue balls and 15 red balls and wants to put them into boxes so that each box has the same number of balls. The greatest number of boxes she can make is .....",
+              "options": [
+                "3",
+                "5",
+                "10",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "The GCF of 25 and 15 is 5, so the greatest number of boxes = 5."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 3 (Greatest Common Factor)",
+        "questions": [
+          {
+            "id": "fp-u6-3-1",
+            "question": "A common factor of 10 and 20 is .....",
+            "explanation": "5 is a factor of 10 and of 20.",
+            "options": [
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-3-2",
+            "question": "The GCF of 3 and 9 is .....",
+            "explanation": "3 is a factor of 9, so the GCF = 3.",
+            "options": [
+              "1",
+              "3",
+              "6",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-3",
+            "question": "The common factor of all numbers is .....",
+            "explanation": "1 is a factor of every number.",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-4",
+            "question": "The GCF of 6 and 8 is .....",
+            "explanation": "The common factors are 1 and 2, and the greatest is 2.",
+            "options": [
+              "1",
+              "2",
+              "4",
+              "24"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-5",
+            "question": "The GCF of 11 and 23 is .....",
+            "explanation": "11 and 23 are both prime, so the GCF = 1.",
+            "options": [
+              "11",
+              "23",
+              "1",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-3-6",
+            "question": "The GCF of 24 and 40 is .....",
+            "explanation": "The common factors are 1, 2, 4, 8.",
+            "options": [
+              "4",
+              "6",
+              "12",
+              "8"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u6-3-7",
+            "question": "The GCF of 6 and 18 is .....",
+            "explanation": "6 is a factor of 18, so the GCF = 6.",
+            "options": [
+              "6",
+              "3",
+              "9",
+              "2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-3-8",
+            "question": "The GCF of 20 and 40 is .....",
+            "explanation": "20 is a factor of 40, so the GCF = 20.",
+            "options": [
+              "10",
+              "20",
+              "4",
+              "40"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-9",
+            "question": "The GCF of 9 and 27 is .....",
+            "explanation": "9 is a factor of 27.",
+            "options": [
+              "3",
+              "18",
+              "9",
+              "27"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-3-10",
+            "question": "The GCF of 7 and 49 is .....",
+            "explanation": "7 is a factor of 49.",
+            "options": [
+              "1",
+              "7",
+              "14",
+              "49"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lesson 3 (Greatest Common Factor)",
+        "description": "10 questions based on the governorate exam questions for Lesson 3 (El Moasser p. 196).",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-3-1",
+            "number": 1,
+            "governorate": "Giza 2026",
+            "question": "The common factor of all numbers is .....",
+            "points": 1,
+            "explanation": "1 is a factor of every number.",
+            "options": [
+              "0",
+              "1",
+              "3",
+              "4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-3-2",
+            "number": 2,
+            "governorate": "Cairo 2026",
+            "question": "The GCF of 12 and 6 is .....",
+            "points": 1,
+            "explanation": "6 is a factor of 12, so the GCF = 6.",
+            "options": [
+              "2",
+              "3",
+              "6",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-3-3",
+            "number": 3,
+            "governorate": "Giza 2026",
+            "question": "The GCF of 15 and 25 is .....",
+            "points": 1,
+            "explanation": "Factors of 15: 1, 3, 5, 15. Factors of 25: 1, 5, 25. So 5.",
+            "options": [
+              "5",
+              "3",
+              "2",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-3-4",
+            "number": 4,
+            "governorate": "Gharbia 2026",
+            "question": "The number ..... is a common factor of 18 and 24",
+            "points": 1,
+            "explanation": "6 is a factor of 18 and of 24.",
+            "options": [
+              "6",
+              "8",
+              "9",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-3-5",
+            "number": 5,
+            "governorate": "Qalyubia 2025",
+            "question": "The GCF of 50 and 70 is .....",
+            "points": 1,
+            "explanation": "10 × 5 = 50 and 10 × 7 = 70.",
+            "options": [
+              "2",
+              "5",
+              "10",
+              "350"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-3-6",
+            "number": 6,
+            "governorate": "Assiut 2026",
+            "question": "The number ..... is a common factor of 12 and 21",
+            "points": 1,
+            "explanation": "3 × 4 = 12 and 3 × 7 = 21.",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-3-7",
+            "number": 7,
+            "governorate": "Qalyubia 2026",
+            "question": "The GCF of 45 and 54 is .....",
+            "points": 1,
+            "explanation": "9 × 5 = 45 and 9 × 6 = 54.",
+            "options": [
+              "3",
+              "6",
+              "9",
+              "18"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-3-8",
+            "number": 8,
+            "governorate": "Suez 2026",
+            "question": "The GCF of 21 and 14 is .....",
+            "points": 1,
+            "explanation": "7 × 3 = 21 and 7 × 2 = 14.",
+            "options": [
+              "1",
+              "7",
+              "3",
+              "14"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-3-9",
+            "number": 9,
+            "governorate": "Gharbia 2026",
+            "question": "The GCF of 18 and 30 is .....",
+            "points": 1,
+            "explanation": "The common factors are 1, 2, 3, 6, and the greatest is 6.",
+            "options": [
+              "3",
+              "9",
+              "2",
+              "6"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-3-10",
+            "number": 10,
+            "governorate": "Cairo 2026",
+            "question": "The GCF of 15 and 20 is .....",
+            "points": 1,
+            "explanation": "Factors of 15: 1, 3, 5, 15. Factors of 20: 1, 2, 4, 5, 10, 20. So 5.",
+            "options": [
+              "5",
+              "3",
+              "4",
+              "10"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+{
+      "id": "u6-l4-5",
+      "number": "Lessons 4 & 5",
+      "title": "Multiples and Common Multiples",
+      "subtitle": "Finding multiples by multiplying and skip counting, and common multiples",
+      "concept": "Unit 6 - Concept 2: Understanding Multiples",
+      "parts": [
+        {
+          "id": "part-u6-4-1",
+          "title": "Part 1: What Are the Multiples of a Number?",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A <b>multiple</b> of a number is the product of that number and any other whole number, such as 0, 1, 2, 3, ...</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Using multiplication facts</h4><div class=\"text-sm text-sky-800\"><p>We get the multiples of 4 by multiplying it by 0, 1, 2, 3, 4, 5, ...</p><p>4 × 0 = 0, 4 × 1 = 4, 4 × 2 = 8, 4 × 3 = 12, 4 × 4 = 16, 4 × 5 = 20</p><p>The multiples of 4 are: 0, 4, 8, 12, 16, 20, ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Using skip counting on a number line</h4><div class=\"text-sm text-emerald-800\"><p>Skip count by 4 on the number line, starting at 0: 0, 4, 8, 12, 16, 20, ...</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Be careful</h4><div class=\"text-sm text-amber-800\"><p>Zero is a multiple of every number, so always include it when you list multiples.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 198)",
+            "problem": "Find the multiples of 4 using multiplication facts and a number line.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Multiply 4 by 0, 1, 2, 3, 4, 5: the products are 0, 4, 8, 12, 16, 20."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Check by skip counting by 4 on the number line from 0: you land on the same numbers."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The multiples of 4 are: 0, 4, 8, 12, 16, 20, ..."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-4-1",
+              "question": "The multiples of 4 are .....",
+              "options": [
+                "0, 4, 8, 12, 16, ...",
+                "4, 8, 12, 16, ...",
+                "0, 2, 4, 6, 8, ...",
+                "1, 4, 9, 16, ..."
+              ],
+              "correctIndex": 0,
+              "explanation": "Multiply 4 by 0, 1, 2, 3, ... to get 0, 4, 8, 12, 16."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-4-2",
+          "title": "Part 2: Multiples Using a Hundred Chart",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We can also find multiples by skip counting on a hundred chart, starting from 1. Here are some examples of finding multiples.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Hundred chart</h4><div class=\"text-sm text-violet-800\"><p>Skip count by 4 starting at 1 on the hundred chart and color the numbers: 4, 8, 12, 16, 20, ...</p><p>So the multiples of 4 are: 0, 4, 8, 12, 16, 20, ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-emerald-800\"><p>• 3 multiples of 7: 7 × 0 = 0, 7 × 1 = 7, 7 × 2 = 14. So: 0, 7, 14 (there are other answers).</p><p>• Multiples of 5 less than 25: 0, 5, 10, 15, 20.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 199)",
+            "problem": "Find: (a) 3 multiples of 7. (b) The multiples of 5 that are less than 25.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "(a) 7 × 0 = 0, 7 × 1 = 7, 7 × 2 = 14."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "So 3 multiples of 7 are: 0, 7, 14 (there are other answers)."
+              },
+              {
+                "item": "Answer",
+                "explanation": "(b) 5 × 0 = 0, 5 × 1 = 5, 5 × 2 = 10, 5 × 3 = 15, 5 × 4 = 20, so the multiples of 5 less than 25 are: 0, 5, 10, 15, 20."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-4-2",
+              "question": "35 is a multiple of .....",
+              "options": [
+                "2",
+                "3",
+                "5",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 7 = 35, so 35 is a multiple of 5."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-4-3",
+          "title": "Part 3: Common Multiples",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>Common multiples</b> are the multiples that two numbers have in common.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example: 2 and 3</h4><div class=\"text-sm text-sky-800\"><p>Multiples of 2: 0, 2, 4, 6, 8, 10, 12, 14, 16, 18, ...</p><p>Multiples of 3: 0, 3, 6, 9, 12, 15, 18, 21, ...</p><p>The common multiples of 2 and 3 are: 0, 6, 12, 18, ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Skip counting on a number line</h4><div class=\"text-sm text-emerald-800\"><p>Skip count by 2 and then by 3, and find the numbers that appear in both: 0, 6, 12, 18, ...</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">A shortcut</h4><div class=\"text-sm text-amber-800\"><p>To find one common multiple of two numbers, multiply the two numbers. For example 6 = 3 × 2, so 6 is a common multiple of 2 and 3.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 199)",
+            "problem": "List the multiples of 4 and 6 until you find the first 3 common multiples.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Multiples of 4: 0, 4, 8, 12, 16, 20, 24, ..."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Multiples of 6: 0, 6, 12, 18, 24, ..."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The first 3 common multiples of 4 and 6 are: 0, 12, 24."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-4-3",
+              "question": "The first two common multiples of 2 and 3 (not counting zero) are .....",
+              "options": [
+                "6 and 12",
+                "4 and 6",
+                "3 and 6",
+                "12 and 18"
+              ],
+              "correctIndex": 0,
+              "explanation": "The common multiples are 0, 6, 12, 18, ... so the first two (not counting zero) are 6 and 12."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lessons 4 & 5 (Multiples and Common Multiples)",
+        "questions": [
+          {
+            "id": "fp-u6-4-1",
+            "question": "The first three multiples of 4 (not counting zero) are .....",
+            "explanation": "4 × 1 = 4, 4 × 2 = 8, 4 × 3 = 12.",
+            "options": [
+              "4, 8, 12",
+              "0, 4, 8",
+              "4, 6, 8",
+              "8, 12, 16"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-2",
+            "question": "The multiples of 5 less than 25 are .....",
+            "explanation": "Multiply 5 by 0, 1, 2, 3 and 4.",
+            "options": [
+              "0, 5, 10, 15, 20",
+              "5, 10, 15, 20",
+              "0, 5, 10, 15, 20, 25",
+              "0, 10, 20"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-3",
+            "question": "Which of these is a multiple of 9?",
+            "explanation": "9 × 4 = 36.",
+            "options": [
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-4-4",
+            "question": "Which of these is NOT a multiple of 6?",
+            "explanation": "6 × 2 = 12, 6 × 3 = 18 and 6 × 4 = 24, but 20 is not.",
+            "options": [
+              "12",
+              "20",
+              "18",
+              "24"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-4-5",
+            "question": "Zero is a multiple of .....",
+            "explanation": "Zero = any number × 0, so it is a multiple of every number.",
+            "options": [
+              "every number",
+              "even numbers only",
+              "odd numbers only",
+              "1 only"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-6",
+            "question": "The first common multiple of 2 and 3 (not counting zero) is .....",
+            "explanation": "The common multiples are 6, 12, 18, ...",
+            "options": [
+              "5",
+              "6",
+              "8",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-4-7",
+            "question": "The first 3 common multiples of 4 and 6 are .....",
+            "explanation": "Multiples of 4: 0, 4, 8, 12, ... Multiples of 6: 0, 6, 12, ... so the common ones are 0, 12, 24.",
+            "options": [
+              "0, 12, 24",
+              "0, 4, 6",
+              "0, 24, 48",
+              "0, 10, 20"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-8",
+            "question": "6 is a common multiple of .....",
+            "explanation": "6 = 2 × 3.",
+            "options": [
+              "2 and 3",
+              "4 and 5",
+              "3 and 4",
+              "5 and 10"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-9",
+            "question": "The multiples of 7 between 15 and 36 are .....",
+            "explanation": "7 × 3 = 21, 7 × 4 = 28 and 7 × 5 = 35.",
+            "options": [
+              "14, 21, 28",
+              "21, 28, 35, 42",
+              "21, 28, 35",
+              "7, 14, 21"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-4-10",
+            "question": "Mariam says that 3 is a multiple of 12. The correct statement is .....",
+            "explanation": "12 = 3 × 4, so 12 is a multiple of 3, but 3 is not a multiple of 12.",
+            "options": [
+              "12 is a multiple of 3",
+              "3 is a multiple of 12",
+              "both are true",
+              "none of the above"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lessons 4 & 5 (Multiples and Common Multiples)",
+        "description": "10 questions in the style of the Selah El Telmeez practice for Lessons 4 and 5 (El Moasser pp. 202-203).",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-4-1",
+            "number": 1,
+            "governorate": "Cairo 2026",
+            "question": "The common multiple of all numbers is .....",
+            "points": 1,
+            "explanation": "Zero is a multiple of every number.",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-4-2",
+            "number": 2,
+            "governorate": "Giza 2026",
+            "question": "A multiple of 7 is .....",
+            "points": 1,
+            "explanation": "7 × 2 = 14.",
+            "options": [
+              "14",
+              "15",
+              "17",
+              "40"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-4-3",
+            "number": 3,
+            "governorate": "Sohag 2026",
+            "question": "24 is NOT a multiple of .....",
+            "points": 1,
+            "explanation": "24 divides by 2, 3 and 4, but not by 5.",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-4",
+            "number": 4,
+            "governorate": "Gharbia 2026",
+            "question": "36 is a multiple of .....",
+            "points": 1,
+            "explanation": "9 × 4 = 36.",
+            "options": [
+              "5",
+              "7",
+              "9",
+              "11"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-4-5",
+            "number": 5,
+            "governorate": "Qalyubia 2026",
+            "question": "A common multiple of 7 and 3 is .....",
+            "points": 1,
+            "explanation": "21 = 3 × 7.",
+            "options": [
+              "10",
+              "12",
+              "14",
+              "21"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-6",
+            "number": 6,
+            "governorate": "Dakahlia 2026",
+            "question": "A multiple of 11 is .....",
+            "points": 1,
+            "explanation": "11 × 5 = 55.",
+            "options": [
+              "20",
+              "34",
+              "50",
+              "55"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-7",
+            "number": 7,
+            "governorate": "Qalyubia 2026",
+            "question": "The numbers 2, 4, 6, 8 are multiples of .....",
+            "points": 1,
+            "explanation": "Each one is 2 multiplied by a whole number.",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-4-8",
+            "number": 8,
+            "governorate": "Fayoum 2026",
+            "question": "Which of these is NOT a common multiple of 6 and 4?",
+            "points": 1,
+            "explanation": "18 is a multiple of 6 but not of 4.",
+            "options": [
+              "0",
+              "12",
+              "18",
+              "36"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-4-9",
+            "number": 9,
+            "governorate": "Luxor 2026",
+            "question": "Which of these is a common multiple of 5 and 10?",
+            "points": 1,
+            "explanation": "60 = 10 × 6 = 5 × 12.",
+            "options": [
+              "5",
+              "15",
+              "25",
+              "60"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-10",
+            "number": 10,
+            "governorate": "El Moasser p. 202",
+            "question": "56 is a common multiple of 8 and .....",
+            "points": 1,
+            "explanation": "7 × 8 = 56.",
+            "options": [
+              "5",
+              "6",
+              "7",
+              "9"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u6-l6",
+      "number": "Lesson 6",
+      "title": "Relationships Between Factors and Multiples",
+      "subtitle": "Using multiplication facts to find factors, multiples and common multiples",
+      "concept": "Unit 6 - Concept 2: Understanding Multiples",
+      "parts": [
+        {
+          "id": "part-u6-6-1",
+          "title": "Part 1: Factors and Multiples from Multiplication Facts",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We can find different relationships between factors and multiples using multiplication facts.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example: 2 × 4 = 8</h4><div class=\"text-sm text-sky-800\"><p>2 and 4 are <b>factors</b>, and 8 is a <b>multiple</b>.</p><p>• 2 and 4 are factors of 8.</p><p>• 8 is a common multiple of 2 and 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: 8 × 1 = 8</h4><div class=\"text-sm text-emerald-800\"><p>• 1 and 8 are factors of 8.</p><p>• 8 is a common multiple of 1 and 8.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">We conclude</h4><div class=\"text-sm text-amber-800\"><p>The numbers 1, 2, 4, 8 are the factors of 8, and 8 is a common multiple of 1, 2, 4 and 8.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 204)",
+            "problem": "Find the relationship between 2, 4 and 8 from a multiplication fact.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Write the fact: 2 × 4 = 8."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "2 and 4 are factors, and 8 is a multiple."
+              },
+              {
+                "item": "Answer",
+                "explanation": "2 and 4 are factors of 8, and 8 is a common multiple of 2 and 4."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-6-1",
+              "question": "If 2 × 4 = 8, then 2 and 4 are ..... of 8",
+              "options": [
+                "factors",
+                "multiples",
+                "not factors",
+                "greater than"
+              ],
+              "correctIndex": 0,
+              "explanation": "The numbers we multiply to get 8 are its factors."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-6-2",
+          "title": "Part 2: Every Number Is a Multiple of Each of Its Factors",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Every number is a multiple of each of its factors.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Example: the number 10</h4><div class=\"text-sm text-violet-800\"><p>The factors of 10 are: 1, 2, 5, 10.</p><p>So 10 is a multiple of: 1, 2, 5, 10.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>A factor is always the smaller number, and a multiple is the larger number.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 204)",
+            "problem": "Find relationships between 5, 6 and 30 and write at least two sentences.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "5 × 6 = 30."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "5 and 6 are factors of 30."
+              },
+              {
+                "item": "Answer",
+                "explanation": "30 is a common multiple of 5 and 6."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-6-2",
+              "question": "Which statement describes the relationship between 7 and 21?",
+              "options": [
+                "7 is a factor of 21",
+                "7 is a multiple of 21",
+                "21 is a factor of 7",
+                "7 is 3 times as many as 21"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 × 3 = 21, so 7 is a factor of 21 and 21 is a multiple of 7."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-6-3",
+          "title": "Part 3: Writing Sentences About the Relationship",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We find relationships between the given numbers, then write at least two sentences that describe them.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">The numbers 3, 4 and 12</h4><div class=\"text-sm text-sky-800\"><p>3 × 4 = 12</p><p>• 3 and 4 are factors of 12.</p><p>• 12 is a common multiple of 3 and 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">The numbers 4, 8 and 40</h4><div class=\"text-sm text-emerald-800\"><p>8 × 5 = 40 and 4 × 10 = 40</p><p>• 4 and 8 are factors of 40.</p><p>• 40 is a common multiple of 4 and 8.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked example (El Moasser p. 204)",
+            "problem": "Find relationships between 3, 9 and 18.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "18 = 2 × 9 and 18 = 3 × 6."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "3 and 9 are factors of 18."
+              },
+              {
+                "item": "Answer",
+                "explanation": "18 is a common multiple of 3 and 9."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-6-3",
+              "question": "40 is a common multiple of 4 and .....",
+              "options": [
+                "3",
+                "8",
+                "6",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 × 5 = 40 and 4 × 10 = 40, so 40 is a multiple of both 4 and 8."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 6 (Factors and Multiples)",
+        "questions": [
+          {
+            "id": "fp-u6-6-1",
+            "question": "If 3 × 4 = 12, then 3 and 4 are ..... of 12",
+            "explanation": "The numbers we multiply to get 12 are its factors.",
+            "options": [
+              "factors",
+              "multiples",
+              "prime numbers",
+              "squares"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-2",
+            "question": "12 is a common multiple of .....",
+            "explanation": "3 × 4 = 12.",
+            "options": [
+              "3 and 4",
+              "5 and 7",
+              "2 and 5",
+              "7 and 9"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-3",
+            "question": "In the relationship between 5 and 30, 5 is ..... of 30",
+            "explanation": "5 × 6 = 30, and a factor is the smaller number.",
+            "options": [
+              "a factor",
+              "a multiple",
+              "equal to",
+              "greater than"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-4",
+            "question": "10 is a multiple of .....",
+            "explanation": "The factors of 10 are 1, 2, 5, 10.",
+            "options": [
+              "1, 2, 5, 10",
+              "1, 3, 5",
+              "2, 3, 10",
+              "4, 5, 10"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-5",
+            "question": "Which statement describes the relationship between 7 and 21?",
+            "explanation": "7 × 3 = 21.",
+            "options": [
+              "7 is a factor of 21",
+              "7 is a multiple of 21",
+              "21 is a factor of 7",
+              "7 is 3 times as many as 21"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-6",
+            "question": "40 is a common multiple of 4 and .....",
+            "explanation": "8 × 5 = 40 and 4 × 10 = 40.",
+            "options": [
+              "3",
+              "8",
+              "6",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-6-7",
+            "question": "A number whose factors are 1, 2, 5 and 10 is .....",
+            "explanation": "1 × 10 and 2 × 5 give 10.",
+            "options": [
+              "5",
+              "20",
+              "10",
+              "25"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-6-8",
+            "question": "6 is a multiple of 3 because .....",
+            "explanation": "A multiple is the product of the number and a whole number.",
+            "options": [
+              "6 = 3 × 2",
+              "6 = 3 + 2",
+              "6 = 3 × 5",
+              "6 = 3 ÷ 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-9",
+            "question": "Which number is a factor of 18 and also a multiple of 3?",
+            "explanation": "9 × 2 = 18 and 3 × 3 = 9.",
+            "options": [
+              "4",
+              "5",
+              "9",
+              "36"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-6-10",
+            "question": "The smallest common multiple (not counting zero) of 2, 5 and 10 is .....",
+            "explanation": "10 is a multiple of all three numbers.",
+            "options": [
+              "2",
+              "5",
+              "10",
+              "20"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lesson 6 (Factors and Multiples)",
+        "description": "10 questions from the governorate exams and Selah El Telmeez practice for Lesson 6.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-6-1",
+            "number": 1,
+            "governorate": "Cairo 2026",
+            "question": "The number ..... is a multiple of 6",
+            "points": 1,
+            "explanation": "6 × 3 = 18.",
+            "options": [
+              "70",
+              "21",
+              "20",
+              "18"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-6-2",
+            "number": 2,
+            "governorate": "Sohag 2026",
+            "question": "A common multiple of 3 and 10 is .....",
+            "points": 1,
+            "explanation": "3 × 10 = 30.",
+            "options": [
+              "21",
+              "27",
+              "28",
+              "30"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-6-3",
+            "number": 3,
+            "governorate": "Qena 2024",
+            "question": "Which statement gives the relationship between 8 and 32?",
+            "points": 1,
+            "explanation": "8 × 4 = 32, so 32 is a multiple of 8.",
+            "options": [
+              "32 is a factor of 8",
+              "8 is a multiple of 32",
+              "32 is a multiple of 8",
+              "32 is 6 times as many as 8"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-6-4",
+            "number": 4,
+            "governorate": "Fayoum 2026",
+            "question": "Which of these is NOT a common multiple of 4 and 5?",
+            "points": 1,
+            "explanation": "27 is not a multiple of 4 or of 5.",
+            "options": [
+              "0",
+              "20",
+              "27",
+              "40"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-6-5",
+            "number": 5,
+            "governorate": "Cairo 2026",
+            "question": "The numbers 3, 6 and 9 are multiples of .....",
+            "points": 1,
+            "explanation": "3 × 1 = 3, 3 × 2 = 6 and 3 × 3 = 9.",
+            "options": [
+              "2",
+              "3",
+              "5",
+              "6"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-6-6",
+            "number": 6,
+            "governorate": "Damietta 2024",
+            "question": "15 is a common multiple of 5 and .....",
+            "points": 1,
+            "explanation": "3 × 5 = 15.",
+            "options": [
+              "2",
+              "3",
+              "6",
+              "7"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-6-7",
+            "number": 7,
+            "governorate": "Qalyubia 2026",
+            "question": "81 is a multiple of .....",
+            "points": 1,
+            "explanation": "9 × 9 = 81.",
+            "options": [
+              "5",
+              "6",
+              "8",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-6-8",
+            "number": 8,
+            "governorate": "Sohag 2026",
+            "question": "Which of these is NOT a factor of 20?",
+            "points": 1,
+            "explanation": "20 does not divide by 3.",
+            "options": [
+              "3",
+              "2",
+              "4",
+              "5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-6-9",
+            "number": 9,
+            "governorate": "El Moasser p. 206",
+            "question": "Which statement correctly describes the relationship between 6 and 24?",
+            "points": 1,
+            "explanation": "6 × 4 = 24, so 6 is a factor of 24.",
+            "options": [
+              "6 is a factor of 24",
+              "6 is a multiple of 24",
+              "24 is a factor of 6",
+              "6 is 4 times as many as 24"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-6-10",
+            "number": 10,
+            "governorate": "El Moasser p. 206",
+            "question": "Which statement describes the relationship between 2, 4 and 8?",
+            "points": 1,
+            "explanation": "2 × 4 = 8, so 8 is a common multiple of 2 and 4.",
+            "options": [
+              "8 is a common multiple of 2 and 4",
+              "4 is a multiple of 2 and 8",
+              "4 and 8 are factors of 2",
+              "2 and 8 are factors of 4"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -12598,6 +14210,240 @@ window.CURRICULUM_DATA_EN = {
         "correctIndex": 1,
         "points": 1,
         "explanation": "2 × (8 + 6) = 28 cm."
+      }
+    ]
+  },
+  "unit6Assessment": {
+    "id": "unit6Assessment",
+    "title": "Unit 6 Test (Factors and Multiples)",
+    "subtitle": "A full test on Unit 6, from the El Moasser Unit 6 test, pp. 208-209",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u6t-1",
+        "number": 1,
+        "governorate": "Cairo 2026",
+        "question": "The number ..... is a factor of 12",
+        "points": 1,
+        "explanation": "12 = 6 × 2.",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "10"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-2",
+        "number": 2,
+        "governorate": "Menoufia 2026",
+        "question": "The common multiple of all numbers is .....",
+        "points": 1,
+        "explanation": "Zero is a multiple of every number.",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-3",
+        "number": 3,
+        "governorate": "Sohag 2026",
+        "question": "A prime number whose two factors differ by 10 is .....",
+        "points": 1,
+        "explanation": "The factors of 11 are 1 and 11, and they differ by 10.",
+        "options": [
+          "8",
+          "9",
+          "11",
+          "12"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-4",
+        "number": 4,
+        "governorate": "Cairo 2026",
+        "question": "Each of these is a prime number EXCEPT .....",
+        "points": 1,
+        "explanation": "4 has factors 1, 2 and 4.",
+        "options": [
+          "2",
+          "4",
+          "3",
+          "5"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-5",
+        "number": 5,
+        "governorate": "Sohag 2026",
+        "question": "The number ..... is a common multiple of 7 and 9",
+        "points": 1,
+        "explanation": "7 × 9 = 63.",
+        "options": [
+          "27",
+          "42",
+          "56",
+          "63"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u6t-6",
+        "number": 6,
+        "governorate": "Qalyubia 2026",
+        "question": "The greatest common factor of 4 and 8 is .....",
+        "points": 1,
+        "explanation": "The factors of 4 are 1, 2, 4, and all divide 8.",
+        "options": [
+          "0",
+          "1",
+          "4",
+          "8"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-7",
+        "number": 7,
+        "governorate": "Giza 2026",
+        "question": "The number ..... is a multiple of 4",
+        "points": 1,
+        "explanation": "4 × 10 = 40.",
+        "options": [
+          "40",
+          "14",
+          "30",
+          "81"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-8",
+        "number": 8,
+        "governorate": "Gharbia 2024",
+        "question": "Which statement gives the relationship between 8 and 64?",
+        "points": 1,
+        "explanation": "8 × 8 = 64.",
+        "options": [
+          "8 is a multiple of 64",
+          "8 is a factor of 64",
+          "8 is 8 times as many as 64",
+          "64 is a factor of 8"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-9",
+        "number": 9,
+        "governorate": "Dakahlia 2026",
+        "question": "Which of these is NOT a factor pair of 45?",
+        "points": 1,
+        "explanation": "4 × 3 = 12, not 45.",
+        "options": [
+          "3 and 15",
+          "5 and 9",
+          "1 and 45",
+          "4 and 3"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u6t-10",
+        "number": 10,
+        "governorate": "Damietta 2026",
+        "question": "The number of factors of 24 is .....",
+        "points": 1,
+        "explanation": "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24.",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-11",
+        "number": 11,
+        "governorate": "Damietta 2026",
+        "question": "The greatest common factor of 9 and 12 is .....",
+        "points": 1,
+        "explanation": "Factors of 9: 1, 3, 9. Factors of 12: 1, 2, 3, 4, 6, 12.",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "6"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-12",
+        "number": 12,
+        "governorate": "Cairo 2025",
+        "question": "The prime numbers between 6 and 15 are",
+        "points": 1,
+        "explanation": "9 and 15 are composite.",
+        "options": [
+          "7, 9, 11",
+          "7, 11, 13",
+          "9, 11, 13",
+          "7, 11, 15"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-13",
+        "number": 13,
+        "governorate": "Ismailia 2026",
+        "question": "The multiples of 4 between 11 and 21 are",
+        "points": 1,
+        "explanation": "4 × 3 = 12, 4 × 4 = 16, 4 × 5 = 20.",
+        "options": [
+          "12, 14, 20",
+          "16, 20, 24",
+          "12, 16, 20",
+          "8, 12, 16"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-14",
+        "number": 14,
+        "governorate": "Fayoum 2026",
+        "question": "The first two common multiples (other than zero) of 2 and 3 are",
+        "points": 1,
+        "explanation": "Common multiples of 2 and 3: 6, 12, 18, ...",
+        "options": [
+          "6, 12",
+          "2, 3",
+          "5, 6",
+          "12, 18"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-15",
+        "number": 15,
+        "governorate": "Kafr El-Sheikh 2026",
+        "question": "Mohamed has 8 meals and 16 juice bottles. He wants to put them in bags, each with the same number of meals and bottles. The greatest number of bags is .....",
+        "points": 1,
+        "explanation": "The greatest common factor of 8 and 16 is 8.",
+        "options": [
+          "2",
+          "8",
+          "4",
+          "24"
+        ],
+        "correctIndex": 1
       }
     ]
   },
@@ -14863,6 +16709,474 @@ window.CURRICULUM_DATA_EN = {
             "45,000"
           ],
           "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u6-concept-1",
+      "title": "Concept 1 Checkpoint (Understanding Factors)",
+      "subtitle": "Lessons 1 to 3: factors, prime numbers and the greatest common factor",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u6-c1-1",
+          "number": 1,
+          "governorate": "Giza 2026",
+          "question": "A factor of 14 is .....",
+          "points": 1,
+          "explanation": "14 = 2 × 7.",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-2",
+          "number": 2,
+          "governorate": "Beheira 2025",
+          "question": "The prime number just before 13 is .....",
+          "points": 1,
+          "explanation": "12, 10 and 8 are not prime, and 11 is prime.",
+          "options": [
+            "7",
+            "8",
+            "10",
+            "11"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-3",
+          "number": 3,
+          "governorate": "Dakahlia 2026",
+          "question": "The greatest common factor of 30 and 24 is .....",
+          "points": 1,
+          "explanation": "Common factors of 30 and 24: 1, 2, 3, 6. The greatest is 6.",
+          "options": [
+            "5",
+            "6",
+            "8",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c1-4",
+          "number": 4,
+          "governorate": "Qalyubia 2026",
+          "question": "A number with exactly two factors whose sum is 8 is .....",
+          "points": 1,
+          "explanation": "The factors of 7 are 1 and 7, and their sum is 8.",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "11"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c1-5",
+          "number": 5,
+          "governorate": "Sharqia 2025",
+          "question": "The numbers 5 and 7 are prime factors of .....",
+          "points": 1,
+          "explanation": "5 × 7 = 35.",
+          "options": [
+            "21",
+            "28",
+            "30",
+            "35"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-6",
+          "number": 6,
+          "governorate": "Luxor 2026",
+          "question": "The number of factors of 10 is .....",
+          "points": 1,
+          "explanation": "The factors of 10 are 1, 2, 5, 10.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-7",
+          "number": 7,
+          "governorate": "Menoufia 2026",
+          "question": "The composite number is .....",
+          "points": 1,
+          "explanation": "15 has factors 1, 3, 5, 15.",
+          "options": [
+            "5",
+            "7",
+            "11",
+            "15"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-8",
+          "number": 8,
+          "governorate": "Sohag 2026",
+          "question": "The number of factors of 25 is .....",
+          "points": 1,
+          "explanation": "The factors of 25 are 1, 5, 25.",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c1-9",
+          "number": 9,
+          "governorate": "Dakahlia 2026",
+          "question": "Which of these is NOT a factor of 12?",
+          "points": 1,
+          "explanation": "12 ÷ 8 is not a whole number.",
+          "options": [
+            "2",
+            "3",
+            "8",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c1-10",
+          "number": 10,
+          "governorate": "Qalyubia 2026",
+          "question": "The greatest common factor of 24 and 36 is .....",
+          "points": 1,
+          "explanation": "Common factors of 24 and 36: 1, 2, 3, 4, 6, 12.",
+          "options": [
+            "6",
+            "12",
+            "8",
+            "24"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c1-11",
+          "number": 11,
+          "governorate": "Ismailia 2025",
+          "question": "The greatest common factor of 17 and 19 is .....",
+          "points": 1,
+          "explanation": "17 and 19 are prime, so their only common factor is 1.",
+          "options": [
+            "1",
+            "17",
+            "19",
+            "36"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c1-12",
+          "number": 12,
+          "governorate": "Alexandria 2026",
+          "question": "The greatest common factor of 6 and 10 is .....",
+          "points": 1,
+          "explanation": "Factors of 6: 1, 2, 3, 6. Factors of 10: 1, 2, 5, 10.",
+          "options": [
+            "1",
+            "3",
+            "6",
+            "2"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-13",
+          "number": 13,
+          "governorate": "Sharqia 2024",
+          "question": "The even number between 20 and 30 with factors 1, 2, 7, 14 and 28 is .....",
+          "points": 1,
+          "explanation": "28 = 2 × 14 = 4 × 7.",
+          "options": [
+            "21",
+            "24",
+            "28",
+            "26"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c1-14",
+          "number": 14,
+          "governorate": "El Moasser p. 197",
+          "question": "The greatest common factor of 12 and 18 is .....",
+          "points": 1,
+          "explanation": "Common factors of 12 and 18: 1, 2, 3, 6.",
+          "options": [
+            "2",
+            "6",
+            "3",
+            "12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c1-15",
+          "number": 15,
+          "governorate": "El Moasser p. 197",
+          "question": "The number whose factors are 1, 3, 5 and 15 is .....",
+          "points": 1,
+          "explanation": "3 × 5 = 15.",
+          "options": [
+            "3",
+            "5",
+            "15",
+            "30"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u6-concept-2",
+      "title": "Concept 2 Checkpoint (Understanding Multiples)",
+      "subtitle": "Lessons 4 to 6: multiples, common multiples and how factors and multiples relate",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u6-c2-1",
+          "number": 1,
+          "governorate": "Qalyubia 2026",
+          "question": "81 is a multiple of .....",
+          "points": 1,
+          "explanation": "9 × 9 = 81.",
+          "options": [
+            "5",
+            "6",
+            "8",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-2",
+          "number": 2,
+          "governorate": "Sohag 2026",
+          "question": "Which of these is NOT a factor of 20?",
+          "points": 1,
+          "explanation": "20 does not divide by 3.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-3",
+          "number": 3,
+          "governorate": "Cairo 2026",
+          "question": "The number ..... is a multiple of 6",
+          "points": 1,
+          "explanation": "6 × 3 = 18.",
+          "options": [
+            "70",
+            "21",
+            "20",
+            "18"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-4",
+          "number": 4,
+          "governorate": "Sohag 2026",
+          "question": "A common multiple of 3 and 10 is .....",
+          "points": 1,
+          "explanation": "3 × 10 = 30.",
+          "options": [
+            "21",
+            "27",
+            "28",
+            "30"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-5",
+          "number": 5,
+          "governorate": "Qena 2024",
+          "question": "Which statement gives the relationship between 8 and 32?",
+          "points": 1,
+          "explanation": "8 × 4 = 32.",
+          "options": [
+            "32 is a factor of 8",
+            "8 is a multiple of 32",
+            "32 is a multiple of 8",
+            "32 is 6 times as many as 8"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-6",
+          "number": 6,
+          "governorate": "Fayoum 2026",
+          "question": "Which of these is NOT a common multiple of 4 and 5?",
+          "points": 1,
+          "explanation": "27 is not a multiple of 4 or 5.",
+          "options": [
+            "0",
+            "27",
+            "20",
+            "40"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-7",
+          "number": 7,
+          "governorate": "Cairo 2026",
+          "question": "The numbers 3, 6 and 9 are multiples of .....",
+          "points": 1,
+          "explanation": "Each is 3 multiplied by a whole number.",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-8",
+          "number": 8,
+          "governorate": "Damietta 2024",
+          "question": "15 is a common multiple of 5 and .....",
+          "points": 1,
+          "explanation": "3 × 5 = 15.",
+          "options": [
+            "3",
+            "2",
+            "6",
+            "7"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c2-9",
+          "number": 9,
+          "governorate": "Giza 2026",
+          "question": "A common multiple of 5 and 6, other than zero, is .....",
+          "points": 1,
+          "explanation": "5 × 6 = 30.",
+          "options": [
+            "11",
+            "16",
+            "30",
+            "20"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-10",
+          "number": 10,
+          "governorate": "Dakahlia 2026",
+          "question": "The greatest multiple of 7 that is less than 25 is .....",
+          "points": 1,
+          "explanation": "Multiples of 7: 7, 14, 21, 28. The greatest below 25 is 21.",
+          "options": [
+            "14",
+            "24",
+            "28",
+            "21"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-11",
+          "number": 11,
+          "governorate": "Giza 2026",
+          "question": "A common multiple of 2 and 5 is .....",
+          "points": 1,
+          "explanation": "2 × 5 = 10.",
+          "options": [
+            "10",
+            "7",
+            "12",
+            "15"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c2-12",
+          "number": 12,
+          "governorate": "Cairo 2024",
+          "question": "The even number less than 15 that is a common multiple of 2, 3 and 4 is .....",
+          "points": 1,
+          "explanation": "12 = 2 × 6 = 3 × 4 = 4 × 3.",
+          "options": [
+            "6",
+            "8",
+            "12",
+            "14"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-13",
+          "number": 13,
+          "governorate": "El Moasser p. 207",
+          "question": "Which statement is true for 6, 12 and 24?",
+          "points": 1,
+          "explanation": "24 = 6 × 4 = 12 × 2.",
+          "options": [
+            "6 is a multiple of 12",
+            "24 is a common multiple of 6 and 12",
+            "12 is a factor of 6",
+            "24 is a factor of 12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-14",
+          "number": 14,
+          "governorate": "El Moasser p. 205",
+          "question": "81 is ..... 9",
+          "points": 1,
+          "explanation": "9 × 9 = 81.",
+          "options": [
+            "a factor of",
+            "smaller than",
+            "a multiple of",
+            "part of"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-15",
+          "number": 15,
+          "governorate": "El Moasser p. 205",
+          "question": "8 is ..... 56",
+          "points": 1,
+          "explanation": "8 × 7 = 56.",
+          "options": [
+            "a factor of",
+            "a multiple of",
+            "the product of",
+            "greater than"
+          ],
+          "correctIndex": 0
         }
       ]
     }
@@ -26296,6 +28610,1618 @@ window.CURRICULUM_DATA_AR = {
           }
         ]
       }
+    },
+{
+      "id": "u6-l1-2",
+      "number": "الدرسان 1 و 2",
+      "title": "عوامل الأعداد والأعداد الأولية",
+      "subtitle": "تحديد عوامل العدد، قواعد القسمة، العدد الأولي والعدد متعدد العوامل",
+      "concept": "الوحدة السادسة - المفهوم الأول: فهم العوامل",
+      "parts": [
+        {
+          "id": "part-u6-1-1",
+          "title": "الجزء 1: ما هي عوامل العدد؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يريد أحمد ترتيب 12 مربعًا لتكوين مستطيل. وجد 3 طرق مختلفة للترتيب: 1 × 12 = 12، و 2 × 6 = 12، و 3 × 4 = 12. كل عدد في هذه المعادلات يسمى <b>عاملًا</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">عوامل العدد</h4><div class=\"text-sm text-sky-800\"><p>عوامل العدد هي الأعداد التي يمكن ضربها لتكوين هذا العدد.</p><p>عوامل العدد 12 هي: 1، 2، 3، 4، 6، 12.</p><p>الأزواج (1 و 12) و (2 و 6) و (3 و 4) تسمى <b>أزواج عوامل</b> العدد 12.</p></div></div><div class=\"bg-white border-2 border-emerald-200 rounded-xl p-4 text-center\"><p class=\"font-bold text-emerald-800 mb-2\">مخطط التحليل (T) للعدد 12</p><div class=\"inline-block text-center\" dir=\"ltr\"><div class=\"font-bold text-lg\">12</div><table class=\"mx-auto border-t-2 border-gray-700 text-base\"><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">1</td><td class=\"px-4 text-sky-700 font-bold\">12</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">2</td><td class=\"px-4 text-sky-700 font-bold\">6</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">3</td><td class=\"px-4 text-sky-700 font-bold\">4</td></tr></table></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>العامل المكرر يُكتب مرة واحدة فقط. عوامل العدد 16 هي: 1، 2، 4، 8، 16 (وليس 1، 2، 4، 4، 8، 16).</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 186)",
+            "problem": "اكتب عوامل العدد 18 باستخدام شجرة العوامل ومخطط التحليل وقوس قزح.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نبحث عن أزواج الضرب: 1 × 18 = 18، و 2 × 9 = 18، و 3 × 6 = 18."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نكتب العوامل مرتبة من الأصغر إلى الأكبر."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "عوامل العدد 18 هي: 1، 2، 3، 6، 9، 18."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-1-1",
+              "question": "عوامل العدد 15 هي .....",
+              "options": [
+                "1, 3, 5",
+                "1, 3, 5, 15",
+                "3, 5, 15",
+                "1, 5, 15"
+              ],
+              "correctIndex": 1,
+              "explanation": "1 × 15 = 15 و 3 × 5 = 15، إذن العوامل: 1، 3، 5، 15."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-1-2",
+          "title": "الجزء 2: كيف نجد عوامل العدد؟ (قواعد القسمة)",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">توجد قواعد تساعدنا على معرفة هل عدد ما هو أحد عوامل عدد آخر دون إجراء القسمة.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">القواعد</h4><div class=\"text-sm text-indigo-800\"><p>• العدد <b>2</b> عامل لكل عدد زوجي (آحاده 0 أو 2 أو 4 أو 6 أو 8).</p><p>• العدد <b>3</b> عامل للعدد إذا كان مجموع أرقامه يظهر عند العد بالقفز بمقدار 3. مثال: 63 لأن 6 + 3 = 9.</p><p>• العدد <b>5</b> عامل للعدد الذي رقم آحاده 0 أو 5.</p><p>• العدد <b>6</b> عامل للعدد إذا كان زوجيًا ومجموع أرقامه يظهر عند العد بالقفز بمقدار 3. مثال: 42.</p><p>• العدد <b>9</b> عامل للعدد إذا كان مجموع أرقامه يظهر عند العد بالقفز بمقدار 9. مثال: 45 لأن 4 + 5 = 9.</p><p>• العدد <b>10</b> عامل للعدد الذي رقم آحاده 0.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>جميع الأعداد التي رقم آحادها صفر تتضمن العوامل 2 و 5 و 10.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 187)",
+            "problem": "هل العدد 6 من عوامل العدد 84؟ فسّر إجابتك.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "العدد 84 زوجي."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "مجموع أرقامه 8 + 4 = 12 ويظهر عند العد بالقفز بمقدار 3."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "نعم، العدد 6 من عوامل العدد 84."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-1-2",
+              "question": "هل العدد 9 من عوامل العدد 99؟",
+              "options": [
+                "نعم، لأن مجموع أرقامه 18 يظهر عند العد بالقفز بمقدار 9",
+                "لا، لأن آحاده ليس 0",
+                "لا، لأن العدد 99 فردي",
+                "نعم، لأن العدد 99 زوجي"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 + 9 = 18 وهو من مضاعفات 9، إذن 9 عامل للعدد 99."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-1-3",
+          "title": "الجزء 3: العدد الأولي والعدد متعدد العوامل",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم عوامل العدد لمعرفة هل هو عدد أولي أم متعدد العوامل.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">العدد الأولي</h4><div class=\"text-sm text-emerald-800\"><p>هو عدد أكبر من 1 وله <b>عاملان فقط</b> هما 1 والعدد نفسه.</p><p>مثال: العدد 7، عوامله: 1، 7.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">العدد متعدد العوامل</h4><div class=\"text-sm text-violet-800\"><p>هو عدد أكبر من 1 وله <b>أكثر من عاملين</b>.</p><p>مثال: العدد 6، عوامله: 1، 2، 3، 6.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>• العدد 1 ليس أوليًا وليس متعدد العوامل، لأن له عاملًا واحدًا فقط.</p><p>• الأعداد الأولية الأقل من 100: 2، 3، 5، 7، 11، 13، 17، 19، 23، 29، 31، 37، 41، 43، 47، 53، 59، 61، 67، 71، 73، 79، 83، 89، 97.</p><p>• أصغر عدد أولي هو 2، وأصغر عدد أولي فردي هو 3.</p><p>• العدد الأولي الزوجي الوحيد هو 2، وكل الأعداد الأولية الأخرى فردية.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 188)",
+            "problem": "حدّد أي الأعداد التالية أولي وأيها متعدد العوامل: 5، 8، 11.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "العدد 5 له عاملان فقط (1، 5) إذن هو أولي."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "العدد 8 له أكثر من عاملين (1، 2، 4، 8) إذن هو متعدد العوامل."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "العدد 11 له عاملان فقط (1، 11) إذن هو أولي."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-1-3",
+              "question": "العدد 48 هو عدد .....",
+              "options": [
+                "أولي",
+                "متعدد العوامل",
+                "له عاملان فقط",
+                "ليس له عوامل"
+              ],
+              "correctIndex": 1,
+              "explanation": "48 له أكثر من عاملين (1، 2، 3، 4، 6، 8، ...)، إذن هو متعدد العوامل."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرسان 1 و 2 (عوامل الأعداد والأعداد الأولية)",
+        "questions": [
+          {
+            "id": "fp-u6-1-1",
+            "question": "عوامل العدد 12 هي .....",
+            "explanation": "1×12 و 2×6 و 3×4، إذن العوامل: 1، 2، 3، 4، 6، 12.",
+            "options": [
+              "1, 2, 3, 4, 6, 12",
+              "1, 2, 3, 6, 12",
+              "1, 2, 4, 6, 12",
+              "2, 3, 4, 6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-1-2",
+            "question": "عدد عوامل العدد 16 =",
+            "explanation": "عوامل 16: 1، 2، 4، 8، 16 (العامل 4 يُكتب مرة واحدة).",
+            "options": [
+              "4",
+              "6",
+              "5",
+              "8"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-1-3",
+            "question": "أي مما يلي من عوامل العدد 20؟",
+            "explanation": "4 × 5 = 20.",
+            "options": [
+              "3",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-1-4",
+            "question": "أي مما يلي من عوامل العدد 45؟",
+            "explanation": "9 × 5 = 45.",
+            "options": [
+              "2",
+              "4",
+              "10",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u6-1-5",
+            "question": "العدد 6 من عوامل العدد .....",
+            "explanation": "84 زوجي ومجموع أرقامه 12 يظهر عند العد بالقفز بمقدار 3.",
+            "options": [
+              "25",
+              "84",
+              "53",
+              "95"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-1-6",
+            "question": "أي الأعداد التالية عدد أولي؟",
+            "explanation": "11 له عاملان فقط هما 1 و 11.",
+            "options": [
+              "9",
+              "15",
+              "11",
+              "21"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-1-7",
+            "question": "أصغر عدد أولي فردي هو .....",
+            "explanation": "أصغر عدد أولي هو 2 وهو زوجي، وأصغر عدد أولي فردي هو 3.",
+            "options": [
+              "3",
+              "1",
+              "2",
+              "5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-1-8",
+            "question": "أي الأعداد التالية متعدد العوامل؟",
+            "explanation": "21 له أكثر من عاملين: 1، 3، 7، 21.",
+            "options": [
+              "2",
+              "21",
+              "13",
+              "19"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-1-9",
+            "question": "أي مما يلي زوج من أزواج عوامل العدد 12؟",
+            "explanation": "3 × 4 = 12.",
+            "options": [
+              "3 و 4",
+              "2 و 5",
+              "1 و 6",
+              "4 و 4"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-1-10",
+            "question": "العدد الأولي الزوجي الوحيد هو .....",
+            "explanation": "العدد 2 هو الأولي الزوجي الوحيد.",
+            "options": [
+              "1",
+              "3",
+              "4",
+              "2"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرسين 1 و 2: عوامل الأعداد والأعداد الأولية",
+        "description": "10 أسئلة من نمط تدريبات سلاح التلميذ على الدرسين الأول والثاني.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-1-1",
+            "number": 1,
+            "governorate": "البحيرة 2026",
+            "question": "الأعداد: 1، 2، 5، 10 هي عوامل العدد .....",
+            "points": 1,
+            "explanation": "1 × 10 و 2 × 5 تعطي العدد 10، إذن العوامل هي عوامل العدد 10.",
+            "options": [
+              "10",
+              "13",
+              "17",
+              "18"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-1-2",
+            "number": 2,
+            "governorate": "القاهرة 2026",
+            "question": "العدد ..... من عوامل العدد 21",
+            "points": 1,
+            "explanation": "3 × 7 = 21.",
+            "options": [
+              "2",
+              "3",
+              "5",
+              "6"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-1-3",
+            "number": 3,
+            "governorate": "الغربية 2026",
+            "question": "أصغر عدد أولي مُكوَّن من رقمين هو .....",
+            "points": 1,
+            "explanation": "10 له عوامل كثيرة، و 11 أصغر عدد أولي من رقمين.",
+            "options": [
+              "2",
+              "3",
+              "10",
+              "11"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-1-4",
+            "number": 4,
+            "governorate": "بني سويف 2026",
+            "question": "العدد 4 ليس من عوامل العدد .....",
+            "points": 1,
+            "explanation": "25 فردي ولا يقبل القسمة على 4، أما 8 و 12 و 16 فتقبل.",
+            "options": [
+              "8",
+              "12",
+              "25",
+              "16"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-1-5",
+            "number": 5,
+            "governorate": "أسيوط 2025",
+            "question": "العدد 13 له ..... فقط",
+            "points": 1,
+            "explanation": "13 عدد أولي، عاملاه 1 و 13.",
+            "options": [
+              "عامل واحد",
+              "عاملان",
+              "3 عوامل",
+              "4 عوامل"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-1-6",
+            "number": 6,
+            "governorate": "المنيا 2026",
+            "question": "العدد ..... متعدد العوامل",
+            "points": 1,
+            "explanation": "12 له عوامل: 1، 2، 3، 4، 6، 12، أما 17 و 13 و 11 فأولية.",
+            "options": [
+              "17",
+              "13",
+              "12",
+              "11"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-1-7",
+            "number": 7,
+            "governorate": "الدقهلية 2026",
+            "question": "كل مما يلي يمثل عددًا أوليًا ما عدا .....",
+            "points": 1,
+            "explanation": "24 له عوامل كثيرة، أما 19 و 17 و 13 فأولية.",
+            "options": [
+              "24",
+              "19",
+              "17",
+              "13"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-1-8",
+            "number": 8,
+            "governorate": "الفيوم 2026",
+            "question": "العدد الأولي والزوجي الوحيد هو .....",
+            "points": 1,
+            "explanation": "العدد 2 هو الأولي الزوجي الوحيد.",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-1-9",
+            "number": 9,
+            "governorate": "الغربية 2026",
+            "question": "العدد الأولي المحصور بين العددين 12 و 16 هو .....",
+            "points": 1,
+            "explanation": "14 و 15 ليسا أوليين، و 17 خارج المدى، إذن 13.",
+            "options": [
+              "13",
+              "14",
+              "15",
+              "17"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-1-10",
+            "number": 10,
+            "governorate": "الدقهلية 2026",
+            "question": "أي مما يلي لا يُعتبر من أزواج عوامل العدد 12؟",
+            "points": 1,
+            "explanation": "3 × 5 = 15 وليس 12.",
+            "options": [
+              "2، 6",
+              "1، 12",
+              "3، 4",
+              "3، 5"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u6-l3",
+      "number": "الدرس 3",
+      "title": "العامل المشترك الأكبر (ع.م.أ)",
+      "subtitle": "العوامل المشتركة وإيجاد أكبر عامل مشترك لعددين",
+      "concept": "الوحدة السادسة - المفهوم الأول: فهم العوامل",
+      "parts": [
+        {
+          "id": "part-u6-3-1",
+          "title": "الجزء 1: العوامل المشتركة والعامل المشترك الأكبر",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">العوامل الموجودة في عددين أو أكثر تسمى <b>العوامل المشتركة</b>، ويسمى أكبرها <b>العامل المشترك الأكبر</b> ويُرمز له بالرمز (ع.م.أ).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">خطوات إيجاد (ع.م.أ)</h4><div class=\"text-sm text-sky-800\"><p>1) نكتب عوامل كل عدد.</p><p>2) نحدد العوامل المشتركة بين العددين.</p><p>3) نختار أكبرها.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: العددان 24 و 40</h4><div class=\"text-sm text-emerald-800\"><p>عوامل العدد 24: 1، 2، 3، 4، 6، 8، 12، 24.</p><p>عوامل العدد 40: 1، 2، 4، 5، 8، 10، 20، 40.</p><p>العوامل المشتركة: 1، 2، 4، 8.</p><p>إذن (ع.م.أ) للعددين 24 و 40 هو <b>8</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 192)",
+            "problem": "أوجد العامل المشترك الأكبر (ع.م.أ) للعددين 24 و 40.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "عوامل 24: 1، 2، 3، 4، 6، 8، 12، 24. عوامل 40: 1، 2، 4، 5، 8، 10، 20، 40."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "العوامل المشتركة: 1، 2، 4، 8."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "(ع.م.أ) للعددين 24 و 40 هو 8."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-3-1",
+              "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 6 و 8 هو .....",
+              "options": [
+                "1",
+                "2",
+                "4",
+                "24"
+              ],
+              "correctIndex": 1,
+              "explanation": "عوامل 6: 1، 2، 3، 6. عوامل 8: 1، 2، 4، 8. العوامل المشتركة 1 و 2، وأكبرها 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-3-2",
+          "title": "الجزء 2: ملاحظات مهمة على (ع.م.أ)",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">من الأمثلة السابقة نلاحظ ما يلي:</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>• العامل المشترك لجميع الأعداد هو <b>1</b>.</p><p>• (ع.م.أ) بين أي عددين أوليين هو 1، مثل العددين 19 و 23.</p><p>• إذا كان أحد العددين عاملًا للآخر فإن (ع.م.أ) هو العدد الأصغر، مثل 11 و 22: (ع.م.أ) = 11.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-violet-800\"><p>• 21 و 35: عوامل 21 هي 1، 3، 7، 21 وعوامل 35 هي 1، 5، 7، 35، إذن (ع.م.أ) = 7.</p><p>• 11 و 22: (ع.م.أ) = 11.</p><p>• 19 و 23: (ع.م.أ) = 1.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 192)",
+            "problem": "اكتب عوامل كل عدد، ثم حدد (ع.م.أ) لكل زوج: (21، 35) و (11، 22) و (19، 23).",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "21 و 35: العوامل المشتركة 1 و 7، إذن (ع.م.أ) = 7."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "11 و 22: العوامل المشتركة 1 و 11، إذن (ع.م.أ) = 11."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "19 و 23: العامل المشترك 1 فقط، إذن (ع.م.أ) = 1."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-3-2",
+              "question": "العامل المشترك الأكبر للعددين 3 و 9 هو .....",
+              "options": [
+                "1",
+                "3",
+                "6",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "العدد 3 عامل للعدد 9، إذن (ع.م.أ) هو العدد الأصغر 3."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-3-3",
+          "title": "الجزء 3: تطبيقات حياتية على (ع.م.أ)",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم (ع.م.أ) لتقسيم أشياء إلى مجموعات متساوية بأكبر عدد ممكن.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مسألة</h4><div class=\"text-sm text-emerald-800\"><p>لدى تاجر 18 كجم من البرتقال و 27 كجم من التفاح، ويريد وضع كل نوع في أكياس لها نفس الكتلة.</p><p>(ع.م.أ) للعددين 18 و 27 هو 9، إذن أكبر عدد من الأكياس لكل نوع = 9 أكياس.</p><p>البرتقال في كل كيس: 18 ÷ 9 = 2 كجم.</p><p>التفاح في كل كيس: 27 ÷ 9 = 3 كجم.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 193)",
+            "problem": "لدى تاجر 18 كجم من البرتقال و 27 كجم من التفاح، يريد تقسيمهما في أكياس لها نفس الكتلة. ما أكبر عدد من الأكياس؟ وما كتلة البرتقال والتفاح في كل كيس؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "(ع.م.أ) للعددين 18 و 27 هو 9، إذن أكبر عدد من الأكياس = 9."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "البرتقال في كل كيس: 18 ÷ 9 = 2 كجم."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "التفاح في كل كيس: 27 ÷ 9 = 3 كجم."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-3-3",
+              "question": "لدى شيرين 25 كرة زرقاء و 15 كرة حمراء، وتريد وضعها في صناديق بحيث يحتوي كل صندوق على نفس العدد من الكرات. أكبر عدد من الصناديق يمكن أن تكونه هو .....",
+              "options": [
+                "3",
+                "5",
+                "10",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "(ع.م.أ) للعددين 25 و 15 هو 5، إذن أكبر عدد من الصناديق = 5."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 3 (العامل المشترك الأكبر)",
+        "questions": [
+          {
+            "id": "fp-u6-3-1",
+            "question": "من العوامل المشتركة للعددين 10 و 20 العدد .....",
+            "explanation": "5 عامل للعدد 10 وللعدد 20.",
+            "options": [
+              "3",
+              "4",
+              "5",
+              "7"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-3-2",
+            "question": "(ع.م.أ) للعددين 3 و 9 هو .....",
+            "explanation": "3 عامل للعدد 9، إذن (ع.م.أ) = 3.",
+            "options": [
+              "1",
+              "3",
+              "6",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-3",
+            "question": "العامل المشترك لجميع الأعداد هو .....",
+            "explanation": "العدد 1 عامل لجميع الأعداد.",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-4",
+            "question": "(ع.م.أ) للعددين 6 و 8 هو .....",
+            "explanation": "العوامل المشتركة: 1 و 2، وأكبرها 2.",
+            "options": [
+              "1",
+              "2",
+              "4",
+              "24"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-5",
+            "question": "(ع.م.أ) للعددين 11 و 23 هو .....",
+            "explanation": "11 و 23 عددان أوليان، إذن (ع.م.أ) = 1.",
+            "options": [
+              "11",
+              "23",
+              "1",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-3-6",
+            "question": "(ع.م.أ) للعددين 24 و 40 هو .....",
+            "explanation": "العوامل المشتركة: 1، 2، 4، 8.",
+            "options": [
+              "4",
+              "6",
+              "12",
+              "8"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u6-3-7",
+            "question": "(ع.م.أ) للعددين 6 و 18 هو .....",
+            "explanation": "6 عامل للعدد 18، إذن (ع.م.أ) = 6.",
+            "options": [
+              "6",
+              "3",
+              "9",
+              "2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-3-8",
+            "question": "(ع.م.أ) للعددين 20 و 40 هو .....",
+            "explanation": "20 عامل للعدد 40، إذن (ع.م.أ) = 20.",
+            "options": [
+              "10",
+              "20",
+              "4",
+              "40"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-3-9",
+            "question": "(ع.م.أ) للعددين 9 و 27 هو .....",
+            "explanation": "9 عامل للعدد 27.",
+            "options": [
+              "3",
+              "18",
+              "9",
+              "27"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-3-10",
+            "question": "(ع.م.أ) للعددين 7 و 49 هو .....",
+            "explanation": "7 عامل للعدد 49.",
+            "options": [
+              "1",
+              "7",
+              "14",
+              "49"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 3: العامل المشترك الأكبر",
+        "description": "10 أسئلة من أسئلة امتحانات الإدارات على الدرس الثالث (ص 196).",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-3-1",
+            "number": 1,
+            "governorate": "الجيزة 2026",
+            "question": "العامل المشترك لجميع الأعداد هو .....",
+            "points": 1,
+            "explanation": "العدد 1 عامل لجميع الأعداد.",
+            "options": [
+              "0",
+              "1",
+              "3",
+              "4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-3-2",
+            "number": 2,
+            "governorate": "القاهرة 2026",
+            "question": "العامل المشترك الأكبر للعددين 12 و 6 هو .....",
+            "points": 1,
+            "explanation": "6 عامل للعدد 12، إذن (ع.م.أ) = 6.",
+            "options": [
+              "2",
+              "3",
+              "6",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-3-3",
+            "number": 3,
+            "governorate": "الجيزة 2026",
+            "question": "(ع.م.أ) للعددين 15 و 25 هو .....",
+            "points": 1,
+            "explanation": "عوامل 15: 1، 3، 5، 15 وعوامل 25: 1، 5، 25، إذن 5.",
+            "options": [
+              "5",
+              "3",
+              "2",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-3-4",
+            "number": 4,
+            "governorate": "الغربية 2026",
+            "question": "العدد ..... عامل مشترك للعددين 18 و 24",
+            "points": 1,
+            "explanation": "6 عامل للعدد 18 وللعدد 24.",
+            "options": [
+              "6",
+              "8",
+              "9",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-3-5",
+            "number": 5,
+            "governorate": "القليوبية 2025",
+            "question": "العامل المشترك الأكبر للعددين 50 و 70 هو .....",
+            "points": 1,
+            "explanation": "10 × 5 = 50 و 10 × 7 = 70.",
+            "options": [
+              "2",
+              "5",
+              "10",
+              "350"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-3-6",
+            "number": 6,
+            "governorate": "أسيوط 2026",
+            "question": "العدد ..... عامل مشترك للعددين 12 و 21",
+            "points": 1,
+            "explanation": "3 × 4 = 12 و 3 × 7 = 21.",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-3-7",
+            "number": 7,
+            "governorate": "القليوبية 2026",
+            "question": "(ع.م.أ) للعددين 45 و 54 هو .....",
+            "points": 1,
+            "explanation": "9 × 5 = 45 و 9 × 6 = 54.",
+            "options": [
+              "3",
+              "6",
+              "9",
+              "18"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-3-8",
+            "number": 8,
+            "governorate": "السويس 2026",
+            "question": "العامل المشترك الأكبر للعددين 21 و 14 هو .....",
+            "points": 1,
+            "explanation": "7 × 3 = 21 و 7 × 2 = 14.",
+            "options": [
+              "1",
+              "7",
+              "3",
+              "14"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-3-9",
+            "number": 9,
+            "governorate": "الغربية 2026",
+            "question": "(ع.م.أ) للعددين 18 و 30 هو .....",
+            "points": 1,
+            "explanation": "العوامل المشتركة: 1، 2، 3، 6، وأكبرها 6.",
+            "options": [
+              "3",
+              "9",
+              "2",
+              "6"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-3-10",
+            "number": 10,
+            "governorate": "القاهرة 2026",
+            "question": "(ع.م.أ) للعددين 15 و 20 هو .....",
+            "points": 1,
+            "explanation": "عوامل 15: 1، 3، 5، 15 وعوامل 20: 1، 2، 4، 5، 10، 20، إذن 5.",
+            "options": [
+              "5",
+              "3",
+              "4",
+              "10"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+{
+      "id": "u6-l4-5",
+      "number": "الدرسان 4 و 5",
+      "title": "مضاعفات الأعداد والمضاعفات المشتركة",
+      "subtitle": "تحديد مضاعفات العدد بالضرب والعد بالقفز، والمضاعفات المشتركة",
+      "concept": "الوحدة السادسة - المفهوم الثاني: فهم المضاعفات",
+      "parts": [
+        {
+          "id": "part-u6-4-1",
+          "title": "الجزء 1: ما هي مضاعفات العدد؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>مضاعف العدد</b> هو ناتج ضرب هذا العدد في أي عدد صحيح آخر مثل: 0، 1، 2، 3، ...</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">باستخدام حقائق الضرب</h4><div class=\"text-sm text-sky-800\"><p>نحصل على مضاعفات العدد 4 بضربه في 0، 1، 2، 3، 4، 5، ...</p><p>4 × 0 = 0، 4 × 1 = 4، 4 × 2 = 8، 4 × 3 = 12، 4 × 4 = 16، 4 × 5 = 20</p><p>مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">باستخدام العد بالقفز على خط الأعداد</h4><div class=\"text-sm text-emerald-800\"><p>نعدّ بالقفز بمقدار 4 على خط الأعداد بدءًا من الصفر: 0، 4، 8، 12، 16، 20، ...</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">انتبه</h4><div class=\"text-sm text-amber-800\"><p>الصفر هو مضاعف لجميع الأعداد، لذلك يجب مراعاته عند تحديد مضاعفات أي عدد بأي طريقة.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 198)",
+            "problem": "أوجد مضاعفات العدد 4 باستخدام حقائق الضرب وخط الأعداد.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نضرب 4 في 0، 1، 2، 3، 4، 5: النواتج 0، 4، 8، 12، 16، 20."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نتحقق بالعد بالقفز بمقدار 4 على خط الأعداد بدءًا من الصفر: نصل إلى الأعداد نفسها."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ..."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-4-1",
+              "question": "مضاعفات العدد 4 هي .....",
+              "options": [
+                "0, 4, 8, 12, 16, ...",
+                "4, 8, 12, 16, ...",
+                "0, 2, 4, 6, 8, ...",
+                "1, 4, 9, 16, ..."
+              ],
+              "correctIndex": 0,
+              "explanation": "نضرب 4 في 0 و 1 و 2 و 3 ...، فنحصل على 0، 4، 8، 12، 16."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-4-2",
+          "title": "الجزء 2: مضاعفات العدد باستخدام مخطط المئة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا أيضًا إيجاد مضاعفات العدد بالعد بالقفز على مخطط المئة بدءًا من الواحد. وفيما يلي أمثلة على تحديد مضاعفات الأعداد.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">مخطط المئة</h4><div class=\"text-sm text-violet-800\"><p>نعدّ بالقفز بمقدار 4 بدءًا من الواحد على مخطط المئة، فنلون الأعداد: 4، 8، 12، 16، 20، ...</p><p>وبالتالي مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>• 3 مضاعفات للعدد 7: 7 × 0 = 0، 7 × 1 = 7، 7 × 2 = 14. إذن: 0، 7، 14 (توجد إجابات أخرى).</p><p>• مضاعفات العدد 5 الأقل من 25: 0، 5، 10، 15، 20.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 199)",
+            "problem": "أوجد: (أ) 3 مضاعفات للعدد 7. (ب) مضاعفات العدد 5 الأقل من 25.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "(أ) 7 × 0 = 0، 7 × 1 = 7، 7 × 2 = 14."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "إذن 3 مضاعفات للعدد 7 هي: 0، 7، 14 (توجد إجابات أخرى)."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "(ب) 5 × 0 = 0، 5 × 1 = 5، 5 × 2 = 10، 5 × 3 = 15، 5 × 4 = 20، فمضاعفات 5 الأقل من 25 هي: 0، 5، 10، 15، 20."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-4-2",
+              "question": "العدد 35 من مضاعفات العدد .....",
+              "options": [
+                "2",
+                "3",
+                "5",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 7 = 35، إذن 35 من مضاعفات العدد 5."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-4-3",
+          "title": "الجزء 3: المضاعفات المشتركة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>المضاعفات المشتركة</b> هي المضاعفات الموجودة في العددين معًا.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: العددان 2 و 3</h4><div class=\"text-sm text-sky-800\"><p>مضاعفات العدد 2: 0، 2، 4، 6، 8، 10، 12، 14، 16، 18، ...</p><p>مضاعفات العدد 3: 0، 3، 6، 9، 12، 15، 18، 21، ...</p><p>المضاعفات المشتركة للعددين 2 و 3 هي: 0، 6، 12، 18، ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">العد بالقفز على خط الأعداد</h4><div class=\"text-sm text-emerald-800\"><p>نقفز بمقدار 2 ثم بمقدار 3، ونحدد الأعداد التي ظهرت معًا: 0، 6، 12، 18، ...</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">طريقة مختصرة</h4><div class=\"text-sm text-amber-800\"><p>لإيجاد أحد المضاعفات المشتركة لعددين نضرب العددين معًا. مثلًا 6 = 3 × 2، إذن العدد 6 مضاعف مشترك للعددين 2 و 3.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 199)",
+            "problem": "اذكر مضاعفات كل من العددين 4 و 6 حتى تجد أول 3 مضاعفات مشتركة لهما.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "مضاعفات العدد 4: 0، 4، 8، 12، 16، 20، 24، ..."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "مضاعفات العدد 6: 0، 6، 12، 18، 24، ..."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "أول 3 مضاعفات مشتركة للعددين 4 و 6 هي: 0، 12، 24."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-4-3",
+              "question": "أول مضاعفين مشتركين (بخلاف الصفر) للعددين 2 و 3 هما .....",
+              "options": [
+                "6 و 12",
+                "4 و 6",
+                "3 و 6",
+                "12 و 18"
+              ],
+              "correctIndex": 0,
+              "explanation": "المضاعفات المشتركة: 0، 6، 12، 18، ... فأول مضاعفين بخلاف الصفر هما 6 و 12."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرسان 4 و 5 (المضاعفات والمضاعفات المشتركة)",
+        "questions": [
+          {
+            "id": "fp-u6-4-1",
+            "question": "أول ثلاثة مضاعفات للعدد 4 بخلاف الصفر هي .....",
+            "explanation": "4 × 1 = 4، 4 × 2 = 8، 4 × 3 = 12.",
+            "options": [
+              "4, 8, 12",
+              "0, 4, 8",
+              "4, 6, 8",
+              "8, 12, 16"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-2",
+            "question": "مضاعفات العدد 5 الأقل من 25 هي .....",
+            "explanation": "نضرب 5 في 0 و 1 و 2 و 3 و 4.",
+            "options": [
+              "0, 5, 10, 15, 20",
+              "5, 10, 15, 20",
+              "0, 5, 10, 15, 20, 25",
+              "0, 10, 20"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-3",
+            "question": "أي مما يلي من مضاعفات العدد 9؟",
+            "explanation": "9 × 4 = 36.",
+            "options": [
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-4-4",
+            "question": "أي مما يلي ليس من مضاعفات العدد 6؟",
+            "explanation": "6 × 3 = 18 و 6 × 4 = 24 و 6 × 2 = 12، أما 20 فلا.",
+            "options": [
+              "12",
+              "20",
+              "18",
+              "24"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-4-5",
+            "question": "الصفر هو مضاعف للعدد .....",
+            "explanation": "الصفر = أي عدد × 0، إذن هو مضاعف لجميع الأعداد.",
+            "options": [
+              "جميع الأعداد",
+              "الأعداد الزوجية فقط",
+              "الأعداد الفردية فقط",
+              "العدد 1 فقط"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-6",
+            "question": "أول مضاعف مشترك للعددين 2 و 3 (بخلاف الصفر) هو .....",
+            "explanation": "المضاعفات المشتركة: 6، 12، 18، ...",
+            "options": [
+              "5",
+              "6",
+              "8",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-4-7",
+            "question": "أول 3 مضاعفات مشتركة للعددين 4 و 6 هي .....",
+            "explanation": "مضاعفات 4: 0، 4، 8، 12، ... ومضاعفات 6: 0، 6، 12، ... فالمشتركة 0، 12، 24.",
+            "options": [
+              "0, 12, 24",
+              "0, 4, 6",
+              "0, 24, 48",
+              "0, 10, 20"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-8",
+            "question": "العدد 6 مضاعف مشترك للعددين .....",
+            "explanation": "6 = 2 × 3.",
+            "options": [
+              "2 و 3",
+              "4 و 5",
+              "3 و 4",
+              "5 و 10"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-4-9",
+            "question": "مضاعفات العدد 7 المحصورة بين 15 و 36 هي .....",
+            "explanation": "7 × 3 = 21 و 7 × 4 = 28 و 7 × 5 = 35.",
+            "options": [
+              "14, 21, 28",
+              "21, 28, 35, 42",
+              "21, 28, 35",
+              "7, 14, 21"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-4-10",
+            "question": "تقول مريم إن العدد 3 من مضاعفات 12. الصحيح هو .....",
+            "explanation": "12 = 3 × 4، إذن 12 من مضاعفات 3، لكن 3 ليس من مضاعفات 12.",
+            "options": [
+              "العدد 12 من مضاعفات العدد 3",
+              "العدد 3 من مضاعفات العدد 12",
+              "كلاهما صحيح",
+              "لا شيء مما سبق"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرسين 4 و 5: المضاعفات والمضاعفات المشتركة",
+        "description": "10 أسئلة من نمط تدريبات سلاح التلميذ على الدرسين الرابع والخامس (ص 202-203).",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-4-1",
+            "number": 1,
+            "governorate": "القاهرة 2026",
+            "question": "المضاعف المشترك لجميع الأعداد هو .....",
+            "points": 1,
+            "explanation": "الصفر مضاعف لجميع الأعداد.",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-4-2",
+            "number": 2,
+            "governorate": "الجيزة 2026",
+            "question": "من مضاعفات العدد 7 العدد .....",
+            "points": 1,
+            "explanation": "7 × 2 = 14.",
+            "options": [
+              "14",
+              "15",
+              "17",
+              "40"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-4-3",
+            "number": 3,
+            "governorate": "سوهاج 2026",
+            "question": "العدد 24 ليس مضاعفًا للعدد .....",
+            "points": 1,
+            "explanation": "24 تقبل القسمة على 2 و 3 و 4 أما 5 فلا.",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-4",
+            "number": 4,
+            "governorate": "الغربية 2026",
+            "question": "العدد 36 من مضاعفات العدد .....",
+            "points": 1,
+            "explanation": "9 × 4 = 36.",
+            "options": [
+              "5",
+              "7",
+              "9",
+              "11"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-4-5",
+            "number": 5,
+            "governorate": "القليوبية 2026",
+            "question": "المضاعف المشترك للعددين 7 و 3 هو .....",
+            "points": 1,
+            "explanation": "21 = 3 × 7.",
+            "options": [
+              "10",
+              "12",
+              "14",
+              "21"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-6",
+            "number": 6,
+            "governorate": "الدقهلية 2026",
+            "question": "من مضاعفات العدد 11 العدد .....",
+            "points": 1,
+            "explanation": "11 × 5 = 55.",
+            "options": [
+              "20",
+              "34",
+              "50",
+              "55"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-7",
+            "number": 7,
+            "governorate": "القليوبية 2026",
+            "question": "الأعداد: 2، 4، 6، 8 من مضاعفات العدد .....",
+            "points": 1,
+            "explanation": "كل منها ناتج ضرب 2 في عدد صحيح.",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-4-8",
+            "number": 8,
+            "governorate": "الفيوم 2026",
+            "question": "أي مما يلي ليس مضاعفًا مشتركًا للعددين 6 و 4؟",
+            "points": 1,
+            "explanation": "18 من مضاعفات 6 لكنه ليس من مضاعفات 4.",
+            "options": [
+              "0",
+              "12",
+              "18",
+              "36"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-4-9",
+            "number": 9,
+            "governorate": "الأقصر 2026",
+            "question": "أي مما يلي مضاعف مشترك للعددين 5 و 10 معًا؟",
+            "points": 1,
+            "explanation": "60 = 10 × 6 = 5 × 12.",
+            "options": [
+              "5",
+              "15",
+              "25",
+              "60"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-4-10",
+            "number": 10,
+            "governorate": "ص 202",
+            "question": "العدد 56 مضاعف مشترك للعددين 8 و .....",
+            "points": 1,
+            "explanation": "7 × 8 = 56.",
+            "options": [
+              "5",
+              "6",
+              "7",
+              "9"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u6-l6",
+      "number": "الدرس 6",
+      "title": "العلاقات بين العوامل والمضاعفات",
+      "subtitle": "نستنتج العلاقات من حقائق الضرب: عامل، مضاعف، مضاعف مشترك",
+      "concept": "الوحدة السادسة - المفهوم الثاني: فهم المضاعفات",
+      "parts": [
+        {
+          "id": "part-u6-6-1",
+          "title": "الجزء 1: العلاقة بين العوامل والمضاعفات من حقائق الضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا إيجاد علاقات مختلفة بين العوامل والمضاعفات من خلال حقائق الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: 2 × 4 = 8</h4><div class=\"text-sm text-sky-800\"><p>العددان 2 و 4 <b>عاملان</b>، والعدد 8 <b>مضاعف</b>.</p><p>• 2 و 4 من عوامل العدد 8.</p><p>• 8 مضاعف مشترك للعددين 2 و 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: 8 × 1 = 8</h4><div class=\"text-sm text-emerald-800\"><p>• 1 و 8 من عوامل العدد 8.</p><p>• 8 مضاعف مشترك للعددين 1 و 8.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نستنتج أن</h4><div class=\"text-sm text-amber-800\"><p>الأعداد 1، 2، 4، 8 هي عوامل العدد 8، والعدد 8 مضاعف مشترك للأعداد 1، 2، 4، 8.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 204)",
+            "problem": "استنتج العلاقة بين الأعداد 2 و 4 و 8 من حقيقة الضرب.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نكتب حقيقة الضرب: 2 × 4 = 8."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "العددان 2 و 4 عاملان، والعدد 8 مضاعف."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "2 و 4 من عوامل العدد 8، والعدد 8 مضاعف مشترك للعددين 2 و 4."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-6-1",
+              "question": "إذا كان 2 × 4 = 8 فإن العددين 2 و 4 ..... العدد 8",
+              "options": [
+                "من عوامل",
+                "من مضاعفات",
+                "ليسا من عوامل",
+                "أكبر من"
+              ],
+              "correctIndex": 0,
+              "explanation": "العددان اللذان نضربهما للحصول على العدد هما عاملان له."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-6-2",
+          "title": "الجزء 2: أي عدد هو مضاعف لأي عامل من عوامله",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">أي عدد هو مضاعف لأي عامل من عوامله.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">مثال: العدد 10</h4><div class=\"text-sm text-violet-800\"><p>عوامل العدد 10 هي: 1، 2، 5، 10.</p><p>إذن العدد 10 مضاعف للأعداد: 1، 2، 5، 10.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>العامل دائمًا هو العدد الأصغر، والمضاعف هو العدد الأكبر.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 204)",
+            "problem": "استنتج علاقات تربط بين الأعداد 5 و 6 و 30، ثم اكتب جملتين على الأقل.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "5 × 6 = 30."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "5 و 6 من عوامل العدد 30."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "30 مضاعف مشترك للعددين 5 و 6."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-6-2",
+              "question": "أي العبارات التالية تصف العلاقة بين العددين 7 و 21؟",
+              "options": [
+                "7 من عوامل العدد 21",
+                "7 من مضاعفات العدد 21",
+                "21 أحد عوامل العدد 7",
+                "7 تساوي 3 أضعاف العدد 21"
+              ],
+              "correctIndex": 0,
+              "explanation": "7 × 3 = 21، إذن 7 عامل للعدد 21 و 21 مضاعف للعدد 7."
+            }
+          ]
+        },
+        {
+          "id": "part-u6-6-3",
+          "title": "الجزء 3: كتابة جمل تصف العلاقة بين الأعداد",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستنتج علاقات تربط بين الأعداد المعطاة، ثم نكتب جملتين على الأقل تصف العلاقة بينها.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الأعداد 3 و 4 و 12</h4><div class=\"text-sm text-sky-800\"><p>3 × 4 = 12</p><p>• 3 و 4 من عوامل العدد 12.</p><p>• 12 مضاعف مشترك للعددين 3 و 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الأعداد 4 و 8 و 40</h4><div class=\"text-sm text-emerald-800\"><p>8 × 5 = 40 و 4 × 10 = 40</p><p>• 4 و 8 من عوامل العدد 40.</p><p>• 40 مضاعف مشترك للعددين 4 و 8.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 204)",
+            "problem": "استنتج علاقات تربط بين الأعداد 3 و 9 و 18.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "18 = 2 × 9، و 18 = 3 × 6."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "3 و 9 من عوامل العدد 18."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "18 مضاعف مشترك للعددين 3 و 9."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u6-6-3",
+              "question": "العدد 40 مضاعف مشترك للعددين 4 و .....",
+              "options": [
+                "3",
+                "8",
+                "6",
+                "9"
+              ],
+              "correctIndex": 1,
+              "explanation": "8 × 5 = 40 و 4 × 10 = 40، إذن 40 مضاعف للعددين 4 و 8."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 6 (العلاقات بين العوامل والمضاعفات)",
+        "questions": [
+          {
+            "id": "fp-u6-6-1",
+            "question": "إذا كان 3 × 4 = 12 فإن 3 و 4 من ..... العدد 12",
+            "explanation": "العددان اللذان نضربهما للحصول على 12 هما عاملان.",
+            "options": [
+              "عوامل",
+              "مضاعفات",
+              "أعداد أولية",
+              "مربعات"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-2",
+            "question": "العدد 12 مضاعف مشترك للعددين .....",
+            "explanation": "3 × 4 = 12.",
+            "options": [
+              "3 و 4",
+              "5 و 7",
+              "2 و 5",
+              "7 و 9"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-3",
+            "question": "في العلاقة بين العددين 5 و 30: العدد 5 ..... العدد 30",
+            "explanation": "5 × 6 = 30، والعامل هو العدد الأصغر.",
+            "options": [
+              "عامل من عوامل",
+              "مضاعف من مضاعفات",
+              "يساوي",
+              "أكبر من"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-4",
+            "question": "العدد 10 مضاعف للأعداد .....",
+            "explanation": "عوامل العدد 10 هي 1، 2، 5، 10.",
+            "options": [
+              "1, 2, 5, 10",
+              "1, 3, 5",
+              "2, 3, 10",
+              "4, 5, 10"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-5",
+            "question": "أي العبارات تصف العلاقة بين 7 و 21؟",
+            "explanation": "7 × 3 = 21.",
+            "options": [
+              "7 من عوامل العدد 21",
+              "7 من مضاعفات العدد 21",
+              "21 أحد عوامل العدد 7",
+              "7 تساوي 3 أضعاف العدد 21"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-6",
+            "question": "العدد 40 مضاعف مشترك للعددين 4 و .....",
+            "explanation": "8 × 5 = 40 و 4 × 10 = 40.",
+            "options": [
+              "3",
+              "8",
+              "6",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u6-6-7",
+            "question": "عدد عوامله 1 و 2 و 5 و 10 هو .....",
+            "explanation": "1 × 10 و 2 × 5 تعطي 10.",
+            "options": [
+              "5",
+              "20",
+              "10",
+              "25"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-6-8",
+            "question": "العدد 6 من مضاعفات العدد 3 لأن .....",
+            "explanation": "المضاعف هو ناتج ضرب العدد في عدد صحيح.",
+            "options": [
+              "6 = 3 × 2",
+              "6 = 3 + 2",
+              "6 = 3 × 5",
+              "6 = 3 ÷ 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u6-6-9",
+            "question": "أي عدد مما يلي عامل للعدد 18 ومضاعف للعدد 3 معًا؟",
+            "explanation": "9 × 2 = 18 و 3 × 3 = 9.",
+            "options": [
+              "4",
+              "5",
+              "9",
+              "36"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u6-6-10",
+            "question": "أصغر مضاعف مشترك (بخلاف الصفر) للأعداد 2 و 5 و 10 هو .....",
+            "explanation": "10 مضاعف للأعداد الثلاثة.",
+            "options": [
+              "2",
+              "5",
+              "10",
+              "20"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 6: العلاقات بين العوامل والمضاعفات",
+        "description": "10 أسئلة من أسئلة امتحانات الإدارات وتدريبات سلاح التلميذ على الدرس السادس.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u6-6-1",
+            "number": 1,
+            "governorate": "القاهرة 2026",
+            "question": "العدد ..... من مضاعفات العدد 6",
+            "points": 1,
+            "explanation": "6 × 3 = 18.",
+            "options": [
+              "70",
+              "21",
+              "20",
+              "18"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-6-2",
+            "number": 2,
+            "governorate": "سوهاج 2026",
+            "question": "المضاعف المشترك للعددين 3 و 10 هو .....",
+            "points": 1,
+            "explanation": "3 × 10 = 30.",
+            "options": [
+              "21",
+              "27",
+              "28",
+              "30"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-6-3",
+            "number": 3,
+            "governorate": "قنا 2024",
+            "question": "أي العبارات تحدد العلاقة بين 8 و 32؟",
+            "points": 1,
+            "explanation": "8 × 4 = 32، إذن 32 من مضاعفات 8.",
+            "options": [
+              "32 أحد عوامل العدد 8",
+              "8 من مضاعفات العدد 32",
+              "32 من مضاعفات العدد 8",
+              "32 تساوي 6 أمثال العدد 8"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-6-4",
+            "number": 4,
+            "governorate": "الفيوم 2026",
+            "question": "أي مما يلي ليس مضاعفًا مشتركًا للعددين 4 و 5؟",
+            "points": 1,
+            "explanation": "27 ليس من مضاعفات 4 ولا 5.",
+            "options": [
+              "0",
+              "20",
+              "27",
+              "40"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u6-6-5",
+            "number": 5,
+            "governorate": "القاهرة 2026",
+            "question": "الأعداد 3 و 6 و 9 من مضاعفات العدد .....",
+            "points": 1,
+            "explanation": "3 × 1 = 3 و 3 × 2 = 6 و 3 × 3 = 9.",
+            "options": [
+              "2",
+              "3",
+              "5",
+              "6"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-6-6",
+            "number": 6,
+            "governorate": "دمياط 2024",
+            "question": "العدد 15 مضاعف مشترك للعددين 5 و .....",
+            "points": 1,
+            "explanation": "3 × 5 = 15.",
+            "options": [
+              "2",
+              "3",
+              "6",
+              "7"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u6-6-7",
+            "number": 7,
+            "governorate": "القليوبية 2026",
+            "question": "العدد 81 من مضاعفات العدد .....",
+            "points": 1,
+            "explanation": "9 × 9 = 81.",
+            "options": [
+              "5",
+              "6",
+              "8",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u6-6-8",
+            "number": 8,
+            "governorate": "سوهاج 2026",
+            "question": "أي مما يلي ليس عاملًا للعدد 20؟",
+            "points": 1,
+            "explanation": "20 لا تقبل القسمة على 3.",
+            "options": [
+              "3",
+              "2",
+              "4",
+              "5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-6-9",
+            "number": 9,
+            "governorate": "ص 206",
+            "question": "أي العبارات تحدد العلاقة بين العددين 6 و 24 بشكل صحيح؟",
+            "points": 1,
+            "explanation": "6 × 4 = 24، إذن 6 عامل للعدد 24.",
+            "options": [
+              "6 عامل من عوامل العدد 24",
+              "6 من مضاعفات العدد 24",
+              "24 أحد عوامل العدد 6",
+              "6 تساوي 4 أضعاف العدد 24"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u6-6-10",
+            "number": 10,
+            "governorate": "ص 206",
+            "question": "أي العبارات تصف العلاقة بين الأعداد 2 و 4 و 8؟",
+            "points": 1,
+            "explanation": "2 × 4 = 8، إذن 8 مضاعف مشترك للعددين 2 و 4.",
+            "options": [
+              "8 مضاعف مشترك للعددين 2 و 4",
+              "4 مضاعف للعددين 2 و 8",
+              "4 و 8 من عوامل العدد 2",
+              "2 و 8 من عوامل العدد 4"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -27459,6 +31385,240 @@ window.CURRICULUM_DATA_AR = {
         "correctIndex": 1,
         "points": 1,
         "explanation": "2 × (8 + 6) = 28 سم."
+      }
+    ]
+  },
+  "unit6Assessment": {
+    "id": "unit6Assessment",
+    "title": "اختبار الوحدة السادسة (العوامل والمضاعفات)",
+    "subtitle": "اختبار شامل على الوحدة السادسة، من اختبار سلاح التلميذ ص 208-209",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u6t-1",
+        "number": 1,
+        "governorate": "القاهرة 2026",
+        "question": "العدد ..... هو أحد عوامل العدد 12",
+        "points": 1,
+        "explanation": "12 = 6 × 2.",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "10"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-2",
+        "number": 2,
+        "governorate": "المنوفية 2026",
+        "question": "المضاعف المشترك لجميع الأعداد هو .....",
+        "points": 1,
+        "explanation": "الصفر مضاعف لكل الأعداد.",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-3",
+        "number": 3,
+        "governorate": "سوهاج 2026",
+        "question": "عدد أولي الفرق بين عامليه 10 هو .....",
+        "points": 1,
+        "explanation": "عاملا 11 هما 1 و 11 والفرق 10.",
+        "options": [
+          "8",
+          "9",
+          "11",
+          "12"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-4",
+        "number": 4,
+        "governorate": "القاهرة 2026",
+        "question": "كل مما يلي يمثل عددًا أوليًا ما عدا .....",
+        "points": 1,
+        "explanation": "4 له العوامل 1 و 2 و 4.",
+        "options": [
+          "2",
+          "4",
+          "3",
+          "5"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-5",
+        "number": 5,
+        "governorate": "سوهاج 2026",
+        "question": "العدد ..... هو مضاعف مشترك للعددين 7 و 9",
+        "points": 1,
+        "explanation": "7 × 9 = 63.",
+        "options": [
+          "27",
+          "42",
+          "56",
+          "63"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u6t-6",
+        "number": 6,
+        "governorate": "القليوبية 2026",
+        "question": "العامل المشترك الأكبر للعددين 4 و 8 هو .....",
+        "points": 1,
+        "explanation": "عوامل 4: 1، 2، 4 وكلها عوامل لـ 8.",
+        "options": [
+          "0",
+          "1",
+          "4",
+          "8"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-7",
+        "number": 7,
+        "governorate": "الجيزة 2026",
+        "question": "العدد ..... من مضاعفات العدد 4",
+        "points": 1,
+        "explanation": "4 × 10 = 40.",
+        "options": [
+          "40",
+          "14",
+          "30",
+          "81"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-8",
+        "number": 8,
+        "governorate": "الغربية 2024",
+        "question": "أي العبارات التالية تحدد العلاقة بين العددين 8 و 64؟",
+        "points": 1,
+        "explanation": "8 × 8 = 64.",
+        "options": [
+          "8 من مضاعفات العدد 64",
+          "8 عامل من عوامل العدد 64",
+          "8 تساوي 8 أضعاف العدد 64",
+          "64 أحد عوامل العدد 8"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-9",
+        "number": 9,
+        "governorate": "الدقهلية 2026",
+        "question": "أي مما يلي لا يُعتبر من أزواج عوامل العدد 45؟",
+        "points": 1,
+        "explanation": "4 × 3 = 12 وليس 45.",
+        "options": [
+          "3 و 15",
+          "5 و 9",
+          "1 و 45",
+          "4 و 3"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u6t-10",
+        "number": 10,
+        "governorate": "دمياط 2026",
+        "question": "عدد عوامل العدد 24 يساوي .....",
+        "points": 1,
+        "explanation": "عوامل 24: 1، 2، 3، 4، 6، 8، 12، 24.",
+        "options": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-11",
+        "number": 11,
+        "governorate": "دمياط 2026",
+        "question": "العامل المشترك الأكبر للعددين 9 و 12 هو .....",
+        "points": 1,
+        "explanation": "عوامل 9: 1، 3، 9. عوامل 12: 1، 2، 3، 4، 6، 12.",
+        "options": [
+          "3",
+          "1",
+          "2",
+          "6"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-12",
+        "number": 12,
+        "governorate": "القاهرة 2025",
+        "question": "الأعداد الأولية المحصورة بين العددين 6 و 15 هي",
+        "points": 1,
+        "explanation": "9 و 15 مركبان.",
+        "options": [
+          "7 ، 9 ، 11",
+          "7 ، 11 ، 13",
+          "9 ، 11 ، 13",
+          "7 ، 11 ، 15"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u6t-13",
+        "number": 13,
+        "governorate": "الإسماعيلية 2026",
+        "question": "مضاعفات العدد 4 المحصورة بين العددين 11 و 21 هي",
+        "points": 1,
+        "explanation": "4 × 3 = 12 و 4 × 4 = 16 و 4 × 5 = 20.",
+        "options": [
+          "12 ، 14 ، 20",
+          "16 ، 20 ، 24",
+          "12 ، 16 ، 20",
+          "8 ، 12 ، 16"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u6t-14",
+        "number": 14,
+        "governorate": "الفيوم 2026",
+        "question": "أول مضاعفين مشتركين (بخلاف الصفر) للعددين 2 و 3 هما",
+        "points": 1,
+        "explanation": "مضاعفات 2 و 3 المشتركة: 6، 12، 18، ...",
+        "options": [
+          "6 ، 12",
+          "2 ، 3",
+          "5 ، 6",
+          "12 ، 18"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u6t-15",
+        "number": 15,
+        "governorate": "كفر الشيخ 2026",
+        "question": "لدى محمد 8 وجبات طعام و 16 زجاجة عصير، ويريد وضعها في أكياس يحتوي كل كيس على نفس العدد من الوجبات والزجاجات. أكبر عدد من الأكياس = .....",
+        "points": 1,
+        "explanation": "العامل المشترك الأكبر للعددين 8 و 16 هو 8.",
+        "options": [
+          "2",
+          "8",
+          "4",
+          "24"
+        ],
+        "correctIndex": 1
       }
     ]
   },
@@ -29724,6 +33884,474 @@ window.CURRICULUM_DATA_AR = {
             "45,000"
           ],
           "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u6-concept-1",
+      "title": "تقييم المفهوم الأول (فهم العوامل)",
+      "subtitle": "الدروس 1 إلى 3: العوامل والأعداد الأولية والعامل المشترك الأكبر",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u6-c1-1",
+          "number": 1,
+          "governorate": "الجيزة 2026",
+          "question": "من عوامل العدد 14 العدد .....",
+          "points": 1,
+          "explanation": "14 = 2 × 7.",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-2",
+          "number": 2,
+          "governorate": "البحيرة 2025",
+          "question": "العدد الأولي السابق مباشرة للعدد 13 هو .....",
+          "points": 1,
+          "explanation": "12 و 10 و 8 ليست أولية، و 11 أولي.",
+          "options": [
+            "7",
+            "8",
+            "10",
+            "11"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-3",
+          "number": 3,
+          "governorate": "الدقهلية 2026",
+          "question": "العامل المشترك الأكبر للعددين 30 و 24 هو .....",
+          "points": 1,
+          "explanation": "عوامل 24 المشتركة مع 30: 1، 2، 3، 6، وأكبرها 6.",
+          "options": [
+            "5",
+            "6",
+            "8",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c1-4",
+          "number": 4,
+          "governorate": "القليوبية 2026",
+          "question": "عدد له عاملان فقط مجموعهما 8 هو .....",
+          "points": 1,
+          "explanation": "عوامل 7 هي 1 و 7، ومجموعهما 8.",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "11"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c1-5",
+          "number": 5,
+          "governorate": "الشرقية 2025",
+          "question": "العددان 5 و 7 عاملان أوليان للعدد .....",
+          "points": 1,
+          "explanation": "5 × 7 = 35.",
+          "options": [
+            "21",
+            "28",
+            "30",
+            "35"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-6",
+          "number": 6,
+          "governorate": "الأقصر 2026",
+          "question": "عدد عوامل العدد 10 يساوي .....",
+          "points": 1,
+          "explanation": "عوامل 10 هي 1، 2، 5، 10.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-7",
+          "number": 7,
+          "governorate": "المنوفية 2026",
+          "question": "العدد المركب (متعدد العوامل) هو .....",
+          "points": 1,
+          "explanation": "15 له عوامل 1، 3، 5، 15.",
+          "options": [
+            "5",
+            "7",
+            "11",
+            "15"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-8",
+          "number": 8,
+          "governorate": "سوهاج 2026",
+          "question": "عدد عوامل العدد 25 يساوي .....",
+          "points": 1,
+          "explanation": "عوامل 25 هي 1، 5، 25.",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c1-9",
+          "number": 9,
+          "governorate": "الدقهلية 2026",
+          "question": "أي مما يلي ليس عاملًا للعدد 12؟",
+          "points": 1,
+          "explanation": "12 ÷ 8 ليس عددًا صحيحًا.",
+          "options": [
+            "2",
+            "3",
+            "8",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c1-10",
+          "number": 10,
+          "governorate": "القليوبية 2026",
+          "question": "العامل المشترك الأكبر للعددين 24 و 36 هو .....",
+          "points": 1,
+          "explanation": "عوامل 24 و 36 المشتركة: 1، 2، 3، 4، 6، 12.",
+          "options": [
+            "6",
+            "12",
+            "8",
+            "24"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c1-11",
+          "number": 11,
+          "governorate": "الإسماعيلية 2025",
+          "question": "العامل المشترك الأكبر للعددين 17 و 19 هو .....",
+          "points": 1,
+          "explanation": "17 و 19 أوليان، وعاملهما المشترك الوحيد 1.",
+          "options": [
+            "1",
+            "17",
+            "19",
+            "36"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c1-12",
+          "number": 12,
+          "governorate": "الإسكندرية 2026",
+          "question": "العامل المشترك الأكبر للعددين 6 و 10 هو .....",
+          "points": 1,
+          "explanation": "عوامل 6: 1، 2، 3، 6. عوامل 10: 1، 2، 5، 10.",
+          "options": [
+            "1",
+            "3",
+            "6",
+            "2"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c1-13",
+          "number": 13,
+          "governorate": "الشرقية 2024",
+          "question": "عدد زوجي بين 20 و 30 عوامله 1 و 2 و 7 و 14 و 28 هو .....",
+          "points": 1,
+          "explanation": "28 = 2 × 14 = 4 × 7.",
+          "options": [
+            "21",
+            "24",
+            "28",
+            "26"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c1-14",
+          "number": 14,
+          "governorate": "ص 197",
+          "question": "العامل المشترك الأكبر للعددين 12 و 18 هو .....",
+          "points": 1,
+          "explanation": "عوامل 12 و 18 المشتركة: 1، 2، 3، 6.",
+          "options": [
+            "2",
+            "6",
+            "3",
+            "12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c1-15",
+          "number": 15,
+          "governorate": "ص 197",
+          "question": "العدد الذي عوامله 1 و 3 و 5 و 15 هو .....",
+          "points": 1,
+          "explanation": "3 × 5 = 15.",
+          "options": [
+            "3",
+            "5",
+            "15",
+            "30"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u6-concept-2",
+      "title": "تقييم المفهوم الثاني (فهم المضاعفات)",
+      "subtitle": "الدروس 4 إلى 6: المضاعفات والمضاعفات المشتركة والعلاقات بين العوامل والمضاعفات",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u6-c2-1",
+          "number": 1,
+          "governorate": "القليوبية 2026",
+          "question": "العدد 81 من مضاعفات العدد .....",
+          "points": 1,
+          "explanation": "9 × 9 = 81.",
+          "options": [
+            "5",
+            "6",
+            "8",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-2",
+          "number": 2,
+          "governorate": "سوهاج 2026",
+          "question": "أي مما يلي ليس عاملًا للعدد 20؟",
+          "points": 1,
+          "explanation": "20 لا تقبل القسمة على 3.",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-3",
+          "number": 3,
+          "governorate": "القاهرة 2026",
+          "question": "العدد ..... من مضاعفات العدد 6",
+          "points": 1,
+          "explanation": "6 × 3 = 18.",
+          "options": [
+            "70",
+            "21",
+            "20",
+            "18"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-4",
+          "number": 4,
+          "governorate": "سوهاج 2026",
+          "question": "المضاعف المشترك للعددين 3 و 10 هو .....",
+          "points": 1,
+          "explanation": "3 × 10 = 30.",
+          "options": [
+            "21",
+            "27",
+            "28",
+            "30"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-5",
+          "number": 5,
+          "governorate": "قنا 2024",
+          "question": "أي العبارات تحدد العلاقة بين 8 و 32؟",
+          "points": 1,
+          "explanation": "8 × 4 = 32.",
+          "options": [
+            "32 أحد عوامل العدد 8",
+            "8 من مضاعفات العدد 32",
+            "32 من مضاعفات العدد 8",
+            "32 تساوي 6 أمثال العدد 8"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-6",
+          "number": 6,
+          "governorate": "الفيوم 2026",
+          "question": "أي مما يلي ليس مضاعفًا مشتركًا للعددين 4 و 5؟",
+          "points": 1,
+          "explanation": "27 ليس من مضاعفات 4 ولا 5.",
+          "options": [
+            "0",
+            "27",
+            "20",
+            "40"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-7",
+          "number": 7,
+          "governorate": "القاهرة 2026",
+          "question": "الأعداد 3 و 6 و 9 من مضاعفات العدد .....",
+          "points": 1,
+          "explanation": "كل منها ناتج ضرب 3 في عدد صحيح.",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-8",
+          "number": 8,
+          "governorate": "دمياط 2024",
+          "question": "العدد 15 مضاعف مشترك للعددين 5 و .....",
+          "points": 1,
+          "explanation": "3 × 5 = 15.",
+          "options": [
+            "3",
+            "2",
+            "6",
+            "7"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c2-9",
+          "number": 9,
+          "governorate": "الجيزة 2026",
+          "question": "مضاعف مشترك للعددين 5 و 6 بخلاف الصفر هو .....",
+          "points": 1,
+          "explanation": "5 × 6 = 30.",
+          "options": [
+            "11",
+            "16",
+            "30",
+            "20"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-10",
+          "number": 10,
+          "governorate": "الدقهلية 2026",
+          "question": "أكبر مضاعف للعدد 7 أقل من 25 هو .....",
+          "points": 1,
+          "explanation": "مضاعفات 7: 7، 14، 21، 28. وأكبرها الأقل من 25 هو 21.",
+          "options": [
+            "14",
+            "24",
+            "28",
+            "21"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u6-c2-11",
+          "number": 11,
+          "governorate": "الجيزة 2026",
+          "question": "مضاعف مشترك للعددين 2 و 5 هو .....",
+          "points": 1,
+          "explanation": "2 × 5 = 10.",
+          "options": [
+            "10",
+            "7",
+            "12",
+            "15"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u6-c2-12",
+          "number": 12,
+          "governorate": "القاهرة 2024",
+          "question": "العدد الزوجي المضاعف المشترك للأعداد 2 و 3 و 4 والأقل من 15 هو .....",
+          "points": 1,
+          "explanation": "12 = 2 × 6 = 3 × 4 = 4 × 3.",
+          "options": [
+            "6",
+            "8",
+            "12",
+            "14"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-13",
+          "number": 13,
+          "governorate": "ص 207",
+          "question": "أي العبارات صحيحة للأعداد 6 و 12 و 24؟",
+          "points": 1,
+          "explanation": "24 = 6 × 4 = 12 × 2.",
+          "options": [
+            "6 مضاعف للعدد 12",
+            "24 مضاعف مشترك للعددين 6 و 12",
+            "12 من عوامل العدد 6",
+            "24 عامل للعدد 12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u6-c2-14",
+          "number": 14,
+          "governorate": "ص 205",
+          "question": "العدد 81 ..... العدد 9",
+          "points": 1,
+          "explanation": "9 × 9 = 81.",
+          "options": [
+            "عامل من عوامل",
+            "أصغر من",
+            "مضاعف لـ",
+            "جزء من"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u6-c2-15",
+          "number": 15,
+          "governorate": "ص 205",
+          "question": "العدد 8 ..... العدد 56",
+          "points": 1,
+          "explanation": "8 × 7 = 56.",
+          "options": [
+            "عامل من عوامل",
+            "مضاعف لـ",
+            "ناتج",
+            "أكبر من"
+          ],
+          "correctIndex": 0
         }
       ]
     }
