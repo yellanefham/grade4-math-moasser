@@ -14,7 +14,8 @@
       3: ["Measurement", "القياس", "📏", "u-sky"],
       4: ["Area & Perimeter", "المساحة والمحيط", "🔲", "u-emerald"],
       5: ["Multiplication", "الضرب وخواصه", "✖️", "u-amber"],
-      6: ["Factors & Multiples", "العوامل والمضاعفات", "🔗", "u-violet"]
+      6: ["Factors & Multiples", "العوامل والمضاعفات", "🔗", "u-violet"],
+      7: ["Multiplication & Division", "الضرب والقسمة", "✖️", "u-violet"]
     },
     science: { 1: ["Living Systems & Adaptation", "الأجهزة الحية والتكيف", "🔬", "u-emerald"] },
     english: { 1: ["Community, Tech & Grammar", "المجتمع والتكنولوجيا والقواعد", "📚", "u-sky"] }
