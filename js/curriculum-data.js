@@ -8640,6 +8640,2799 @@ window.CURRICULUM_DATA_EN = {
           }
         ]
       }
+    },
+{
+      "id": "u5-l1",
+      "number": "Lesson 1",
+      "title": "Comparing Numbers Using Multiplication",
+      "subtitle": "Times as many, multiples, and bar models",
+      "concept": "Unit 5 - Multiplication as a Relationship",
+      "parts": [
+        {
+          "id": "part-u5-1-1",
+          "title": "Part 1: Comparing Two Numbers Using Multiplication",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Omnia has 5 pounds and her brother Youssef has 15 pounds. We can compare 5 and 15 with multiplication: repeat the smaller number (5) in equal groups until we reach the larger number (15).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">How do we compare?</h4><div class=\"text-sm text-sky-800\"><p>5 + 5 + 5 = 15, so 3 × 5 = 15.</p><p>15 is <b>3 times as many</b> as 5.</p><p>So Youssef has 3 times as much as Omnia.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>• To compare with multiplication we use the words <b>times as many</b>, <b>multiples</b> or <b>times</b>.</p><p>• A multiplication problem can be written as repeated addition: 5 + 5 + 5 = 3 × 5.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 156)",
+            "problem": "Omnia has 5 pounds and her brother Youssef has 15 pounds. Compare what they have using multiplication.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Repeat 5 until we reach 15: 5 + 5 + 5 = 15."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Write it as multiplication: 3 × 5 = 15."
+              },
+              {
+                "item": "Answer",
+                "explanation": "15 is 3 times 5, so Youssef has 3 times as much as Omnia."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-1-1",
+              "question": "15 is ..... times as many as 3",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "12"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 × 5 = 15, so 15 is 5 times 3."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-1-2",
+          "title": "Part 2: Multiplication Facts and Repeated Addition",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use multiplication facts to find how many times the smaller number fits into the larger number. Repeated addition can be written as multiplication.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-emerald-800\"><p>a) 24 and 8: 8 × 3 = 24, so 24 is 3 times 8.</p><p>b) 30 and 6: 6 × 5 = 30, so 30 is 5 times 6.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">From repeated addition to multiplication</h4><div class=\"text-sm text-violet-800\"><p>9 + 9 = 2 × 9</p><p>6 + 6 + 6 + 6 + 6 = 5 × 6</p><p>20 = 5 + 5 + 5 + 5, so 20 = 4 × 5</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 157)",
+            "problem": "Compare 24 and 8 using multiplication facts.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Find a multiplication fact: 8 × 3 = 24."
+              },
+              {
+                "item": "Answer",
+                "explanation": "24 is 3 times 8."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-1-2",
+              "question": "11 + 11 + 11 + 11 = 44. The multiplication fact that matches it is .....",
+              "options": [
+                "11 × 4 = 44",
+                "11 × 11 = 44",
+                "4 × 4 = 44",
+                "44 × 11 = 4"
+              ],
+              "correctIndex": 0,
+              "explanation": "11 is repeated 4 times, so 11 × 4 = 44."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-1-3",
+          "title": "Part 3: Bar Models and Finding the Missing Number",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A bar model shows the larger number as a number of equal boxes, with the smaller number in each box. The number of boxes tells us how many times as many.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples from the book</h4><div class=\"text-sm text-sky-800\"><p>a) 5 boxes with 4 in each: 20 is 5 times 4.</p><p>b) 8 boxes with 7 in each: 56 is 8 times 7.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Finding the missing number</h4><div class=\"text-sm text-emerald-800\"><p>• 7 times 6 = 6 × 7 = 42.</p><p>• 18 is 3 times ...: 6 × 3 = 18, so the number is 6.</p><p>• 40 is ... times 4: 4 × 10 = 40, so the answer is 10.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Tip</h4><div class=\"text-sm text-amber-800\"><p>If a number in a multiplication fact is missing, use a fact triangle to find it.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 157)",
+            "problem": "A bar model has 8 boxes with 7 in each. Complete: ..... is ..... times 7.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "There are 8 boxes and each box is worth 7."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "7 × 8 = 56."
+              },
+              {
+                "item": "Answer",
+                "explanation": "56 is 8 times 7."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-1-3",
+              "question": "56 is ..... times 7",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 × 8 = 56, so 56 is 8 times 7."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 1 (Comparing Numbers Using Multiplication)",
+        "questions": [
+          {
+            "id": "fp-u5-1-1",
+            "question": "4 + 4 + 4 = 4 × .....",
+            "explanation": "The number 4 is repeated 3 times, so 4 × 3.",
+            "options": [
+              "3",
+              "4",
+              "12",
+              "16"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-1-2",
+            "question": "7 + 7 = ..... × 7",
+            "explanation": "The number 7 is repeated twice, so 2 × 7 = 14.",
+            "options": [
+              "7",
+              "2",
+              "14",
+              "49"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-1-3",
+            "question": "The multiplication fact that matches 44 = 11 + 11 + 11 + 11 is .....",
+            "explanation": "11 is repeated 4 times: 11 × 4 = 44.",
+            "options": [
+              "11 × 11 = 44",
+              "4 × 4 = 44",
+              "11 × 4 = 44",
+              "44 × 4 = 11"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-1-4",
+            "question": "15 is ..... times as many as 3",
+            "explanation": "3 × 5 = 15.",
+            "options": [
+              "5",
+              "3",
+              "4",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-1-5",
+            "question": "18 is ..... times 2",
+            "explanation": "2 × 9 = 18.",
+            "options": [
+              "8",
+              "16",
+              "36",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-1-6",
+            "question": "36 is ..... times 4",
+            "explanation": "4 × 9 = 36.",
+            "options": [
+              "8",
+              "9",
+              "32",
+              "40"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-1-7",
+            "question": "35 is ..... times as many as 7",
+            "explanation": "7 × 5 = 35. The bar model has 5 boxes with 7 in each.",
+            "options": [
+              "4",
+              "6",
+              "5",
+              "28"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-1-8",
+            "question": "Double the number 11 is .....",
+            "explanation": "Double 11 = 2 × 11 = 22.",
+            "options": [
+              "22",
+              "11",
+              "12",
+              "121"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-1-9",
+            "question": "The number whose 5 times equals 35 is .....",
+            "explanation": "35 ÷ 5 = 7, because 7 × 5 = 35.",
+            "options": [
+              "5",
+              "30",
+              "40",
+              "7"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-1-10",
+            "question": "A door is 8 feet tall and a desk is 2 feet tall. The door is ..... times as tall as the desk",
+            "explanation": "2 × 4 = 8.",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "16"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 1 Quiz: Comparing Numbers Using Multiplication",
+        "description": "10 questions in the style of the El Moasser exercises for Lesson 1.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-1-1",
+            "number": 1,
+            "governorate": "Qena 2026",
+            "question": "10 is ..... times as many as 2",
+            "points": 1,
+            "explanation": "2 × 5 = 10.",
+            "options": [
+              "5",
+              "4",
+              "8",
+              "20"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-1-2",
+            "number": 2,
+            "governorate": "Giza 2026",
+            "question": "12 is ..... times 2",
+            "points": 1,
+            "explanation": "2 × 6 = 12.",
+            "options": [
+              "5",
+              "10",
+              "6",
+              "24"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-1-3",
+            "number": 3,
+            "governorate": "Cairo 2026",
+            "question": "18 is ..... times as many as 6",
+            "points": 1,
+            "explanation": "6 × 3 = 18.",
+            "options": [
+              "2",
+              "3",
+              "12",
+              "24"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-1-4",
+            "number": 4,
+            "governorate": "Alexandria 2026",
+            "question": "20 is ..... times 5",
+            "points": 1,
+            "explanation": "5 × 4 = 20.",
+            "options": [
+              "3",
+              "15",
+              "25",
+              "4"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-1-5",
+            "number": 5,
+            "governorate": "Minya 2026",
+            "question": "48 is 6 times the number .....",
+            "points": 1,
+            "explanation": "48 ÷ 6 = 8, because 8 × 6 = 48.",
+            "options": [
+              "6",
+              "7",
+              "8",
+              "42"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-1-6",
+            "number": 6,
+            "governorate": "Dakahlia 2026",
+            "question": "70 is ..... times 10",
+            "points": 1,
+            "explanation": "10 × 7 = 70.",
+            "options": [
+              "7",
+              "6",
+              "8",
+              "60"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-1-7",
+            "number": 7,
+            "governorate": "Gharbia 2026",
+            "question": "4 times 12 equals .....",
+            "points": 1,
+            "explanation": "12 × 4 = 48.",
+            "options": [
+              "16",
+              "48",
+              "36",
+              "56"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-1-8",
+            "number": 8,
+            "governorate": "Assiut 2026",
+            "question": "The number whose 7 times equals 63 is .....",
+            "points": 1,
+            "explanation": "63 ÷ 7 = 9, because 9 × 7 = 63.",
+            "options": [
+              "8",
+              "56",
+              "70",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-1-9",
+            "number": 9,
+            "governorate": "Sohag 2026",
+            "question": "An ant can lift 50 times its own weight. If the ant weighs 5 milligrams, the weight it can lift = ..... milligrams",
+            "points": 1,
+            "explanation": "5 × 50 = 250 milligrams.",
+            "options": [
+              "55",
+              "250",
+              "45",
+              "2500"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-1-10",
+            "number": 10,
+            "governorate": "Sharqia 2026",
+            "question": "In a bar model there are 4 boxes with 4 in each. 16 is ..... times 4",
+            "points": 1,
+            "explanation": "4 × 4 = 16.",
+            "options": [
+              "3",
+              "5",
+              "4",
+              "12"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l2",
+      "number": "Lesson 2",
+      "title": "Writing Equations to Compare Using Multiplication",
+      "subtitle": "From words to symbols",
+      "concept": "Unit 5 - Multiplication as a Relationship",
+      "parts": [
+        {
+          "id": "part-u5-2-1",
+          "title": "Part 1: From Words to Symbols",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We can write equations that compare numbers using multiplication. We replace the unknown number in the comparison sentence with a letter (a, b, c, ...). The words (times as many, multiples, times) mean we use multiplication.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">For example</h4><div class=\"text-sm text-sky-800\"><p>• 3 times a number equals 12: &nbsp; 12 = a × 3</p><p>• A number equals 5 times 7: &nbsp; 7 × 5 = b</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>• An equation is a number sentence that has a letter standing for the unknown number.</p><p>• \"Double a number\" means 2 × the number.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 161)",
+            "problem": "Write an equation for: 28 equals 4 times a number.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Use the letter a for the unknown number."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "4 times the number a means 4 × a."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The equation is 28 = 4 × a."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-2-1",
+              "question": "The equation for (a number equals 5 times 7) is .....",
+              "options": [
+                "b = 7 × 5",
+                "b = 7 + 5",
+                "b = 7 ÷ 5",
+                "5 = b × 7"
+              ],
+              "correctIndex": 0,
+              "explanation": "A number = b, and 5 times 7 means 7 × 5."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-2-2",
+          "title": "Part 2: Writing an Equation for a Comparison Sentence",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Read the comparison sentence, use a letter for the unknown number, then write the multiplication equation.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples from the book</h4><div class=\"text-sm text-emerald-800\"><p>a) 28 equals 4 times a number: use a for the number, so the equation is 28 = 4 × a.</p><p>b) A number equals 3 times 2: use d for the number, so the equation is d = 3 × 2.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">More examples</h4><div class=\"text-sm text-violet-800\"><p>A number equals 9 times 2: c = 9 × 2.</p><p>10 equals 5 times a number: 10 = 5 × b.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 161)",
+            "problem": "Write an equation for: a number equals 3 times 2.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Use the letter d for the unknown number."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "3 times 2 means 3 × 2."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The equation is d = 3 × 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-2-2",
+              "question": "The equation for (28 equals 4 times a number) is .....",
+              "options": [
+                "28 = 4 × a",
+                "28 = 4 + a",
+                "a = 28 × 4",
+                "4 = 28 × a"
+              ],
+              "correctIndex": 0,
+              "explanation": "The unknown is a. 4 times it is 4 × a, and it equals 28."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-2-3",
+          "title": "Part 3: Writing an Equation from a Word Problem",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">In word problems we use a letter for what we are looking for, then write the multiplication equation that describes the relationship. A verbal expression is the equation written in words using (times as many, multiples, times).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Yasmin has 3 pens and Nada has 5 times as many</h4><div class=\"text-sm text-sky-800\"><p>Let n be the number of Nada's pens. The equation is: n = 5 × 3.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Mostafa saved 6 times as much as last month</h4><div class=\"text-sm text-emerald-800\"><p>If he saved 42 pounds this month, let a be what he saved last month. The equation is: 6 × a = 42.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 162)",
+            "problem": "Yasmin has 3 pens and Nada has 5 times as many. Write an equation for the number of pens Nada has.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Use the letter n for the number of Nada's pens."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "5 times what Yasmin has = 5 × 3."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The equation is n = 5 × 3."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-2-3",
+              "question": "Yasmin has 3 pens and Nada has 5 times as many. The equation for Nada's pens (n) is .....",
+              "options": [
+                "n = 5 × 3",
+                "n = 5 + 3",
+                "n = 3 ÷ 5",
+                "3 = n × 5"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 times what Yasmin has = 5 × 3."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 2 (Writing Equations to Compare)",
+        "questions": [
+          {
+            "id": "fp-u5-2-1",
+            "question": "Let a be the unknown number. The equation for (a number equals 5 times 6) is .....",
+            "explanation": "A number = a, and 5 times 6 = 5 × 6.",
+            "options": [
+              "a = 5 × 6",
+              "a = 5 + 6",
+              "a = 6 ÷ 5",
+              "5 = a × 6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-2-2",
+            "question": "The equation for (27 equals 9 times a number) is .....",
+            "explanation": "9 times the unknown b is 9 × b, and it equals 27.",
+            "options": [
+              "27 = 9 + b",
+              "b = 27 × 9",
+              "27 = 9 × b",
+              "9 = 27 × b"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-2-3",
+            "question": "The equation for (a number equals 7 times 4) is .....",
+            "explanation": "A number = c, and 7 times 4 = 7 × 4.",
+            "options": [
+              "c = 7 + 4",
+              "c = 7 × 4",
+              "c = 7 ÷ 4",
+              "7 = c × 4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-2-4",
+            "question": "The equation for (12 equals double a number) is .....",
+            "explanation": "Double d means 2 × d.",
+            "options": [
+              "12 = 2 + d",
+              "d = 12 × 2",
+              "12 = d ÷ 2",
+              "12 = 2 × d"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-2-5",
+            "question": "The equation for (48 equals 6 times a number) is .....",
+            "explanation": "6 times y = 6 × y.",
+            "options": [
+              "48 = 6 × y",
+              "48 = 6 + y",
+              "y = 48 × 6",
+              "6 = 48 × y"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-2-6",
+            "question": "The equation for (a number equals double 7) is .....",
+            "explanation": "Double 7 = 2 × 7.",
+            "options": [
+              "f = 2 + 7",
+              "f = 7 ÷ 2",
+              "f = 2 × 7",
+              "7 = f × 2"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-2-7",
+            "question": "The equation for (3 times a number equals 27) is .....",
+            "explanation": "3 times x = 3 × x.",
+            "options": [
+              "3 + x = 27",
+              "3 × x = 27",
+              "3 × 27 = x",
+              "x ÷ 3 = 27"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-2-8",
+            "question": "The equation for (a number equals 5 times 10) is .....",
+            "explanation": "5 times 10 = 5 × 10.",
+            "options": [
+              "a = 5 × 10",
+              "a × 5 = 10",
+              "a = 10 ÷ 5",
+              "a = 10 + 5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-2-9",
+            "question": "The verbal expression for 12 = 6 × c is .....",
+            "explanation": "6 × c means 6 times the number c, and it equals 12.",
+            "options": [
+              "12 equals 6 plus the number c",
+              "c equals 6 times the number 12",
+              "12 equals 6 times the number c",
+              "12 is like c, which equals 6"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-2-10",
+            "question": "Yasmin has 3 pens and Nada has 5 times as many. If n is the number of Nada's pens, the equation is .....",
+            "explanation": "Nada's pens = 5 × 3.",
+            "options": [
+              "n = 5 + 3",
+              "n = 5 × 3",
+              "n = 3 ÷ 5",
+              "3 = n × 5"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 2 Quiz: Writing Equations to Compare",
+        "description": "10 questions in the style of the El Moasser exercises for Lessons 2 and 3.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-2-1",
+            "number": 1,
+            "governorate": "Qena 2026",
+            "question": "Mariam read 8 pages and Amal read 3 times as many as Mariam. If m is the number of pages Amal read, which equation shows this?",
+            "points": 1,
+            "explanation": "3 times 8 means 3 × 8.",
+            "options": [
+              "m = 3 × 8",
+              "m = 3 + 8",
+              "m × 3 = 8",
+              "8 + 3 = m"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-2-2",
+            "number": 2,
+            "governorate": "Giza 2026",
+            "question": "The equation for (4 times a number equals 8) is .....",
+            "points": 1,
+            "explanation": "4 times the number n = 4 × n, and it equals 8.",
+            "options": [
+              "n − 4 = 8",
+              "n × 8 = 4",
+              "8 × 4 = n",
+              "4 × n = 8"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-2-3",
+            "number": 3,
+            "governorate": "Cairo 2026",
+            "question": "The equation for (72 equals 8 times a number) is .....",
+            "points": 1,
+            "explanation": "8 times the number a = 8 × a, and it equals 72.",
+            "options": [
+              "72 = 8 + a",
+              "72 = 8 × a",
+              "a = 72 × 8",
+              "8 = 72 × a"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-2-4",
+            "number": 4,
+            "governorate": "Qena 2026",
+            "question": "Ahmed has 18 pens, which is 3 times as many as Youssef has. The equation (a = Youssef's pens) is .....",
+            "points": 1,
+            "explanation": "3 times what Youssef has = 3 × a, and it equals 18.",
+            "options": [
+              "18 = 3 + a",
+              "a = 18 × 3",
+              "18 = 3 × a",
+              "3 = 18 × a"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-2-5",
+            "number": 5,
+            "governorate": "Qalyubia 2026",
+            "question": "Nada has 6 mangoes and Salma has 18. The equation for (how many times as many does Salma have as Nada?) is .....",
+            "points": 1,
+            "explanation": "Salma has a times what Nada has: 6 × a = 18.",
+            "options": [
+              "6 × a = 18",
+              "6 + a = 18",
+              "a = 6 × 18",
+              "18 × a = 6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-2-6",
+            "number": 6,
+            "governorate": "Alexandria 2026",
+            "question": "The equation for (25 equals 5 times a number) is .....",
+            "points": 1,
+            "explanation": "5 times the number a = 5 × a.",
+            "options": [
+              "25 = 5 + a",
+              "a = 25 × 5",
+              "25 = 5 × a",
+              "5 = 25 × a"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-2-7",
+            "number": 7,
+            "governorate": "Menoufia 2025",
+            "question": "The verbal expression for x = 4 × 7 is .....",
+            "points": 1,
+            "explanation": "4 × 7 means 4 times 7.",
+            "options": [
+              "A number equals 4 plus 7",
+              "A number equals 4 times 7",
+              "4 equals 7 times a number",
+              "A number equals 7 minus 4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-2-8",
+            "number": 8,
+            "governorate": "Gharbia 2026",
+            "question": "A pen costs 8 pounds and a book costs double the price of the pen. If b is the price of the book, the equation is .....",
+            "points": 1,
+            "explanation": "Double the price of the pen = 2 × 8.",
+            "options": [
+              "b = 2 + 8",
+              "b = 8 ÷ 2",
+              "2 = b × 8",
+              "b = 2 × 8"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-2-9",
+            "number": 9,
+            "governorate": "Dakahlia 2026",
+            "question": "Sherine ran around the track 4 times and Mariam ran double that. The equation for Mariam's laps (k) is .....",
+            "points": 1,
+            "explanation": "Double 4 = 2 × 4.",
+            "options": [
+              "k = 2 × 4",
+              "k = 2 + 4",
+              "k = 4 ÷ 2",
+              "4 = k × 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-2-10",
+            "number": 10,
+            "governorate": "Minya 2026",
+            "question": "The equation for (24 equals 4 times a number) is .....",
+            "points": 1,
+            "explanation": "4 times the number d = 4 × d.",
+            "options": [
+              "24 = 4 + d",
+              "d = 24 × 4",
+              "24 = 4 × d",
+              "4 = 24 × d"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l3",
+      "number": "Lesson 3",
+      "title": "Solving Equations to Compare Using Multiplication",
+      "subtitle": "Finding the unknown and checking the solution",
+      "concept": "Unit 5 - Multiplication as a Relationship",
+      "parts": [
+        {
+          "id": "part-u5-3-1",
+          "title": "Part 1: What Does Solving an Equation Mean? The Unknown Is the Product",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>Solving an equation</b> means finding the value of the unknown letter that makes the equation true. If the unknown is the <b>product</b>, we use <b>multiplication</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>• b = 7 × 5, so b = 35.</p><p>• f = 2 × 6, so f = 12.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">To check the solution</h4><div class=\"text-sm text-amber-800\"><p>Put the value of the unknown back into the original equation. If both sides are equal, the solution is correct.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 162)",
+            "problem": "Find the value of the unknown: f = 2 × 6.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "The unknown f is the product, so we multiply."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "f = 2 × 6."
+              },
+              {
+                "item": "Answer",
+                "explanation": "f = 12."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-3-1",
+              "question": "If f = 2 × 6, then f = .....",
+              "options": [
+                "8",
+                "12",
+                "26",
+                "3"
+              ],
+              "correctIndex": 1,
+              "explanation": "The unknown is the product: f = 2 × 6 = 12."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-3-2",
+          "title": "Part 2: The Unknown Is a Factor",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">If the unknown is <b>one of the factors</b>, we use <b>division</b>: divide the product by the known factor.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-emerald-800\"><p>• 3 × a = 12: &nbsp; a = 12 ÷ 3 = 4.</p><p>• a × 7 = 42: &nbsp; a = 42 ÷ 7 = 6.</p><p>• 55 = 5 × c: &nbsp; c = 55 ÷ 5 = 11.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Do not forget</h4><div class=\"text-sm text-amber-800\"><p>If the unknown is the product, multiply. If it is a factor, divide.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 162)",
+            "problem": "Find the value of the unknown in: a × 7 = 42.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "The unknown a is a factor, so we divide."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "a = 42 ÷ 7."
+              },
+              {
+                "item": "Answer",
+                "explanation": "a = 6."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-3-2",
+              "question": "The value of a in a × 7 = 42 is .....",
+              "options": [
+                "35",
+                "6",
+                "49",
+                "294"
+              ],
+              "correctIndex": 1,
+              "explanation": "a = 42 ÷ 7 = 6."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-3-3",
+          "title": "Part 3: Writing and Solving Equations in Word Problems",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">In word problems we write the multiplication equation, solve it, then write the answer in a full sentence.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example: Yasmin has 3 pens and Nada has 5 times as many</h4><div class=\"text-sm text-sky-800\"><p>The equation: n = 5 × 3, and the solution: n = 15.</p><p>So Nada has 15 pens.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: Mostafa's savings</h4><div class=\"text-sm text-emerald-800\"><p>He saved 42 pounds this month, which is 6 times what he saved last month (a): 6 × a = 42.</p><p>a = 42 ÷ 6 = 7.</p><p>So he saved 7 pounds last month.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 162)",
+            "problem": "Mostafa saved 6 times as much this month as last month. If he saved 42 pounds this month, how much did he save last month?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Let a be last month's savings: 6 × a = 42."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "a = 42 ÷ 6 = 7."
+              },
+              {
+                "item": "Answer",
+                "explanation": "He saved 7 pounds last month."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-3-3",
+              "question": "Mostafa saved 42 pounds this month, which is 6 times what he saved last month. Last month he saved ..... pounds",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "36"
+              ],
+              "correctIndex": 1,
+              "explanation": "6 × a = 42, so a = 42 ÷ 6 = 7."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 3 (Solving Equations to Compare)",
+        "questions": [
+          {
+            "id": "fp-u5-3-1",
+            "question": "If 4 × 3 = a, then a = .....",
+            "explanation": "a = 4 × 3 = 12.",
+            "options": [
+              "12",
+              "7",
+              "34",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-3-2",
+            "question": "The value of n in 3 × n = 21 is .....",
+            "explanation": "n = 21 ÷ 3 = 7.",
+            "options": [
+              "6",
+              "18",
+              "7",
+              "63"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-3-3",
+            "question": "The value of b in b × 7 = 35 is .....",
+            "explanation": "b = 35 ÷ 7 = 5.",
+            "options": [
+              "4",
+              "5",
+              "28",
+              "42"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-3-4",
+            "question": "If 7 × 8 = m, then m = .....",
+            "explanation": "m = 7 × 8 = 56.",
+            "options": [
+              "15",
+              "54",
+              "64",
+              "56"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-3-5",
+            "question": "The value of c in 2 × c = 16 is .....",
+            "explanation": "c = 16 ÷ 2 = 8.",
+            "options": [
+              "8",
+              "6",
+              "14",
+              "32"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-3-6",
+            "question": "The value of f in f × 6 = 12 is .....",
+            "explanation": "f = 12 ÷ 6 = 2.",
+            "options": [
+              "6",
+              "3",
+              "2",
+              "72"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-3-7",
+            "question": "If 5 × 6 = z, then z = .....",
+            "explanation": "z = 5 × 6 = 30.",
+            "options": [
+              "11",
+              "30",
+              "25",
+              "56"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-3-8",
+            "question": "The value of a in 4 × a = 36 is .....",
+            "explanation": "a = 36 ÷ 4 = 9.",
+            "options": [
+              "9",
+              "8",
+              "32",
+              "40"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-3-9",
+            "question": "The value of d in d × 9 = 90 is .....",
+            "explanation": "d = 90 ÷ 9 = 10.",
+            "options": [
+              "9",
+              "81",
+              "10",
+              "99"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-3-10",
+            "question": "If 45 = b × 9, then b = .....",
+            "explanation": "b = 45 ÷ 9 = 5.",
+            "options": [
+              "6",
+              "5",
+              "9",
+              "10"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 3 Quiz: Solving Equations to Compare",
+        "description": "10 questions from the governorate exams and El Moasser style.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-3-1",
+            "number": 1,
+            "governorate": "Dakahlia 2026",
+            "question": "If b × 2 = 14, then b = .....",
+            "points": 1,
+            "explanation": "b = 14 ÷ 2 = 7.",
+            "options": [
+              "9",
+              "7",
+              "8",
+              "6"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-3-2",
+            "number": 2,
+            "governorate": "Menoufia 2026",
+            "question": "If 40 = a × 8, then a = .....",
+            "points": 1,
+            "explanation": "a = 40 ÷ 8 = 5.",
+            "options": [
+              "8",
+              "32",
+              "48",
+              "5"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-3-3",
+            "number": 3,
+            "governorate": "Gharbia 2026",
+            "question": "The value of c in 30 = 5 × c is .....",
+            "points": 1,
+            "explanation": "c = 30 ÷ 5 = 6.",
+            "options": [
+              "3",
+              "4",
+              "6",
+              "5"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-3-4",
+            "number": 4,
+            "governorate": "Alexandria 2026",
+            "question": "If a × 7 = 63, then a = .....",
+            "points": 1,
+            "explanation": "a = 63 ÷ 7 = 9.",
+            "options": [
+              "9",
+              "6",
+              "7",
+              "8"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-3-5",
+            "number": 5,
+            "governorate": "Fayoum 2026",
+            "question": "The value of the unknown in 10 × m = 50 is .....",
+            "points": 1,
+            "explanation": "m = 50 ÷ 10 = 5.",
+            "options": [
+              "15",
+              "5",
+              "51",
+              "100"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-3-6",
+            "number": 6,
+            "governorate": "Beheira 2026",
+            "question": "The value of h in 4 × h = 16 is .....",
+            "points": 1,
+            "explanation": "h = 16 ÷ 4 = 4.",
+            "options": [
+              "3",
+              "12",
+              "4",
+              "64"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-3-7",
+            "number": 7,
+            "governorate": "Cairo 2026",
+            "question": "The value of a in a × 2 = 22 is .....",
+            "points": 1,
+            "explanation": "a = 22 ÷ 2 = 11.",
+            "options": [
+              "10",
+              "20",
+              "44",
+              "11"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-3-8",
+            "number": 8,
+            "governorate": "Qena 2026",
+            "question": "Ahmed has 18 pens, which is 3 times as many as Youssef has. Youssef has ..... pens",
+            "points": 1,
+            "explanation": "3 × a = 18, so a = 18 ÷ 3 = 6.",
+            "options": [
+              "6",
+              "3",
+              "15",
+              "54"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-3-9",
+            "number": 9,
+            "governorate": "Qalyubia 2026",
+            "question": "Nada has 6 mangoes and Salma has 18. Salma has ..... times as many as Nada",
+            "points": 1,
+            "explanation": "6 × a = 18, so a = 18 ÷ 6 = 3.",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "12"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-3-10",
+            "number": 10,
+            "governorate": "Assiut 2026",
+            "question": "A hotel with 30 floors is 5 times as tall as the building next to it. The next building has ..... floors",
+            "points": 1,
+            "explanation": "30 = 5 × m, so m = 30 ÷ 5 = 6.",
+            "options": [
+              "5",
+              "25",
+              "6",
+              "35"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l4",
+      "number": "Lesson 4",
+      "title": "Properties of Multiplication",
+      "subtitle": "Commutative property, identity element, and multiplying by zero",
+      "concept": "Unit 5 - Properties of Multiplication",
+      "parts": [
+        {
+          "id": "part-u5-4-1",
+          "title": "Part 1: The Commutative Property",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>Commutative property:</b> when you multiply two numbers in any order, the product does not change. We can check with arrays: 3 rows with 4 squares in each give the same number of squares as 4 rows with 3 squares in each.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example</h4><div class=\"text-sm text-sky-800\"><p>3 × 4 = 12, and 4 × 3 = 12.</p><p>So 3 × 4 = 4 × 3.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>The commutative property changes the order of the two numbers but not the product.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 168)",
+            "problem": "Find 3 × 4 and 4 × 3 using arrays, then compare the products.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "First array: 3 rows with 4 squares in each row, so 3 × 4 = 12."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Second array: 4 rows with 3 squares in each row, so 4 × 3 = 12."
+              },
+              {
+                "item": "Answer",
+                "explanation": "3 × 4 = 4 × 3 = 12. This is the commutative property."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-4-1",
+              "question": "Which of these shows the commutative property?",
+              "options": [
+                "6 × 5 = 5 × 6",
+                "6 × 5 = 6 + 5",
+                "6 × 1 = 6",
+                "6 × 0 = 0"
+              ],
+              "correctIndex": 0,
+              "explanation": "In the commutative property we swap the two numbers and the product stays the same: 6 × 5 = 5 × 6."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-4-2",
+          "title": "Part 2: The Multiplicative Identity",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>Identity property of multiplication:</b> when you multiply any number by 1, the product is the same number. So <b>the multiplicative identity is 1</b>.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-emerald-800\"><p>4 × 1 = 4, &nbsp; 12 × 1 = 12, &nbsp; 46 × 1 = 46.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 168)",
+            "problem": "Complete and name the property: 46 × 1 = .....",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Any number times 1 is the same number."
+              },
+              {
+                "item": "Answer",
+                "explanation": "46 × 1 = 46. The property is the identity property of multiplication."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-4-2",
+              "question": "46 × 1 = .....",
+              "options": [
+                "1",
+                "47",
+                "46",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "Any number times 1 is the same number: 46 × 1 = 46."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-4-3",
+          "title": "Part 3: The Zero Property of Multiplication",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>Zero property:</b> when you multiply any number by 0, the product is zero (0).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>6 × 0 = 0, &nbsp; 0 × 15 = 0, &nbsp; 19 × 0 = 0.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Common mistake</h4><div class=\"text-sm text-rose-800\"><p>Any number times zero is zero, not the same number. For example: 2 × 0 = 0, not 2.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 168)",
+            "problem": "Complete and name the property: 19 × 0 = .....",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Any number times zero is zero."
+              },
+              {
+                "item": "Answer",
+                "explanation": "19 × 0 = 0. The property is the zero property."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-4-3",
+              "question": "19 × 0 = .....",
+              "options": [
+                "19",
+                "1",
+                "0",
+                "190"
+              ],
+              "correctIndex": 2,
+              "explanation": "Any number times zero is zero: 19 × 0 = 0."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 4 (Properties of Multiplication)",
+        "questions": [
+          {
+            "id": "fp-u5-4-1",
+            "question": "4 × 0 = .....",
+            "explanation": "Any number times zero is zero.",
+            "options": [
+              "4",
+              "1",
+              "0",
+              "40"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-4-2",
+            "question": "12 × 1 = .....",
+            "explanation": "Any number times 1 is the same number.",
+            "options": [
+              "1",
+              "12",
+              "13",
+              "0"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-4-3",
+            "question": "1 × 758 = .....",
+            "explanation": "Any number times 1 is the same number.",
+            "options": [
+              "758",
+              "1",
+              "759",
+              "0"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-4-4",
+            "question": "6 × ..... = 4 × 6",
+            "explanation": "By the commutative property: 6 × 4 = 4 × 6.",
+            "options": [
+              "6",
+              "24",
+              "10",
+              "4"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-4-5",
+            "question": "..... × 3 = 3 × 7",
+            "explanation": "By the commutative property: 7 × 3 = 3 × 7.",
+            "options": [
+              "3",
+              "7",
+              "21",
+              "10"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-4-6",
+            "question": "If 5 × a = 7 × 5, then a = .....",
+            "explanation": "By the commutative property: 5 × 7 = 7 × 5, so a = 7.",
+            "options": [
+              "5",
+              "35",
+              "7",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-4-7",
+            "question": "If 48 × y = 0, then y = .....",
+            "explanation": "A product is zero only if one factor is zero, so y = 0.",
+            "options": [
+              "0",
+              "1",
+              "48",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-4-8",
+            "question": "If f × 31 = 31, then f = .....",
+            "explanation": "The multiplicative identity is 1: 1 × 31 = 31.",
+            "options": [
+              "0",
+              "31",
+              "62",
+              "1"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-4-9",
+            "question": "The property in 75 × 0 = 0 is .....",
+            "explanation": "Any number times zero is zero. This is the zero property.",
+            "options": [
+              "Commutative property",
+              "Zero property",
+              "Identity property of multiplication",
+              "Associative property"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-4-10",
+            "question": "The property in 45 × 1 = 45 is .....",
+            "explanation": "Any number times 1 is the same number. This is the identity property of multiplication.",
+            "options": [
+              "Commutative property",
+              "Zero property",
+              "Identity property of multiplication",
+              "Associative property"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 4 Quiz: Properties of Multiplication",
+        "description": "10 questions on the commutative property, the multiplicative identity and the zero property.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-4-1",
+            "number": 1,
+            "governorate": "El Moasser p. 171",
+            "question": "26 × 14 = 14 × 26 is called the ..... property",
+            "points": 1,
+            "explanation": "Changing the order of the numbers without changing the product is the commutative property.",
+            "options": [
+              "Commutative",
+              "Zero",
+              "Identity",
+              "Associative"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-4-2",
+            "number": 2,
+            "governorate": "El Moasser p. 171",
+            "question": "The multiplicative identity is .....",
+            "points": 1,
+            "explanation": "The multiplicative identity is 1.",
+            "options": [
+              "0",
+              "9",
+              "1",
+              "10"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-4-3",
+            "number": 3,
+            "governorate": "El Moasser p. 171",
+            "question": "0 = 99 × 0 is called the ..... property",
+            "points": 1,
+            "explanation": "Any number times zero equals zero.",
+            "options": [
+              "Commutative",
+              "Zero",
+              "Identity",
+              "Associative"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-4-4",
+            "number": 4,
+            "governorate": "El Moasser p. 171",
+            "question": "3 × 9 ..... 9 × 3. The correct sign is",
+            "points": 1,
+            "explanation": "By the commutative property: 3 × 9 = 9 × 3.",
+            "options": [
+              ">",
+              "<",
+              "None of these",
+              "="
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-4-5",
+            "number": 5,
+            "governorate": "El Moasser p. 171",
+            "question": "The multiplicative identity plus 9 equals .....",
+            "points": 1,
+            "explanation": "1 + 9 = 10.",
+            "options": [
+              "0",
+              "10",
+              "1",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-4-6",
+            "number": 6,
+            "governorate": "El Moasser p. 171",
+            "question": "Which sentence is NOT true?",
+            "points": 1,
+            "explanation": "7 × 0 = 0, not 7.",
+            "options": [
+              "7 × 0 = 7",
+              "3 × 0 = 0",
+              "5 × 1 = 1 × 5",
+              "3 × 1 = 3"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-4-7",
+            "number": 7,
+            "governorate": "El Moasser p. 171",
+            "question": "The additive identity times the multiplicative identity equals .....",
+            "points": 1,
+            "explanation": "The additive identity is 0 and the multiplicative identity is 1, and 0 × 1 = 0.",
+            "options": [
+              "1",
+              "10",
+              "0",
+              "100"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-4-8",
+            "number": 8,
+            "governorate": "El Moasser p. 170",
+            "question": "9,248 × 1 = .....",
+            "points": 1,
+            "explanation": "Any number times 1 equals the same number.",
+            "options": [
+              "1",
+              "9,249",
+              "0",
+              "9,248"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-4-9",
+            "number": 9,
+            "governorate": "El Moasser p. 172",
+            "question": "Khaled bought 3 boxes of cake with 8 pieces in each box. The number of pieces = ..... pieces",
+            "points": 1,
+            "explanation": "3 × 8 = 24, and by the commutative property 8 × 3 = 24.",
+            "options": [
+              "24",
+              "11",
+              "21",
+              "38"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-4-10",
+            "number": 10,
+            "governorate": "El Moasser p. 172",
+            "question": "In the equations a × 1 = 5, a × 100 = b and b × c = 0, the value of c is .....",
+            "points": 1,
+            "explanation": "a = 5 and b = 500, and 500 × c = 0 only if c = 0.",
+            "options": [
+              "1",
+              "0",
+              "5",
+              "500"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l5",
+      "number": "Lesson 5",
+      "title": "Multiplication Patterns with 10, 100 and 1,000",
+      "subtitle": "Adding zeros to the product",
+      "concept": "Unit 5 - Properties of Multiplication",
+      "parts": [
+        {
+          "id": "part-u5-5-1",
+          "title": "Part 1: The Pattern When Multiplying by 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We can use multiplication facts and patterns to multiply a number by 10, 100 or 1,000. We start with the basic fact: 1 × 5 = 5.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Multiplying by 10</h4><div class=\"text-sm text-sky-800\"><p>10 × 5 = 50: put <b>one zero</b> to the right of the number in the product.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">We notice</h4><div class=\"text-sm text-amber-800\"><p>Each product is 10 times the product before it.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 169)",
+            "problem": "Complete: 9 × 10 = .....",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "The basic fact: 9 × 1 = 9."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Put one zero to the right of the number."
+              },
+              {
+                "item": "Answer",
+                "explanation": "9 × 10 = 90."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-5-1",
+              "question": "9 × 10 = .....",
+              "options": [
+                "19",
+                "90",
+                "900",
+                "10"
+              ],
+              "correctIndex": 1,
+              "explanation": "Put one zero to the right of 9: 9 × 10 = 90."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-5-2",
+          "title": "Part 2: Multiplying by 100 and 1,000",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">The pattern continues when we multiply by 100 and by 1,000.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">The pattern</h4><div class=\"text-sm text-emerald-800\"><p>1 × 5 = 5</p><p>10 × 5 = 50 &nbsp; (one zero)</p><p>100 × 5 = 500 &nbsp; (two zeros)</p><p>1,000 × 5 = 5,000 &nbsp; (three zeros)</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">The rule</h4><div class=\"text-sm text-amber-800\"><p>The number of zeros in 10, 100 or 1,000 is added to the product (plus any zeros already in the other number).</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 169)",
+            "problem": "Complete: 11 × 1,000 = ..... and 3 × 100 = .....",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Multiplying by 1,000 puts three zeros: 11 × 1,000 = 11,000."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Multiplying by 100 puts two zeros: 3 × 100 = 300."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-5-2",
+              "question": "11 × 1,000 = .....",
+              "options": [
+                "1,100",
+                "110,000",
+                "11,000",
+                "1,011"
+              ],
+              "correctIndex": 2,
+              "explanation": "Put three zeros to the right of 11: 11 × 1,000 = 11,000."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-5-3",
+          "title": "Part 3: Finding the Unknown Number Using the Pattern",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use the pattern to find the unknown number in multiplication equations.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example</h4><div class=\"text-sm text-sky-800\"><p>7 × a = 700: since 7 × 100 = 700, a = 100.</p><p>12 × b = 120: since 12 × 10 = 120, b = 10.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Spot the mistake</h4><div class=\"text-sm text-rose-800\"><p>Ahmed says: 5 × 1,000 = 500. The correct answer is 5 × 1,000 = 5,000, because we put three zeros, not two.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 169)",
+            "problem": "If 7 × a = 700, what is a? If 12 × b = 120, what is b?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Since 7 × 100 = 700, a = 100."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Since 12 × 10 = 120, b = 10."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-5-3",
+              "question": "If 7 × a = 700, then a = .....",
+              "options": [
+                "10",
+                "1,000",
+                "7",
+                "100"
+              ],
+              "correctIndex": 3,
+              "explanation": "7 × 100 = 700, so a = 100."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 5 (Multiplication Patterns with 10, 100 and 1,000)",
+        "questions": [
+          {
+            "id": "fp-u5-5-1",
+            "question": "3 × 10 = .....",
+            "explanation": "Put one zero: 30.",
+            "options": [
+              "13",
+              "30",
+              "300",
+              "3"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-5-2",
+            "question": "10 × 22 = .....",
+            "explanation": "Put a zero to the right of 22: 220.",
+            "options": [
+              "220",
+              "32",
+              "2",
+              "2200"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-5-3",
+            "question": "100 × 4 = .....",
+            "explanation": "Put two zeros to the right of 4: 400.",
+            "options": [
+              "104",
+              "40",
+              "400",
+              "4000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-5-4",
+            "question": "16 × 100 = .....",
+            "explanation": "Put two zeros to the right of 16: 1,600.",
+            "options": [
+              "160",
+              "1,600",
+              "16,000",
+              "116"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-5-5",
+            "question": "8 × 1,000 = .....",
+            "explanation": "Put three zeros to the right of 8: 8,000.",
+            "options": [
+              "8,000",
+              "800",
+              "80,000",
+              "1,008"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-5-6",
+            "question": "456 × 100 = .....",
+            "explanation": "Put two zeros to the right of 456: 45,600.",
+            "options": [
+              "4,560",
+              "456,000",
+              "45,600",
+              "556"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-5-7",
+            "question": "523 × 10 = .....",
+            "explanation": "Put one zero to the right of 523: 5,230.",
+            "options": [
+              "533",
+              "52,300",
+              "523",
+              "5,230"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-5-8",
+            "question": "6 × 10,000 = .....",
+            "explanation": "Put four zeros to the right of 6: 60,000.",
+            "options": [
+              "6,000",
+              "60,000",
+              "600,000",
+              "10,006"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-5-9",
+            "question": "..... × 7 = 700",
+            "explanation": "7 × 100 = 700.",
+            "options": [
+              "100",
+              "10",
+              "1000",
+              "70"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-5-10",
+            "question": "15 × ..... = 15,000",
+            "explanation": "15 × 1,000 = 15,000.",
+            "options": [
+              "100",
+              "10",
+              "1,000",
+              "10,000"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 5 Quiz: Multiplication Patterns with 10, 100 and 1,000",
+        "description": "10 questions on multiplying by 10, 100 and 1,000 and finding the unknown.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-5-1",
+            "number": 1,
+            "governorate": "El Moasser p. 169",
+            "question": "9 × 10 = .....",
+            "points": 1,
+            "explanation": "9 × 10 = 90.",
+            "options": [
+              "19",
+              "900",
+              "90",
+              "9"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-5-2",
+            "number": 2,
+            "governorate": "El Moasser p. 169",
+            "question": "3 × 100 = .....",
+            "points": 1,
+            "explanation": "3 × 100 = 300.",
+            "options": [
+              "30",
+              "300",
+              "3000",
+              "103"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-5-3",
+            "number": 3,
+            "governorate": "El Moasser p. 171",
+            "question": "153 × 1,000 = .....",
+            "points": 1,
+            "explanation": "Put three zeros to the right of 153.",
+            "options": [
+              "153,000",
+              "15,300",
+              "1,530,000",
+              "1,153"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-5-4",
+            "number": 4,
+            "governorate": "El Moasser p. 171",
+            "question": "The missing number in ..... × 8 = 8,000 is",
+            "points": 1,
+            "explanation": "1,000 × 8 = 8,000.",
+            "options": [
+              "100",
+              "10",
+              "10,000",
+              "1,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-5-5",
+            "number": 5,
+            "governorate": "El Moasser p. 171",
+            "question": "9 × ..... = 9,000",
+            "points": 1,
+            "explanation": "9 × 1,000 = 9,000.",
+            "options": [
+              "100",
+              "1,000",
+              "10",
+              "10,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-5-6",
+            "number": 6,
+            "governorate": "El Moasser p. 171",
+            "question": "..... × 10 = 80",
+            "points": 1,
+            "explanation": "8 × 10 = 80.",
+            "options": [
+              "80",
+              "18",
+              "8",
+              "800"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-5-7",
+            "number": 7,
+            "governorate": "El Moasser p. 171",
+            "question": "19 × ..... = 1,900",
+            "points": 1,
+            "explanation": "19 × 100 = 1,900.",
+            "options": [
+              "100",
+              "10",
+              "1000",
+              "190"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-5-8",
+            "number": 8,
+            "governorate": "El Moasser p. 171",
+            "question": "35 × ..... = 3,500",
+            "points": 1,
+            "explanation": "35 × 100 = 3,500.",
+            "options": [
+              "10",
+              "100",
+              "1000",
+              "10000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-5-9",
+            "number": 9,
+            "governorate": "El Moasser p. 172",
+            "question": "Abanoub bought 6 backpacks at 100 pounds each. The total he paid = ..... pounds",
+            "points": 1,
+            "explanation": "6 × 100 = 600 pounds.",
+            "options": [
+              "106",
+              "60",
+              "6000",
+              "600"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-5-10",
+            "number": 10,
+            "governorate": "El Moasser p. 172",
+            "question": "Each beehive has one queen that lays 4,000 eggs a day. The total number of eggs in 10 hives = ..... eggs",
+            "points": 1,
+            "explanation": "10 × 4,000 = 40,000 eggs.",
+            "options": [
+              "40,000",
+              "4,010",
+              "400,000",
+              "4,000"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l6",
+      "number": "Lesson 6",
+      "title": "The Associative Property of Multiplication",
+      "subtitle": "Changing the grouping does not change the product",
+      "concept": "Unit 5 - Properties of Multiplication",
+      "parts": [
+        {
+          "id": "part-u5-6-1",
+          "title": "Part 1: What Is the Associative Property?",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A fast train at an amusement park has 6 cars. Each car has 2 rows of seats, and each row seats 4 people. To find how many people ride the train, we multiply 6 × 2 × 4 in one of two ways:</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">First way</h4><div class=\"text-sm text-sky-800\"><p>(6 × 2) × 4 = 12 × 4 = 48.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Second way</h4><div class=\"text-sm text-emerald-800\"><p>6 × (2 × 4) = 6 × 8 = 48.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">We conclude</h4><div class=\"text-sm text-amber-800\"><p>When you multiply any 3 numbers, the product does not change when you move the parentheses. This is the <b>associative property</b>.</p><p>6 × (2 × 4) = (6 × 2) × 4 = 48 people.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 174)",
+            "problem": "A fast train has 6 cars, each car has 2 rows, and each row seats 4 people. How many people ride the train?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Write the operation: 6 × 2 × 4."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "First way: (6 × 2) × 4 = 12 × 4 = 48. Second way: 6 × (2 × 4) = 6 × 8 = 48."
+              },
+              {
+                "item": "Answer",
+                "explanation": "48 people ride the train on one trip."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-6-1",
+              "question": "(2 × 5) × 3 = 2 × (5 × 3) shows the ..... property",
+              "options": [
+                "Associative",
+                "Commutative",
+                "Identity property of multiplication",
+                "Zero"
+              ],
+              "correctIndex": 0,
+              "explanation": "Only the parentheses move while the order stays the same. This is the associative property."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-6-2",
+          "title": "Part 2: Completing Equations Using the Associative Property",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We complete the equation by moving the parentheses to the other two numbers without changing the order of the numbers.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>(4 × 2) × 5 = 4 × (2 × 5).</p><p>(6 × 3) × 7 = 6 × (3 × 7).</p><p>(8 × 5) × 9 = 8 × (5 × 9) = 8 × 45.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Tip</h4><div class=\"text-sm text-amber-800\"><p>To make it easier, start by multiplying the smaller factors first.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 174)",
+            "problem": "Complete: (6 × 3) × ..... = 6 × (3 × 7)",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "By the associative property the numbers stay in the same order: 6, then 3, then 7."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The missing number is 7."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-6-2",
+              "question": "(4 × 3) × 2 = 4 × ( ..... × 2 )",
+              "options": [
+                "4",
+                "2",
+                "3",
+                "12"
+              ],
+              "correctIndex": 2,
+              "explanation": "By the associative property: (4 × 3) × 2 = 4 × (3 × 2), so the missing number is 3."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-6-3",
+          "title": "Part 3: Using the Commutative and Associative Properties Together",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use the commutative property to put next to each other the numbers whose product is 10 or a multiple of 10, then we use the associative property to multiply them first.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example: 2 × 7 × 50</h4><div class=\"text-sm text-sky-800\"><p>2 × 7 × 50 = 7 × 50 × 2 &nbsp; (commutative)</p><p>= 7 × (50 × 2) &nbsp; (associative)</p><p>= 7 × 100 = 700.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: 6 × 3 × 5</h4><div class=\"text-sm text-emerald-800\"><p>6 × 3 × 5 = 3 × 5 × 6 = 3 × (5 × 6) = 3 × 30 = 90.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 175)",
+            "problem": "Use the commutative and associative properties to find 2 × 7 × 50.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "2 × 7 × 50 = 7 × 50 × 2 (commutative)."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "= 7 × (50 × 2) (associative) = 7 × 100."
+              },
+              {
+                "item": "Answer",
+                "explanation": "700."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-6-3",
+              "question": "5 × 7 × 2 = .....",
+              "options": [
+                "14",
+                "35",
+                "70",
+                "140"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 6 (Associative Property)",
+        "questions": [
+          {
+            "id": "fp-u5-6-1",
+            "question": "4 × 5 × 2 = .....",
+            "explanation": "(4 × 5) × 2 = 20 × 2 = 40.",
+            "options": [
+              "40",
+              "20",
+              "45",
+              "22"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-6-2",
+            "question": "6 × 3 × 2 = .....",
+            "explanation": "(6 × 3) × 2 = 18 × 2 = 36.",
+            "options": [
+              "11",
+              "18",
+              "36",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-6-3",
+            "question": "6 × 2 × 5 = .....",
+            "explanation": "6 × (2 × 5) = 6 × 10 = 60.",
+            "options": [
+              "30",
+              "60",
+              "17",
+              "62"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-6-4",
+            "question": "10 × 4 × 2 = .....",
+            "explanation": "10 × (4 × 2) = 10 × 8 = 80.",
+            "options": [
+              "16",
+              "40",
+              "80",
+              "14"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-6-5",
+            "question": "3 × 3 × 7 = .....",
+            "explanation": "(3 × 3) × 7 = 9 × 7 = 63.",
+            "options": [
+              "63",
+              "13",
+              "21",
+              "73"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-6-6",
+            "question": "12 × 2 × 5 = .....",
+            "explanation": "12 × (2 × 5) = 12 × 10 = 120.",
+            "options": [
+              "24",
+              "120",
+              "60",
+              "29"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-6-7",
+            "question": "4 × 3 × 7 = .....",
+            "explanation": "(4 × 3) × 7 = 12 × 7 = 84.",
+            "options": [
+              "14",
+              "28",
+              "84",
+              "74"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-6-8",
+            "question": "3 × 2 × 8 = .....",
+            "explanation": "(3 × 2) × 8 = 6 × 8 = 48.",
+            "options": [
+              "13",
+              "16",
+              "24",
+              "48"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-6-9",
+            "question": "3 × 4 × 5 = .....",
+            "explanation": "3 × (4 × 5) = 3 × 20 = 60.",
+            "options": [
+              "60",
+              "12",
+              "35",
+              "27"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-6-10",
+            "question": "4 × 3 × 10 = .....",
+            "explanation": "(4 × 3) × 10 = 12 × 10 = 120.",
+            "options": [
+              "12",
+              "43",
+              "120",
+              "40"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 6 Quiz: Associative Property",
+        "description": "10 questions from the governorate exams and El Moasser style.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-6-1",
+            "number": 1,
+            "governorate": "Fayoum 2026",
+            "question": "(2 × 5) × 3 = 2 × (5 × 3) shows the ..... property",
+            "points": 1,
+            "explanation": "Only the parentheses move. This is the associative property.",
+            "options": [
+              "Commutative",
+              "Associative",
+              "Identity",
+              "None of these"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-6-2",
+            "number": 2,
+            "governorate": "Sharqia 2026",
+            "question": "(6 × ..... ) × 4 = 6 × (2 × 4)",
+            "points": 1,
+            "explanation": "By the associative property: (6 × 2) × 4 = 6 × (2 × 4), so the missing number is 2.",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-6-3",
+            "number": 3,
+            "governorate": "Sohag 2026",
+            "question": "120 = ..... × 30",
+            "points": 1,
+            "explanation": "120 ÷ 30 = 4, because 4 × 30 = 120.",
+            "options": [
+              "3",
+              "5",
+              "4",
+              "6"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-6-4",
+            "number": 4,
+            "governorate": "Qalyubia 2025",
+            "question": "600 × 5 = .....",
+            "points": 1,
+            "explanation": "6 × 5 = 30, then put two zeros: 3,000.",
+            "options": [
+              "30",
+              "300",
+              "30,000",
+              "3,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-6-5",
+            "number": 5,
+            "governorate": "Aswan 2025",
+            "question": "(10 × 5) × 6 = .....",
+            "points": 1,
+            "explanation": "10 × 5 = 50, and 50 × 6 = 300.",
+            "options": [
+              "40 × 6 = 240",
+              "50 × 6 = 300",
+              "10 × 11 = 110",
+              "6 × 15 = 90"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-6-6",
+            "number": 6,
+            "governorate": "Menoufia 2025",
+            "question": "(7 × 3) × 8 = ..... × 8",
+            "points": 1,
+            "explanation": "7 × 3 = 21.",
+            "options": [
+              "7",
+              "12",
+              "21",
+              "3"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-6-7",
+            "number": 7,
+            "governorate": "Qalyubia 2025",
+            "question": "Which equation shows the associative property of multiplication?",
+            "points": 1,
+            "explanation": "Only the parentheses move. This is the associative property.",
+            "options": [
+              "(9 × 2) × 7 = 9 × (2 × 7)",
+              "0 × 15 = 0",
+              "15 × 10 = 10 × 15",
+              "28 × 1 = 28"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-6-8",
+            "number": 8,
+            "governorate": "Giza 2026",
+            "question": "Use the commutative and associative properties: 5 × 7 × 2 = .....",
+            "points": 1,
+            "explanation": "5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70.",
+            "options": [
+              "14",
+              "35",
+              "140",
+              "70"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-6-9",
+            "number": 9,
+            "governorate": "Assiut 2025",
+            "question": "Using the associative property, 3 × 4 × 25 = .....",
+            "points": 1,
+            "explanation": "3 × (4 × 25) = 3 × 100 = 300.",
+            "options": [
+              "300",
+              "75",
+              "100",
+              "30"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-6-10",
+            "number": 10,
+            "governorate": "El Moasser p. 177",
+            "question": "25 × 7 × 4 = .....",
+            "points": 1,
+            "explanation": "7 × (25 × 4) = 7 × 100 = 700.",
+            "options": [
+              "70",
+              "700",
+              "350",
+              "7000"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l7",
+      "number": "Lesson 7",
+      "title": "Applying Patterns in Multiplication",
+      "subtitle": "Multiplying numbers that end in zeros using factoring and patterns",
+      "concept": "Unit 5 - Properties of Multiplication",
+      "parts": [
+        {
+          "id": "part-u5-7-1",
+          "title": "Part 1: Multiplying by Breaking Apart a Number and the Associative Property",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">To find 3 × 40, break 40 into its factors: 40 = 4 × 10, then use the associative property.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">First way: break apart the number</h4><div class=\"text-sm text-sky-800\"><p>3 × 40 = 3 × 4 × 10</p><p>= (3 × 4) × 10</p><p>= 12 × 10 = 120.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 175)",
+            "problem": "Find 3 × 40 by breaking 40 into its factors (4 × 10).",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Break 40 into 4 × 10: 3 × 4 × 10."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "(3 × 4) × 10 = 12 × 10."
+              },
+              {
+                "item": "Answer",
+                "explanation": "3 × 40 = 120."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-7-1",
+              "question": "8 × 200 = 8 × 2 × 100 = 16 × 100 = .....",
+              "options": [
+                "160",
+                "1,600",
+                "16,000",
+                "1,000"
+              ],
+              "correctIndex": 1,
+              "explanation": "16 × 100 = 1,600."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-7-2",
+          "title": "Part 2: Multiplying Using Facts and Patterns of 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Second way: multiply the non-zero digits, then bring down the zeros to the product.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: 3 × 40</h4><div class=\"text-sm text-emerald-800\"><p>Multiply 3 × 4 = 12, then bring down the zero: 3 × 40 = 120.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Common mistake</h4><div class=\"text-sm text-rose-800\"><p>Do not forget the zeros in the basic fact. For example: 5,000 × 4 = 20,000, not 2,000, because 5 × 4 = 20 and then we bring down three zeros.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 175)",
+            "problem": "Find: 5,000 × 4",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Multiply the basic digits: 5 × 4 = 20."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Bring down the three zeros."
+              },
+              {
+                "item": "Answer",
+                "explanation": "5,000 × 4 = 20,000."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-7-2",
+              "question": "5,000 × 4 = .....",
+              "options": [
+                "2,000",
+                "200,000",
+                "20,000",
+                "9,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 4 = 20, then bring down three zeros: 20,000."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-7-3",
+          "title": "Part 3: Number of Tens and Word Problems",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">The number of tens that make 80 is 8, because 80 = 8 × 10. We use multiplication by 10, 100 and 1,000 in word problems.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>• 120 = 12 tens.</p><p>• 500 meters a day for 9 days: 500 × 9 = 4,500 meters.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>Multiply the basic digits first, then add the zeros.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 177)",
+            "problem": "Write the number of tens that make 120.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "120 = 12 × 10."
+              },
+              {
+                "item": "Answer",
+                "explanation": "120 = 12 tens."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-7-3",
+              "question": "230 = ..... tens",
+              "options": [
+                "2,300",
+                "23",
+                "203",
+                "32"
+              ],
+              "correctIndex": 1,
+              "explanation": "230 = 23 × 10, so 23 tens."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 7 (Applying Patterns in Multiplication)",
+        "questions": [
+          {
+            "id": "fp-u5-7-1",
+            "question": "4 × 30 = .....",
+            "explanation": "4 × 3 = 12, then bring down one zero: 120.",
+            "options": [
+              "120",
+              "34",
+              "12",
+              "1200"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-7-2",
+            "question": "8 × 600 = .....",
+            "explanation": "8 × 6 = 48, then bring down two zeros: 4,800.",
+            "options": [
+              "480",
+              "4,800",
+              "48,000",
+              "1,400"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-7-3",
+            "question": "6 × 90 = .....",
+            "explanation": "6 × 9 = 54, then bring down one zero: 540.",
+            "options": [
+              "54",
+              "5400",
+              "540",
+              "96"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-7-4",
+            "question": "3 × 4,000 = .....",
+            "explanation": "3 × 4 = 12, then bring down three zeros: 12,000.",
+            "options": [
+              "12,000",
+              "1,200",
+              "120,000",
+              "7,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-7-5",
+            "question": "4 × 700 = .....",
+            "explanation": "4 × 7 = 28, then bring down two zeros: 2,800.",
+            "options": [
+              "280",
+              "2,800",
+              "28,000",
+              "704"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-7-6",
+            "question": "3,000 × 6 = .....",
+            "explanation": "3 × 6 = 18, then bring down three zeros: 18,000.",
+            "options": [
+              "1,800",
+              "180,000",
+              "18,000",
+              "3,006"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-7-7",
+            "question": "2 × 7,000 = .....",
+            "explanation": "2 × 7 = 14, then bring down three zeros: 14,000.",
+            "options": [
+              "1,400",
+              "140,000",
+              "9,000",
+              "14,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-7-8",
+            "question": "200 × 5 = .....",
+            "explanation": "2 × 5 = 10, then bring down two zeros: 1,000.",
+            "options": [
+              "1,000",
+              "100",
+              "10,000",
+              "205"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-7-9",
+            "question": "8 × 5,000 = .....",
+            "explanation": "8 × 5 = 40, then bring down three zeros: 40,000.",
+            "options": [
+              "4,000",
+              "40,000",
+              "400,000",
+              "13,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-7-10",
+            "question": "120 = ..... tens",
+            "explanation": "120 = 12 × 10, so 12 tens.",
+            "options": [
+              "1",
+              "2",
+              "12",
+              "120"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 7 Quiz: Applying Patterns in Multiplication",
+        "description": "10 questions from the governorate exams and El Moasser style.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-7-1",
+            "number": 1,
+            "governorate": "Alexandria 2026",
+            "question": "230 = ..... tens",
+            "points": 1,
+            "explanation": "230 = 23 × 10, so 23 tens.",
+            "options": [
+              "2",
+              "23",
+              "30",
+              "230"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-7-2",
+            "number": 2,
+            "governorate": "Sohag 2025",
+            "question": "7 × 9,000 = 7 × 9 × .....",
+            "points": 1,
+            "explanation": "9,000 = 9 × 1,000.",
+            "options": [
+              "1,000",
+              "10",
+              "100",
+              "10,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-7-3",
+            "number": 3,
+            "governorate": "Beni Suef 2026",
+            "question": "Heba bought 5 meters of fabric at 30 pounds per meter. Heba paid ..... pounds",
+            "points": 1,
+            "explanation": "5 × 30 = 150 pounds.",
+            "options": [
+              "35",
+              "105",
+              "150",
+              "1500"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-7-4",
+            "number": 4,
+            "governorate": "Cairo 2026",
+            "question": "Mariam walked 500 meters every day for 9 days. The total distance = ..... meters",
+            "points": 1,
+            "explanation": "500 × 9 = 4,500 meters.",
+            "options": [
+              "450",
+              "4,500",
+              "5,009",
+              "45,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-7-5",
+            "number": 5,
+            "governorate": "Assiut 2026",
+            "question": "Nada bought 100 bottles of juice at 25 pounds each. Nada paid ..... pounds",
+            "points": 1,
+            "explanation": "100 × 25 = 2,500 pounds.",
+            "options": [
+              "125",
+              "250",
+              "25,000",
+              "2,500"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-7-6",
+            "number": 6,
+            "governorate": "Aswan 2026",
+            "question": "One book costs 55 pounds. The price of 10 books of the same kind = ..... pounds",
+            "points": 1,
+            "explanation": "55 × 10 = 550 pounds.",
+            "options": [
+              "550",
+              "65",
+              "505",
+              "5500"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-7-7",
+            "number": 7,
+            "governorate": "El Moasser p. 177",
+            "question": "A building has 10 floors, each floor has 5 apartments, and each apartment has 4 rooms. The number of rooms in the building = ..... rooms",
+            "points": 1,
+            "explanation": "10 × 5 × 4 = 10 × 20 = 200 rooms.",
+            "options": [
+              "20",
+              "200",
+              "54",
+              "2000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-7-8",
+            "number": 8,
+            "governorate": "El Moasser p. 177",
+            "question": "A box holds 300 cans of coffee. The number of cans in 5 similar boxes = ..... cans",
+            "points": 1,
+            "explanation": "300 × 5 = 1,500 cans.",
+            "options": [
+              "1,500",
+              "305",
+              "150",
+              "15,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-7-9",
+            "number": 9,
+            "governorate": "El Moasser p. 177",
+            "question": "I am a number. If you multiply me by 4, then multiply the result by 5, the final answer is 120. What number am I?",
+            "points": 1,
+            "explanation": "4 × 5 = 20, and 120 ÷ 20 = 6.",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "24"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-7-10",
+            "number": 10,
+            "governorate": "El Moasser p. 177",
+            "question": "Moussa's farm has 3 rows of apple trees with 4 trees in each row, and each tree has 100 apples. The number of apples = ..... apples",
+            "points": 1,
+            "explanation": "3 × 4 × 100 = 12 × 100 = 1,200 apples.",
+            "options": [
+              "120",
+              "1,200",
+              "12,000",
+              "107"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -9805,6 +12598,240 @@ window.CURRICULUM_DATA_EN = {
         "correctIndex": 1,
         "points": 1,
         "explanation": "2 × (8 + 6) = 28 cm."
+      }
+    ]
+  },
+  "unit5Assessment": {
+    "id": "unit5Assessment",
+    "title": "Unit 5 Test (Multiplication and Its Properties)",
+    "subtitle": "A full test on Unit 5, from the El Moasser Unit 5 test, pp. 180-181",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u5t-1",
+        "number": 1,
+        "governorate": "Beheira 2026",
+        "question": "0 × 654 = .....",
+        "points": 1,
+        "explanation": "Any number times zero equals zero.",
+        "options": [
+          "0",
+          "15",
+          "456",
+          "645"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-2",
+        "number": 2,
+        "governorate": "Menoufia 2026",
+        "question": "72 is ..... times 8",
+        "points": 1,
+        "explanation": "72 ÷ 8 = 9.",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u5t-3",
+        "number": 3,
+        "governorate": "Beni Suef 2026",
+        "question": "54 × 1,000 = .....",
+        "points": 1,
+        "explanation": "Put three zeros to the right of 54.",
+        "options": [
+          "54,000",
+          "45,000",
+          "5,400",
+          "4,500"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-4",
+        "number": 4,
+        "governorate": "Sharqia 2026",
+        "question": "6 + 6 + 6 + 6 + 6 = ..... × 6",
+        "points": 1,
+        "explanation": "The number 6 is added five times.",
+        "options": [
+          "1",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u5t-5",
+        "number": 5,
+        "governorate": "Dakahlia 2026",
+        "question": "8 × 5 = 5 × 8 is called the ..... property",
+        "points": 1,
+        "explanation": "Changing the order of the two numbers is the commutative property.",
+        "options": [
+          "Associative",
+          "Commutative",
+          "Identity property of multiplication",
+          "Additive identity"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u5t-6",
+        "number": 6,
+        "governorate": "Cairo 2026",
+        "question": "The multiplicative identity ..... the additive identity. The correct sign is",
+        "points": 1,
+        "explanation": "1 > 0.",
+        "options": [
+          ">",
+          "<",
+          "=",
+          "None of these"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-7",
+        "number": 7,
+        "governorate": "Beheira 2026",
+        "question": "The number that is 3 times 9 is .....",
+        "points": 1,
+        "explanation": "3 × 9 = 27.",
+        "options": [
+          "27",
+          "12",
+          "18",
+          "21"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-8",
+        "number": 8,
+        "governorate": "Damietta 2026",
+        "question": "The equation for (a number equals 6 times 10) is",
+        "points": 1,
+        "explanation": "6 times 10: a = 10 × 6.",
+        "options": [
+          "a = 10 + 6",
+          "a = 10 - 6",
+          "a = 10 ÷ 6",
+          "a = 10 × 6"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u5t-9",
+        "number": 9,
+        "governorate": "Dakahlia 2026",
+        "question": "The value of d in d × 7 = 42 is .....",
+        "points": 1,
+        "explanation": "d = 42 ÷ 7 = 6.",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "49"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u5t-10",
+        "number": 10,
+        "governorate": "Giza 2026",
+        "question": "The value of h in 45 = 9 × h is .....",
+        "points": 1,
+        "explanation": "h = 45 ÷ 9 = 5.",
+        "options": [
+          "4",
+          "6",
+          "5",
+          "36"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u5t-11",
+        "number": 11,
+        "governorate": "Dakahlia 2026",
+        "question": "The equation for (a number equals 7 times 5) is",
+        "points": 1,
+        "explanation": "a = 7 × 5.",
+        "options": [
+          "a = 7 × 5",
+          "a = 7 + 5",
+          "a = 7 - 5",
+          "a = 5 ÷ 7"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-12",
+        "number": 12,
+        "governorate": "Ismailia 2026",
+        "question": "Using the commutative and associative properties: 50 × 19 × 2 = .....",
+        "points": 1,
+        "explanation": "19 × (50 × 2) = 19 × 100 = 1,900.",
+        "options": [
+          "190",
+          "1,900",
+          "950",
+          "19,000"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u5t-13",
+        "number": 13,
+        "governorate": "Qena 2026",
+        "question": "A lighthouse is 30 meters tall, which is 3 times as tall as a house next to it. The house is ..... meters tall",
+        "points": 1,
+        "explanation": "3 × h = 30, so h = 10.",
+        "options": [
+          "3",
+          "27",
+          "33",
+          "10"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u5t-14",
+        "number": 14,
+        "governorate": "Dakahlia 2026",
+        "question": "One book costs 200 pounds. The price of 6 books of the same kind = ..... pounds",
+        "points": 1,
+        "explanation": "6 × 200 = 1,200 pounds.",
+        "options": [
+          "1,200",
+          "206",
+          "120",
+          "12,000"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-15",
+        "number": 15,
+        "governorate": "Beheira 2024",
+        "question": "Mariam bought 3 cartons of water bottles. Each carton has 3 rows, and each row has 4 bottles. The number of bottles = ..... bottles",
+        "points": 1,
+        "explanation": "3 × 3 × 4 = 36 bottles.",
+        "options": [
+          "12",
+          "24",
+          "36",
+          "48"
+        ],
+        "correctIndex": 2
       }
     ]
   },
@@ -11368,6 +14395,474 @@ window.CURRICULUM_DATA_EN = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "21 + 10 = 31 cm²."
+        }
+      ]
+    },
+{
+      "id": "cp-u5-concept-1",
+      "title": "Concept 1 Checkpoint (Multiplication for Comparison)",
+      "subtitle": "Lessons 1 to 3: multiplication as comparison, writing and solving equations",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u5-c1-1",
+          "number": 1,
+          "governorate": "Qalyubia 2026",
+          "question": "18 is ..... times 2",
+          "points": 1,
+          "explanation": "18 ÷ 2 = 9.",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c1-2",
+          "number": 2,
+          "governorate": "Gharbia 2026",
+          "question": "8 + 8 + 8 + 8 = ..... × 8",
+          "points": 1,
+          "explanation": "The number 8 is added four times, so 4 × 8.",
+          "options": [
+            "4",
+            "5",
+            "32",
+            "40"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-3",
+          "number": 3,
+          "governorate": "Sharqia 2026",
+          "question": "30 is 6 times the number .....",
+          "points": 1,
+          "explanation": "30 ÷ 6 = 5.",
+          "options": [
+            "30",
+            "5",
+            "7",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-4",
+          "number": 4,
+          "governorate": "Cairo 2026",
+          "question": "If 24 = 4 × a, then a = .....",
+          "points": 1,
+          "explanation": "a = 24 ÷ 4 = 6.",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-5",
+          "number": 5,
+          "governorate": "Cairo 2026",
+          "question": "The equation for (a number equals 5 times 9) is",
+          "points": 1,
+          "explanation": "5 times 9 means 5 × 9, so a = 5 × 9.",
+          "options": [
+            "a = 9 + 9 + 9 + 9",
+            "a = 5 × 9",
+            "a × 5 = 9",
+            "a = 9 - 5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-6",
+          "number": 6,
+          "governorate": "Sharqia 2024",
+          "question": "The multiplication fact for (4 times 2 equals 8) is",
+          "points": 1,
+          "explanation": "4 times 2 means 4 × 2 = 8.",
+          "options": [
+            "4 × 2 = 8",
+            "2 × 8 = 4",
+            "8 × 4 = 2",
+            "8 × 1 = 8"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-7",
+          "number": 7,
+          "governorate": "Menoufia 2025",
+          "question": "The bar model (6 | 6 | 6) shows the number ..... which is 3 times 6",
+          "points": 1,
+          "explanation": "3 × 6 = 18.",
+          "options": [
+            "36",
+            "16",
+            "18",
+            "14"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-8",
+          "number": 8,
+          "governorate": "Alexandria 2026",
+          "question": "The value of z in 9 × 11 = z is .....",
+          "points": 1,
+          "explanation": "z = 9 × 11 = 99.",
+          "options": [
+            "20",
+            "99",
+            "90",
+            "101"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-9",
+          "number": 9,
+          "governorate": "Cairo 2026",
+          "question": "The value of c in 20 = 4 × c is .....",
+          "points": 1,
+          "explanation": "c = 20 ÷ 4 = 5.",
+          "options": [
+            "5",
+            "4",
+            "16",
+            "80"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-10",
+          "number": 10,
+          "governorate": "Menoufia 2026",
+          "question": "From the bar model (3 | 3 | 3 | 3): 3 × 4 = .....",
+          "points": 1,
+          "explanation": "4 × 3 = 12.",
+          "options": [
+            "7",
+            "34",
+            "1",
+            "12"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c1-11",
+          "number": 11,
+          "governorate": "Red Sea 2026",
+          "question": "The equation for (40 equals 4 times a number) is",
+          "points": 1,
+          "explanation": "40 = 4 × a.",
+          "options": [
+            "a = 40 × 4",
+            "40 = 4 + a",
+            "40 = 4 × a",
+            "a = 4 - 40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-12",
+          "number": 12,
+          "governorate": "Gharbia 2026",
+          "question": "A box has 4 red apples, and the number of green apples is 7 times the number of red apples. The number of green apples = ..... apples",
+          "points": 1,
+          "explanation": "g = 7 × 4 = 28.",
+          "options": [
+            "11",
+            "28",
+            "24",
+            "32"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-13",
+          "number": 13,
+          "governorate": "Dakahlia 2026",
+          "question": "If d × 7 = 42, then d = .....",
+          "points": 1,
+          "explanation": "d = 42 ÷ 7 = 6.",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "49"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-14",
+          "number": 14,
+          "governorate": "Assiut 2026",
+          "question": "A hotel with 30 floors is 5 times as tall as the building next to it. The next building has ..... floors",
+          "points": 1,
+          "explanation": "30 = 5 × m, so m = 6.",
+          "options": [
+            "6",
+            "5",
+            "25",
+            "35"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-15",
+          "number": 15,
+          "governorate": "El Moasser p. 166",
+          "question": "Mostafa saved 42 pounds, which is 6 times what he saved last month. Last month's savings = ..... pounds",
+          "points": 1,
+          "explanation": "6 × a = 42, so a = 7.",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "36"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u5-concept-2",
+      "title": "Concept 2 Checkpoint (Properties of Multiplication)",
+      "subtitle": "Lessons 4 to 7: commutative, identity, zero, associative properties and multiplication patterns",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u5-c2-1",
+          "number": 1,
+          "governorate": "Menoufia 2025",
+          "question": "0 = 0 × 75 shows the ..... property",
+          "points": 1,
+          "explanation": "Any number times zero equals zero.",
+          "options": [
+            "Zero",
+            "Associative",
+            "Identity property of multiplication",
+            "Commutative"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-2",
+          "number": 2,
+          "governorate": "Giza 2026",
+          "question": "The multiplicative identity plus 4 equals .....",
+          "points": 1,
+          "explanation": "1 + 4 = 5.",
+          "options": [
+            "0",
+            "1",
+            "4",
+            "5"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c2-3",
+          "number": 3,
+          "governorate": "Beni Suef 2026",
+          "question": "6,300 = ..... × 63",
+          "points": 1,
+          "explanation": "63 × 100 = 6,300.",
+          "options": [
+            "1",
+            "10",
+            "100",
+            "1000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-4",
+          "number": 4,
+          "governorate": "Fayoum 2026",
+          "question": "If 9 × 31 = a × 31, then a = .....",
+          "points": 1,
+          "explanation": "By the commutative property: a = 9.",
+          "options": [
+            "9",
+            "40",
+            "31",
+            "1"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-5",
+          "number": 5,
+          "governorate": "Beheira 2026",
+          "question": "3,400 = ..... tens",
+          "points": 1,
+          "explanation": "3,400 = 340 × 10.",
+          "options": [
+            "34",
+            "43",
+            "340",
+            "3400"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-6",
+          "number": 6,
+          "governorate": "Dakahlia 2026",
+          "question": "3 × 20 ..... 30 × 2. The correct sign is",
+          "points": 1,
+          "explanation": "3 × 20 = 60 and 30 × 2 = 60.",
+          "options": [
+            ">",
+            "=",
+            "<",
+            "None of these"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c2-7",
+          "number": 7,
+          "governorate": "Beheira 2026",
+          "question": "6 × (5 × 4) = 6 × 5 × 4. The property used is called the",
+          "points": 1,
+          "explanation": "Moving the parentheses is the associative property.",
+          "options": [
+            "Commutative property",
+            "Identity property of multiplication",
+            "Additive identity",
+            "Associative property"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c2-8",
+          "number": 8,
+          "governorate": "Giza 2026",
+          "question": "Using the commutative and associative properties: 5 × 6 × 4 = .....",
+          "points": 1,
+          "explanation": "5 × 6 = 30, then 30 × 4 = 120.",
+          "options": [
+            "120",
+            "15",
+            "24",
+            "30"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-9",
+          "number": 9,
+          "governorate": "Sharqia 2026",
+          "question": "One pen costs 6 pounds. The price of 100 pens = ..... pounds",
+          "points": 1,
+          "explanation": "6 × 100 = 600 pounds.",
+          "options": [
+            "60",
+            "600",
+            "106",
+            "6000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c2-10",
+          "number": 10,
+          "governorate": "Fayoum 2026",
+          "question": "4 people joined an exhibition and each won 200 pounds. The total amount they won = ..... pounds",
+          "points": 1,
+          "explanation": "4 × 200 = 800 pounds.",
+          "options": [
+            "204",
+            "80",
+            "800",
+            "8000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-11",
+          "number": 11,
+          "governorate": "Gharbia 2026",
+          "question": "A bus holds 60 passengers per trip. The most passengers it can carry in 7 trips = ..... passengers",
+          "points": 1,
+          "explanation": "60 × 7 = 420 passengers.",
+          "options": [
+            "420",
+            "67",
+            "350",
+            "4200"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-12",
+          "number": 12,
+          "governorate": "Sohag 2026",
+          "question": "120 = ..... × 30",
+          "points": 1,
+          "explanation": "4 × 30 = 120.",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c2-13",
+          "number": 13,
+          "governorate": "Aswan 2025",
+          "question": "(10 × 5) × 6 = .....",
+          "points": 1,
+          "explanation": "50 × 6 = 300.",
+          "options": [
+            "240",
+            "300",
+            "110",
+            "90"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c2-14",
+          "number": 14,
+          "governorate": "Beni Suef 2026",
+          "question": "Heba bought 5 meters of fabric at 30 pounds per meter. Heba paid ..... pounds",
+          "points": 1,
+          "explanation": "5 × 30 = 150 pounds.",
+          "options": [
+            "35",
+            "105",
+            "150",
+            "1500"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-15",
+          "number": 15,
+          "governorate": "Cairo 2026",
+          "question": "Mariam walked 500 meters every day for 9 days. The total distance = ..... meters",
+          "points": 1,
+          "explanation": "500 × 9 = 4,500 meters.",
+          "options": [
+            "450",
+            "4,500",
+            "5,009",
+            "45,000"
+          ],
+          "correctIndex": 1
         }
       ]
     }
@@ -20008,6 +23503,2799 @@ window.CURRICULUM_DATA_AR = {
           }
         ]
       }
+    },
+{
+      "id": "u5-l1",
+      "number": "الدرس 1",
+      "title": "مقارنة الأعداد باستخدام الضرب",
+      "subtitle": "أضعاف وأمثال ومرات، ومخطط الشرائط",
+      "concept": "الوحدة الخامسة - عملية الضرب كعلاقة",
+      "parts": [
+        {
+          "id": "part-u5-1-1",
+          "title": "الجزء 1: المقارنة بين عددين باستخدام الضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">مع أمنية 5 جنيهات ومع أخيها يوسف 15 جنيهًا. يمكننا مقارنة العددين 5 و15 بالضرب: نكرر العدد الأصغر (5) عدة مرات متساوية حتى نصل إلى العدد الأكبر (15).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">كيف نقارن؟</h4><div class=\"text-sm text-sky-800\"><p>5 + 5 + 5 = 15، أي أن 3 × 5 = 15.</p><p>15 تساوي <b>3 أضعاف</b> العدد 5.</p><p>إذن: ما مع يوسف يساوي 3 أضعاف ما مع أمنية.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• للتعبير عن المقارنة بالضرب نستخدم الكلمات: <b>أضعاف</b> أو <b>أمثال</b> أو <b>مرات</b>.</p><p>• يمكن التعبير عن مسألة الضرب بالجمع المتكرر: 5 + 5 + 5 = 3 × 5.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 156)",
+            "problem": "مع أمنية 5 جنيهات ومع أخيها يوسف 15 جنيهًا. قارن بين ما معهما باستخدام عملية الضرب.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نكرر العدد 5 حتى نصل إلى 15: 5 + 5 + 5 = 15."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نكتبها ضربًا: 3 × 5 = 15."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "15 تساوي 3 أضعاف العدد 5، فما مع يوسف يساوي 3 أضعاف ما مع أمنية."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-1-1",
+              "question": "15 تساوي ..... أضعاف العدد 3",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "12"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 × 5 = 15، إذن 15 تساوي 5 أضعاف العدد 3."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-1-2",
+          "title": "الجزء 2: حقائق الضرب والجمع المتكرر",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم حقائق الضرب لمعرفة كم مرة يتكرر العدد الأصغر داخل العدد الأكبر، ويمكن كتابة الجمع المتكرر على صورة ضرب.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>أ) 24 و8: 8 × 3 = 24، إذن 24 تساوي 3 أمثال العدد 8.</p><p>ب) 30 و6: 6 × 5 = 30، إذن 30 تساوي 5 مرات العدد 6.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">من الجمع المتكرر إلى الضرب</h4><div class=\"text-sm text-violet-800\"><p>9 + 9 = 2 × 9</p><p>6 + 6 + 6 + 6 + 6 = 5 × 6</p><p>20 = 5 + 5 + 5 + 5، أي 20 = 4 × 5</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 157)",
+            "problem": "قارن بين العددين 24 و8 باستخدام حقائق الضرب.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نبحث عن حقيقة ضرب: 8 × 3 = 24."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "24 تساوي 3 أمثال العدد 8."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-1-2",
+              "question": "11 + 11 + 11 + 11 = 44 مسألة الضرب التي تعبّر عنها هي .....",
+              "options": [
+                "11 × 4 = 44",
+                "11 × 11 = 44",
+                "4 × 4 = 44",
+                "44 × 11 = 4"
+              ],
+              "correctIndex": 0,
+              "explanation": "العدد 11 تكرر 4 مرات، إذن 11 × 4 = 44."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-1-3",
+          "title": "الجزء 3: مخطط الشرائط وإيجاد العدد المجهول",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">مخطط الشرائط يمثل العدد الأكبر بعدد من المربعات المتساوية، في كل مربع العدد الأصغر. عدد المربعات يخبرنا بعدد الأضعاف.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة من الكتاب</h4><div class=\"text-sm text-sky-800\"><p>أ) 5 مربعات في كل منها 4: العدد 20 يساوي 5 أمثال العدد 4.</p><p>ب) 8 مربعات في كل منها 7: العدد 56 يساوي 8 أضعاف العدد 7.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إيجاد العدد المجهول</h4><div class=\"text-sm text-emerald-800\"><p>• 7 أضعاف العدد 6 يساوي 6 × 7 = 42.</p><p>• العدد 18 يساوي 3 أمثال العدد ...: 6 × 3 = 18، إذن العدد 6.</p><p>• العدد 40 يساوي ... أضعاف العدد 4: 4 × 10 = 40، إذن 10.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نصيحة</h4><div class=\"text-sm text-amber-800\"><p>إذا كان العدد الناقص في مسألة الضرب مجهولًا استخدم مثلث حقائق الضرب لإيجاده.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 157)",
+            "problem": "في مخطط الشرائط 8 مربعات في كل منها العدد 7. أكمل: العدد ..... يساوي ..... أضعاف العدد 7.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "عدد المربعات = 8، وكل مربع قيمته 7."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "7 × 8 = 56."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "العدد 56 يساوي 8 أضعاف العدد 7."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-1-3",
+              "question": "العدد 56 يساوي ..... أضعاف العدد 7",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 × 8 = 56، إذن 56 تساوي 8 أضعاف العدد 7."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 1 (مقارنة الأعداد باستخدام الضرب)",
+        "questions": [
+          {
+            "id": "fp-u5-1-1",
+            "question": "4 + 4 + 4 = 4 × .....",
+            "explanation": "العدد 4 تكرر 3 مرات، إذن 4 × 3.",
+            "options": [
+              "3",
+              "4",
+              "12",
+              "16"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-1-2",
+            "question": "7 + 7 = ..... × 7",
+            "explanation": "العدد 7 تكرر مرتين، إذن 2 × 7 = 14.",
+            "options": [
+              "7",
+              "2",
+              "14",
+              "49"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-1-3",
+            "question": "مسألة الضرب التي تُعبّر عن: 44 = 11 + 11 + 11 + 11 هي .....",
+            "explanation": "11 تكرر 4 مرات: 11 × 4 = 44.",
+            "options": [
+              "11 × 11 = 44",
+              "4 × 4 = 44",
+              "11 × 4 = 44",
+              "44 × 4 = 11"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-1-4",
+            "question": "العدد 15 يساوي ..... أضعاف العدد 3",
+            "explanation": "3 × 5 = 15.",
+            "options": [
+              "5",
+              "3",
+              "4",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-1-5",
+            "question": "العدد 18 يساوي ..... أمثال العدد 2",
+            "explanation": "2 × 9 = 18.",
+            "options": [
+              "8",
+              "16",
+              "36",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-1-6",
+            "question": "العدد 36 يساوي ..... مرات العدد 4",
+            "explanation": "4 × 9 = 36.",
+            "options": [
+              "8",
+              "9",
+              "32",
+              "40"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-1-7",
+            "question": "العدد 35 يساوي ..... أضعاف العدد 7",
+            "explanation": "7 × 5 = 35، وفي مخطط الشرائط 5 مربعات في كل منها 7.",
+            "options": [
+              "4",
+              "6",
+              "5",
+              "28"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-1-8",
+            "question": "ضعف العدد 11 هو .....",
+            "explanation": "ضعف العدد 11 = 2 × 11 = 22.",
+            "options": [
+              "22",
+              "11",
+              "12",
+              "121"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-1-9",
+            "question": "العدد الذي 5 أضعافه يساوي 35 هو .....",
+            "explanation": "35 ÷ 5 = 7، لأن 7 × 5 = 35.",
+            "options": [
+              "5",
+              "30",
+              "40",
+              "7"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-1-10",
+            "question": "ارتفاع الباب 8 أقدام وارتفاع المكتب 2 قدم. ارتفاع الباب يساوي ..... أضعاف ارتفاع المكتب",
+            "explanation": "2 × 4 = 8.",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "16"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 1: مقارنة الأعداد باستخدام الضرب",
+        "description": "10 أسئلة من نمط تدريبات سلاح التلميذ على الدرس الأول.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-1-1",
+            "number": 1,
+            "governorate": "قنا 2026",
+            "question": "العدد 10 يساوي ..... أضعاف العدد 2",
+            "points": 1,
+            "explanation": "2 × 5 = 10.",
+            "options": [
+              "5",
+              "4",
+              "8",
+              "20"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-1-2",
+            "number": 2,
+            "governorate": "الجيزة 2026",
+            "question": "العدد 12 يساوي ..... أمثال العدد 2",
+            "points": 1,
+            "explanation": "2 × 6 = 12.",
+            "options": [
+              "5",
+              "10",
+              "6",
+              "24"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-1-3",
+            "number": 3,
+            "governorate": "القاهرة 2026",
+            "question": "العدد 18 يساوي ..... أضعاف العدد 6",
+            "points": 1,
+            "explanation": "6 × 3 = 18.",
+            "options": [
+              "2",
+              "3",
+              "12",
+              "24"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-1-4",
+            "number": 4,
+            "governorate": "الإسكندرية 2026",
+            "question": "العدد 20 يساوي ..... أمثال العدد 5",
+            "points": 1,
+            "explanation": "5 × 4 = 20.",
+            "options": [
+              "3",
+              "15",
+              "25",
+              "4"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-1-5",
+            "number": 5,
+            "governorate": "المنيا 2026",
+            "question": "العدد 48 يساوي 6 أضعاف العدد .....",
+            "points": 1,
+            "explanation": "48 ÷ 6 = 8، لأن 8 × 6 = 48.",
+            "options": [
+              "6",
+              "7",
+              "8",
+              "42"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-1-6",
+            "number": 6,
+            "governorate": "الدقهلية 2026",
+            "question": "العدد 70 يساوي ..... مرات العدد 10",
+            "points": 1,
+            "explanation": "10 × 7 = 70.",
+            "options": [
+              "7",
+              "6",
+              "8",
+              "60"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-1-7",
+            "number": 7,
+            "governorate": "الغربية 2026",
+            "question": "4 أضعاف العدد 12 يساوي .....",
+            "points": 1,
+            "explanation": "12 × 4 = 48.",
+            "options": [
+              "16",
+              "48",
+              "36",
+              "56"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-1-8",
+            "number": 8,
+            "governorate": "أسيوط 2026",
+            "question": "العدد الذي 7 أضعافه يساوي 63 هو .....",
+            "points": 1,
+            "explanation": "63 ÷ 7 = 9، لأن 9 × 7 = 63.",
+            "options": [
+              "8",
+              "56",
+              "70",
+              "9"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-1-9",
+            "number": 9,
+            "governorate": "سوهاج 2026",
+            "question": "تستطيع النملة رفع وزن يعادل 50 ضعف وزن جسمها. إذا كان وزن النملة 5 مليجرام فإن الوزن الذي يمكن رفعه = ..... مليجرام",
+            "points": 1,
+            "explanation": "5 × 50 = 250 مليجرامًا.",
+            "options": [
+              "55",
+              "250",
+              "45",
+              "2500"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-1-10",
+            "number": 10,
+            "governorate": "الشرقية 2026",
+            "question": "في مخطط الشرائط 4 مربعات في كل منها العدد 4. العدد 16 يساوي ..... أضعاف العدد 4",
+            "points": 1,
+            "explanation": "4 × 4 = 16.",
+            "options": [
+              "3",
+              "5",
+              "4",
+              "12"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l2",
+      "number": "الدرس 2",
+      "title": "تكوين معادلات للمقارنة باستخدام الضرب",
+      "subtitle": "من الكلمات إلى الرموز",
+      "concept": "الوحدة الخامسة - عملية الضرب كعلاقة",
+      "parts": [
+        {
+          "id": "part-u5-2-1",
+          "title": "الجزء 1: من الكلمات إلى الرموز",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا تكوين معادلات للمقارنة باستخدام عملية الضرب. نستبدل العدد المجهول في جملة المقارنة بأحد الرموز: (a، b، c، ...). والكلمات (أمثال، أضعاف، مرات) تعني استخدام عملية الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">فمثلًا</h4><div class=\"text-sm text-sky-800\"><p>• 3 أمثال عدد ما تساوي 12: &nbsp; 12 = a × 3</p><p>• عدد ما يساوي 5 أضعاف العدد 7: &nbsp; 7 × 5 = b</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• المعادلة جملة عددية فيها رمز يمثل العدد المجهول.</p><p>• ضعف العدد يعني 2 × العدد.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 161)",
+            "problem": "كوّن معادلة تعبّر عن: 28 تساوي 4 أضعاف عدد ما.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نرمز للعدد المجهول بالرمز a."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "4 أضعاف العدد a تعني 4 × a."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المعادلة: 28 = 4 × a."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-2-1",
+              "question": "المعادلة التي تعبّر عن (عدد ما يساوي 5 أضعاف العدد 7) هي .....",
+              "options": [
+                "b = 7 × 5",
+                "b = 7 + 5",
+                "b = 7 ÷ 5",
+                "5 = b × 7"
+              ],
+              "correctIndex": 0,
+              "explanation": "عدد ما = b، و5 أضعاف العدد 7 تعني 7 × 5."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-2-2",
+          "title": "الجزء 2: كتابة معادلة لجملة مقارنة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نقرأ جملة المقارنة، ونرمز للعدد المجهول بحرف، ثم نكتب المعادلة بالضرب.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة من الكتاب</h4><div class=\"text-sm text-emerald-800\"><p>أ) 28 تساوي 4 أضعاف عدد ما: نرمز للعدد بالرمز a، فتكون المعادلة 28 = 4 × a.</p><p>ب) عدد ما يساوي 3 أمثال العدد 2: نرمز للعدد بالرمز d، فتكون المعادلة d = 3 × 2.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">مثال آخر</h4><div class=\"text-sm text-violet-800\"><p>عدد ما يساوي 9 أضعاف العدد 2: c = 9 × 2.</p><p>10 تساوي 5 أضعاف عدد ما: 10 = 5 × b.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 161)",
+            "problem": "كوّن معادلة تعبّر عن: عدد ما يساوي 3 أمثال العدد 2.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نرمز للعدد المجهول بالرمز d."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "3 أمثال العدد 2 تعني 3 × 2."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المعادلة: d = 3 × 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-2-2",
+              "question": "المعادلة التي تعبّر عن (28 تساوي 4 أضعاف عدد ما) هي .....",
+              "options": [
+                "28 = 4 × a",
+                "28 = 4 + a",
+                "a = 28 × 4",
+                "4 = 28 × a"
+              ],
+              "correctIndex": 0,
+              "explanation": "العدد المجهول a، و4 أضعافه = 4 × a، وهي تساوي 28."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-2-3",
+          "title": "الجزء 3: تكوين معادلة من مسألة كلامية",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسائل الكلامية نرمز للمجهول بحرف يمثل ما نبحث عنه، ثم نكتب معادلة الضرب التي تصف العلاقة. والتعبير اللفظي هو كتابة المعادلة بالكلمات باستخدام (أمثال، أضعاف، مرات).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين</h4><div class=\"text-sm text-sky-800\"><p>نرمز لعدد أقلام ندى بالرمز n، فتكون المعادلة: n = 5 × 3.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">ادّخر مصطفى هذا الشهر 6 أضعاف الشهر السابق</h4><div class=\"text-sm text-emerald-800\"><p>إذا ادّخر هذا الشهر 42 جنيهًا، نرمز لما ادّخره الشهر السابق بالرمز a، فتكون المعادلة: 6 × a = 42.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 162)",
+            "problem": "مع ياسمين 3 أقلام، ومع ندى 5 أضعاف ما مع ياسمين. اكتب معادلة تعبّر عن عدد الأقلام مع ندى.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نرمز لعدد الأقلام مع ندى بالرمز n."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "5 أضعاف ما مع ياسمين = 5 × 3."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المعادلة: n = 5 × 3."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-2-3",
+              "question": "مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين. المعادلة التي تعبّر عن عدد أقلام ندى (n) هي .....",
+              "options": [
+                "n = 5 × 3",
+                "n = 5 + 3",
+                "n = 3 ÷ 5",
+                "3 = n × 5"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 أضعاف ما مع ياسمين = 5 × 3."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 2 (تكوين معادلات للمقارنة)",
+        "questions": [
+          {
+            "id": "fp-u5-2-1",
+            "question": "نرمز للعدد المجهول بالرمز a. المعادلة التي تعبّر عن (عدد ما يساوي 5 أضعاف العدد 6) هي .....",
+            "explanation": "عدد ما = a، و5 أضعاف العدد 6 = 5 × 6.",
+            "options": [
+              "a = 5 × 6",
+              "a = 5 + 6",
+              "a = 6 ÷ 5",
+              "5 = a × 6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-2-2",
+            "question": "المعادلة التي تعبّر عن (27 تساوي 9 أضعاف عدد ما) هي .....",
+            "explanation": "9 أضعاف العدد المجهول b = 9 × b، وتساوي 27.",
+            "options": [
+              "27 = 9 + b",
+              "b = 27 × 9",
+              "27 = 9 × b",
+              "9 = 27 × b"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-2-3",
+            "question": "المعادلة التي تعبّر عن (عدد ما يساوي 7 أضعاف العدد 4) هي .....",
+            "explanation": "عدد ما = c، و7 أضعاف العدد 4 = 7 × 4.",
+            "options": [
+              "c = 7 + 4",
+              "c = 7 × 4",
+              "c = 7 ÷ 4",
+              "7 = c × 4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-2-4",
+            "question": "المعادلة التي تعبّر عن (العدد 12 يساوي ضعف عدد ما) هي .....",
+            "explanation": "ضعف العدد d يعني 2 × d.",
+            "options": [
+              "12 = 2 + d",
+              "d = 12 × 2",
+              "12 = d ÷ 2",
+              "12 = 2 × d"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-2-5",
+            "question": "المعادلة التي تعبّر عن (48 تساوي 6 أضعاف عدد ما) هي .....",
+            "explanation": "6 أضعاف العدد y = 6 × y.",
+            "options": [
+              "48 = 6 × y",
+              "48 = 6 + y",
+              "y = 48 × 6",
+              "6 = 48 × y"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-2-6",
+            "question": "المعادلة التي تعبّر عن (عدد ما يساوي ضعف العدد 7) هي .....",
+            "explanation": "ضعف العدد 7 = 2 × 7.",
+            "options": [
+              "f = 2 + 7",
+              "f = 7 ÷ 2",
+              "f = 2 × 7",
+              "7 = f × 2"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-2-7",
+            "question": "المعادلة التي تعبّر عن (3 أمثال عدد ما تساوي 27) هي .....",
+            "explanation": "3 أمثال العدد x = 3 × x.",
+            "options": [
+              "3 + x = 27",
+              "3 × x = 27",
+              "3 × 27 = x",
+              "x ÷ 3 = 27"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-2-8",
+            "question": "المعادلة التي تعبّر عن (عدد ما يساوي 5 أمثال العدد 10) هي .....",
+            "explanation": "5 أمثال العدد 10 = 5 × 10.",
+            "options": [
+              "a = 5 × 10",
+              "a × 5 = 10",
+              "a = 10 ÷ 5",
+              "a = 10 + 5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-2-9",
+            "question": "التعبير اللفظي الذي يُعبّر عن 12 = 6 × c هو .....",
+            "explanation": "6 × c تعني 6 أمثال العدد c، وهي تساوي 12.",
+            "options": [
+              "12 تساوي 6 زائد العدد c",
+              "c تساوي 6 أمثال العدد 12",
+              "12 تساوي 6 أمثال العدد c",
+              "12 مثل العدد c يساوي 6"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-2-10",
+            "question": "مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين. إذا رمزنا لعدد أقلام ندى بالرمز n فإن المعادلة هي .....",
+            "explanation": "عدد أقلام ندى = 5 × 3.",
+            "options": [
+              "n = 5 + 3",
+              "n = 5 × 3",
+              "n = 3 ÷ 5",
+              "3 = n × 5"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 2: تكوين معادلات للمقارنة",
+        "description": "10 أسئلة من نمط تدريبات سلاح التلميذ على الدرسين 2 و3.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-2-1",
+            "number": 1,
+            "governorate": "قنا 2026",
+            "question": "قرأت مريم 8 صفحات، وقرأت أمل 3 أمثال ما قرأته مريم. إذا رمزنا لعدد صفحات أمل بالرمز m فأي المعادلات تمثل ذلك؟",
+            "points": 1,
+            "explanation": "3 أمثال 8 تعني 3 × 8.",
+            "options": [
+              "m = 3 × 8",
+              "m = 3 + 8",
+              "m × 3 = 8",
+              "8 + 3 = m"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-2-2",
+            "number": 2,
+            "governorate": "الجيزة 2026",
+            "question": "المعادلة التي تُعبّر عن (4 أمثال عدد ما يساوي 8) هي .....",
+            "points": 1,
+            "explanation": "4 أمثال العدد n = 4 × n، وتساوي 8.",
+            "options": [
+              "n − 4 = 8",
+              "n × 8 = 4",
+              "8 × 4 = n",
+              "4 × n = 8"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-2-3",
+            "number": 3,
+            "governorate": "القاهرة 2026",
+            "question": "المعادلة التي تُعبّر عن (72 تساوي 8 أضعاف عدد ما) هي .....",
+            "points": 1,
+            "explanation": "8 أضعاف العدد a = 8 × a، وتساوي 72.",
+            "options": [
+              "72 = 8 + a",
+              "72 = 8 × a",
+              "a = 72 × 8",
+              "8 = 72 × a"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-2-4",
+            "number": 4,
+            "governorate": "قنا 2026",
+            "question": "لدى أحمد 18 قلمًا، وهي 3 أضعاف عدد الأقلام مع يوسف. المعادلة التي تمثل ذلك (a عدد أقلام يوسف) هي .....",
+            "points": 1,
+            "explanation": "3 أضعاف ما مع يوسف = 3 × a، وهي تساوي 18.",
+            "options": [
+              "18 = 3 + a",
+              "a = 18 × 3",
+              "18 = 3 × a",
+              "3 = 18 × a"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-2-5",
+            "number": 5,
+            "governorate": "القليوبية 2026",
+            "question": "مع ندى 6 حبات مانجو، ومع سلمى 18 حبة. المعادلة التي تعبّر عن (كم مرة يماثل ما مع سلمى ما مع ندى؟) هي .....",
+            "points": 1,
+            "explanation": "ما مع سلمى يساوي a مرة ما مع ندى: 6 × a = 18.",
+            "options": [
+              "6 × a = 18",
+              "6 + a = 18",
+              "a = 6 × 18",
+              "18 × a = 6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-2-6",
+            "number": 6,
+            "governorate": "الإسكندرية 2026",
+            "question": "المعادلة التي تُعبّر عن (25 تساوي 5 أضعاف عدد ما) هي .....",
+            "points": 1,
+            "explanation": "5 أضعاف العدد a = 5 × a.",
+            "options": [
+              "25 = 5 + a",
+              "a = 25 × 5",
+              "25 = 5 × a",
+              "5 = 25 × a"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-2-7",
+            "number": 7,
+            "governorate": "المنوفية 2025",
+            "question": "التعبير اللفظي الذي يُعبّر عن x = 4 × 7 هو .....",
+            "points": 1,
+            "explanation": "4 × 7 تعني 4 أضعاف العدد 7.",
+            "options": [
+              "عدد ما يساوي 4 زائد 7",
+              "عدد ما يساوي 4 أضعاف العدد 7",
+              "العدد 4 يساوي 7 أضعاف عدد ما",
+              "عدد ما يساوي 7 ناقص 4"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-2-8",
+            "number": 8,
+            "governorate": "الغربية 2026",
+            "question": "سعر القلم 8 جنيهات وسعر الكتاب ضعف سعر القلم. إذا رمزنا لسعر الكتاب بالرمز b فإن المعادلة هي .....",
+            "points": 1,
+            "explanation": "ضعف سعر القلم = 2 × 8.",
+            "options": [
+              "b = 2 + 8",
+              "b = 8 ÷ 2",
+              "2 = b × 8",
+              "b = 2 × 8"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-2-9",
+            "number": 9,
+            "governorate": "الدقهلية 2026",
+            "question": "جرت شيرين حول الملعب 4 مرات، وجرت مريم ضعف عدد مرات شيرين. المعادلة التي تعبّر عن عدد مرات مريم (k) هي .....",
+            "points": 1,
+            "explanation": "ضعف 4 = 2 × 4.",
+            "options": [
+              "k = 2 × 4",
+              "k = 2 + 4",
+              "k = 4 ÷ 2",
+              "4 = k × 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-2-10",
+            "number": 10,
+            "governorate": "المنيا 2026",
+            "question": "المعادلة التي تُعبّر عن (24 تساوي 4 أضعاف عدد ما) هي .....",
+            "points": 1,
+            "explanation": "4 أضعاف العدد d = 4 × d.",
+            "options": [
+              "24 = 4 + d",
+              "d = 24 × 4",
+              "24 = 4 × d",
+              "4 = 24 × d"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l3",
+      "number": "الدرس 3",
+      "title": "حل معادلات للمقارنة باستخدام الضرب",
+      "subtitle": "إيجاد قيمة الرمز المجهول والتحقق من الحل",
+      "concept": "الوحدة الخامسة - عملية الضرب كعلاقة",
+      "parts": [
+        {
+          "id": "part-u5-3-1",
+          "title": "الجزء 1: ما معنى حل المعادلة؟ المجهول حاصل الضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>حل المعادلة</b> هو إيجاد قيمة الرمز المجهول الذي يجعل المعادلة صحيحة. إذا كان الرمز المجهول في المعادلة هو <b>حاصل الضرب</b> فإننا نستخدم عملية <b>الضرب</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>• b = 7 × 5، إذن b = 35.</p><p>• f = 2 × 6، إذن f = 12.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">للتحقق من صحة الحل</h4><div class=\"text-sm text-amber-800\"><p>عوّض بقيمة المجهول في المعادلة الأصلية، فإذا تساوى طرفاها كان الحل صحيحًا.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 162)",
+            "problem": "أوجد قيمة الرمز المجهول في كل من المعادلات: f = 2 × 6.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "المجهول f هو حاصل الضرب، فنستخدم الضرب."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "f = 2 × 6."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "f = 12."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-3-1",
+              "question": "إذا كان: f = 2 × 6 فإن قيمة f تساوي .....",
+              "options": [
+                "8",
+                "12",
+                "26",
+                "3"
+              ],
+              "correctIndex": 1,
+              "explanation": "المجهول هو حاصل الضرب: f = 2 × 6 = 12."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-3-2",
+          "title": "الجزء 2: المجهول أحد عوامل الضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">إذا كان الرمز المجهول في المعادلة هو <b>أحد عوامل الضرب</b> فإننا نستخدم عملية <b>القسمة</b>: نقسم حاصل الضرب على العامل المعلوم.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>• 3 × a = 12: &nbsp; a = 12 ÷ 3 = 4.</p><p>• a × 7 = 42: &nbsp; a = 42 ÷ 7 = 6.</p><p>• 55 = 5 × c: &nbsp; c = 55 ÷ 5 = 11.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لا تنسَ</h4><div class=\"text-sm text-amber-800\"><p>إذا كان المجهول حاصل الضرب فاضرب، وإذا كان أحد العوامل فاقسم.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 162)",
+            "problem": "أوجد قيمة الرمز المجهول في المعادلة: a × 7 = 42.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "المجهول a هو أحد العوامل، فنستخدم القسمة."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "a = 42 ÷ 7."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "a = 6."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-3-2",
+              "question": "قيمة a في المعادلة a × 7 = 42 تساوي .....",
+              "options": [
+                "35",
+                "6",
+                "49",
+                "294"
+              ],
+              "correctIndex": 1,
+              "explanation": "a = 42 ÷ 7 = 6."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-3-3",
+          "title": "الجزء 3: كتابة المعادلة وحلها في المسائل الكلامية",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسائل الكلامية نكتب معادلة الضرب، ثم نحلها، ثم نكتب الجواب بجملة كاملة.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما معها</h4><div class=\"text-sm text-sky-800\"><p>المعادلة: n = 5 × 3، والحل: n = 15.</p><p>وبالتالي فإن: عدد الأقلام مع ندى = 15 قلمًا.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: ادّخار مصطفى</h4><div class=\"text-sm text-emerald-800\"><p>ادّخر هذا الشهر 42 جنيهًا وهي 6 أضعاف ما ادّخره الشهر السابق (a): 6 × a = 42.</p><p>a = 42 ÷ 6 = 7.</p><p>وبالتالي فإن: المبلغ الذي ادّخره الشهر السابق = 7 جنيهات.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 162)",
+            "problem": "ادّخر مصطفى هذا الشهر 6 أضعاف ما ادّخره الشهر السابق. فإذا ادّخر هذا الشهر 42 جنيهًا، فما المبلغ الذي ادّخره الشهر السابق؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نرمز للمبلغ السابق بالرمز a: 6 × a = 42."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "a = 42 ÷ 6 = 7."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "المبلغ الذي ادّخره الشهر السابق = 7 جنيهات."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-3-3",
+              "question": "ادّخر مصطفى هذا الشهر 42 جنيهًا، وهي 6 أضعاف ما ادّخره الشهر السابق. المبلغ الذي ادّخره الشهر السابق = ..... جنيهات",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "36"
+              ],
+              "correctIndex": 1,
+              "explanation": "6 × a = 42، إذن a = 42 ÷ 6 = 7."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 3 (حل معادلات للمقارنة)",
+        "questions": [
+          {
+            "id": "fp-u5-3-1",
+            "question": "إذا كان: 4 × 3 = a فإن قيمة a تساوي .....",
+            "explanation": "a = 4 × 3 = 12.",
+            "options": [
+              "12",
+              "7",
+              "34",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-3-2",
+            "question": "قيمة n في المعادلة 3 × n = 21 تساوي .....",
+            "explanation": "n = 21 ÷ 3 = 7.",
+            "options": [
+              "6",
+              "18",
+              "7",
+              "63"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-3-3",
+            "question": "قيمة b في المعادلة b × 7 = 35 تساوي .....",
+            "explanation": "b = 35 ÷ 7 = 5.",
+            "options": [
+              "4",
+              "5",
+              "28",
+              "42"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-3-4",
+            "question": "إذا كان: 7 × 8 = m فإن قيمة m تساوي .....",
+            "explanation": "m = 7 × 8 = 56.",
+            "options": [
+              "15",
+              "54",
+              "64",
+              "56"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-3-5",
+            "question": "قيمة c في المعادلة 2 × c = 16 تساوي .....",
+            "explanation": "c = 16 ÷ 2 = 8.",
+            "options": [
+              "8",
+              "6",
+              "14",
+              "32"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-3-6",
+            "question": "قيمة f في المعادلة f × 6 = 12 تساوي .....",
+            "explanation": "f = 12 ÷ 6 = 2.",
+            "options": [
+              "6",
+              "3",
+              "2",
+              "72"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-3-7",
+            "question": "إذا كان: 5 × 6 = z فإن قيمة z تساوي .....",
+            "explanation": "z = 5 × 6 = 30.",
+            "options": [
+              "11",
+              "30",
+              "25",
+              "56"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-3-8",
+            "question": "قيمة a في المعادلة 4 × a = 36 تساوي .....",
+            "explanation": "a = 36 ÷ 4 = 9.",
+            "options": [
+              "9",
+              "8",
+              "32",
+              "40"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-3-9",
+            "question": "قيمة d في المعادلة d × 9 = 90 تساوي .....",
+            "explanation": "d = 90 ÷ 9 = 10.",
+            "options": [
+              "9",
+              "81",
+              "10",
+              "99"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-3-10",
+            "question": "إذا كان: 45 = b × 9 فإن قيمة b تساوي .....",
+            "explanation": "b = 45 ÷ 9 = 5.",
+            "options": [
+              "6",
+              "5",
+              "9",
+              "10"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 3: حل معادلات للمقارنة",
+        "description": "10 أسئلة من امتحانات الإدارات التعليمية ونمط سلاح التلميذ.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-3-1",
+            "number": 1,
+            "governorate": "الدقهلية 2026",
+            "question": "إذا كان: b × 2 = 14 فإن قيمة b = .....",
+            "points": 1,
+            "explanation": "b = 14 ÷ 2 = 7.",
+            "options": [
+              "9",
+              "7",
+              "8",
+              "6"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-3-2",
+            "number": 2,
+            "governorate": "المنوفية 2026",
+            "question": "إذا كان: 40 = a × 8 فإن قيمة a = .....",
+            "points": 1,
+            "explanation": "a = 40 ÷ 8 = 5.",
+            "options": [
+              "8",
+              "32",
+              "48",
+              "5"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-3-3",
+            "number": 3,
+            "governorate": "الغربية 2026",
+            "question": "قيمة c في المعادلة: 30 = 5 × c تساوي .....",
+            "points": 1,
+            "explanation": "c = 30 ÷ 5 = 6.",
+            "options": [
+              "3",
+              "4",
+              "6",
+              "5"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-3-4",
+            "number": 4,
+            "governorate": "الإسكندرية 2026",
+            "question": "إذا كان: a × 7 = 63 فإن قيمة a = .....",
+            "points": 1,
+            "explanation": "a = 63 ÷ 7 = 9.",
+            "options": [
+              "9",
+              "6",
+              "7",
+              "8"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-3-5",
+            "number": 5,
+            "governorate": "الفيوم 2026",
+            "question": "قيمة المجهول في المعادلة: 10 × m = 50 تساوي .....",
+            "points": 1,
+            "explanation": "m = 50 ÷ 10 = 5.",
+            "options": [
+              "15",
+              "5",
+              "51",
+              "100"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-3-6",
+            "number": 6,
+            "governorate": "البحيرة 2026",
+            "question": "قيمة h في المعادلة 4 × h = 16 تساوي .....",
+            "points": 1,
+            "explanation": "h = 16 ÷ 4 = 4.",
+            "options": [
+              "3",
+              "12",
+              "4",
+              "64"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-3-7",
+            "number": 7,
+            "governorate": "القاهرة 2026",
+            "question": "قيمة a في المعادلة a × 2 = 22 تساوي .....",
+            "points": 1,
+            "explanation": "a = 22 ÷ 2 = 11.",
+            "options": [
+              "10",
+              "20",
+              "44",
+              "11"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-3-8",
+            "number": 8,
+            "governorate": "قنا 2026",
+            "question": "لدى أحمد 18 قلمًا، وهي 3 أضعاف عدد الأقلام مع يوسف. عدد الأقلام مع يوسف = ..... أقلام",
+            "points": 1,
+            "explanation": "3 × a = 18، إذن a = 18 ÷ 3 = 6.",
+            "options": [
+              "6",
+              "3",
+              "15",
+              "54"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-3-9",
+            "number": 9,
+            "governorate": "القليوبية 2026",
+            "question": "مع ندى 6 حبات مانجو ومع سلمى 18 حبة. ما معنى ما مع سلمى بالنسبة لما مع ندى؟ يساوي ..... أمثاله",
+            "points": 1,
+            "explanation": "6 × a = 18، إذن a = 18 ÷ 6 = 3.",
+            "options": [
+              "2",
+              "3",
+              "4",
+              "12"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-3-10",
+            "number": 10,
+            "governorate": "أسيوط 2026",
+            "question": "فندق من 30 طابقًا يساوي 5 أضعاف عدد طوابق المبنى المجاور له. عدد طوابق المبنى المجاور = ..... طوابق",
+            "points": 1,
+            "explanation": "30 = 5 × m، إذن m = 30 ÷ 5 = 6.",
+            "options": [
+              "5",
+              "25",
+              "6",
+              "35"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l4",
+      "number": "الدرس 4",
+      "title": "خواص عملية الضرب",
+      "subtitle": "الإبدال والعنصر المحايد الضربي والضرب في صفر",
+      "concept": "الوحدة الخامسة - خواص الضرب",
+      "parts": [
+        {
+          "id": "part-u5-4-1",
+          "title": "الجزء 1: خاصية الإبدال",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية الإبدال:</b> عند ضرب أي عددين بأي ترتيب فإن ناتج الضرب لا يتغير. ويمكن التحقق بالمصفوفات: 3 صفوف في كل منها 4 مربعات تعطي نفس عدد المربعات لـ 4 صفوف في كل منها 3 مربعات.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>3 × 4 = 12، و 4 × 3 = 12.</p><p>وبالتالي فإن: 3 × 4 = 4 × 3.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكّر</h4><div class=\"text-sm text-amber-800\"><p>الإبدال يغيّر ترتيب العددين ولا يغيّر الناتج.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 168)",
+            "problem": "أوجد ناتج 3 × 4 و 4 × 3 باستخدام المصفوفات، ثم قارن بين الناتجين.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "المصفوفة الأولى: 3 صفوف في كل صف 4 مربعات، إذن 3 × 4 = 12."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "المصفوفة الثانية: 4 صفوف في كل صف 3 مربعات، إذن 4 × 3 = 12."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "3 × 4 = 4 × 3 = 12، وهذه خاصية الإبدال."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-4-1",
+              "question": "أي مما يلي يمثل خاصية الإبدال؟",
+              "options": [
+                "6 × 5 = 5 × 6",
+                "6 × 5 = 6 + 5",
+                "6 × 1 = 6",
+                "6 × 0 = 0"
+              ],
+              "correctIndex": 0,
+              "explanation": "في خاصية الإبدال نغيّر ترتيب العددين فيبقى الناتج نفسه: 6 × 5 = 5 × 6."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-4-2",
+          "title": "الجزء 2: العنصر المحايد الضربي",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية العنصر المحايد الضربي:</b> عند ضرب أي عدد في 1 فإن ناتج الضرب يكون نفس العدد. أي أن <b>العنصر المحايد الضربي هو 1</b>.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>4 × 1 = 4، &nbsp; 12 × 1 = 12، &nbsp; 46 × 1 = 46.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 168)",
+            "problem": "أكمل مع ذكر اسم الخاصية: 46 × 1 = .....",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "ضرب أي عدد في 1 يعطي نفس العدد."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "46 × 1 = 46، واسم الخاصية: العنصر المحايد الضربي."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-4-2",
+              "question": "46 × 1 = .....",
+              "options": [
+                "1",
+                "47",
+                "46",
+                "0"
+              ],
+              "correctIndex": 2,
+              "explanation": "عند ضرب أي عدد في 1 يكون الناتج نفس العدد: 46 × 1 = 46."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-4-3",
+          "title": "الجزء 3: خاصية الضرب في صفر",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية الضرب في صفر:</b> عند ضرب أي عدد في 0 فإن ناتج الضرب يكون صفرًا (0).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>6 × 0 = 0، &nbsp; 0 × 15 = 0، &nbsp; 19 × 0 = 0.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>ناتج ضرب أي عدد في صفر يكون صفرًا وليس نفس العدد. فمثلًا: 2 × 0 = 0 وليست 2.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 168)",
+            "problem": "أكمل مع ذكر اسم الخاصية: 19 × 0 = .....",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "ضرب أي عدد في صفر يعطي صفرًا."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "19 × 0 = 0، واسم الخاصية: الضرب في صفر."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-4-3",
+              "question": "19 × 0 = .....",
+              "options": [
+                "19",
+                "1",
+                "0",
+                "190"
+              ],
+              "correctIndex": 2,
+              "explanation": "ناتج ضرب أي عدد في صفر يكون صفرًا: 19 × 0 = 0."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 4 (خواص الضرب)",
+        "questions": [
+          {
+            "id": "fp-u5-4-1",
+            "question": "4 × 0 = .....",
+            "explanation": "ناتج ضرب أي عدد في صفر يكون صفرًا.",
+            "options": [
+              "4",
+              "1",
+              "0",
+              "40"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-4-2",
+            "question": "12 × 1 = .....",
+            "explanation": "ضرب أي عدد في 1 يعطي نفس العدد.",
+            "options": [
+              "1",
+              "12",
+              "13",
+              "0"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-4-3",
+            "question": "1 × 758 = .....",
+            "explanation": "ضرب أي عدد في 1 يعطي نفس العدد.",
+            "options": [
+              "758",
+              "1",
+              "759",
+              "0"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-4-4",
+            "question": "6 × ..... = 4 × 6",
+            "explanation": "بخاصية الإبدال: 6 × 4 = 4 × 6.",
+            "options": [
+              "6",
+              "24",
+              "10",
+              "4"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-4-5",
+            "question": "..... × 3 = 3 × 7",
+            "explanation": "بخاصية الإبدال: 7 × 3 = 3 × 7.",
+            "options": [
+              "3",
+              "7",
+              "21",
+              "10"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-4-6",
+            "question": "5 × a = 7 × 5، فإن قيمة a تساوي .....",
+            "explanation": "بخاصية الإبدال: 5 × 7 = 7 × 5، إذن a = 7.",
+            "options": [
+              "5",
+              "35",
+              "7",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-4-7",
+            "question": "48 × y = 0، فإن قيمة y تساوي .....",
+            "explanation": "لا يكون ناتج الضرب صفرًا إلا إذا كان أحد العاملين صفرًا، إذن y = 0.",
+            "options": [
+              "0",
+              "1",
+              "48",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-4-8",
+            "question": "f × 31 = 31، فإن قيمة f تساوي .....",
+            "explanation": "العنصر المحايد الضربي هو 1: 1 × 31 = 31.",
+            "options": [
+              "0",
+              "31",
+              "62",
+              "1"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-4-9",
+            "question": "اسم الخاصية في: 75 × 0 = 0 هو .....",
+            "explanation": "أي عدد مضروب في صفر يعطي صفرًا، وهذه خاصية الضرب في صفر.",
+            "options": [
+              "الإبدال",
+              "الضرب في صفر",
+              "العنصر المحايد الضربي",
+              "الدمج"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-4-10",
+            "question": "اسم الخاصية في: 45 × 1 = 45 هو .....",
+            "explanation": "أي عدد مضروب في 1 يعطي نفس العدد، وهذه خاصية العنصر المحايد الضربي.",
+            "options": [
+              "الإبدال",
+              "الضرب في صفر",
+              "العنصر المحايد الضربي",
+              "الدمج"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 4: خواص الضرب",
+        "description": "10 أسئلة على خاصية الإبدال والعنصر المحايد الضربي والضرب في صفر.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-4-1",
+            "number": 1,
+            "governorate": "ص 171",
+            "question": "26 × 14 = 14 × 26 تُسمّى خاصية .....",
+            "points": 1,
+            "explanation": "تغيير ترتيب العددين دون تغيّر الناتج هو خاصية الإبدال.",
+            "options": [
+              "الإبدال",
+              "الضرب في صفر",
+              "العنصر المحايد الضربي",
+              "الدمج"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-4-2",
+            "number": 2,
+            "governorate": "ص 171",
+            "question": "العنصر المحايد الضربي هو .....",
+            "points": 1,
+            "explanation": "العنصر المحايد الضربي هو 1.",
+            "options": [
+              "0",
+              "9",
+              "1",
+              "10"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-4-3",
+            "number": 3,
+            "governorate": "ص 171",
+            "question": "0 = 99 × 0 تُسمّى خاصية .....",
+            "points": 1,
+            "explanation": "أي عدد مضروب في صفر يساوي صفرًا.",
+            "options": [
+              "الإبدال",
+              "الضرب في صفر",
+              "العنصر المحايد الضربي",
+              "الدمج"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-4-4",
+            "number": 4,
+            "governorate": "ص 171",
+            "question": "3 × 9 ..... 9 × 3: العلامة المناسبة هي",
+            "points": 1,
+            "explanation": "بخاصية الإبدال: 3 × 9 = 9 × 3.",
+            "options": [
+              ">",
+              "<",
+              "غير ذلك",
+              "="
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-4-5",
+            "number": 5,
+            "governorate": "ص 171",
+            "question": "العنصر المحايد الضربي مضافًا إليه 9 يساوي .....",
+            "points": 1,
+            "explanation": "1 + 9 = 10.",
+            "options": [
+              "0",
+              "10",
+              "1",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-4-6",
+            "number": 6,
+            "governorate": "ص 171",
+            "question": "أي الجمل التالية غير صحيحة؟",
+            "points": 1,
+            "explanation": "7 × 0 = 0 وليست 7.",
+            "options": [
+              "7 × 0 = 7",
+              "3 × 0 = 0",
+              "5 × 1 = 1 × 5",
+              "3 × 1 = 3"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-4-7",
+            "number": 7,
+            "governorate": "ص 171",
+            "question": "العنصر المحايد الجمعي مضروبًا في العنصر المحايد الضربي يساوي .....",
+            "points": 1,
+            "explanation": "العنصر المحايد الجمعي هو 0، والضربي هو 1، و 0 × 1 = 0.",
+            "options": [
+              "1",
+              "10",
+              "0",
+              "100"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-4-8",
+            "number": 8,
+            "governorate": "ص 170",
+            "question": "9,248 × 1 = .....",
+            "points": 1,
+            "explanation": "أي عدد مضروب في 1 يساوي نفس العدد.",
+            "options": [
+              "1",
+              "9,249",
+              "0",
+              "9,248"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-4-9",
+            "number": 9,
+            "governorate": "ص 172",
+            "question": "اشترى خالد 3 صناديق من الكعك، في كل صندوق 8 قطع. عدد قطع الكعك = ..... قطعة",
+            "points": 1,
+            "explanation": "3 × 8 = 24، وبالإبدال 8 × 3 = 24.",
+            "options": [
+              "24",
+              "11",
+              "21",
+              "38"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-4-10",
+            "number": 10,
+            "governorate": "ص 172",
+            "question": "في المعادلات: a × 1 = 5 ، a × 100 = b ، b × c = 0 ، قيمة c تساوي .....",
+            "points": 1,
+            "explanation": "a = 5، و b = 500، ولا يكون 500 × c = 0 إلا إذا c = 0.",
+            "options": [
+              "1",
+              "0",
+              "5",
+              "500"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l5",
+      "number": "الدرس 5",
+      "title": "أنماط الضرب في 10 و 100 و 1,000",
+      "subtitle": "إضافة الأصفار إلى ناتج الضرب",
+      "concept": "الوحدة الخامسة - خواص الضرب",
+      "parts": [
+        {
+          "id": "part-u5-5-1",
+          "title": "الجزء 1: النمط في الضرب في 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا استخدام حقائق الضرب والأنماط لإيجاد ناتج ضرب عدد في 10 أو 100 أو 1,000. نبدأ بحقيقة الضرب الأساسية: 1 × 5 = 5.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الضرب في 10</h4><div class=\"text-sm text-sky-800\"><p>10 × 5 = 50: نضع <b>صفرًا واحدًا</b> على يمين العدد في ناتج الضرب.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نلاحظ</h4><div class=\"text-sm text-amber-800\"><p>كل ناتج ضرب يساوي 10 أضعاف (أمثال) ناتج الضرب الذي يسبقه.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 169)",
+            "problem": "أكمل: 9 × 10 = .....",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "حقيقة الضرب الأساسية: 9 × 1 = 9."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نضع صفرًا واحدًا على يمين العدد."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "9 × 10 = 90."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-5-1",
+              "question": "9 × 10 = .....",
+              "options": [
+                "19",
+                "90",
+                "900",
+                "10"
+              ],
+              "correctIndex": 1,
+              "explanation": "نضع صفرًا واحدًا على يمين 9: 9 × 10 = 90."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-5-2",
+          "title": "الجزء 2: الضرب في 100 و 1,000",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">النمط يستمر عند الضرب في 100 وفي 1,000.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">النمط</h4><div class=\"text-sm text-emerald-800\"><p>1 × 5 = 5</p><p>10 × 5 = 50 &nbsp; (صفر واحد)</p><p>100 × 5 = 500 &nbsp; (صفران)</p><p>1,000 × 5 = 5,000 &nbsp; (ثلاثة أصفار)</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">القاعدة</h4><div class=\"text-sm text-amber-800\"><p>عدد الأصفار في ناتج الضرب = عدد الأصفار في العدد 10 أو 100 أو 1,000 (بالإضافة إلى أصفار العدد الآخر إن وُجدت).</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 169)",
+            "problem": "أكمل: 11 × 1,000 = .....  و  3 × 100 = .....",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "عند الضرب في 1,000 نضع ثلاثة أصفار: 11 × 1,000 = 11,000."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "عند الضرب في 100 نضع صفرين: 3 × 100 = 300."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-5-2",
+              "question": "11 × 1,000 = .....",
+              "options": [
+                "1,100",
+                "110,000",
+                "11,000",
+                "1,011"
+              ],
+              "correctIndex": 2,
+              "explanation": "نضع ثلاثة أصفار على يمين 11: 11 × 1,000 = 11,000."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-5-3",
+          "title": "الجزء 3: إيجاد العدد المجهول باستخدام النمط",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم النمط لإيجاد العدد المجهول في معادلات الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>7 × a = 700: لأن 7 × 100 = 700 فإن a = 100.</p><p>12 × b = 120: لأن 12 × 10 = 120 فإن b = 10.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">اكتشف الخطأ</h4><div class=\"text-sm text-rose-800\"><p>يقول أحمد: 5 × 1,000 = 500. والصحيح: 5 × 1,000 = 5,000 لأننا نضع ثلاثة أصفار لا صفرين.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 169)",
+            "problem": "إذا كان: 7 × a = 700 ، فما قيمة a؟  وإذا كان: 12 × b = 120 ، فما قيمة b؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "لأن 7 × 100 = 700 فإن a = 100."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "لأن 12 × 10 = 120 فإن b = 10."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-5-3",
+              "question": "إذا كان: 7 × a = 700 فإن قيمة a = .....",
+              "options": [
+                "10",
+                "1,000",
+                "7",
+                "100"
+              ],
+              "correctIndex": 3,
+              "explanation": "7 × 100 = 700، إذن a = 100."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 5 (أنماط الضرب في 10 و 100 و 1,000)",
+        "questions": [
+          {
+            "id": "fp-u5-5-1",
+            "question": "3 × 10 = .....",
+            "explanation": "نضع صفرًا واحدًا: 30.",
+            "options": [
+              "13",
+              "30",
+              "300",
+              "3"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-5-2",
+            "question": "10 × 22 = .....",
+            "explanation": "نضع صفرًا على يمين 22: 220.",
+            "options": [
+              "220",
+              "32",
+              "2",
+              "2200"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-5-3",
+            "question": "100 × 4 = .....",
+            "explanation": "نضع صفرين على يمين 4: 400.",
+            "options": [
+              "104",
+              "40",
+              "400",
+              "4000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-5-4",
+            "question": "16 × 100 = .....",
+            "explanation": "نضع صفرين على يمين 16: 1,600.",
+            "options": [
+              "160",
+              "1,600",
+              "16,000",
+              "116"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-5-5",
+            "question": "8 × 1,000 = .....",
+            "explanation": "نضع ثلاثة أصفار على يمين 8: 8,000.",
+            "options": [
+              "8,000",
+              "800",
+              "80,000",
+              "1,008"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-5-6",
+            "question": "456 × 100 = .....",
+            "explanation": "نضع صفرين على يمين 456: 45,600.",
+            "options": [
+              "4,560",
+              "456,000",
+              "45,600",
+              "556"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-5-7",
+            "question": "523 × 10 = .....",
+            "explanation": "نضع صفرًا على يمين 523: 5,230.",
+            "options": [
+              "533",
+              "52,300",
+              "523",
+              "5,230"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-5-8",
+            "question": "6 × 10,000 = .....",
+            "explanation": "نضع أربعة أصفار على يمين 6: 60,000.",
+            "options": [
+              "6,000",
+              "60,000",
+              "600,000",
+              "10,006"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-5-9",
+            "question": "..... × 7 = 700",
+            "explanation": "7 × 100 = 700.",
+            "options": [
+              "100",
+              "10",
+              "1000",
+              "70"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-5-10",
+            "question": "15 × ..... = 15,000",
+            "explanation": "15 × 1,000 = 15,000.",
+            "options": [
+              "100",
+              "10",
+              "1,000",
+              "10,000"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 5: أنماط الضرب في 10 و 100 و 1,000",
+        "description": "10 أسئلة على الضرب في 10 و 100 و 1,000 وإيجاد المجهول.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-5-1",
+            "number": 1,
+            "governorate": "ص 169",
+            "question": "9 × 10 = .....",
+            "points": 1,
+            "explanation": "9 × 10 = 90.",
+            "options": [
+              "19",
+              "900",
+              "90",
+              "9"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-5-2",
+            "number": 2,
+            "governorate": "ص 169",
+            "question": "3 × 100 = .....",
+            "points": 1,
+            "explanation": "3 × 100 = 300.",
+            "options": [
+              "30",
+              "300",
+              "3000",
+              "103"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-5-3",
+            "number": 3,
+            "governorate": "ص 171",
+            "question": "153 × 1,000 = .....",
+            "points": 1,
+            "explanation": "نضع ثلاثة أصفار على يمين 153.",
+            "options": [
+              "153,000",
+              "15,300",
+              "1,530,000",
+              "1,153"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-5-4",
+            "number": 4,
+            "governorate": "ص 171",
+            "question": "قيمة المجهول في المعادلة: ..... × 8 = 8,000 هي",
+            "points": 1,
+            "explanation": "1,000 × 8 = 8,000.",
+            "options": [
+              "100",
+              "10",
+              "10,000",
+              "1,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-5-5",
+            "number": 5,
+            "governorate": "ص 171",
+            "question": "9 × ..... = 9,000",
+            "points": 1,
+            "explanation": "9 × 1,000 = 9,000.",
+            "options": [
+              "100",
+              "1,000",
+              "10",
+              "10,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-5-6",
+            "number": 6,
+            "governorate": "ص 171",
+            "question": "..... × 10 = 80",
+            "points": 1,
+            "explanation": "8 × 10 = 80.",
+            "options": [
+              "80",
+              "18",
+              "8",
+              "800"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-5-7",
+            "number": 7,
+            "governorate": "ص 171",
+            "question": "19 × ..... = 1,900",
+            "points": 1,
+            "explanation": "19 × 100 = 1,900.",
+            "options": [
+              "100",
+              "10",
+              "1000",
+              "190"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-5-8",
+            "number": 8,
+            "governorate": "ص 171",
+            "question": "35 × ..... = 3,500",
+            "points": 1,
+            "explanation": "35 × 100 = 3,500.",
+            "options": [
+              "10",
+              "100",
+              "1000",
+              "10000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-5-9",
+            "number": 9,
+            "governorate": "ص 172",
+            "question": "اشترى أبانوب 6 شنط، سعر الشنطة الواحدة 100 جنيه. إجمالي ما دفعه = ..... جنيه",
+            "points": 1,
+            "explanation": "6 × 100 = 600 جنيه.",
+            "options": [
+              "106",
+              "60",
+              "6000",
+              "600"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-5-10",
+            "number": 10,
+            "governorate": "ص 172",
+            "question": "في كل خلية نحل ملكة واحدة تضع 4,000 بيضة يوميًا. إجمالي عدد البيض في 10 خلايا = ..... بيضة",
+            "points": 1,
+            "explanation": "10 × 4,000 = 40,000 بيضة.",
+            "options": [
+              "40,000",
+              "4,010",
+              "400,000",
+              "4,000"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l6",
+      "number": "الدرس 6",
+      "title": "خاصية الدمج في الضرب",
+      "subtitle": "تغيير مكان الأقواس لا يغيّر الناتج",
+      "concept": "الوحدة الخامسة - خواص الضرب",
+      "parts": [
+        {
+          "id": "part-u5-6-1",
+          "title": "الجزء 1: ما هي خاصية الدمج؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في قطار سريع بمدينة الملاهي 6 عربات، في كل عربة صفان من الكراسي، وفي كل صف 4 أشخاص. لإيجاد عدد الأشخاص نضرب 6 × 2 × 4 بإحدى طريقتين:</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الطريقة الأولى</h4><div class=\"text-sm text-sky-800\"><p>(6 × 2) × 4 = 12 × 4 = 48.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الطريقة الثانية</h4><div class=\"text-sm text-emerald-800\"><p>6 × (2 × 4) = 6 × 8 = 48.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نستنتج</h4><div class=\"text-sm text-amber-800\"><p>عند ضرب أي 3 أعداد فإن حاصل الضرب لا يتغير بتغيير مكان الأقواس. وهذه <b>خاصية الدمج</b>.</p><p>6 × (2 × 4) = (6 × 2) × 4 = 48 شخصًا.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 174)",
+            "problem": "قطار سريع من 6 عربات، في كل عربة صفان، وفي كل صف 4 أشخاص. كم شخصًا يركب القطار؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نكتب العملية: 6 × 2 × 4."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "الطريقة الأولى: (6 × 2) × 4 = 12 × 4 = 48. الطريقة الثانية: 6 × (2 × 4) = 6 × 8 = 48."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "يركب القطار 48 شخصًا في الرحلة الواحدة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-6-1",
+              "question": "(2 × 5) × 3 = 2 × (5 × 3) تعبّر عن خاصية .....",
+              "options": [
+                "الدمج",
+                "الإبدال",
+                "العنصر المحايد الضربي",
+                "الضرب في صفر"
+              ],
+              "correctIndex": 0,
+              "explanation": "تغيّر مكان الأقواس فقط والترتيب ثابت، فهي خاصية الدمج."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-6-2",
+          "title": "الجزء 2: إكمال المعادلات باستخدام الدمج",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نكمل المعادلة بنقل الأقواس إلى العددين الآخرين دون تغيير ترتيب الأعداد.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>(4 × 2) × 5 = 4 × (2 × 5).</p><p>(6 × 3) × 7 = 6 × (3 × 7).</p><p>(8 × 5) × 9 = 8 × (5 × 9) = 8 × 45.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نصيحة</h4><div class=\"text-sm text-amber-800\"><p>لتسهيل الحل ابدأ بضرب العوامل الأصغر أولًا.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 174)",
+            "problem": "أكمل: (6 × 3) × ..... = 6 × (3 × 7)",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "بخاصية الدمج الأعداد بنفس ترتيبها: 6 ثم 3 ثم 7."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "العدد الناقص = 7."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-6-2",
+              "question": "(4 × 3) × 2 = 4 × ( ..... × 2 )",
+              "options": [
+                "4",
+                "2",
+                "3",
+                "12"
+              ],
+              "correctIndex": 2,
+              "explanation": "بخاصية الدمج: (4 × 3) × 2 = 4 × (3 × 2)، إذن العدد الناقص 3."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-6-3",
+          "title": "الجزء 3: استخدام الإبدال والدمج معًا",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم الإبدال لتقريب الأعداد التي يكوّن ناتج ضربها 10 أو مضاعفات 10، ثم نستخدم الدمج لضربها أولًا.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: 2 × 7 × 50</h4><div class=\"text-sm text-sky-800\"><p>2 × 7 × 50 = 7 × 50 × 2 &nbsp; (الإبدال)</p><p>= 7 × (50 × 2) &nbsp; (الدمج)</p><p>= 7 × 100 = 700.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: 6 × 3 × 5</h4><div class=\"text-sm text-emerald-800\"><p>6 × 3 × 5 = 3 × 5 × 6 = 3 × (5 × 6) = 3 × 30 = 90.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 175)",
+            "problem": "باستخدام خاصيتي الإبدال والدمج أوجد: 2 × 7 × 50",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "2 × 7 × 50 = 7 × 50 × 2 (الإبدال)."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "= 7 × (50 × 2) (الدمج) = 7 × 100."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "700."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-6-3",
+              "question": "ناتج 5 × 7 × 2 = .....",
+              "options": [
+                "14",
+                "35",
+                "70",
+                "140"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 6 (خاصية الدمج)",
+        "questions": [
+          {
+            "id": "fp-u5-6-1",
+            "question": "4 × 5 × 2 = .....",
+            "explanation": "(4 × 5) × 2 = 20 × 2 = 40.",
+            "options": [
+              "40",
+              "20",
+              "45",
+              "22"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-6-2",
+            "question": "6 × 3 × 2 = .....",
+            "explanation": "(6 × 3) × 2 = 18 × 2 = 36.",
+            "options": [
+              "11",
+              "18",
+              "36",
+              "12"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-6-3",
+            "question": "6 × 2 × 5 = .....",
+            "explanation": "6 × (2 × 5) = 6 × 10 = 60.",
+            "options": [
+              "30",
+              "60",
+              "17",
+              "62"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-6-4",
+            "question": "10 × 4 × 2 = .....",
+            "explanation": "10 × (4 × 2) = 10 × 8 = 80.",
+            "options": [
+              "16",
+              "40",
+              "80",
+              "14"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-6-5",
+            "question": "3 × 3 × 7 = .....",
+            "explanation": "(3 × 3) × 7 = 9 × 7 = 63.",
+            "options": [
+              "63",
+              "13",
+              "21",
+              "73"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-6-6",
+            "question": "12 × 2 × 5 = .....",
+            "explanation": "12 × (2 × 5) = 12 × 10 = 120.",
+            "options": [
+              "24",
+              "120",
+              "60",
+              "29"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-6-7",
+            "question": "4 × 3 × 7 = .....",
+            "explanation": "(4 × 3) × 7 = 12 × 7 = 84.",
+            "options": [
+              "14",
+              "28",
+              "84",
+              "74"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-6-8",
+            "question": "3 × 2 × 8 = .....",
+            "explanation": "(3 × 2) × 8 = 6 × 8 = 48.",
+            "options": [
+              "13",
+              "16",
+              "24",
+              "48"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-6-9",
+            "question": "3 × 4 × 5 = .....",
+            "explanation": "3 × (4 × 5) = 3 × 20 = 60.",
+            "options": [
+              "60",
+              "12",
+              "35",
+              "27"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-6-10",
+            "question": "4 × 3 × 10 = .....",
+            "explanation": "(4 × 3) × 10 = 12 × 10 = 120.",
+            "options": [
+              "12",
+              "43",
+              "120",
+              "40"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 6: خاصية الدمج",
+        "description": "10 أسئلة من امتحانات الإدارات التعليمية ونمط سلاح التلميذ.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-6-1",
+            "number": 1,
+            "governorate": "الفيوم 2026",
+            "question": "(2 × 5) × 3 = 2 × (5 × 3) تُعبّر عن خاصية .....",
+            "points": 1,
+            "explanation": "تغيّر مكان الأقواس فقط، وهذه خاصية الدمج.",
+            "options": [
+              "الإبدال",
+              "الدمج",
+              "العنصر المحايد الضربي",
+              "غير ذلك"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-6-2",
+            "number": 2,
+            "governorate": "الشرقية 2026",
+            "question": "(6 × ..... ) × 4 = 6 × (2 × 4)",
+            "points": 1,
+            "explanation": "بخاصية الدمج: (6 × 2) × 4 = 6 × (2 × 4)، إذن العدد الناقص 2.",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "8"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-6-3",
+            "number": 3,
+            "governorate": "سوهاج 2026",
+            "question": "120 = ..... × 30",
+            "points": 1,
+            "explanation": "120 ÷ 30 = 4، لأن 4 × 30 = 120.",
+            "options": [
+              "3",
+              "5",
+              "4",
+              "6"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-6-4",
+            "number": 4,
+            "governorate": "القليوبية 2025",
+            "question": "600 × 5 = .....",
+            "points": 1,
+            "explanation": "6 × 5 = 30، ونضع صفرين: 3,000.",
+            "options": [
+              "30",
+              "300",
+              "30,000",
+              "3,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-6-5",
+            "number": 5,
+            "governorate": "أسوان 2025",
+            "question": "(10 × 5) × 6 = .....",
+            "points": 1,
+            "explanation": "10 × 5 = 50، و 50 × 6 = 300.",
+            "options": [
+              "40 × 6 = 240",
+              "50 × 6 = 300",
+              "10 × 11 = 110",
+              "6 × 15 = 90"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-6-6",
+            "number": 6,
+            "governorate": "المنوفية 2025",
+            "question": "(7 × 3) × 8 = ..... × 8",
+            "points": 1,
+            "explanation": "7 × 3 = 21.",
+            "options": [
+              "7",
+              "12",
+              "21",
+              "3"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-6-7",
+            "number": 7,
+            "governorate": "القليوبية 2025",
+            "question": "أي من المعادلات التالية تمثل خاصية الدمج في عملية الضرب؟",
+            "points": 1,
+            "explanation": "تغيّر مكان الأقواس فقط، وهذه خاصية الدمج.",
+            "options": [
+              "(9 × 2) × 7 = 9 × (2 × 7)",
+              "0 × 15 = 0",
+              "15 × 10 = 10 × 15",
+              "28 × 1 = 28"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-6-8",
+            "number": 8,
+            "governorate": "الجيزة 2026",
+            "question": "استخدم خاصيتي الإبدال والدمج لإيجاد ناتج: 5 × 7 × 2 = .....",
+            "points": 1,
+            "explanation": "5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70.",
+            "options": [
+              "14",
+              "35",
+              "140",
+              "70"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-6-9",
+            "number": 9,
+            "governorate": "أسيوط 2025",
+            "question": "ناتج 3 × 4 × 25 باستخدام خاصية الدمج = .....",
+            "points": 1,
+            "explanation": "3 × (4 × 25) = 3 × 100 = 300.",
+            "options": [
+              "300",
+              "75",
+              "100",
+              "30"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-6-10",
+            "number": 10,
+            "governorate": "ص 177",
+            "question": "25 × 7 × 4 = .....",
+            "points": 1,
+            "explanation": "7 × (25 × 4) = 7 × 100 = 700.",
+            "options": [
+              "70",
+              "700",
+              "350",
+              "7000"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u5-l7",
+      "number": "الدرس 7",
+      "title": "تطبيق الأنماط في عملية الضرب",
+      "subtitle": "ضرب الأعداد المنتهية بأصفار باستخدام تحليل العدد والأنماط",
+      "concept": "الوحدة الخامسة - خواص الضرب",
+      "parts": [
+        {
+          "id": "part-u5-7-1",
+          "title": "الجزء 1: الضرب بتحليل العدد وخاصية الدمج",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لإيجاد ناتج 3 × 40 نحلّل العدد 40 إلى عوامله: 40 = 4 × 10، ثم نستخدم خاصية الدمج.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الطريقة الأولى: تحليل العدد</h4><div class=\"text-sm text-sky-800\"><p>3 × 40 = 3 × 4 × 10</p><p>= (3 × 4) × 10</p><p>= 12 × 10 = 120.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 175)",
+            "problem": "أوجد ناتج: 3 × 40 باستخدام تحليل العدد 40 إلى عوامله (4 × 10).",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نحلّل 40 = 4 × 10: 3 × 4 × 10."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "(3 × 4) × 10 = 12 × 10."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "3 × 40 = 120."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-7-1",
+              "question": "8 × 200 = 8 × 2 × 100 = 16 × 100 = .....",
+              "options": [
+                "160",
+                "1,600",
+                "16,000",
+                "1,000"
+              ],
+              "correctIndex": 1,
+              "explanation": "16 × 100 = 1,600."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-7-2",
+          "title": "الجزء 2: الضرب باستخدام حقائق الضرب وأنماط 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">الطريقة الثانية: نضرب الأرقام غير الصفرية، ثم نُنزل الأصفار إلى الناتج.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: 3 × 40</h4><div class=\"text-sm text-emerald-800\"><p>نضرب 3 × 4 = 12، ثم نُنزل الصفر: 3 × 40 = 120.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>لا تنسَ الأصفار الموجودة في حقيقة الضرب الأساسية. فمثلًا: 5,000 × 4 = 20,000 وليس 2,000، لأن 5 × 4 = 20 ثم نُنزل ثلاثة أصفار.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 175)",
+            "problem": "أوجد ناتج: 5,000 × 4",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نضرب الأرقام الأساسية: 5 × 4 = 20."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نُنزل الأصفار الثلاثة."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "5,000 × 4 = 20,000."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-7-2",
+              "question": "5,000 × 4 = .....",
+              "options": [
+                "2,000",
+                "200,000",
+                "20,000",
+                "9,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 4 = 20 ثم نُنزل ثلاثة أصفار: 20,000."
+            }
+          ]
+        },
+        {
+          "id": "part-u5-7-3",
+          "title": "الجزء 3: عدد العشرات والمسائل الكلامية",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عدد العشرات التي تكوّن العدد 80 هو 8 لأن 80 = 8 × 10. ونستخدم الضرب في 10 و 100 و 1,000 في المسائل الكلامية.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>• 120 = 12 عشرة.</p><p>• 500 متر في اليوم لمدة 9 أيام: 500 × 9 = 4,500 متر.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكّر</h4><div class=\"text-sm text-amber-800\"><p>اضرب الأرقام الأساسية أولًا ثم أضف الأصفار.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 177)",
+            "problem": "اكتب عدد العشرات التي تكوّن العدد 120.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "120 = 12 × 10."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "120 = 12 عشرة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u5-7-3",
+              "question": "230 = ..... عشرة",
+              "options": [
+                "2,300",
+                "23",
+                "203",
+                "32"
+              ],
+              "correctIndex": 1,
+              "explanation": "230 = 23 × 10، أي 23 عشرة."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 7 (تطبيق الأنماط في الضرب)",
+        "questions": [
+          {
+            "id": "fp-u5-7-1",
+            "question": "4 × 30 = .....",
+            "explanation": "4 × 3 = 12 ثم نُنزل صفرًا: 120.",
+            "options": [
+              "120",
+              "34",
+              "12",
+              "1200"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-7-2",
+            "question": "8 × 600 = .....",
+            "explanation": "8 × 6 = 48 ثم نُنزل صفرين: 4,800.",
+            "options": [
+              "480",
+              "4,800",
+              "48,000",
+              "1,400"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-7-3",
+            "question": "6 × 90 = .....",
+            "explanation": "6 × 9 = 54 ثم نُنزل صفرًا: 540.",
+            "options": [
+              "54",
+              "5400",
+              "540",
+              "96"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-7-4",
+            "question": "3 × 4,000 = .....",
+            "explanation": "3 × 4 = 12 ثم نُنزل ثلاثة أصفار: 12,000.",
+            "options": [
+              "12,000",
+              "1,200",
+              "120,000",
+              "7,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-7-5",
+            "question": "4 × 700 = .....",
+            "explanation": "4 × 7 = 28 ثم نُنزل صفرين: 2,800.",
+            "options": [
+              "280",
+              "2,800",
+              "28,000",
+              "704"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-7-6",
+            "question": "3,000 × 6 = .....",
+            "explanation": "3 × 6 = 18 ثم نُنزل ثلاثة أصفار: 18,000.",
+            "options": [
+              "1,800",
+              "180,000",
+              "18,000",
+              "3,006"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u5-7-7",
+            "question": "2 × 7,000 = .....",
+            "explanation": "2 × 7 = 14 ثم نُنزل ثلاثة أصفار: 14,000.",
+            "options": [
+              "1,400",
+              "140,000",
+              "9,000",
+              "14,000"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u5-7-8",
+            "question": "200 × 5 = .....",
+            "explanation": "2 × 5 = 10 ثم نُنزل صفرين: 1,000.",
+            "options": [
+              "1,000",
+              "100",
+              "10,000",
+              "205"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u5-7-9",
+            "question": "8 × 5,000 = .....",
+            "explanation": "8 × 5 = 40 ثم نُنزل ثلاثة أصفار: 40,000.",
+            "options": [
+              "4,000",
+              "40,000",
+              "400,000",
+              "13,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u5-7-10",
+            "question": "120 = ..... عشرة",
+            "explanation": "120 = 12 × 10، أي 12 عشرة.",
+            "options": [
+              "1",
+              "2",
+              "12",
+              "120"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 7: تطبيق الأنماط في الضرب",
+        "description": "10 أسئلة من امتحانات الإدارات التعليمية ونمط سلاح التلميذ.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u5-7-1",
+            "number": 1,
+            "governorate": "الإسكندرية 2026",
+            "question": "230 = ..... عشرة",
+            "points": 1,
+            "explanation": "230 = 23 × 10، أي 23 عشرة.",
+            "options": [
+              "2",
+              "23",
+              "30",
+              "230"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-7-2",
+            "number": 2,
+            "governorate": "سوهاج 2025",
+            "question": "7 × 9,000 = 7 × 9 × .....",
+            "points": 1,
+            "explanation": "9,000 = 9 × 1,000.",
+            "options": [
+              "1,000",
+              "10",
+              "100",
+              "10,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-7-3",
+            "number": 3,
+            "governorate": "بني سويف 2026",
+            "question": "اشترت هبة 5 أمتار من القماش، ثمن المتر الواحد 30 جنيهًا. ما دفعته هبة = ..... جنيهًا",
+            "points": 1,
+            "explanation": "5 × 30 = 150 جنيهًا.",
+            "options": [
+              "35",
+              "105",
+              "150",
+              "1500"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-7-4",
+            "number": 4,
+            "governorate": "القاهرة 2026",
+            "question": "سارت مريم 500 متر كل يوم لمدة 9 أيام. إجمالي المسافة = ..... متر",
+            "points": 1,
+            "explanation": "500 × 9 = 4,500 متر.",
+            "options": [
+              "450",
+              "4,500",
+              "5,009",
+              "45,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-7-5",
+            "number": 5,
+            "governorate": "أسيوط 2026",
+            "question": "اشترت ندى 100 زجاجة عصير، سعر الزجاجة الواحدة 25 جنيهًا. ما دفعته ندى = ..... جنيه",
+            "points": 1,
+            "explanation": "100 × 25 = 2,500 جنيه.",
+            "options": [
+              "125",
+              "250",
+              "25,000",
+              "2,500"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u5-7-6",
+            "number": 6,
+            "governorate": "أسوان 2026",
+            "question": "ثمن الكتاب الواحد 55 جنيهًا. ثمن 10 كتب من نفس النوع = ..... جنيه",
+            "points": 1,
+            "explanation": "55 × 10 = 550 جنيهًا.",
+            "options": [
+              "550",
+              "65",
+              "505",
+              "5500"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-7-7",
+            "number": 7,
+            "governorate": "ص 177",
+            "question": "عمارة سكنية من 10 طوابق، في كل طابق 5 شقق، وبكل شقة 4 غرف. عدد الغرف في العمارة = ..... غرفة",
+            "points": 1,
+            "explanation": "10 × 5 × 4 = 10 × 20 = 200 غرفة.",
+            "options": [
+              "20",
+              "200",
+              "54",
+              "2000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u5-7-8",
+            "number": 8,
+            "governorate": "ص 177",
+            "question": "يحتوي صندوق على 300 علبة قهوة. عدد العلب في 5 صناديق مشابهة = ..... علبة",
+            "points": 1,
+            "explanation": "300 × 5 = 1,500 علبة.",
+            "options": [
+              "1,500",
+              "305",
+              "150",
+              "15,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u5-7-9",
+            "number": 9,
+            "governorate": "ص 177",
+            "question": "أنا عدد إذا ضربتني في 4، ثم ضربت الناتج في 5 كان الناتج النهائي 120. فمن أنا؟",
+            "points": 1,
+            "explanation": "4 × 5 = 20 و 120 ÷ 20 = 6.",
+            "options": [
+              "4",
+              "5",
+              "6",
+              "24"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u5-7-10",
+            "number": 10,
+            "governorate": "ص 177",
+            "question": "في مزرعة موسى 3 صفوف من أشجار التفاح، في كل صف 4 أشجار، وفي كل شجرة 100 ثمرة. عدد الثمار = ..... ثمرة",
+            "points": 1,
+            "explanation": "3 × 4 × 100 = 12 × 100 = 1,200 ثمرة.",
+            "options": [
+              "120",
+              "1,200",
+              "12,000",
+              "107"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -21171,6 +27459,240 @@ window.CURRICULUM_DATA_AR = {
         "correctIndex": 1,
         "points": 1,
         "explanation": "2 × (8 + 6) = 28 سم."
+      }
+    ]
+  },
+  "unit5Assessment": {
+    "id": "unit5Assessment",
+    "title": "اختبار الوحدة الخامسة (عملية الضرب وخواصها)",
+    "subtitle": "اختبار شامل على الوحدة الخامسة، من اختبار سلاح التلميذ ص 180-181",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u5t-1",
+        "number": 1,
+        "governorate": "البحيرة 2026",
+        "question": "0 × 654 = .....",
+        "points": 1,
+        "explanation": "أي عدد مضروب في صفر يساوي صفرًا.",
+        "options": [
+          "0",
+          "15",
+          "456",
+          "645"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-2",
+        "number": 2,
+        "governorate": "المنوفية 2026",
+        "question": "العدد 72 يساوي ..... أضعاف العدد 8",
+        "points": 1,
+        "explanation": "72 ÷ 8 = 9.",
+        "options": [
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u5t-3",
+        "number": 3,
+        "governorate": "بني سويف 2026",
+        "question": "54 × 1,000 = .....",
+        "points": 1,
+        "explanation": "نضع ثلاثة أصفار على يمين 54.",
+        "options": [
+          "54,000",
+          "45,000",
+          "5,400",
+          "4,500"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-4",
+        "number": 4,
+        "governorate": "الشرقية 2026",
+        "question": "6 + 6 + 6 + 6 + 6 = ..... × 6",
+        "points": 1,
+        "explanation": "جمعنا العدد 6 خمس مرات.",
+        "options": [
+          "1",
+          "4",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u5t-5",
+        "number": 5,
+        "governorate": "الدقهلية 2026",
+        "question": "8 × 5 = 5 × 8 تُسمّى خاصية .....",
+        "points": 1,
+        "explanation": "تغيير ترتيب العددين هو خاصية الإبدال.",
+        "options": [
+          "الدمج",
+          "الإبدال",
+          "العنصر المحايد الضربي",
+          "العنصر المحايد الجمعي"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u5t-6",
+        "number": 6,
+        "governorate": "القاهرة 2026",
+        "question": "العنصر المحايد الضربي ..... العنصر المحايد الجمعي: العلامة المناسبة هي",
+        "points": 1,
+        "explanation": "1 > 0.",
+        "options": [
+          ">",
+          "<",
+          "=",
+          "غير ذلك"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-7",
+        "number": 7,
+        "governorate": "البحيرة 2026",
+        "question": "العدد الذي يساوي 3 أضعاف العدد 9 هو .....",
+        "points": 1,
+        "explanation": "3 × 9 = 27.",
+        "options": [
+          "27",
+          "12",
+          "18",
+          "21"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-8",
+        "number": 8,
+        "governorate": "دمياط 2026",
+        "question": "المعادلة التي تُعبّر عن عدد ما يساوي 6 أضعاف العدد 10 هي",
+        "points": 1,
+        "explanation": "6 أضعاف العدد 10: a = 10 × 6.",
+        "options": [
+          "a = 10 + 6",
+          "a = 10 - 6",
+          "a = 10 ÷ 6",
+          "a = 10 × 6"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u5t-9",
+        "number": 9,
+        "governorate": "الدقهلية 2026",
+        "question": "قيمة d في المعادلة: d × 7 = 42 هي .....",
+        "points": 1,
+        "explanation": "d = 42 ÷ 7 = 6.",
+        "options": [
+          "5",
+          "6",
+          "7",
+          "49"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u5t-10",
+        "number": 10,
+        "governorate": "الجيزة 2026",
+        "question": "قيمة h في المعادلة: 45 = 9 × h هي .....",
+        "points": 1,
+        "explanation": "h = 45 ÷ 9 = 5.",
+        "options": [
+          "4",
+          "6",
+          "5",
+          "36"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u5t-11",
+        "number": 11,
+        "governorate": "الدقهلية 2026",
+        "question": "المعادلة التي تُعبّر عن (عدد ما يساوي 7 أضعاف العدد 5) هي",
+        "points": 1,
+        "explanation": "a = 7 × 5.",
+        "options": [
+          "a = 7 × 5",
+          "a = 7 + 5",
+          "a = 7 - 5",
+          "a = 5 ÷ 7"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-12",
+        "number": 12,
+        "governorate": "الإسماعيلية 2026",
+        "question": "باستخدام الإبدال والدمج: 50 × 19 × 2 = .....",
+        "points": 1,
+        "explanation": "19 × (50 × 2) = 19 × 100 = 1,900.",
+        "options": [
+          "190",
+          "1,900",
+          "950",
+          "19,000"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u5t-13",
+        "number": 13,
+        "governorate": "قنا 2026",
+        "question": "منارة ارتفاعها 30 مترًا، وهو 3 أضعاف ارتفاع منزل مجاور لها. ارتفاع المنزل = ..... متر",
+        "points": 1,
+        "explanation": "3 × h = 30، إذن h = 10.",
+        "options": [
+          "3",
+          "27",
+          "33",
+          "10"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u5t-14",
+        "number": 14,
+        "governorate": "الدقهلية 2026",
+        "question": "ثمن الكتاب الواحد 200 جنيه. ثمن 6 كتب من نفس النوع = ..... جنيه",
+        "points": 1,
+        "explanation": "6 × 200 = 1,200 جنيه.",
+        "options": [
+          "1,200",
+          "206",
+          "120",
+          "12,000"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u5t-15",
+        "number": 15,
+        "governorate": "البحيرة 2024",
+        "question": "اشترت مريم 3 كراتين من زجاجات المياه، تحتوي كل كرتونة على 3 صفوف، وكل صف على 4 زجاجات. عدد الزجاجات = ..... زجاجة",
+        "points": 1,
+        "explanation": "3 × 3 × 4 = 36 زجاجة.",
+        "options": [
+          "12",
+          "24",
+          "36",
+          "48"
+        ],
+        "correctIndex": 2
       }
     ]
   },
@@ -22734,6 +29256,474 @@ window.CURRICULUM_DATA_AR = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "21 + 10 = 31 سم²."
+        }
+      ]
+    },
+{
+      "id": "cp-u5-concept-1",
+      "title": "تقييم المفهوم الأول (الضرب للمقارنة)",
+      "subtitle": "الدروس 1 إلى 3: الضرب كمقارنة وتكوين المعادلات وحلها",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u5-c1-1",
+          "number": 1,
+          "governorate": "القليوبية 2026",
+          "question": "العدد 18 يساوي ..... أمثال العدد 2",
+          "points": 1,
+          "explanation": "18 ÷ 2 = 9.",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c1-2",
+          "number": 2,
+          "governorate": "الغربية 2026",
+          "question": "8 + 8 + 8 + 8 = ..... × 8",
+          "points": 1,
+          "explanation": "جمعنا العدد 8 أربع مرات، إذن 4 × 8.",
+          "options": [
+            "4",
+            "5",
+            "32",
+            "40"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-3",
+          "number": 3,
+          "governorate": "الشرقية 2026",
+          "question": "30 تساوي 6 أضعاف العدد .....",
+          "points": 1,
+          "explanation": "30 ÷ 6 = 5.",
+          "options": [
+            "30",
+            "5",
+            "7",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-4",
+          "number": 4,
+          "governorate": "القاهرة 2026",
+          "question": "إذا كان: 24 = 4 × a فإن قيمة a = .....",
+          "points": 1,
+          "explanation": "a = 24 ÷ 4 = 6.",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-5",
+          "number": 5,
+          "governorate": "القاهرة 2026",
+          "question": "المعادلة التي تُعبّر عن عدد ما يساوي 5 أمثال العدد 9 هي",
+          "points": 1,
+          "explanation": "5 أمثال العدد 9 تعني 5 × 9، أي: a = 5 × 9.",
+          "options": [
+            "a = 9 + 9 + 9 + 9",
+            "a = 5 × 9",
+            "a × 5 = 9",
+            "a = 9 - 5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-6",
+          "number": 6,
+          "governorate": "الشرقية 2024",
+          "question": "مسألة الضرب التي تُعبّر عن (4 أضعاف العدد 2 تساوي 8) هي",
+          "points": 1,
+          "explanation": "4 أضعاف العدد 2 تعني 4 × 2 = 8.",
+          "options": [
+            "4 × 2 = 8",
+            "2 × 8 = 4",
+            "8 × 4 = 2",
+            "8 × 1 = 8"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-7",
+          "number": 7,
+          "governorate": "المنوفية 2025",
+          "question": "مخطط الشرائط (6 | 6 | 6) يُعبّر عن العدد ..... يساوي 3 أضعاف العدد 6",
+          "points": 1,
+          "explanation": "3 × 6 = 18.",
+          "options": [
+            "36",
+            "16",
+            "18",
+            "14"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-8",
+          "number": 8,
+          "governorate": "الإسكندرية 2026",
+          "question": "قيمة z في المعادلة: 9 × 11 = z هي .....",
+          "points": 1,
+          "explanation": "z = 9 × 11 = 99.",
+          "options": [
+            "20",
+            "99",
+            "90",
+            "101"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-9",
+          "number": 9,
+          "governorate": "القاهرة 2026",
+          "question": "قيمة c في المعادلة: 20 = 4 × c هي .....",
+          "points": 1,
+          "explanation": "c = 20 ÷ 4 = 5.",
+          "options": [
+            "5",
+            "4",
+            "16",
+            "80"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-10",
+          "number": 10,
+          "governorate": "المنوفية 2026",
+          "question": "من مخطط الشرائط (3 | 3 | 3 | 3): 3 × 4 = .....",
+          "points": 1,
+          "explanation": "4 × 3 = 12.",
+          "options": [
+            "7",
+            "34",
+            "1",
+            "12"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c1-11",
+          "number": 11,
+          "governorate": "البحر الأحمر 2026",
+          "question": "المعادلة التي تُعبّر عن الجملة (40 تساوي 4 أضعاف عدد ما) هي",
+          "points": 1,
+          "explanation": "40 = 4 × a.",
+          "options": [
+            "a = 40 × 4",
+            "40 = 4 + a",
+            "40 = 4 × a",
+            "a = 4 - 40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-12",
+          "number": 12,
+          "governorate": "الغربية 2026",
+          "question": "صندوق فيه 4 تفاحات حمراء، وعدد التفاحات الخضراء 7 أضعاف عدد الحمراء. عدد التفاحات الخضراء = ..... تفاحة",
+          "points": 1,
+          "explanation": "g = 7 × 4 = 28.",
+          "options": [
+            "11",
+            "28",
+            "24",
+            "32"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c1-13",
+          "number": 13,
+          "governorate": "الدقهلية 2026",
+          "question": "إذا كان: d × 7 = 42 فإن قيمة d = .....",
+          "points": 1,
+          "explanation": "d = 42 ÷ 7 = 6.",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "49"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c1-14",
+          "number": 14,
+          "governorate": "أسيوط 2026",
+          "question": "فندق من 30 طابقًا يساوي 5 أضعاف عدد طوابق المبنى المجاور. عدد طوابق المبنى المجاور = ..... طوابق",
+          "points": 1,
+          "explanation": "30 = 5 × m، إذن m = 6.",
+          "options": [
+            "6",
+            "5",
+            "25",
+            "35"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c1-15",
+          "number": 15,
+          "governorate": "سلاح التلميذ ص 166",
+          "question": "ادّخر مصطفى 42 جنيهًا وهي 6 أضعاف ما ادّخره الشهر السابق. المبلغ السابق = ..... جنيهات",
+          "points": 1,
+          "explanation": "6 × a = 42، إذن a = 7.",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "36"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u5-concept-2",
+      "title": "تقييم المفهوم الثاني (خواص الضرب)",
+      "subtitle": "الدروس 4 إلى 7: الإبدال والمحايد والضرب في صفر والدمج وأنماط الضرب",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u5-c2-1",
+          "number": 1,
+          "governorate": "المنوفية 2025",
+          "question": "0 = 0 × 75 تُمثّل خاصية .....",
+          "points": 1,
+          "explanation": "أي عدد مضروب في صفر يساوي صفرًا.",
+          "options": [
+            "الضرب في صفر",
+            "الدمج",
+            "العنصر المحايد الضربي",
+            "الإبدال"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-2",
+          "number": 2,
+          "governorate": "الجيزة 2026",
+          "question": "العنصر المحايد الضربي مضافًا إليه 4 يساوي .....",
+          "points": 1,
+          "explanation": "1 + 4 = 5.",
+          "options": [
+            "0",
+            "1",
+            "4",
+            "5"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c2-3",
+          "number": 3,
+          "governorate": "بني سويف 2026",
+          "question": "6,300 = ..... × 63",
+          "points": 1,
+          "explanation": "63 × 100 = 6,300.",
+          "options": [
+            "1",
+            "10",
+            "100",
+            "1000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-4",
+          "number": 4,
+          "governorate": "الفيوم 2026",
+          "question": "إذا كان: 9 × 31 = a × 31 فإن قيمة a = .....",
+          "points": 1,
+          "explanation": "بخاصية الإبدال: a = 9.",
+          "options": [
+            "9",
+            "40",
+            "31",
+            "1"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-5",
+          "number": 5,
+          "governorate": "البحيرة 2026",
+          "question": "3,400 = ..... عشرة",
+          "points": 1,
+          "explanation": "3,400 = 340 × 10.",
+          "options": [
+            "34",
+            "43",
+            "340",
+            "3400"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-6",
+          "number": 6,
+          "governorate": "الدقهلية 2026",
+          "question": "3 × 20 ..... 30 × 2: العلامة المناسبة هي",
+          "points": 1,
+          "explanation": "3 × 20 = 60 و 30 × 2 = 60.",
+          "options": [
+            ">",
+            "=",
+            "<",
+            "غير ذلك"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c2-7",
+          "number": 7,
+          "governorate": "البحيرة 2026",
+          "question": "6 × (5 × 4) = 6 × 5 × 4: الخاصية المستخدمة تُسمّى",
+          "points": 1,
+          "explanation": "تغيير مكان الأقواس هو خاصية الدمج.",
+          "options": [
+            "الإبدال",
+            "العنصر المحايد الضربي",
+            "العنصر المحايد الجمعي",
+            "الدمج"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c2-8",
+          "number": 8,
+          "governorate": "الجيزة 2026",
+          "question": "باستخدام الإبدال والدمج: 5 × 6 × 4 = .....",
+          "points": 1,
+          "explanation": "5 × 6 = 30 ثم 30 × 4 = 120.",
+          "options": [
+            "120",
+            "15",
+            "24",
+            "30"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-9",
+          "number": 9,
+          "governorate": "الشرقية 2026",
+          "question": "ثمن القلم الواحد 6 جنيهات. ثمن 100 قلم = ..... جنيه",
+          "points": 1,
+          "explanation": "6 × 100 = 600 جنيه.",
+          "options": [
+            "60",
+            "600",
+            "106",
+            "6000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c2-10",
+          "number": 10,
+          "governorate": "الفيوم 2026",
+          "question": "اشترك 4 أشخاص في معرض، وفاز كل منهم بمبلغ 200 جنيه. المبلغ الذي فازوا به جميعًا = ..... جنيه",
+          "points": 1,
+          "explanation": "4 × 200 = 800 جنيه.",
+          "options": [
+            "204",
+            "80",
+            "800",
+            "8000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-11",
+          "number": 11,
+          "governorate": "الغربية 2026",
+          "question": "أتوبيس يستوعب 60 راكبًا في الرحلة الواحدة. أقصى عدد من الركاب خلال 7 رحلات = ..... راكبًا",
+          "points": 1,
+          "explanation": "60 × 7 = 420 راكبًا.",
+          "options": [
+            "420",
+            "67",
+            "350",
+            "4200"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u5-c2-12",
+          "number": 12,
+          "governorate": "سوهاج 2026",
+          "question": "120 = ..... × 30",
+          "points": 1,
+          "explanation": "4 × 30 = 120.",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u5-c2-13",
+          "number": 13,
+          "governorate": "أسوان 2025",
+          "question": "(10 × 5) × 6 = .....",
+          "points": 1,
+          "explanation": "50 × 6 = 300.",
+          "options": [
+            "240",
+            "300",
+            "110",
+            "90"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u5-c2-14",
+          "number": 14,
+          "governorate": "بني سويف 2026",
+          "question": "اشترت هبة 5 أمتار من القماش، ثمن المتر الواحد 30 جنيهًا. ما دفعته هبة = ..... جنيه",
+          "points": 1,
+          "explanation": "5 × 30 = 150 جنيهًا.",
+          "options": [
+            "35",
+            "105",
+            "150",
+            "1500"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u5-c2-15",
+          "number": 15,
+          "governorate": "القاهرة 2026",
+          "question": "سارت مريم 500 متر كل يوم لمدة 9 أيام. إجمالي المسافة = ..... متر",
+          "points": 1,
+          "explanation": "500 × 9 = 4,500 متر.",
+          "options": [
+            "450",
+            "4,500",
+            "5,009",
+            "45,000"
+          ],
+          "correctIndex": 1
         }
       ]
     }
