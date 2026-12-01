@@ -20769,22 +20769,22 @@ window.CURRICULUM_DATA_AR = {
           "conceptExplanation": "\n                        <div class=\"space-y-4 font-arabic text-right\">\n                            <p class=\"text-base text-gray-700 leading-relaxed\">\n                                عندما يتحرك الرقم <strong>خانة واحدة جهة اليسار</strong>، فإن قيمته \n                                <span class=\"font-bold text-indigo-700\">تتضاعف 10 مرات (تُضرب في 10)</span>.\n                            </p>\n                            <div class=\"bg-indigo-50 border-r-4 border-indigo-500 p-4 rounded-l-xl text-xs text-indigo-900 space-y-1\">\n                                <p class=\"font-bold text-sm\">💡 قواعد سريعة للتحويل:</p>\n                                <p>• عند إيجاد كلمة <strong>عشرات</strong>: نحذف صفراً واحداً (نقسم على 10).</p>\n                                <p>• عند إيجاد كلمة <strong>مئات</strong>: نحذف صفرين (نقسم على 100).</p>\n                                <p>• عند إيجاد كلمة <strong>ألوف</strong>: نحذف ثلاثة أصفار (نقسم على 1000).</p>\n                            </div>\n                        </div>\n                    ",
           "workedExample": {
             "title": "مثال محلول 3: تغيير القيم (سلاح التلميذ ص 18)",
-            "problem": "أكمل: (1) 50 عشرة = ______ ، (2) 4 آلاف = ______ مائة ، (3) العدد الذي يساوي 10 أضعاف العدد 45 = ______",
+            "problem": "أكمل: (1) 50 عشرة ⁦= ______⁩ ، (2) 4 آلاف ⁦= ______⁩ مائة ، (3) العدد الذي يساوي 10 أضعاف العدد ⁦45 = ______⁩",
             "steps": [
               {
                 "q": "50 عشرة",
                 "ans": "500",
-                "reason": "50 × 10 = 500"
+                "reason": "⁦50 × 10 = 500⁩"
               },
               {
-                "q": "4 آلاف = ___ مائة",
+                "q": "4 آلاف ⁦= ___⁩ مائة",
                 "ans": "40",
-                "reason": "4 آلاف = 4,000. 4000 ÷ 100 = 40 مائة"
+                "reason": "4 آلاف ⁦= 4,000. 4000 ÷ 100 = 40⁩ مائة"
               },
               {
                 "q": "10 أضعاف العدد 45",
                 "ans": "450",
-                "reason": "45 × 10 = 450"
+                "reason": "⁦45 × 10 = 450⁩"
               }
             ]
           },
@@ -20799,7 +20799,7 @@ window.CURRICULUM_DATA_AR = {
                 "7,000"
               ],
               "correctIndex": 2,
-              "explanation": "70 عشرة = 70 × 10 = 700."
+              "explanation": "70 عشرة ⁦= 70 × 10 = 700.⁩"
             }
           ]
         },
@@ -20920,7 +20920,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "hint": "الضرب في 10 يحرك الخانات خانة واحدة لليسار بإضافة صفر.",
-            "explanation": "10 × 70,000 = 700,000 (سبعمائة ألف)."
+            "explanation": "⁦10 × 70,000 = 700,000 (⁩سبعمائة ألف)."
           },
           {
             "id": "fp-1-7-ar",
@@ -20933,7 +20933,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "hint": "اضرب 85 في 10.",
-            "explanation": "85 × 10 = 850 نملة."
+            "explanation": "⁦85 × 10 = 850⁩ نملة."
           },
           {
             "id": "fp-1-8-ar",
@@ -21036,7 +21036,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "qz-1-5-ar",
-            "question": "40 عشرة = ___ [امتحان الدقهلية 2024]",
+            "question": "40 عشرة ⁦= ___⁩ [امتحان الدقهلية 2024]",
             "options": [
               "40",
               "400",
@@ -21045,11 +21045,11 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "40 × 10 = 400."
+            "explanation": "⁦40 × 10 = 400.⁩"
           },
           {
             "id": "qz-1-6-ar",
-            "question": "600 مائة = ___ [امتحان الشرقية 2024]",
+            "question": "600 مائة ⁦= ___⁩ [امتحان الشرقية 2024]",
             "options": [
               "6,000",
               "60,000",
@@ -21058,7 +21058,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "600 × 100 = 60,000."
+            "explanation": "⁦600 × 100 = 60,000.⁩"
           },
           {
             "id": "qz-1-7-ar",
@@ -21071,7 +21071,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "50 × 100 = 5,000 جنيه."
+            "explanation": "⁦50 × 100 = 5,000⁩ جنيه."
           },
           {
             "id": "qz-1-8-ar",
@@ -21084,7 +21084,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "50,000 ÷ 5,000 = 10 أضعاف."
+            "explanation": "⁦50,000 ÷ 5,000 = 10⁩ أضعاف."
           },
           {
             "id": "qz-1-9-ar",
@@ -21127,14 +21127,14 @@ window.CURRICULUM_DATA_AR = {
           "id": "part-3-1",
           "title": "الجزء 1: صيغ كتابة الأعداد المتنوعة",
           "image": "assets/img/selah_forms_of_numbers.png",
-          "conceptExplanation": "\n                        <div class=\"space-y-4 font-arabic text-right\">\n                            <p class=\"text-base text-gray-700 leading-relaxed\">\n                                نكتب الأعداد بأربع صيغ رئيسية:\n                            </p>\n                            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\">\n                                <div class=\"p-4 bg-indigo-50 border border-indigo-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-indigo-900 text-sm mb-1\">1. الصيغة القياسية (الرمزية)</h4>\n                                    <p class=\"text-xs text-indigo-700 mb-2\">كتابة العدد باستخدام الأرقام فقط وتفصل بين كل 3 أرقام فاصلة.</p>\n                                    <div class=\"bg-white p-2 text-center font-mono font-bold text-indigo-800 rounded border text-sm\">\n                                        5,420,136\n                                    </div>\n                                </div>\n                                <div class=\"p-4 bg-emerald-50 border border-emerald-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-emerald-900 text-sm mb-1\">2. الصيغة الممتدة</h4>\n                                    <p class=\"text-xs text-emerald-700 mb-2\">كتابة مجموع قيم كل رقم في العدد (مع إهمال الأصفار).</p>\n                                    <div class=\"bg-white p-2 text-center font-mono font-bold text-emerald-800 rounded border text-xs\">\n                                        5,000,000 + 400,000 + 20,000 + 100 + 30 + 6\n                                    </div>\n                                </div>\n                                <div class=\"p-4 bg-purple-50 border border-purple-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-purple-900 text-sm mb-1\">3. الصيغة اللفظية (بالكلمات)</h4>\n                                    <p class=\"text-xs text-purple-700 mb-2\">كتابة العدد باللغة العربية طبقاً لعائلات القيمة المكانية من اليسار.</p>\n                                    <div class=\"bg-white p-2 text-center font-medium text-purple-900 rounded border text-xs\">\n                                        خمسة ملايين وأربعمائة وعشرون ألفاً ومائة وستة وثلاثون\n                                    </div>\n                                </div>\n                                <div class=\"p-4 bg-amber-50 border border-amber-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-amber-900 text-sm mb-1\">4. الصيغة التحليلية</h4>\n                                    <p class=\"text-xs text-amber-700 mb-2\">تحليل كل رقم بضربه في قيمة خانته (قوى 10).</p>\n                                    <div class=\"bg-white p-2 text-center font-mono font-bold text-amber-900 rounded border text-xs\">\n                                        (5 × 1,000,000) + (4 × 100,000) + (2 × 10,000) + ...\n                                    </div>\n                                </div>\n                            </div>\n                        </div>\n                    ",
+          "conceptExplanation": "\n                        <div class=\"space-y-4 font-arabic text-right\">\n                            <p class=\"text-base text-gray-700 leading-relaxed\">\n                                نكتب الأعداد بأربع صيغ رئيسية:\n                            </p>\n                            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\">\n                                <div class=\"p-4 bg-indigo-50 border border-indigo-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-indigo-900 text-sm mb-1\">1. الصيغة القياسية (الرمزية)</h4>\n                                    <p class=\"text-xs text-indigo-700 mb-2\">كتابة العدد باستخدام الأرقام فقط وتفصل بين كل 3 أرقام فاصلة.</p>\n                                    <div class=\"bg-white p-2 text-center font-mono font-bold text-indigo-800 rounded border text-sm\">\n                                        5,420,136\n                                    </div>\n                                </div>\n                                <div class=\"p-4 bg-emerald-50 border border-emerald-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-emerald-900 text-sm mb-1\">2. الصيغة الممتدة</h4>\n                                    <p class=\"text-xs text-emerald-700 mb-2\">كتابة مجموع قيم كل رقم في العدد (مع إهمال الأصفار).</p>\n                                    <div class=\"bg-white p-2 text-center font-mono font-bold text-emerald-800 rounded border text-xs\">\n                                        ⁦5,000,000 + 400,000 + 20,000 + 100 + 30 + 6⁩\n                                    </div>\n                                </div>\n                                <div class=\"p-4 bg-purple-50 border border-purple-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-purple-900 text-sm mb-1\">3. الصيغة اللفظية (بالكلمات)</h4>\n                                    <p class=\"text-xs text-purple-700 mb-2\">كتابة العدد باللغة العربية طبقاً لعائلات القيمة المكانية من اليسار.</p>\n                                    <div class=\"bg-white p-2 text-center font-medium text-purple-900 rounded border text-xs\">\n                                        خمسة ملايين وأربعمائة وعشرون ألفاً ومائة وستة وثلاثون\n                                    </div>\n                                </div>\n                                <div class=\"p-4 bg-amber-50 border border-amber-200 rounded-xl text-right\">\n                                    <h4 class=\"font-bold text-amber-900 text-sm mb-1\">4. الصيغة التحليلية</h4>\n                                    <p class=\"text-xs text-amber-700 mb-2\">تحليل كل رقم بضربه في قيمة خانته (قوى 10).</p>\n                                    <div class=\"bg-white p-2 text-center font-mono font-bold text-amber-900 rounded border text-xs\">\n                                        ⁦(5 × 1,000,000) + (4 × 100,000) + (2 × 10,000) + ...⁩\n                                    </div>\n                                </div>\n                            </div>\n                        </div>\n                    ",
           "workedExample": {
             "title": "مثال محلول: التحويل بين الصيغ (سلاح التلميذ ص 23)",
             "problem": "اكتب العدد 7,204,530 بالصيغة الممتدة والصيغة اللفظية.",
             "steps": [
               {
                 "item": "الصيغة الممتدة",
-                "explanation": "7,000,000 + 200,000 + 4,000 + 500 + 30"
+                "explanation": "⁦7,000,000 + 200,000 + 4,000 + 500 + 30⁩"
               },
               {
                 "item": "الصيغة اللفظية",
@@ -21145,7 +21145,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-ar-form-1",
-              "question": "أي مما يلي يمثل 3,000,000 + 40,000 + 500 + 2 بالصيغة القياسية؟",
+              "question": "أي مما يلي يمثل ⁦3,000,000 + 40,000 + 500 + 2⁩ بالصيغة القياسية؟",
               "options": [
                 "3,400,502",
                 "3,040,502",
@@ -21153,7 +21153,7 @@ window.CURRICULUM_DATA_AR = {
                 "304,502"
               ],
               "correctIndex": 1,
-              "explanation": "3 ملايين + 40 ألفاً + 500 + 2 = 3,040,502."
+              "explanation": "3 ملايين ⁦+ 40⁩ ألفاً ⁦+ 500 + 2 = 3,040,502.⁩"
             }
           ]
         },
@@ -21161,37 +21161,37 @@ window.CURRICULUM_DATA_AR = {
           "id": "part-3-2",
           "title": "الجزء 2: تكوين الأعداد وتحليلها (الصيغة التحليلية)",
           "image": "assets/img/moasser_composing_decomposing.png",
-          "conceptExplanation": "\n                        <div class=\"space-y-4 font-arabic text-right\">\n                            <p class=\"text-base text-gray-700 leading-relaxed\">\n                                <strong>تكوين العدد (Composing):</strong> تجميع أجزاء العدد معاً للحصول على الصيغة القياسية.<br>\n                                <strong>تحليل العدد (Decomposing):</strong> تفكيك العدد إلى أجزائه باستخدام عملية الضرب في قوى 10 (الآحاد × 1، العشرات × 10، المئات × 100، الألوف × 1000، وهكذا).\n                            </p>\n                        </div>\n                    ",
+          "conceptExplanation": "\n                        <div class=\"space-y-4 font-arabic text-right\">\n                            <p class=\"text-base text-gray-700 leading-relaxed\">\n                                <strong>تكوين العدد (Composing):</strong> تجميع أجزاء العدد معاً للحصول على الصيغة القياسية.<br>\n                                <strong>تحليل العدد (Decomposing):</strong> تفكيك العدد إلى أجزائه باستخدام عملية الضرب في قوى 10 (الآحاد ⁦× 1⁩، العشرات ⁦× 10⁩، المئات ⁦× 100⁩، الألوف ⁦× 1000⁩، وهكذا).\n                            </p>\n                        </div>\n                    ",
           "workedExample": {
             "title": "مثال محلول: الصيغة التحليلية (سلاح التلميذ ص 25)",
             "problem": "حلل العدد 805,420 إلى الصيغة التحليلية.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "الرقم 8 في مئات الألوف: (8 × 100,000)"
+                "explanation": "الرقم 8 في مئات الألوف: ⁦(8 × 100,000)⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "الرقم 5 في الألوف: (5 × 1,000)"
+                "explanation": "الرقم 5 في الألوف: ⁦(5 × 1,000)⁩"
               },
               {
                 "item": "الخطوة 3",
-                "explanation": "الرقم 4 في المئات: (4 × 100)"
+                "explanation": "الرقم 4 في المئات: ⁦(4 × 100)⁩"
               },
               {
                 "item": "الخطوة 4",
-                "explanation": "الرقم 2 في العشرات: (2 × 10)"
+                "explanation": "الرقم 2 في العشرات: ⁦(2 × 10)⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "(8 × 100,000) + (5 × 1,000) + (4 × 100) + (2 × 10)"
+                "explanation": "⁦(8 × 100,000) + (5 × 1,000) + (4 × 100) + (2 × 10)⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-ar-decomp-1",
-              "question": "العدد (7 × 1,000,000) + (3 × 10,000) + (2 × 100) + (5 × 1) يساوي بالصيغة القياسية:",
+              "question": "العدد ⁦(7 × 1,000,000) + (3 × 10,000) + (2 × 100) + (5 × 1)⁩ يساوي بالصيغة القياسية:",
               "options": [
                 "7,030,205",
                 "7,300,250",
@@ -21199,7 +21199,7 @@ window.CURRICULUM_DATA_AR = {
                 "7,302,005"
               ],
               "correctIndex": 0,
-              "explanation": "7 ملايين و 30 ألفاً و 205 = 7,030,205."
+              "explanation": "7 ملايين و 30 ألفاً و ⁦205 = 7,030,205.⁩"
             }
           ]
         }
@@ -21210,7 +21210,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-3-1-ar",
-            "question": "الصيغة القياسية للعدد: (5 × 1,000,000) + (4 × 10,000) + (3 × 100) + (7 × 1) هي:",
+            "question": "الصيغة القياسية للعدد: ⁦(5 × 1,000,000) + (4 × 10,000) + (3 × 100) + (7 × 1)⁩ هي:",
             "options": [
               "5,400,307",
               "5,040,307",
@@ -21218,21 +21218,21 @@ window.CURRICULUM_DATA_AR = {
               "5,043,007"
             ],
             "correctIndex": 1,
-            "hint": "الملايين=5، مئات الألوف=0، عشرات الألوف=4، الألوف=0، المئات=3، العشرات=0، الآحاد=7.",
+            "hint": "الملايين⁦=5⁩، مئات الألوف⁦=0⁩، عشرات الألوف⁦=4⁩، الألوف⁦=0⁩، المئات⁦=3⁩، العشرات⁦=0⁩، الآحاد⁦=7.⁩",
             "explanation": "بوضع أصفار في الخانات غير الموجودة: 5,040,307."
           },
           {
             "id": "fp-3-2-ar",
             "question": "الصيغة الممتدة للعدد 3,205,040 هي:",
             "options": [
-              "3,000,000 + 200,000 + 5,000 + 40",
-              "3,000,000 + 20,000 + 5,000 + 40",
-              "3,000,000 + 200,000 + 50,000 + 400",
-              "3,000,000 + 2,000 + 500 + 40"
+              "⁦3,000,000 + 200,000 + 5,000 + 40⁩",
+              "⁦3,000,000 + 20,000 + 5,000 + 40⁩",
+              "⁦3,000,000 + 200,000 + 50,000 + 400⁩",
+              "⁦3,000,000 + 2,000 + 500 + 40⁩"
             ],
             "correctIndex": 0,
-            "hint": "اكتب قيمة كل رقم غير صفري مفصولاً بعلامة +.",
-            "explanation": "3,000,000 + 200,000 + 5,000 + 40."
+            "hint": "اكتب قيمة كل رقم غير صفري مفصولاً بعلامة ⁦+.⁩",
+            "explanation": "⁦3,000,000 + 200,000 + 5,000 + 40.⁩"
           },
           {
             "id": "fp-3-3-ar",
@@ -21249,7 +21249,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-3-4-ar",
-            "question": "4,800,000 = ___ ألفاً:",
+            "question": "⁦4,800,000 = ___⁩ ألفاً:",
             "options": [
               "48",
               "480",
@@ -21258,20 +21258,20 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "hint": "اقسم على 1,000 (احذف ثلاثة أصفار).",
-            "explanation": "4,800,000 ÷ 1,000 = 4,800 ألف."
+            "explanation": "⁦4,800,000 ÷ 1,000 = 4,800⁩ ألف."
           },
           {
             "id": "fp-3-5-ar",
             "question": "تحليل العدد 45,600 بالصيغة التحليلية (صيغة الضرب) هو:",
             "options": [
-              "(4 × 10,000) + (5 × 1,000) + (6 × 100)",
-              "(4 × 1,000) + (5 × 100) + (6 × 10)",
-              "(4 × 100,000) + (5 × 10,000) + (6 × 1,000)",
-              "40,000 + 5,000 + 600"
+              "⁦(4 × 10,000) + (5 × 1,000) + (6 × 100)⁩",
+              "⁦(4 × 1,000) + (5 × 100) + (6 × 10)⁩",
+              "⁦(4 × 100,000) + (5 × 10,000) + (6 × 1,000)⁩",
+              "⁦40,000 + 5,000 + 600⁩"
             ],
             "correctIndex": 0,
             "hint": "ضرب كل رقم في قيمة خانته المكانية.",
-            "explanation": "(4 × 10,000) + (5 × 1,000) + (6 × 100)."
+            "explanation": "⁦(4 × 10,000) + (5 × 1,000) + (6 × 100).⁩"
           },
           {
             "id": "fp-3-6-ar",
@@ -21279,7 +21279,7 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               "65 مليوناً و 400 ألف",
               "خمسة وستون مليوناً وأربعمائة ألف",
-              "60,000,000 + 5,000,000 + 400,000",
+              "⁦60,000,000 + 5,000,000 + 400,000⁩",
               "654 مائة ألف"
             ],
             "correctIndex": 0,
@@ -21297,11 +21297,11 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "hint": "اضرب 90 في 100.",
-            "explanation": "90 × 100 = 9,000."
+            "explanation": "⁦90 × 100 = 9,000.⁩"
           },
           {
             "id": "fp-3-8-ar",
-            "question": "تكوين العدد: 6 ملايين + 8 آلاف + 3 عشرات + 5 آحاد يعطي:",
+            "question": "تكوين العدد: 6 ملايين ⁦+ 8⁩ آلاف ⁦+ 3⁩ عشرات ⁦+ 5⁩ آحاد يعطي:",
             "options": [
               "6,008,035",
               "6,800,035",
@@ -21309,7 +21309,7 @@ window.CURRICULUM_DATA_AR = {
               "6,008,350"
             ],
             "correctIndex": 0,
-            "hint": "الملايين=6، الألوف=008، الوحدات=035.",
+            "hint": "الملايين⁦=6⁩، الألوف⁦=008⁩، الوحدات⁦=035.⁩",
             "explanation": "6,008,035."
           },
           {
@@ -21329,14 +21329,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "fp-3-10-ar",
             "question": "في العدد 8,070,500 الصيغة الممتدة الصحيحة هي:",
             "options": [
-              "8,000,000 + 70,000 + 500",
-              "8,000,000 + 700,000 + 500",
-              "8,000,000 + 7,000 + 500",
-              "800,000 + 70,000 + 500"
+              "⁦8,000,000 + 70,000 + 500⁩",
+              "⁦8,000,000 + 700,000 + 500⁩",
+              "⁦8,000,000 + 7,000 + 500⁩",
+              "⁦800,000 + 70,000 + 500⁩"
             ],
             "correctIndex": 0,
             "hint": "الأصفار لا تكتب في الصيغة الممتدة.",
-            "explanation": "8,000,000 + 70,000 + 500."
+            "explanation": "⁦8,000,000 + 70,000 + 500.⁩"
           }
         ],
         "totalQuestions": 10
@@ -21348,7 +21348,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "qz-3-1-ar",
-            "question": "الصيغة القياسية للعدد: 700,000 + 50,000 + 300 + 9 هي: [امتحان القاهرة 2024]",
+            "question": "الصيغة القياسية للعدد: ⁦700,000 + 50,000 + 300 + 9⁩ هي: [امتحان القاهرة 2024]",
             "options": [
               "750,309",
               "753,009",
@@ -21357,11 +21357,11 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "700,000 + 50,000 = 750,000، والمئات 3 والآحاد 9: 750,309."
+            "explanation": "⁦700,000 + 50,000 = 750,000⁩، والمئات 3 والآحاد 9: 750,309."
           },
           {
             "id": "qz-3-2-ar",
-            "question": "5 ملايين + 40 ألفاً + 6 = ___ [امتحان الجيزة 2024]",
+            "question": "5 ملايين ⁦+ 40⁩ ألفاً ⁦+ 6 = ___⁩ [امتحان الجيزة 2024]",
             "options": [
               "5,400,006",
               "5,040,006",
@@ -21374,7 +21374,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "qz-3-3-ar",
-            "question": "الصيغة القياسية لـ (3 × 1,000,000) + (5 × 1,000) + (2 × 10) هي: [امتحان الإسكندرية 2024]",
+            "question": "الصيغة القياسية لـ ⁦(3 × 1,000,000) + (5 × 1,000) + (2 × 10)⁩ هي: [امتحان الإسكندرية 2024]",
             "options": [
               "3,500,020",
               "3,005,020",
@@ -21387,7 +21387,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "qz-3-4-ar",
-            "question": "250 عشرة = ___ [امتحان المنوفية 2024]",
+            "question": "250 عشرة ⁦= ___⁩ [امتحان المنوفية 2024]",
             "options": [
               "25",
               "2,500",
@@ -21396,20 +21396,20 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "250 × 10 = 2,500."
+            "explanation": "⁦250 × 10 = 2,500.⁩"
           },
           {
             "id": "qz-3-5-ar",
             "question": "أي مما يلي يمثل العدد 17 مليوناً و 400 ألف بالصيغة الممتدة؟ [امتحان القليوبية 2024]",
             "options": [
-              "10,000,000 + 7,000,000 + 400,000",
-              "17,000,000 + 4,000",
-              "10,000,000 + 700,000 + 40,000",
-              "1,000,000 + 7,000,000 + 400,000"
+              "⁦10,000,000 + 7,000,000 + 400,000⁩",
+              "⁦17,000,000 + 4,000⁩",
+              "⁦10,000,000 + 700,000 + 40,000⁩",
+              "⁦1,000,000 + 7,000,000 + 400,000⁩"
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "10,000,000 + 7,000,000 + 400,000."
+            "explanation": "⁦10,000,000 + 7,000,000 + 400,000.⁩"
           },
           {
             "id": "qz-3-6-ar",
@@ -21426,7 +21426,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "qz-3-7-ar",
-            "question": "3,600,000 = ___ مائة: [امتحان الإسماعيلية 2024]",
+            "question": "⁦3,600,000 = ___⁩ مائة: [امتحان الإسماعيلية 2024]",
             "options": [
               "360",
               "3,600",
@@ -21435,7 +21435,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "3,600,000 ÷ 100 = 36,000."
+            "explanation": "⁦3,600,000 ÷ 100 = 36,000.⁩"
           },
           {
             "id": "qz-3-8-ar",
@@ -21452,7 +21452,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "qz-3-9-ar",
-            "question": "العدد الذي يساوي (4 × 100,000) + (9 × 100) هو: [امتحان الفيوم 2024]",
+            "question": "العدد الذي يساوي ⁦(4 × 100,000) + (9 × 100)⁩ هو: [امتحان الفيوم 2024]",
             "options": [
               "400,900",
               "409,000",
@@ -21461,7 +21461,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "400,000 + 900 = 400,900."
+            "explanation": "⁦400,000 + 900 = 400,900.⁩"
           },
           {
             "id": "qz-3-10-ar",
@@ -21484,7 +21484,7 @@ window.CURRICULUM_DATA_AR = {
       "id": "u1-l5-6",
       "number": "الدرسان 5 و 6",
       "title": "مقارنة الأعداد الكبيرة في صيغ مختلفة",
-      "subtitle": "استخدام علامات (> ، < ، =) ومقارنة الصيغ القياسية والممتدة واللفظية",
+      "subtitle": "استخدام علامات (> ، < ، ⁦=)⁩ ومقارنة الصيغ القياسية والممتدة واللفظية",
       "concept": "المفهوم الثاني: استخدام مفهوم القيمة المكانية",
       "parts": [
         {
@@ -21494,11 +21494,11 @@ window.CURRICULUM_DATA_AR = {
           "conceptExplanation": "\n                        <div class=\"space-y-4 font-arabic text-right\">\n                            <p class=\"text-base text-gray-700 leading-relaxed\">\n                                لمقارنة أي عددين كبيرين، نتبع <strong>القاعدتين الذهبيتين</strong>:\n                            </p>\n                            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\">\n                                <div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm text-right\">\n                                    <div class=\"flex items-center justify-end gap-2 mb-2\">\n                                        <h4 class=\"font-bold text-indigo-900 text-base\">القاعدة 1: عَدّ الأرقام</h4>\n                                        <span class=\"w-7 h-7 rounded-full bg-indigo-600 text-white flex items-center justify-center font-bold text-xs\">1</span>\n                                    </div>\n                                    <p class=\"text-xs text-indigo-800\">العدد الذي يحتوي على <strong>عدد أرقام أكثر</strong> هو دائماً العدد الأكبر!</p>\n                                    <div class=\"bg-white p-2.5 rounded-lg border text-center font-mono text-sm font-bold text-indigo-700 mt-2\">\n                                        1,024,500 (7 أرقام) > 984,320 (6 أرقام)\n                                    </div>\n                                </div>\n                                <div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm text-right\">\n                                    <div class=\"flex items-center justify-end gap-2 mb-2\">\n                                        <h4 class=\"font-bold text-emerald-900 text-base\">القاعدة 2: المقارنة من اليسار</h4>\n                                        <span class=\"w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-xs\">2</span>\n                                    </div>\n                                    <p class=\"text-xs text-emerald-800\">إذا تساوى عدد الأرقام في العددين، نبدأ بالمقارنة من خانة <strong>أعلى قيمة مكانية (أقصى اليسار)</strong>.</p>\n                                    <div class=\"bg-white p-2.5 rounded-lg border text-center font-mono text-sm font-bold text-emerald-700 mt-2\">\n                                        5,482,100 < 5,491,000 (لأن 8 < 9 في عشرات الألوف)\n                                    </div>\n                                </div>\n                            </div>\n                        </div>\n                    ",
           "workedExample": {
             "title": "مثال محلول: مقارنة الأعداد (سلاح التلميذ ص 31)",
-            "problem": "قارن باستخدام (> ، < ، =): (1) 8,421,900 [ ? ] 8,423,100 ، (2) 1,000,000,000 [ ? ] 999,999,999",
+            "problem": "قارن باستخدام (> ، < ، ⁦=)⁩: (1) 8,421,900 [ ? ] 8,423,100 ، (2) 1,000,000,000 [ ? ] 999,999,999",
             "steps": [
               {
                 "item": "المسألة 1",
-                "explanation": "العددان 7 أرقام. بالمقارنة من اليسار: 8=8، 4=4، 2=2، لكن 1 < 3 في خانة الألوف. إذن: 8,421,900 < 8,423,100."
+                "explanation": "العددان 7 أرقام. بالمقارنة من اليسار: ⁦8=8⁩، ⁦4=4⁩، ⁦2=2⁩، لكن 1 < 3 في خانة الألوف. إذن: 8,421,900 < 8,423,100."
               },
               {
                 "item": "المسألة 2",
@@ -21513,7 +21513,7 @@ window.CURRICULUM_DATA_AR = {
               "options": [
                 ">",
                 "<",
-                "="
+                "⁦=⁩"
               ],
               "correctIndex": 1,
               "explanation": "في خانة العشرات: 1 < 4، إذن: 4,520,314 < 4,520,341."
@@ -21527,15 +21527,15 @@ window.CURRICULUM_DATA_AR = {
           "conceptExplanation": "\n                        <div class=\"space-y-4 font-arabic text-right\">\n                            <p class=\"text-base text-gray-700 leading-relaxed\">\n                                عندما يُعطى العددان في صيغ مختلفة (مثل الصيغة الممتدة والصيغة اللفظية)، \n                                <span class=\"font-bold text-indigo-700\">حوّل كِلا العددين إلى الصيغة القياسية أولاً</span>، ثم قارن بينهما بسهولة!\n                            </p>\n                        </div>\n                    ",
           "workedExample": {
             "title": "مثال محلول: صيغ مختلفة (سلاح التلميذ ص 33)",
-            "problem": "قارن: 4 ملايين و 500 ألف [ ? ] 4,000,000 + 50,000",
+            "problem": "قارن: 4 ملايين و 500 ألف [ ? ] ⁦4,000,000 + 50,000⁩",
             "steps": [
               {
                 "item": "الطرف الأيمن",
-                "explanation": "4 ملايين و 500 ألف = 4,500,000"
+                "explanation": "4 ملايين و 500 ألف ⁦= 4,500,000⁩"
               },
               {
                 "item": "الطرف الأيسر",
-                "explanation": "4,000,000 + 50,000 = 4,050,000"
+                "explanation": "⁦4,000,000 + 50,000 = 4,050,000⁩"
               },
               {
                 "item": "المقارنة",
@@ -21550,10 +21550,10 @@ window.CURRICULUM_DATA_AR = {
               "options": [
                 ">",
                 "<",
-                "="
+                "⁦=⁩"
               ],
               "correctIndex": 2,
-              "explanation": "5 مليارات = 5,000,000,000. القيمتان متساويتان (=)."
+              "explanation": "5 مليارات ⁦= 5,000,000,000.⁩ القيمتان متساويتان ⁦(=).⁩"
             }
           ]
         }
@@ -21568,7 +21568,7 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               "<",
               ">",
-              "=",
+              "⁦=⁩",
               "لا يمكن المقارنة"
             ],
             "correctIndex": 0,
@@ -21581,25 +21581,25 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               ">",
               "<",
-              "=",
+              "⁦=⁩",
               "≈"
             ],
             "correctIndex": 1,
-            "hint": "كلاهما من 7 أرقام. قارن من اليسار: 8=8، 4=4، 2=2، 1=1، وفي المئات 0 < 9.",
+            "hint": "كلاهما من 7 أرقام. قارن من اليسار: ⁦8=8⁩، ⁦4=4⁩، ⁦2=2⁩، ⁦1=1⁩، وفي المئات 0 < 9.",
             "explanation": "0 مئات < 9 مئات، إذن 8,421,090 < 8,421,900."
           },
           {
             "id": "fp-5-3-ar",
-            "question": "قارن: (5 × 1,000,000) + (3 × 1,000) ___ 5,003,000",
+            "question": "قارن: ⁦(5 × 1,000,000) + (3 × 1,000) ___ 5,003,000⁩",
             "options": [
               "<",
               ">",
-              "=",
+              "⁦=⁩",
               "≠"
             ],
             "correctIndex": 2,
-            "hint": "حول إلى الصيغة القياسية: 5,000,000 + 3,000 = 5,003,000.",
-            "explanation": "الطرفان متساويان تماماً (=)."
+            "hint": "حول إلى الصيغة القياسية: ⁦5,000,000 + 3,000 = 5,003,000.⁩",
+            "explanation": "الطرفان متساويان تماماً ⁦(=).⁩"
           },
           {
             "id": "fp-5-4-ar",
@@ -21607,11 +21607,11 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               ">",
               "<",
-              "=",
+              "⁦=⁩",
               "لا شيء مما سبق"
             ],
             "correctIndex": 0,
-            "hint": "7,000 مائة = 7,000 × 100 = 700,000. قارن 7,000,000 بـ 700,000.",
+            "hint": "7,000 مائة ⁦= 7,000 × 100 = 700,000.⁩ قارن 7,000,000 بـ 700,000.",
             "explanation": "7,000,000 > 700,000."
           },
           {
@@ -21620,7 +21620,7 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               "45,000 < 54,000",
               "1,000,000 > 999,999",
-              "500 عشرة = 5,000",
+              "500 عشرة ⁦= 5,000⁩",
               "8,020,000 > 8,200,000"
             ],
             "correctIndex": 3,
@@ -21646,7 +21646,7 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               ">",
               "<",
-              "=",
+              "⁦=⁩",
               "≈"
             ],
             "correctIndex": 0,
@@ -21659,11 +21659,11 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               "<",
               ">",
-              "=",
+              "⁦=⁩",
               "≠"
             ],
             "correctIndex": 0,
-            "hint": "300 ألف = 300,000 (6 أرقام)، بينما 3 ملايين = 3,000,000 (7 أرقام).",
+            "hint": "300 ألف ⁦= 300,000 (6⁩ أرقام)، بينما 3 ملايين ⁦= 3,000,000 (7⁩ أرقام).",
             "explanation": "300,000 < 3,000,000."
           },
           {
@@ -21672,7 +21672,7 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               "<",
               ">",
-              "=",
+              "⁦=⁩",
               "≥"
             ],
             "correctIndex": 0,
@@ -21681,11 +21681,11 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-5-10-ar",
-            "question": "قارن: 40,000 + 8,000 + 50 ___ 48,500",
+            "question": "قارن: ⁦40,000 + 8,000 + 50 ___ 48,500⁩",
             "options": [
               "<",
               ">",
-              "=",
+              "⁦=⁩",
               "لا شيء"
             ],
             "correctIndex": 0,
@@ -21706,7 +21706,7 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               "6,750,000 > 6,755,000",
               "4,320,000 < 4,319,999",
-              "9,000,000 = 9 ملايين",
+              "⁦9,000,000 = 9⁩ ملايين",
               "500,000 > 1,000,000"
             ],
             "correctIndex": 2,
@@ -21717,7 +21717,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "qz-5-2-ar",
             "question": "قارن: 5 مليارات ___ 5,000,000,000 [امتحان الجيزة 2024]",
             "options": [
-              "=",
+              "⁦=⁩",
               "<",
               ">",
               "≈"
@@ -21741,16 +21741,16 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "qz-5-4-ar",
-            "question": "قارن: (8 × 100,000) + (4 × 1,000) ___ 840,000 [امتحان القليوبية 2024]",
+            "question": "قارن: ⁦(8 × 100,000) + (4 × 1,000) ___ 840,000⁩ [امتحان القليوبية 2024]",
             "options": [
               "<",
               ">",
-              "=",
+              "⁦=⁩",
               "لا شيء"
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "800,000 + 4,000 = 804,000. 804,000 < 840,000."
+            "explanation": "⁦800,000 + 4,000 = 804,000. 804,000⁩ < 840,000."
           },
           {
             "id": "qz-5-5-ar",
@@ -21782,14 +21782,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "qz-5-7-ar",
             "question": "قارن: 80 مليوناً ___ 800 مائة ألف [امتحان الشرقية 2024]",
             "options": [
-              "=",
+              "⁦=⁩",
               ">",
               "<",
               "≠"
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "800 مائة ألف = 800 × 100,000 = 80,000,000 = 80 مليوناً. متساويان."
+            "explanation": "800 مائة ألف ⁦= 800 × 100,000 = 80,000,000 = 80⁩ مليوناً. متساويان."
           },
           {
             "id": "qz-5-8-ar",
@@ -21810,7 +21810,7 @@ window.CURRICULUM_DATA_AR = {
             "options": [
               "<",
               ">",
-              "=",
+              "⁦=⁩",
               "≈"
             ],
             "correctIndex": 0,
@@ -22122,7 +22122,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "qz-7-8-ar",
-            "question": "رتب تنازلياً: 60,000 + 400 ، 64,000 ، 60,400: [امتحان بورسعيد 2024]",
+            "question": "رتب تنازلياً: ⁦60,000 + 400⁩ ، 64,000 ، 60,400: [امتحان بورسعيد 2024]",
             "options": [
               "64,000 ؛ 60,400",
               "60,400 ؛ 64,000",
@@ -22131,7 +22131,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "60,000 + 400 = 60,400. فيكون 64,000 هو الأكبر ثم 60,400."
+            "explanation": "⁦60,000 + 400 = 60,400.⁩ فيكون 64,000 هو الأكبر ثم 60,400."
           },
           {
             "id": "qz-7-9-ar",
@@ -22318,7 +22318,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-8-6-ar",
-            "question": "أي من الأرقام الآتية تعتبر أرقاماً غنية (كريمة) تزيد الخانة +1؟",
+            "question": "أي من الأرقام الآتية تعتبر أرقاماً غنية (كريمة) تزيد الخانة ⁦+1⁩؟",
             "options": [
               "5, 6, 7, 8, 9",
               "0, 1, 2, 3, 4",
@@ -22378,7 +22378,7 @@ window.CURRICULUM_DATA_AR = {
               "4,750"
             ],
             "correctIndex": 0,
-            "hint": "المئات 7، تسبقها 5 في العشرات (كريم). 7 + 1 = 8.",
+            "hint": "المئات 7، تسبقها 5 في العشرات (كريم⁦). 7 + 1 = 8.⁩",
             "explanation": "5 رقم كريم، يقرب إلى 4,800."
           }
         ],
@@ -22426,7 +22426,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "خانة الملايين 3 ويسبقها 5 في مئات الألوف (كريم): 3 + 1 = 4 ملايين."
+            "explanation": "خانة الملايين 3 ويسبقها 5 في مئات الألوف (كريم): ⁦3 + 1 = 4⁩ ملايين."
           },
           {
             "id": "qz-8-4-ar",
@@ -22491,7 +22491,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "الآلاف 9 يسبقها 9 (كريم): 19 + 1 = 20 ألفاً (20,000)."
+            "explanation": "الآلاف 9 يسبقها 9 (كريم): ⁦19 + 1 = 20⁩ ألفاً (20,000)."
           },
           {
             "id": "qz-8-9-ar",
@@ -22517,13 +22517,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "خانة المليارات 9 ويسبقها 8 في مئات الملايين (كريم): 9 + 1 = 10 مليارات."
+            "explanation": "خانة المليارات 9 ويسبقها 8 في مئات الملايين (كريم): ⁦9 + 1 = 10⁩ مليارات."
           }
         ],
         "totalQuestions": 10
       }
     },
-{
+    {
       "id": "u2-l1",
       "number": "الدرس 1",
       "title": "خواص عملية الجمع",
@@ -22533,25 +22533,25 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u2-1-1",
           "title": "الجزء 1: خواص الجمع الثلاث",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لعملية الجمع ثلاث خواص مهمة تساعدنا على الحساب بسرعة ودقة:</p><div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-lg mb-2\">1) خاصية الإبدال</h4><p class=\"text-xs text-indigo-700 mb-2\">عند جمع عددين بأي ترتيب، فإن ناتج الجمع لا يتغير.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-indigo-800 text-sm border border-indigo-100\" dir=\"ltr\">12 + 8 = 8 + 12 = 20</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-lg mb-2\">2) خاصية الدمج</h4><p class=\"text-xs text-emerald-700 mb-2\">عند جمع أي 3 أعداد، فإن ناتج الجمع لا يتغير بتغيير مكان الأقواس.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-emerald-800 text-sm border border-emerald-100\" dir=\"ltr\">(10 + 8) + 5 = 10 + (8 + 5) = 23</div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-lg mb-2\">3) خاصية العنصر المحايد الجمعي</h4><p class=\"text-xs text-amber-700 mb-2\">عندما نجمع الصفر مع أي عدد، فإن ناتج الجمع يكون هو نفس العدد. العنصر المحايد الجمعي هو الصفر.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-amber-800 text-sm border border-amber-100\" dir=\"ltr\">12 + 0 = 12</div></div></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">ابدأ دائمًا بإجراء العمليات الحسابية الموجودة داخل الأقواس أولًا.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لعملية الجمع ثلاث خواص مهمة تساعدنا على الحساب بسرعة ودقة:</p><div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-lg mb-2\">1) خاصية الإبدال</h4><p class=\"text-xs text-indigo-700 mb-2\">عند جمع عددين بأي ترتيب، فإن ناتج الجمع لا يتغير.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-indigo-800 text-sm border border-indigo-100\" dir=\"ltr\">⁦12 + 8 = 8 + 12 = 20⁩</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-lg mb-2\">2) خاصية الدمج</h4><p class=\"text-xs text-emerald-700 mb-2\">عند جمع أي 3 أعداد، فإن ناتج الجمع لا يتغير بتغيير مكان الأقواس.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-emerald-800 text-sm border border-emerald-100\" dir=\"ltr\">⁦(10 + 8) + 5 = 10 + (8 + 5) = 23⁩</div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-lg mb-2\">3) خاصية العنصر المحايد الجمعي</h4><p class=\"text-xs text-amber-700 mb-2\">عندما نجمع الصفر مع أي عدد، فإن ناتج الجمع يكون هو نفس العدد. العنصر المحايد الجمعي هو الصفر.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-amber-800 text-sm border border-amber-100\" dir=\"ltr\">⁦12 + 0 = 12⁩</div></div></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">ابدأ دائمًا بإجراء العمليات الحسابية الموجودة داخل الأقواس أولًا.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول 1 (سلاح التلميذ ص 50)",
             "problem": "أكمل بكتابة الأعداد الناقصة، ثم اكتب اسم الخاصية المستخدمة:",
             "steps": [
               {
-                "item": "32 + 41 = ..... + 32",
+                "item": "⁦32 + 41 = ..... + 32⁩",
                 "explanation": "العدد الناقص 41 — اسم الخاصية: الإبدال."
               },
               {
-                "item": "98 + ..... = 98",
+                "item": "⁦98 + ..... = 98⁩",
                 "explanation": "العدد الناقص 0 — اسم الخاصية: العنصر المحايد الجمعي."
               },
               {
-                "item": "(6 + .....) + 24 = 6 + (16 + 24)",
+                "item": "⁦(6 + .....) + 24 = 6 + (16 + 24)⁩",
                 "explanation": "العدد الناقص 16 — اسم الخاصية: الدمج."
               },
               {
-                "item": "22 + 0 = ..... ",
+                "item": "⁦22 + 0 = .....⁩ ",
                 "explanation": "الناتج 22 — اسم الخاصية: العنصر المحايد الجمعي."
               }
             ]
@@ -22559,7 +22559,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u2-1-1",
-              "question": "أكمل: 64 + ..... = 24 + 64",
+              "question": "أكمل: ⁦64 + ..... = 24 + 64⁩",
               "options": [
                 "24",
                 "64",
@@ -22571,7 +22571,7 @@ window.CURRICULUM_DATA_AR = {
             },
             {
               "id": "chk-u2-1-2",
-              "question": "أكمل: 35 + 0 = ..... ",
+              "question": "أكمل: ⁦35 + 0 = .....⁩ ",
               "options": [
                 "0",
                 "35",
@@ -22592,19 +22592,19 @@ window.CURRICULUM_DATA_AR = {
             "problem": "باستخدام خواص عملية الجمع، أوجد الناتج مع ذكر اسم الخاصية المستخدمة:",
             "steps": [
               {
-                "item": "8 + 55 + 12",
-                "explanation": "= 8 + 12 + 55 (خاصية الإبدال) = (8 + 12) + 55 (خاصية الدمج) = 20 + 55 = 75"
+                "item": "⁦8 + 55 + 12⁩",
+                "explanation": "⁦= 8 + 12 + 55 (⁩خاصية الإبدال⁦) = (8 + 12) + 55 (⁩خاصية الدمج⁦) = 20 + 55 = 75⁩"
               },
               {
-                "item": "85 + 3 + 15 + 7",
-                "explanation": "= 85 + 15 + 3 + 7 (خاصية الإبدال) = (85 + 15) + (3 + 7) (خاصية الدمج) = 100 + 10 = 110"
+                "item": "⁦85 + 3 + 15 + 7⁩",
+                "explanation": "⁦= 85 + 15 + 3 + 7 (⁩خاصية الإبدال⁦) = (85 + 15) + (3 + 7) (⁩خاصية الدمج⁦) = 100 + 10 = 110⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u2-1-3",
-              "question": "استخدم الخواص لإيجاد ناتج: 7 + 30 + 13",
+              "question": "استخدم الخواص لإيجاد ناتج: ⁦7 + 30 + 13⁩",
               "options": [
                 "40",
                 "43",
@@ -22612,11 +22612,11 @@ window.CURRICULUM_DATA_AR = {
                 "53"
               ],
               "correctIndex": 2,
-              "explanation": "= 7 + 13 + 30 (إبدال) = (7 + 13) + 30 (دمج) = 20 + 30 = 50"
+              "explanation": "⁦= 7 + 13 + 30 (⁩إبدال⁦) = (7 + 13) + 30 (⁩دمج⁦) = 20 + 30 = 50⁩"
             },
             {
               "id": "chk-u2-1-4",
-              "question": "استخدم الخواص لإيجاد ناتج: 56 + 21 + 44 + 9",
+              "question": "استخدم الخواص لإيجاد ناتج: ⁦56 + 21 + 44 + 9⁩",
               "options": [
                 "120",
                 "130",
@@ -22624,14 +22624,14 @@ window.CURRICULUM_DATA_AR = {
                 "140"
               ],
               "correctIndex": 1,
-              "explanation": "= (56 + 44) + (21 + 9) = 100 + 30 = 130"
+              "explanation": "⁦= (56 + 44) + (21 + 9) = 100 + 30 = 130⁩"
             }
           ]
         },
         {
           "id": "part-u2-1-3",
           "title": "الجزء 3: هل تنطبق خواص الجمع على عملية الطرح؟",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-2\">❌ خواص الجمع لا تنطبق على الطرح!</h4><ul class=\"list-disc list-inside text-xs text-rose-800 space-y-2\"><li><strong>الإبدال:</strong> <span dir=\"ltr\" class=\"font-mono\">4 - 2 = 2</span> لكن <span dir=\"ltr\" class=\"font-mono\">2 - 4</span> عدد أصغر من صفر (سندرس الأعداد الأقل من صفر في السنوات القادمة) — إذن الطرح <strong>ليست إبدالية</strong>.</li><li><strong>الدمج:</strong> <span dir=\"ltr\" class=\"font-mono\">(12 - 5) - 4 = 7 - 4 = 3</span> لكن <span dir=\"ltr\" class=\"font-mono\">12 - (5 - 4) = 12 - 1 = 11</span> — إذن الطرح <strong>ليست دامجة</strong>.</li><li><strong>المحايد:</strong> <span dir=\"ltr\" class=\"font-mono\">3 - 0 = 3</span> لكن <span dir=\"ltr\" class=\"font-mono\">0 - 3</span> عدد أصغر من صفر — إذن الطرح <strong>ليس لها عنصر محايد</strong>.</li></ul></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-2\">❌ خواص الجمع لا تنطبق على الطرح!</h4><ul class=\"list-disc list-inside text-xs text-rose-800 space-y-2\"><li><strong>الإبدال:</strong> <span dir=\"ltr\" class=\"font-mono\">⁦4 - 2 = 2⁩</span> لكن <span dir=\"ltr\" class=\"font-mono\">2 - 4</span> عدد أصغر من صفر (سندرس الأعداد الأقل من صفر في السنوات القادمة) — إذن الطرح <strong>ليست إبدالية</strong>.</li><li><strong>الدمج:</strong> <span dir=\"ltr\" class=\"font-mono\">⁦(12 - 5) - 4 = 7 - 4 = 3⁩</span> لكن <span dir=\"ltr\" class=\"font-mono\">⁦12 - (5 - 4) = 12 - 1 = 11⁩</span> — إذن الطرح <strong>ليست دامجة</strong>.</li><li><strong>المحايد:</strong> <span dir=\"ltr\" class=\"font-mono\">⁦3 - 0 = 3⁩</span> لكن <span dir=\"ltr\" class=\"font-mono\">0 - 3</span> عدد أصغر من صفر — إذن الطرح <strong>ليس لها عنصر محايد</strong>.</li></ul></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 51)",
             "problem": "هل عملية الطرح إبدالية؟ وهل هي دامجة؟",
@@ -22672,7 +22672,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u2-1-1",
-            "question": "العنصر المحايد الجمعي هو ..... ",
+            "question": "العنصر المحايد الجمعي هو ⁦.....⁩ ",
             "options": [
               "0",
               "1",
@@ -22684,7 +22684,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u2-1-2",
-            "question": "79 + 16 = 16 + 79 تُسمّى خاصية ..... ",
+            "question": "⁦79 + 16 = 16 + 79⁩ تُسمّى خاصية ⁦.....⁩ ",
             "options": [
               "الدمج",
               "الإبدال",
@@ -22692,11 +22692,11 @@ window.CURRICULUM_DATA_AR = {
               "غير ذلك"
             ],
             "correctIndex": 1,
-            "explanation": "تبادل مكان العددين = خاصية الإبدال."
+            "explanation": "تبادل مكان العددين ⁦=⁩ خاصية الإبدال."
           },
           {
             "id": "fp-u2-1-3",
-            "question": "5 + (45 + 10) = (5 + 45) + 10 تُسمّى خاصية ..... ",
+            "question": "⁦5 + (45 + 10) = (5 + 45) + 10⁩ تُسمّى خاصية ⁦.....⁩ ",
             "options": [
               "الدمج",
               "الإبدال",
@@ -22704,11 +22704,11 @@ window.CURRICULUM_DATA_AR = {
               "غير ذلك"
             ],
             "correctIndex": 0,
-            "explanation": "تغيير مكان الأقواس = خاصية الدمج."
+            "explanation": "تغيير مكان الأقواس ⁦=⁩ خاصية الدمج."
           },
           {
             "id": "fp-u2-1-4",
-            "question": "34 + 66 = ..... + 34",
+            "question": "⁦34 + 66 = ..... + 34⁩",
             "options": [
               "66",
               "43",
@@ -22720,7 +22720,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u2-1-5",
-            "question": "(9 + .....) + 23 = 9 + (15 + 23)",
+            "question": "⁦(9 + .....) + 23 = 9 + (15 + 23)⁩",
             "options": [
               "38",
               "32",
@@ -22732,7 +22732,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u2-1-6",
-            "question": "كل مما يلي من خواص عملية الجمع، ما عدا ..... ",
+            "question": "كل مما يلي من خواص عملية الجمع، ما عدا ⁦.....⁩ ",
             "options": [
               "الإبدال",
               "الدمج",
@@ -22744,7 +22744,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u2-1-7",
-            "question": "العنصر المحايد الجمعي مضافًا إليه 6 يساوي ..... ",
+            "question": "العنصر المحايد الجمعي مضافًا إليه 6 يساوي ⁦.....⁩ ",
             "options": [
               "5",
               "6",
@@ -22752,23 +22752,23 @@ window.CURRICULUM_DATA_AR = {
               "16"
             ],
             "correctIndex": 1,
-            "explanation": "0 + 6 = 6."
+            "explanation": "⁦0 + 6 = 6.⁩"
           },
           {
             "id": "fp-u2-1-8",
             "question": "أي مما يلي يمثل خاصية العنصر المحايد الجمعي؟",
             "options": [
-              "800 + 67 = 67 + 800",
-              "867 = 1 + 866",
-              "867 = 67 + (300 + 500)",
-              "867 = 0 + 867"
+              "⁦800 + 67 = 67 + 800⁩",
+              "⁦867 = 1 + 866⁩",
+              "⁦867 = 67 + (300 + 500)⁩",
+              "⁦867 = 0 + 867⁩"
             ],
             "correctIndex": 3,
             "explanation": "جمع الصفر مع العدد يعطي نفس العدد."
           },
           {
             "id": "fp-u2-1-9",
-            "question": "أكمل مع ذكر الخاصية: 2,345 + 0 = ..... ",
+            "question": "أكمل مع ذكر الخاصية: ⁦2,345 + 0 = .....⁩ ",
             "options": [
               "0",
               "2,345",
@@ -22780,7 +22780,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u2-1-10",
-            "question": "أكمل: 23 + (153 + 67) = (23 + .....) + 67",
+            "question": "أكمل: ⁦23 + (153 + 67) = (23 + .....) + 67⁩",
             "options": [
               "23",
               "67",
@@ -22802,7 +22802,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-1-1",
             "number": 1,
             "governorate": "السويس 2026",
-            "question": "العنصر المحايد الجمعي هو ..... ",
+            "question": "العنصر المحايد الجمعي هو ⁦.....⁩ ",
             "options": [
               "0",
               "1",
@@ -22817,7 +22817,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-1-2",
             "number": 2,
             "governorate": "دمياط 2026",
-            "question": "316 + 8 = 8 + 316 تُسمّى خاصية ..... ",
+            "question": "⁦316 + 8 = 8 + 316⁩ تُسمّى خاصية ⁦.....⁩ ",
             "options": [
               "الإبدال",
               "الدمج",
@@ -22826,13 +22826,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "تبادل مكان العددين = الإبدال."
+            "explanation": "تبادل مكان العددين ⁦=⁩ الإبدال."
           },
           {
             "id": "q-u2-1-3",
             "number": 3,
             "governorate": "أسيوط 2025",
-            "question": "كل مما يلي من خواص عملية الجمع، ما عدا ..... ",
+            "question": "كل مما يلي من خواص عملية الجمع، ما عدا ⁦.....⁩ ",
             "options": [
               "الدمج",
               "الإبدال",
@@ -22847,7 +22847,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-1-4",
             "number": 4,
             "governorate": "القليوبية 2026",
-            "question": "15 + 0 = 15 الخاصية المستخدمة تُسمّى ..... ",
+            "question": "⁦15 + 0 = 15⁩ الخاصية المستخدمة تُسمّى ⁦.....⁩ ",
             "options": [
               "التوزيع",
               "العنصر المحايد الجمعي",
@@ -22856,13 +22856,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "جمع الصفر = العنصر المحايد الجمعي."
+            "explanation": "جمع الصفر ⁦=⁩ العنصر المحايد الجمعي."
           },
           {
             "id": "q-u2-1-5",
             "number": 5,
             "governorate": "بورسعيد 2026",
-            "question": "(7 + 5) + 2 = 7 + (5 + 2) الخاصية المستخدمة هي ..... ",
+            "question": "⁦(7 + 5) + 2 = 7 + (5 + 2)⁩ الخاصية المستخدمة هي ⁦.....⁩ ",
             "options": [
               "الإبدال",
               "الدمج",
@@ -22871,13 +22871,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "تغيير مكان الأقواس = الدمج."
+            "explanation": "تغيير مكان الأقواس ⁦=⁩ الدمج."
           },
           {
             "id": "q-u2-1-6",
             "number": 6,
             "governorate": "أسيوط 2026",
-            "question": "24 + 77 = 77 + ..... ",
+            "question": "⁦24 + 77 = 77 + .....⁩ ",
             "options": [
               "77",
               "43",
@@ -22892,7 +22892,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-1-7",
             "number": 7,
             "governorate": "الدقهلية 2026",
-            "question": "0 + 95 = ..... ",
+            "question": "⁦0 + 95 = .....⁩ ",
             "options": [
               "950",
               "590",
@@ -22901,13 +22901,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "بالعنصر المحايد الجمعي: 0 + 95 = 95."
+            "explanation": "بالعنصر المحايد الجمعي: ⁦0 + 95 = 95.⁩"
           },
           {
             "id": "q-u2-1-8",
             "number": 8,
             "governorate": "القاهرة 2026",
-            "question": "142 + (..... + 253) = (142 + 226) + 253",
+            "question": "⁦142 + (..... + 253) = (142 + 226) + 253⁩",
             "options": [
               "368",
               "253",
@@ -22922,7 +22922,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-1-9",
             "number": 9,
             "governorate": "المنيا 2026",
-            "question": "العنصر المحايد الجمعي + 100 = ..... ",
+            "question": "العنصر المحايد الجمعي ⁦+ 100 = .....⁩ ",
             "options": [
               "101",
               "100",
@@ -22931,13 +22931,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "0 + 100 = 100."
+            "explanation": "⁦0 + 100 = 100.⁩"
           },
           {
             "id": "q-u2-1-10",
             "number": 10,
             "governorate": "الإسماعيلية 2026",
-            "question": "استخدم الخواص لإيجاد ناتج: 19 + 45 + 11",
+            "question": "استخدم الخواص لإيجاد ناتج: ⁦19 + 45 + 11⁩",
             "options": [
               "65",
               "75",
@@ -22946,12 +22946,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "= (19 + 11) + 45 = 30 + 45 = 75."
+            "explanation": "⁦= (19 + 11) + 45 = 30 + 45 = 75.⁩"
           }
         ]
       }
     },
-{
+    {
       "id": "u2-l2",
       "number": "الدرس 2",
       "title": "الجمع مع إعادة التسمية",
@@ -22961,37 +22961,37 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u2-2-1",
           "title": "الجزء 1: الجمع بإعادة التسمية",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند جمع الأعداد الكبيرة نستخدم <strong>الجمع الرأسي</strong>: نرتّب العددين بحيث تكون الآحاد تحت الآحاد والعشرات تحت العشرات... ثم نجمع كل خانة، وعندما يكون ناتج جمع الخانة 10 أو أكثر نعيد التسمية (نكتب الآحاد ونرفع العشرات للخانة التالية).</p><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">ابدأ الجمع من خانة الآحاد دائمًا، وتحرّك إلى اليسار خانة بخانة.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند جمع الأعداد الكبيرة نستخدم <strong>الجمع الرأسي</strong>: نرتّب العددين بحيث تكون الآحاد تحت الآحاد والعشرات تحت العشرات⁦...⁩ ثم نجمع كل خانة، وعندما يكون ناتج جمع الخانة 10 أو أكثر نعيد التسمية (نكتب الآحاد ونرفع العشرات للخانة التالية).</p><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">ابدأ الجمع من خانة الآحاد دائمًا، وتحرّك إلى اليسار خانة بخانة.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 56-57)",
-            "problem": "أوجد ناتج جمع: 3,269 + 1,925",
+            "problem": "أوجد ناتج جمع: ⁦3,269 + 1,925⁩",
             "steps": [
               {
                 "item": "الخطوة 1: جمع الآحاد",
-                "explanation": "9 + 5 = 14 آحاد = 1 عشرات و 4 آحاد. نكتب 4 ونرفع 1 للعشرات."
+                "explanation": "⁦9 + 5 = 14⁩ آحاد ⁦= 1⁩ عشرات و 4 آحاد. نكتب 4 ونرفع 1 للعشرات."
               },
               {
                 "item": "الخطوة 2: جمع العشرات",
-                "explanation": "1 + 6 + 2 = 9 عشرات. نكتب 9."
+                "explanation": "⁦1 + 6 + 2 = 9⁩ عشرات. نكتب 9."
               },
               {
                 "item": "الخطوة 3: جمع المئات",
-                "explanation": "2 + 9 = 11 مئة = 1 ألف و 1 مئة. نكتب 1 ونرفع 1 للألوف."
+                "explanation": "⁦2 + 9 = 11⁩ مئة ⁦= 1⁩ ألف و 1 مئة. نكتب 1 ونرفع 1 للألوف."
               },
               {
                 "item": "الخطوة 4: جمع الألوف",
-                "explanation": "1 + 3 + 1 = 5 ألوف."
+                "explanation": "⁦1 + 3 + 1 = 5⁩ ألوف."
               },
               {
                 "item": "الناتج",
-                "explanation": "3,269 + 1,925 = 5,194"
+                "explanation": "⁦3,269 + 1,925 = 5,194⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u2-2-1",
-              "question": "أوجد ناتج: 4,861 + 3,728",
+              "question": "أوجد ناتج: ⁦4,861 + 3,728⁩",
               "options": [
                 "8,589",
                 "7,589",
@@ -22999,11 +22999,11 @@ window.CURRICULUM_DATA_AR = {
                 "7,133"
               ],
               "correctIndex": 0,
-              "explanation": "الآحاد: 1+8=9، العشرات: 6+2=8، المئات: 8+7=15 (نرفع 1)، الألوف: 1+4+3=8 → 8,589"
+              "explanation": "الآحاد: ⁦1+8=9⁩، العشرات: ⁦6+2=8⁩، المئات: ⁦8+7=15 (⁩نرفع 1)، الألوف: ⁦1+4+3=8⁩ → 8,589"
             },
             {
               "id": "chk-u2-2-2",
-              "question": "أوجد ناتج: 22,654 + 7,346",
+              "question": "أوجد ناتج: ⁦22,654 + 7,346⁩",
               "options": [
                 "29,900",
                 "30,000",
@@ -23011,17 +23011,17 @@ window.CURRICULUM_DATA_AR = {
                 "29,000"
               ],
               "correctIndex": 1,
-              "explanation": "الآحاد: 4+6=10 (نرفع 1)، العشرات: 1+5+4=10 (نرفع 1)، المئات: 1+6+3=10 (نرفع 1)، الألوف: 1+2+7=10 (نرفع 1)، عشرات الألوف: 1+2=3 → 30,000"
+              "explanation": "الآحاد: ⁦4+6=10 (⁩نرفع 1)، العشرات: ⁦1+5+4=10 (⁩نرفع 1)، المئات: ⁦1+6+3=10 (⁩نرفع 1)، الألوف: ⁦1+2+7=10 (⁩نرفع 1)، عشرات الألوف: ⁦1+2=3⁩ → 30,000"
             }
           ]
         },
         {
           "id": "part-u2-2-2",
           "title": "الجزء 2: تقدير ناتج الجمع بالتقريب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لتقدير ناتج الجمع نستخدم <strong>التقريب</strong>: نقرّب كل عدد لنفس الخانة (أقرب عشرة، أقرب مئة، أقرب ألف...) ثم نجمع.</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-amber-900\">⚠️ مهم جدًا:</p><p class=\"text-xs text-amber-800 mt-1\">عند تقدير ناتج جمع عددين بالتقريب يجب <strong>توحيد نوع التقريب</strong>: نقرّب العددين لنفس الخانة (مثلًا كلاهما لأقرب مئة).</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لتقدير ناتج الجمع نستخدم <strong>التقريب</strong>: نقرّب كل عدد لنفس الخانة (أقرب عشرة، أقرب مئة، أقرب ألف⁦...)⁩ ثم نجمع.</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-amber-900\">⚠️ مهم جدًا:</p><p class=\"text-xs text-amber-800 mt-1\">عند تقدير ناتج جمع عددين بالتقريب يجب <strong>توحيد نوع التقريب</strong>: نقرّب العددين لنفس الخانة (مثلًا كلاهما لأقرب مئة).</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 57-58)",
-            "problem": "قدّر ناتج جمع: 3,728 + 4,861",
+            "problem": "قدّر ناتج جمع: ⁦3,728 + 4,861⁩",
             "steps": [
               {
                 "item": "التقريب لأقرب مئة",
@@ -23029,7 +23029,7 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الجمع",
-                "explanation": "3,700 + 4,900 = 8,600، إذن التقدير 8,600"
+                "explanation": "⁦3,700 + 4,900 = 8,600⁩، إذن التقدير 8,600"
               },
               {
                 "item": "التحقق من المعقولية",
@@ -23040,7 +23040,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u2-2-3",
-              "question": "قدّر ناتج جمع 293 + 566 بالتقريب لأقرب مئة:",
+              "question": "قدّر ناتج جمع ⁦293 + 566⁩ بالتقريب لأقرب مئة:",
               "options": [
                 "800",
                 "860",
@@ -23048,11 +23048,11 @@ window.CURRICULUM_DATA_AR = {
                 "1,000"
               ],
               "correctIndex": 2,
-              "explanation": "293 ≈ 300 و 566 ≈ 600 → 300 + 600 = 900"
+              "explanation": "293 ≈ 300 و 566 ≈ 600 → ⁦300 + 600 = 900⁩"
             },
             {
               "id": "chk-u2-2-4",
-              "question": "قدّر ناتج جمع 1,684 + 23,178 بالتقريب لأقرب ألف:",
+              "question": "قدّر ناتج جمع ⁦1,684 + 23,178⁩ بالتقريب لأقرب ألف:",
               "options": [
                 "24,000",
                 "25,000",
@@ -23060,7 +23060,7 @@ window.CURRICULUM_DATA_AR = {
                 "24,900"
               ],
               "correctIndex": 1,
-              "explanation": "1,684 ≈ 2,000 و 23,178 ≈ 23,000 → 2,000 + 23,000 = 25,000"
+              "explanation": "1,684 ≈ 2,000 و 23,178 ≈ 23,000 → ⁦2,000 + 23,000 = 25,000⁩"
             }
           ]
         }
@@ -23071,7 +23071,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u2-2-1",
-            "question": "أوجد ناتج: 3,429 + 15,630",
+            "question": "أوجد ناتج: ⁦3,429 + 15,630⁩",
             "options": [
               "19,059",
               "18,959",
@@ -23079,11 +23079,11 @@ window.CURRICULUM_DATA_AR = {
               "18,059"
             ],
             "correctIndex": 0,
-            "explanation": "3,429 + 15,630 = 19,059"
+            "explanation": "⁦3,429 + 15,630 = 19,059⁩"
           },
           {
             "id": "fp-u2-2-2",
-            "question": "أوجد ناتج: 16,523 + 38,372",
+            "question": "أوجد ناتج: ⁦16,523 + 38,372⁩",
             "options": [
               "54,795",
               "54,895",
@@ -23091,11 +23091,11 @@ window.CURRICULUM_DATA_AR = {
               "44,895"
             ],
             "correctIndex": 1,
-            "explanation": "16,523 + 38,372 = 54,895"
+            "explanation": "⁦16,523 + 38,372 = 54,895⁩"
           },
           {
             "id": "fp-u2-2-3",
-            "question": "أوجد ناتج: 68,325 + 45,812",
+            "question": "أوجد ناتج: ⁦68,325 + 45,812⁩",
             "options": [
               "114,137",
               "113,137",
@@ -23103,11 +23103,11 @@ window.CURRICULUM_DATA_AR = {
               "114,037"
             ],
             "correctIndex": 0,
-            "explanation": "68,325 + 45,812 = 114,137"
+            "explanation": "⁦68,325 + 45,812 = 114,137⁩"
           },
           {
             "id": "fp-u2-2-4",
-            "question": "أوجد ناتج: 358,000 + 342,000",
+            "question": "أوجد ناتج: ⁦358,000 + 342,000⁩",
             "options": [
               "690,000",
               "600,000",
@@ -23115,11 +23115,11 @@ window.CURRICULUM_DATA_AR = {
               "701,000"
             ],
             "correctIndex": 2,
-            "explanation": "358,000 + 342,000 = 700,000"
+            "explanation": "⁦358,000 + 342,000 = 700,000⁩"
           },
           {
             "id": "fp-u2-2-5",
-            "question": "أوجد ناتج: 235,461 + 104,523",
+            "question": "أوجد ناتج: ⁦235,461 + 104,523⁩",
             "options": [
               "339,984",
               "340,984",
@@ -23127,11 +23127,11 @@ window.CURRICULUM_DATA_AR = {
               "329,984"
             ],
             "correctIndex": 0,
-            "explanation": "235,461 + 104,523 = 339,984"
+            "explanation": "⁦235,461 + 104,523 = 339,984⁩"
           },
           {
             "id": "fp-u2-2-6",
-            "question": "أوجد ناتج: 311,579 + 285,324",
+            "question": "أوجد ناتج: ⁦311,579 + 285,324⁩",
             "options": [
               "596,803",
               "597,903",
@@ -23139,11 +23139,11 @@ window.CURRICULUM_DATA_AR = {
               "596,903"
             ],
             "correctIndex": 3,
-            "explanation": "311,579 + 285,324 = 596,903"
+            "explanation": "⁦311,579 + 285,324 = 596,903⁩"
           },
           {
             "id": "fp-u2-2-7",
-            "question": "قدّر ناتج جمع 379 + 435 بالتقريب لأقرب عشرة:",
+            "question": "قدّر ناتج جمع ⁦379 + 435⁩ بالتقريب لأقرب عشرة:",
             "options": [
               "800",
               "810",
@@ -23151,11 +23151,11 @@ window.CURRICULUM_DATA_AR = {
               "830"
             ],
             "correctIndex": 2,
-            "explanation": "379 ≈ 380 و 435 ≈ 440 → 380 + 440 = 820"
+            "explanation": "379 ≈ 380 و 435 ≈ 440 → ⁦380 + 440 = 820⁩"
           },
           {
             "id": "fp-u2-2-8",
-            "question": "قدّر ناتج جمع 6,049 + 4,199 بالتقريب لأقرب مئة:",
+            "question": "قدّر ناتج جمع ⁦6,049 + 4,199⁩ بالتقريب لأقرب مئة:",
             "options": [
               "10,000",
               "10,100",
@@ -23163,11 +23163,11 @@ window.CURRICULUM_DATA_AR = {
               "10,300"
             ],
             "correctIndex": 2,
-            "explanation": "6,049 ≈ 6,000 و 4,199 ≈ 4,200 → 6,000 + 4,200 = 10,200"
+            "explanation": "6,049 ≈ 6,000 و 4,199 ≈ 4,200 → ⁦6,000 + 4,200 = 10,200⁩"
           },
           {
             "id": "fp-u2-2-9",
-            "question": "ناتج جمع 6,892 + 157 = ..... ",
+            "question": "ناتج جمع ⁦6,892 + 157 = .....⁩ ",
             "options": [
               "7,049",
               "8,462",
@@ -23175,7 +23175,7 @@ window.CURRICULUM_DATA_AR = {
               "6,949"
             ],
             "correctIndex": 0,
-            "explanation": "الآحاد: 2+7=9، العشرات: 9+5=14 (نرفع 1)، المئات: 1+8+1=10 (نرفع 1)، الألوف: 1+6=7 → 7,049"
+            "explanation": "الآحاد: ⁦2+7=9⁩، العشرات: ⁦9+5=14 (⁩نرفع 1)، المئات: ⁦1+8+1=10 (⁩نرفع 1)، الألوف: ⁦1+6=7⁩ → 7,049"
           },
           {
             "id": "fp-u2-2-10",
@@ -23187,7 +23187,7 @@ window.CURRICULUM_DATA_AR = {
               "41,150"
             ],
             "correctIndex": 0,
-            "explanation": "31,200 + 8,950 = 40,150 جنيه"
+            "explanation": "⁦31,200 + 8,950 = 40,150⁩ جنيه"
           }
         ]
       },
@@ -23201,7 +23201,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-2-1",
             "number": 1,
             "governorate": "سوهاج 2026",
-            "question": "1,234 + 8,643 = ..... ",
+            "question": "⁦1,234 + 8,643 = .....⁩ ",
             "options": [
               "9,877",
               "8,977",
@@ -23210,13 +23210,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "1,234 + 8,643 = 9,877"
+            "explanation": "⁦1,234 + 8,643 = 9,877⁩"
           },
           {
             "id": "q-u2-2-2",
             "number": 2,
             "governorate": "الجيزة 2026",
-            "question": "67,548 + 84,329 = ..... ",
+            "question": "⁦67,548 + 84,329 = .....⁩ ",
             "options": [
               "141,877",
               "151,877",
@@ -23225,13 +23225,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "67,548 + 84,329 = 151,877"
+            "explanation": "⁦67,548 + 84,329 = 151,877⁩"
           },
           {
             "id": "q-u2-2-3",
             "number": 3,
             "governorate": "الإسماعيلية 2026",
-            "question": "قدّر ناتج جمع 235 + 174 بالتقريب لأقرب مئة:",
+            "question": "قدّر ناتج جمع ⁦235 + 174⁩ بالتقريب لأقرب مئة:",
             "options": [
               "300",
               "400",
@@ -23246,7 +23246,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-2-4",
             "number": 4,
             "governorate": "المنوفية 2026",
-            "question": "قدّر ناتج جمع 6,194 + 8,049 بالتقريب لأقرب ألف:",
+            "question": "قدّر ناتج جمع ⁦6,194 + 8,049⁩ بالتقريب لأقرب ألف:",
             "options": [
               "14,000",
               "15,000",
@@ -23261,7 +23261,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-2-5",
             "number": 5,
             "governorate": "الدقهلية 2026",
-            "question": "126 + 745 = ..... ",
+            "question": "⁦126 + 745 = .....⁩ ",
             "options": [
               "861",
               "871",
@@ -23270,13 +23270,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "126 + 745 = 871"
+            "explanation": "⁦126 + 745 = 871⁩"
           },
           {
             "id": "q-u2-2-6",
             "number": 6,
             "governorate": "الأقصر 2026",
-            "question": "2,063 + 4,851 = ..... ",
+            "question": "⁦2,063 + 4,851 = .....⁩ ",
             "options": [
               "6,814",
               "6,914",
@@ -23285,13 +23285,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "2,063 + 4,851 = 6,914"
+            "explanation": "⁦2,063 + 4,851 = 6,914⁩"
           },
           {
             "id": "q-u2-2-7",
             "number": 7,
             "governorate": "الإسكندرية 2026",
-            "question": "22,168 + 14,308 = ..... ",
+            "question": "⁦22,168 + 14,308 = .....⁩ ",
             "options": [
               "36,476",
               "36,466",
@@ -23300,13 +23300,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "22,168 + 14,308 = 36,476"
+            "explanation": "⁦22,168 + 14,308 = 36,476⁩"
           },
           {
             "id": "q-u2-2-8",
             "number": 8,
             "governorate": "أسيوط 2026",
-            "question": "553,101 + 423,444 = ..... ",
+            "question": "⁦553,101 + 423,444 = .....⁩ ",
             "options": [
               "976,545",
               "976,445",
@@ -23315,13 +23315,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "553,101 + 423,444 = 976,545"
+            "explanation": "⁦553,101 + 423,444 = 976,545⁩"
           },
           {
             "id": "q-u2-2-9",
             "number": 9,
             "governorate": "القاهرة 2026",
-            "question": "642 + 257 = ..... ",
+            "question": "⁦642 + 257 = .....⁩ ",
             "options": [
               "889",
               "899",
@@ -23330,13 +23330,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "642 + 257 = 899"
+            "explanation": "⁦642 + 257 = 899⁩"
           },
           {
             "id": "q-u2-2-10",
             "number": 10,
             "governorate": "كفر الشيخ 2026",
-            "question": "26,356 + 34,901 = ..... ",
+            "question": "⁦26,356 + 34,901 = .....⁩ ",
             "options": [
               "61,257",
               "60,257",
@@ -23345,12 +23345,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "26,356 + 34,901 = 61,257"
+            "explanation": "⁦26,356 + 34,901 = 61,257⁩"
           }
         ]
       }
     },
-{
+    {
       "id": "u2-l3",
       "number": "الدرس 3",
       "title": "الطرح مع إعادة التسمية",
@@ -23360,30 +23360,30 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u2-3-1",
           "title": "الجزء 1: الطرح بإعادة التسمية",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند طرح الأعداد الكبيرة نستخدم <strong>الطرح الرأسي</strong>: نرتّب العددين بمحاذاة الخانات، ونبدأ من الآحاد. إذا كان رقم العدد المطروح في خانة أكبر من رقم العدد المطروح منه، نستلف 1 من الخانة التالية ونعيد تسميته (10 في الخانة الحالية).</p><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">يمكن التحقق من ناتج الطرح بالجمع: المطروح منه = المطروح + ناتج الطرح.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند طرح الأعداد الكبيرة نستخدم <strong>الطرح الرأسي</strong>: نرتّب العددين بمحاذاة الخانات، ونبدأ من الآحاد. إذا كان رقم العدد المطروح في خانة أكبر من رقم العدد المطروح منه، نستلف 1 من الخانة التالية ونعيد تسميته (10 في الخانة الحالية).</p><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">يمكن التحقق من ناتج الطرح بالجمع: المطروح منه ⁦=⁩ المطروح ⁦+⁩ ناتج الطرح.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 63-64)",
             "problem": "أوجد ناتج طرح: 9,515 - 5,281",
             "steps": [
               {
                 "item": "الخطوة 1: طرح الآحاد",
-                "explanation": "5 - 1 = 4 آحاد."
+                "explanation": "⁦5 - 1 = 4⁩ آحاد."
               },
               {
                 "item": "الخطوة 2: طرح العشرات",
-                "explanation": "1 أصغر من 8، فنستلف 1 مئة ونعيد تسميتها 10 عشرات: 11 - 8 = 3 عشرات."
+                "explanation": "1 أصغر من 8، فنستلف 1 مئة ونعيد تسميتها 10 عشرات: ⁦11 - 8 = 3⁩ عشرات."
               },
               {
                 "item": "الخطوة 3: طرح المئات",
-                "explanation": "بقي 4 مئات (بعد الاستلاف)، 4 - 2 = 2 مئة."
+                "explanation": "بقي 4 مئات (بعد الاستلاف)، ⁦4 - 2 = 2⁩ مئة."
               },
               {
                 "item": "الخطوة 4: طرح الألوف",
-                "explanation": "9 - 5 = 4 ألوف."
+                "explanation": "⁦9 - 5 = 4⁩ ألوف."
               },
               {
                 "item": "الناتج",
-                "explanation": "9,515 - 5,281 = 4,234"
+                "explanation": "⁦9,515 - 5,281 = 4,234⁩"
               }
             ]
           },
@@ -23398,7 +23398,7 @@ window.CURRICULUM_DATA_AR = {
                 "960"
               ],
               "correctIndex": 0,
-              "explanation": "6,421 - 5,381 = 1,040"
+              "explanation": "⁦6,421 - 5,381 = 1,040⁩"
             },
             {
               "id": "chk-u2-3-2",
@@ -23410,14 +23410,14 @@ window.CURRICULUM_DATA_AR = {
                 "53,984"
               ],
               "correctIndex": 1,
-              "explanation": "56,224 - 12,240 = 43,984"
+              "explanation": "⁦56,224 - 12,240 = 43,984⁩"
             }
           ]
         },
         {
           "id": "part-u2-3-2",
           "title": "الجزء 2: تقدير ناتج الطرح بالتقريب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لتقدير ناتج الطرح نقرّب العددين <strong>لنفس الخانة</strong> (أقرب عشرة، أقرب مئة، أقرب ألف...) ثم نطرح. التقدير يساعدنا على التحقق من معقولية الإجابة الفعلية.</p></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لتقدير ناتج الطرح نقرّب العددين <strong>لنفس الخانة</strong> (أقرب عشرة، أقرب مئة، أقرب ألف⁦...)⁩ ثم نطرح. التقدير يساعدنا على التحقق من معقولية الإجابة الفعلية.</p></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 64)",
             "problem": "قدّر ناتج طرح: 8,415 - 2,282 بالتقريب لأقرب عشرة",
@@ -23428,11 +23428,11 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الطرح",
-                "explanation": "8,420 - 2,280 = 6,140، إذن التقدير 6,140"
+                "explanation": "⁦8,420 - 2,280 = 6,140⁩، إذن التقدير 6,140"
               },
               {
                 "item": "مثال واقعي",
-                "explanation": "حضر مباراة كرة قدم 199,854 مشجعًا، منهم 23,235 من مشجعي فريق الأهلي. التقدير: 200,000 - 20,000 = 180,000، والناتج الفعلي: 199,854 - 23,235 = 176,619 مشجعًا من باقي الفرق."
+                "explanation": "حضر مباراة كرة قدم 199,854 مشجعًا، منهم 23,235 من مشجعي فريق الأهلي. التقدير: ⁦200,000 - 20,000 = 180,000⁩، والناتج الفعلي: ⁦199,854 - 23,235 = 176,619⁩ مشجعًا من باقي الفرق."
               }
             ]
           },
@@ -23447,7 +23447,7 @@ window.CURRICULUM_DATA_AR = {
                 "2,948"
               ],
               "correctIndex": 0,
-              "explanation": "5,673 - 2,735 = 2,938"
+              "explanation": "⁦5,673 - 2,735 = 2,938⁩"
             },
             {
               "id": "chk-u2-3-4",
@@ -23459,7 +23459,7 @@ window.CURRICULUM_DATA_AR = {
                 "49,431"
               ],
               "correctIndex": 0,
-              "explanation": "65,001 - 14,570 = 50,431"
+              "explanation": "⁦65,001 - 14,570 = 50,431⁩"
             }
           ]
         }
@@ -23478,7 +23478,7 @@ window.CURRICULUM_DATA_AR = {
               "650"
             ],
             "correctIndex": 0,
-            "explanation": "1,816 - 1,066 = 750"
+            "explanation": "⁦1,816 - 1,066 = 750⁩"
           },
           {
             "id": "fp-u2-3-2",
@@ -23490,7 +23490,7 @@ window.CURRICULUM_DATA_AR = {
               "2,843"
             ],
             "correctIndex": 0,
-            "explanation": "5,921 - 3,088 = 2,833"
+            "explanation": "⁦5,921 - 3,088 = 2,833⁩"
           },
           {
             "id": "fp-u2-3-3",
@@ -23502,7 +23502,7 @@ window.CURRICULUM_DATA_AR = {
               "10,792"
             ],
             "correctIndex": 0,
-            "explanation": "13,526 - 2,834 = 10,692"
+            "explanation": "⁦13,526 - 2,834 = 10,692⁩"
           },
           {
             "id": "fp-u2-3-4",
@@ -23514,7 +23514,7 @@ window.CURRICULUM_DATA_AR = {
               "21,365"
             ],
             "correctIndex": 0,
-            "explanation": "49,659 - 28,284 = 21,375"
+            "explanation": "⁦49,659 - 28,284 = 21,375⁩"
           },
           {
             "id": "fp-u2-3-5",
@@ -23526,7 +23526,7 @@ window.CURRICULUM_DATA_AR = {
               "215,080"
             ],
             "correctIndex": 0,
-            "explanation": "685,371 - 469,291 = 216,080"
+            "explanation": "⁦685,371 - 469,291 = 216,080⁩"
           },
           {
             "id": "fp-u2-3-6",
@@ -23538,11 +23538,11 @@ window.CURRICULUM_DATA_AR = {
               "116,917"
             ],
             "correctIndex": 0,
-            "explanation": "842,338 - 725,321 = 117,017"
+            "explanation": "⁦842,338 - 725,321 = 117,017⁩"
           },
           {
             "id": "fp-u2-3-7",
-            "question": "7,325 - 2,276 = ..... ",
+            "question": "⁦7,325 - 2,276 = .....⁩ ",
             "options": [
               "9,405",
               "9,045",
@@ -23550,11 +23550,11 @@ window.CURRICULUM_DATA_AR = {
               "5,049"
             ],
             "correctIndex": 3,
-            "explanation": "7,325 - 2,276 = 5,049"
+            "explanation": "⁦7,325 - 2,276 = 5,049⁩"
           },
           {
             "id": "fp-u2-3-8",
-            "question": "الفرق بين العددين 4,592 و 3,428 هو ..... ",
+            "question": "الفرق بين العددين 4,592 و 3,428 هو ⁦.....⁩ ",
             "options": [
               "1,164",
               "1,174",
@@ -23562,7 +23562,7 @@ window.CURRICULUM_DATA_AR = {
               "1,064"
             ],
             "correctIndex": 0,
-            "explanation": "4,592 - 3,428 = 1,164"
+            "explanation": "⁦4,592 - 3,428 = 1,164⁩"
           },
           {
             "id": "fp-u2-3-9",
@@ -23574,7 +23574,7 @@ window.CURRICULUM_DATA_AR = {
               "420"
             ],
             "correctIndex": 1,
-            "explanation": "832 ≈ 830 و 387 ≈ 390 → 830 - 390 = 440"
+            "explanation": "832 ≈ 830 و 387 ≈ 390 → ⁦830 - 390 = 440⁩"
           },
           {
             "id": "fp-u2-3-10",
@@ -23586,7 +23586,7 @@ window.CURRICULUM_DATA_AR = {
               "3,700"
             ],
             "correctIndex": 2,
-            "explanation": "6,399 ≈ 6,400 و 2,849 ≈ 2,800 → 6,400 - 2,800 = 3,600"
+            "explanation": "6,399 ≈ 6,400 و 2,849 ≈ 2,800 → ⁦6,400 - 2,800 = 3,600⁩"
           }
         ]
       },
@@ -23600,7 +23600,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-3-1",
             "number": 1,
             "governorate": "الجيزة 2024",
-            "question": "5,682 - 2,647 = ..... ",
+            "question": "⁦5,682 - 2,647 = .....⁩ ",
             "options": [
               "3,035",
               "3,045",
@@ -23609,13 +23609,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "5,682 - 2,647 = 3,035"
+            "explanation": "⁦5,682 - 2,647 = 3,035⁩"
           },
           {
             "id": "q-u2-3-2",
             "number": 2,
             "governorate": "الأقصر 2026",
-            "question": "8,875 - 3,672 = ..... ",
+            "question": "⁦8,875 - 3,672 = .....⁩ ",
             "options": [
               "5,203",
               "5,213",
@@ -23624,13 +23624,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "8,875 - 3,672 = 5,203"
+            "explanation": "⁦8,875 - 3,672 = 5,203⁩"
           },
           {
             "id": "q-u2-3-3",
             "number": 3,
             "governorate": "القاهرة 2024",
-            "question": "2,617 - 1,716 = ..... ",
+            "question": "⁦2,617 - 1,716 = .....⁩ ",
             "options": [
               "901",
               "911",
@@ -23639,13 +23639,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "2,617 - 1,716 = 901"
+            "explanation": "⁦2,617 - 1,716 = 901⁩"
           },
           {
             "id": "q-u2-3-4",
             "number": 4,
             "governorate": "السويس 2024",
-            "question": "142,344 - 43,302 = ..... ",
+            "question": "⁦142,344 - 43,302 = .....⁩ ",
             "options": [
               "99,042",
               "98,042",
@@ -23654,13 +23654,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "142,344 - 43,302 = 99,042"
+            "explanation": "⁦142,344 - 43,302 = 99,042⁩"
           },
           {
             "id": "q-u2-3-5",
             "number": 5,
             "governorate": "القاهرة 2024",
-            "question": "708,611 - 208,411 = ..... ",
+            "question": "⁦708,611 - 208,411 = .....⁩ ",
             "options": [
               "500,200",
               "500,100",
@@ -23669,13 +23669,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "708,611 - 208,411 = 500,200"
+            "explanation": "⁦708,611 - 208,411 = 500,200⁩"
           },
           {
             "id": "q-u2-3-6",
             "number": 6,
             "governorate": "الدقهلية 2026",
-            "question": "675 - 239 = ..... ",
+            "question": "⁦675 - 239 = .....⁩ ",
             "options": [
               "436",
               "446",
@@ -23684,13 +23684,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "675 - 239 = 436"
+            "explanation": "⁦675 - 239 = 436⁩"
           },
           {
             "id": "q-u2-3-7",
             "number": 7,
             "governorate": "القاهرة 2026",
-            "question": "5,415 - 1,223 = ..... ",
+            "question": "⁦5,415 - 1,223 = .....⁩ ",
             "options": [
               "4,192",
               "4,182",
@@ -23699,13 +23699,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "5,415 - 1,223 = 4,192"
+            "explanation": "⁦5,415 - 1,223 = 4,192⁩"
           },
           {
             "id": "q-u2-3-8",
             "number": 8,
             "governorate": "الدقهلية 2026",
-            "question": "5,128 - 1,200 = ..... ",
+            "question": "⁦5,128 - 1,200 = .....⁩ ",
             "options": [
               "3,928",
               "3,828",
@@ -23714,13 +23714,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "5,128 - 1,200 = 3,928"
+            "explanation": "⁦5,128 - 1,200 = 3,928⁩"
           },
           {
             "id": "q-u2-3-9",
             "number": 9,
             "governorate": "الجيزة 2026",
-            "question": "2,600 - 1,859 = ..... ",
+            "question": "⁦2,600 - 1,859 = .....⁩ ",
             "options": [
               "741",
               "751",
@@ -23729,13 +23729,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "2,600 - 1,859 = 741"
+            "explanation": "⁦2,600 - 1,859 = 741⁩"
           },
           {
             "id": "q-u2-3-10",
             "number": 10,
             "governorate": "القليوبية 2024",
-            "question": "85,340 - 59,000 = ..... ",
+            "question": "⁦85,340 - 59,000 = .....⁩ ",
             "options": [
               "26,340",
               "26,440",
@@ -23744,12 +23744,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "85,340 - 59,000 = 26,340"
+            "explanation": "⁦85,340 - 59,000 = 26,340⁩"
           }
         ]
       }
     },
-{
+    {
       "id": "u2-l4",
       "number": "الدرس 4",
       "title": "النماذج الشريطية والمتغيرات",
@@ -23759,14 +23759,14 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u2-4-1",
           "title": "الجزء 1: تكوين النموذج الشريطي",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><strong>النموذج الشريطي</strong> رسم يوضّح العلاقة بين الأجزاء والكل في مسألة جمع أو طرح:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-2\">القاعدة الأساسية</h4><div class=\"bg-white rounded-lg p-3 text-center font-bold text-indigo-800 border border-indigo-100\">الكل = الجزء + الجزء</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-2\">أين يكون الكل؟</h4><ul class=\"list-disc list-inside text-xs text-emerald-800 space-y-1\"><li>في مسائل <strong>الجمع</strong>: ناتج الجمع هو <strong>الكل</strong>.</li><li>في مسائل <strong>الطرح</strong>: المطروح منه هو <strong>الكل</strong>.</li></ul></div></div><p class=\"text-xs text-gray-600\">نستخدم <strong>المتغير</strong> (رمز مثل س، ص، م، x، y) لتمثيل العدد المجهول في المسألة.</p></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><strong>النموذج الشريطي</strong> رسم يوضّح العلاقة بين الأجزاء والكل في مسألة جمع أو طرح:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-2\">القاعدة الأساسية</h4><div class=\"bg-white rounded-lg p-3 text-center font-bold text-indigo-800 border border-indigo-100\">الكل ⁦=⁩ الجزء ⁦+⁩ الجزء</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-2\">أين يكون الكل؟</h4><ul class=\"list-disc list-inside text-xs text-emerald-800 space-y-1\"><li>في مسائل <strong>الجمع</strong>: ناتج الجمع هو <strong>الكل</strong>.</li><li>في مسائل <strong>الطرح</strong>: المطروح منه هو <strong>الكل</strong>.</li></ul></div></div><p class=\"text-xs text-gray-600\">نستخدم <strong>المتغير</strong> (رمز مثل س، ص، م، x، y) لتمثيل العدد المجهول في المسألة.</p></div>",
           "workedExample": {
             "title": "مثال محلول 1 (سلاح التلميذ ص 71)",
             "problem": "في حديقة الحيوانات 180 حيوانًا، منها 120 أسدًا والباقي نمور. كم عدد النمور؟",
             "steps": [
               {
                 "item": "فهم المسألة",
-                "explanation": "الكل = 180 حيوانًا، الجزء المعلوم = 120 أسدًا، الجزء المجهول = عدد النمور (نرمز له بالرمز س)."
+                "explanation": "الكل ⁦= 180⁩ حيوانًا، الجزء المعلوم ⁦= 120⁩ أسدًا، الجزء المجهول ⁦=⁩ عدد النمور (نرمز له بالرمز س)."
               },
               {
                 "item": "رسم النموذج الشريطي",
@@ -23774,18 +23774,18 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "كتابة المعادلة",
-                "explanation": "120 + س = 180"
+                "explanation": "⁦120 +⁩ س ⁦= 180⁩"
               },
               {
                 "item": "الحل",
-                "explanation": "س = 180 - 120 = 60 نمرًا."
+                "explanation": "س ⁦= 180 - 120 = 60⁩ نمرًا."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u2-4-1",
-              "question": "في المعادلة م + 200 = 300، ما قيمة م؟",
+              "question": "في المعادلة م ⁦+ 200 = 300⁩، ما قيمة م؟",
               "options": [
                 "100",
                 "200",
@@ -23793,11 +23793,11 @@ window.CURRICULUM_DATA_AR = {
                 "300"
               ],
               "correctIndex": 0,
-              "explanation": "م = 300 - 200 = 100"
+              "explanation": "م ⁦= 300 - 200 = 100⁩"
             },
             {
               "id": "chk-u2-4-2",
-              "question": "في المعادلة 1,530 = 530 + س، ما قيمة س؟",
+              "question": "في المعادلة ⁦1,530 = 530 +⁩ س، ما قيمة س؟",
               "options": [
                 "1,000",
                 "900",
@@ -23805,7 +23805,7 @@ window.CURRICULUM_DATA_AR = {
                 "1,060"
               ],
               "correctIndex": 0,
-              "explanation": "س = 1,530 - 530 = 1,000"
+              "explanation": "س ⁦= 1,530 - 530 = 1,000⁩"
             }
           ]
         },
@@ -23818,19 +23818,19 @@ window.CURRICULUM_DATA_AR = {
             "problem": "أوجد قيمة المتغير في كل مما يلي:",
             "steps": [
               {
-                "item": "س + 300 = 500",
-                "explanation": "المتغير س جزء → س = 500 - 300 = 200"
+                "item": "س ⁦+ 300 = 500⁩",
+                "explanation": "المتغير س جزء → س ⁦= 500 - 300 = 200⁩"
               },
               {
-                "item": "ص - 200 = 400",
-                "explanation": "المتغير ص هو المطروح منه (الكل) → ص = 400 + 200 = 600"
+                "item": "ص ⁦- 200 = 400⁩",
+                "explanation": "المتغير ص هو المطروح منه (الكل) → ص ⁦= 400 + 200 = 600⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u2-4-3",
-              "question": "في المعادلة ب + 2,519 = 5,736، ما قيمة ب؟",
+              "question": "في المعادلة ب ⁦+ 2,519 = 5,736⁩، ما قيمة ب؟",
               "options": [
                 "3,217",
                 "3,217",
@@ -23838,11 +23838,11 @@ window.CURRICULUM_DATA_AR = {
                 "3,227"
               ],
               "correctIndex": 0,
-              "explanation": "ب = 5,736 - 2,519 = 3,217"
+              "explanation": "ب ⁦= 5,736 - 2,519 = 3,217⁩"
             },
             {
               "id": "chk-u2-4-4",
-              "question": "في المعادلة ل + 4,310 = 7,620، ما قيمة ل؟",
+              "question": "في المعادلة ل ⁦+ 4,310 = 7,620⁩، ما قيمة ل؟",
               "options": [
                 "3,310",
                 "3,210",
@@ -23850,7 +23850,7 @@ window.CURRICULUM_DATA_AR = {
                 "3,410"
               ],
               "correctIndex": 0,
-              "explanation": "ل = 7,620 - 4,310 = 3,310"
+              "explanation": "ل ⁦= 7,620 - 4,310 = 3,310⁩"
             }
           ]
         },
@@ -23864,19 +23864,19 @@ window.CURRICULUM_DATA_AR = {
             "steps": [
               {
                 "item": "فهم المسألة",
-                "explanation": "الكل = 7,932 جنيهًا، الجزء المعلوم = 5,420 (الموبايل)، الجزء المجهول = ثمن الكاميرا (ك)."
+                "explanation": "الكل ⁦= 7,932⁩ جنيهًا، الجزء المعلوم ⁦= 5,420 (⁩الموبايل)، الجزء المجهول ⁦=⁩ ثمن الكاميرا (ك)."
               },
               {
                 "item": "المعادلة",
-                "explanation": "5,420 + ك = 7,932"
+                "explanation": "⁦5,420 +⁩ ك ⁦= 7,932⁩"
               },
               {
                 "item": "الحل",
-                "explanation": "ك = 7,932 - 5,420 = 2,512 جنيهًا ثمن الكاميرا."
+                "explanation": "ك ⁦= 7,932 - 5,420 = 2,512⁩ جنيهًا ثمن الكاميرا."
               },
               {
                 "item": "مثال آخر",
-                "explanation": "في مدرسة 425 بنتًا و 618 ولدًا. إجمالي التلاميذ = 425 + 618 = 1,043 تلميذًا (المجموع هو الكل)."
+                "explanation": "في مدرسة 425 بنتًا و 618 ولدًا. إجمالي التلاميذ ⁦= 425 + 618 = 1,043⁩ تلميذًا (المجموع هو الكل)."
               }
             ]
           },
@@ -23891,7 +23891,7 @@ window.CURRICULUM_DATA_AR = {
                 "725"
               ],
               "correctIndex": 0,
-              "explanation": "المجهول هو الكل (المطروح منه): 508 + 317 = 825 جنيهًا"
+              "explanation": "المجهول هو الكل (المطروح منه): ⁦508 + 317 = 825⁩ جنيهًا"
             }
           ]
         }
@@ -23902,7 +23902,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u2-4-1",
-            "question": "في المعادلة ا + 506 = 912، قيمة ا = ..... ",
+            "question": "في المعادلة ا ⁦+ 506 = 912⁩، قيمة ا ⁦= .....⁩ ",
             "options": [
               "406",
               "416",
@@ -23910,11 +23910,11 @@ window.CURRICULUM_DATA_AR = {
               "306"
             ],
             "correctIndex": 0,
-            "explanation": "ا = 912 - 506 = 406"
+            "explanation": "ا ⁦= 912 - 506 = 406⁩"
           },
           {
             "id": "fp-u2-4-2",
-            "question": "إذا كان م = 5,053 - 2,348، فإن م = ..... ",
+            "question": "إذا كان م ⁦= 5,053 - 2,348⁩، فإن م ⁦= .....⁩ ",
             "options": [
               "2,705",
               "2,715",
@@ -23922,11 +23922,11 @@ window.CURRICULUM_DATA_AR = {
               "2,605"
             ],
             "correctIndex": 0,
-            "explanation": "5,053 - 2,348 = 2,705"
+            "explanation": "⁦5,053 - 2,348 = 2,705⁩"
           },
           {
             "id": "fp-u2-4-3",
-            "question": "في المعادلة م + 6,000 = 14,000، قيمة م = ..... ",
+            "question": "في المعادلة م ⁦+ 6,000 = 14,000⁩، قيمة م ⁦= .....⁩ ",
             "options": [
               "8,000",
               "20,000",
@@ -23934,11 +23934,11 @@ window.CURRICULUM_DATA_AR = {
               "9,000"
             ],
             "correctIndex": 0,
-            "explanation": "م = 14,000 - 6,000 = 8,000"
+            "explanation": "م ⁦= 14,000 - 6,000 = 8,000⁩"
           },
           {
             "id": "fp-u2-4-4",
-            "question": "في المعادلة م = 15,000 - 425، قيمة م = ..... ",
+            "question": "في المعادلة م ⁦= 15,000 - 425⁩، قيمة م ⁦= .....⁩ ",
             "options": [
               "14,575",
               "14,675",
@@ -23946,11 +23946,11 @@ window.CURRICULUM_DATA_AR = {
               "14,525"
             ],
             "correctIndex": 0,
-            "explanation": "15,000 - 425 = 14,575"
+            "explanation": "⁦15,000 - 425 = 14,575⁩"
           },
           {
             "id": "fp-u2-4-5",
-            "question": "في المعادلة م = 75,200 - 53,500، قيمة م = ..... ",
+            "question": "في المعادلة م ⁦= 75,200 - 53,500⁩، قيمة م ⁦= .....⁩ ",
             "options": [
               "21,700",
               "22,700",
@@ -23958,11 +23958,11 @@ window.CURRICULUM_DATA_AR = {
               "128,700"
             ],
             "correctIndex": 0,
-            "explanation": "75,200 - 53,500 = 21,700"
+            "explanation": "⁦75,200 - 53,500 = 21,700⁩"
           },
           {
             "id": "fp-u2-4-6",
-            "question": "في المعادلة 935,075 - 725,625 = س، قيمة س = ..... ",
+            "question": "في المعادلة ⁦935,075 - 725,625 =⁩ س، قيمة س ⁦= .....⁩ ",
             "options": [
               "209,450",
               "210,450",
@@ -23970,11 +23970,11 @@ window.CURRICULUM_DATA_AR = {
               "199,450"
             ],
             "correctIndex": 0,
-            "explanation": "935,075 - 725,625 = 209,450"
+            "explanation": "⁦935,075 - 725,625 = 209,450⁩"
           },
           {
             "id": "fp-u2-4-7",
-            "question": "في المعادلة م + 2,000 = 5,050، قيمة م = ..... ",
+            "question": "في المعادلة م ⁦+ 2,000 = 5,050⁩، قيمة م ⁦= .....⁩ ",
             "options": [
               "3,050",
               "7,050",
@@ -23982,7 +23982,7 @@ window.CURRICULUM_DATA_AR = {
               "3,000"
             ],
             "correctIndex": 0,
-            "explanation": "م = 5,050 - 2,000 = 3,050"
+            "explanation": "م ⁦= 5,050 - 2,000 = 3,050⁩"
           },
           {
             "id": "fp-u2-4-8",
@@ -23994,7 +23994,7 @@ window.CURRICULUM_DATA_AR = {
               "921"
             ],
             "correctIndex": 0,
-            "explanation": "544 + 367 = 911 جنيهًا (الكل = مجموع الجزأين)"
+            "explanation": "⁦544 + 367 = 911⁩ جنيهًا (الكل ⁦=⁩ مجموع الجزأين)"
           },
           {
             "id": "fp-u2-4-9",
@@ -24006,7 +24006,7 @@ window.CURRICULUM_DATA_AR = {
               "1,540"
             ],
             "correctIndex": 0,
-            "explanation": "1,619 - 179 = 1,440 مصباحًا"
+            "explanation": "⁦1,619 - 179 = 1,440⁩ مصباحًا"
           },
           {
             "id": "fp-u2-4-10",
@@ -24032,7 +24032,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-4-1",
             "number": 1,
             "governorate": "الدقهلية 2026",
-            "question": "في المعادلة ع - 3,400 = 1,600، قيمة ع = ..... ",
+            "question": "في المعادلة ع ⁦- 3,400 = 1,600⁩، قيمة ع ⁦= .....⁩ ",
             "options": [
               "1,800",
               "4,000",
@@ -24041,13 +24041,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "المتغير هو الكل (المطروح منه): ع = 3,400 + 1,600 = 5,000"
+            "explanation": "المتغير هو الكل (المطروح منه): ع ⁦= 3,400 + 1,600 = 5,000⁩"
           },
           {
             "id": "q-u2-4-2",
             "number": 2,
             "governorate": "أسيوط 2026",
-            "question": "في المعادلة س + 125 = 300، قيمة س = ..... ",
+            "question": "في المعادلة س ⁦+ 125 = 300⁩، قيمة س ⁦= .....⁩ ",
             "options": [
               "175",
               "425",
@@ -24056,13 +24056,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "س = 300 - 125 = 175"
+            "explanation": "س ⁦= 300 - 125 = 175⁩"
           },
           {
             "id": "q-u2-4-3",
             "number": 3,
             "governorate": "الإسماعيلية 2026",
-            "question": "في المعادلة 900 - ص = 500، قيمة ص = ..... ",
+            "question": "في المعادلة 900 - ص ⁦= 500⁩، قيمة ص ⁦= .....⁩ ",
             "options": [
               "1,400",
               "400",
@@ -24071,13 +24071,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "ص = 900 - 500 = 400"
+            "explanation": "ص ⁦= 900 - 500 = 400⁩"
           },
           {
             "id": "q-u2-4-4",
             "number": 4,
             "governorate": "القليوبية 2025",
-            "question": "في المعادلة 950 - ل = 750، قيمة ل = ..... ",
+            "question": "في المعادلة 950 - ل ⁦= 750⁩، قيمة ل ⁦= .....⁩ ",
             "options": [
               "200",
               "1,700",
@@ -24086,7 +24086,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "ل = 950 - 750 = 200"
+            "explanation": "ل ⁦= 950 - 750 = 200⁩"
           },
           {
             "id": "q-u2-4-5",
@@ -24094,20 +24094,20 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "المنوفية 2025",
             "question": "أي معادلة تعبّر عن نموذج شريطي فيه الكل 730 والجزء المجهول س والجزء الآخر 300؟",
             "options": [
-              "730 + س = 300",
-              "س - 300 = 730",
-              "س + 300 = 730",
-              "730 - س = 730"
+              "⁦730 +⁩ س ⁦= 300⁩",
+              "س ⁦- 300 = 730⁩",
+              "س ⁦+ 300 = 730⁩",
+              "730 - س ⁦= 730⁩"
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "الكل = الجزء + الجزء: س + 300 = 730"
+            "explanation": "الكل ⁦=⁩ الجزء ⁦+⁩ الجزء: س ⁦+ 300 = 730⁩"
           },
           {
             "id": "q-u2-4-6",
             "number": 6,
             "governorate": "الدقهلية 2026",
-            "question": "في المعادلة ك - 450 = 300، قيمة ك = ..... ",
+            "question": "في المعادلة ك ⁦- 450 = 300⁩، قيمة ك ⁦= .....⁩ ",
             "options": [
               "150",
               "250",
@@ -24116,7 +24116,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "المتغير هو الكل (المطروح منه): ك = 450 + 300 = 750"
+            "explanation": "المتغير هو الكل (المطروح منه): ك ⁦= 450 + 300 = 750⁩"
           },
           {
             "id": "q-u2-4-7",
@@ -24131,13 +24131,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "15,300 - 6,400 = 8,900 جنيه"
+            "explanation": "⁦15,300 - 6,400 = 8,900⁩ جنيه"
           },
           {
             "id": "q-u2-4-8",
             "number": 8,
             "governorate": "القاهرة 2025",
-            "question": "في نموذج شريطي لمسألة طرح، يمثل المطروح منه ..... ",
+            "question": "في نموذج شريطي لمسألة طرح، يمثل المطروح منه ⁦.....⁩ ",
             "options": [
               "الجزء المعلوم",
               "الجزء المجهول",
@@ -24152,7 +24152,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-4-9",
             "number": 9,
             "governorate": "الشرقية 2025",
-            "question": "في المعادلة 16,925 - 14,243 = س، قيمة س = ..... ",
+            "question": "في المعادلة ⁦16,925 - 14,243 =⁩ س، قيمة س ⁦= .....⁩ ",
             "options": [
               "2,682",
               "2,682",
@@ -24161,7 +24161,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "16,925 - 14,243 = 2,682"
+            "explanation": "⁦16,925 - 14,243 = 2,682⁩"
           },
           {
             "id": "q-u2-4-10",
@@ -24176,12 +24176,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "332,403 + 345,600 = 678,003 كجم"
+            "explanation": "⁦332,403 + 345,600 = 678,003⁩ كجم"
           }
         ]
       }
     },
-{
+    {
       "id": "u2-l5",
       "number": "الدرس 5",
       "title": "مسائل متعددة الخطوات",
@@ -24198,15 +24198,15 @@ window.CURRICULUM_DATA_AR = {
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "عدد كتب العلوم والقصص معًا = 1,500 + 2,350 = 3,850 كتابًا."
+                "explanation": "عدد كتب العلوم والقصص معًا ⁦= 1,500 + 2,350 = 3,850⁩ كتابًا."
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "كتب اللغة العربية = 8,921 - 3,850 = 5,071 كتابًا."
+                "explanation": "كتب اللغة العربية ⁦= 8,921 - 3,850 = 5,071⁩ كتابًا."
               },
               {
                 "item": "مثال آخر",
-                "explanation": "في مخزن 15,600 كجم أرز، صُرف 6,400 كجم ثم ورد 8,200 كجم. الكمية الآن = 15,600 - 6,400 + 8,200 = 17,400 كجم."
+                "explanation": "في مخزن 15,600 كجم أرز، صُرف 6,400 كجم ثم ورد 8,200 كجم. الكمية الآن ⁦= 15,600 - 6,400 + 8,200 = 17,400⁩ كجم."
               }
             ]
           },
@@ -24221,7 +24221,7 @@ window.CURRICULUM_DATA_AR = {
                 "5,566"
               ],
               "correctIndex": 0,
-              "explanation": "3,680 - 1,300 - 586 = 1,794 راكبًا"
+              "explanation": "⁦3,680 - 1,300 - 586 = 1,794⁩ راكبًا"
             }
           ]
         },
@@ -24235,11 +24235,11 @@ window.CURRICULUM_DATA_AR = {
             "steps": [
               {
                 "item": "الخطوة 1 (جمع)",
-                "explanation": "بعد الإضافة: 345 + 128 = 473 كتابًا."
+                "explanation": "بعد الإضافة: ⁦345 + 128 = 473⁩ كتابًا."
               },
               {
                 "item": "الخطوة 2 (طرح)",
-                "explanation": "بعد الاستعارة: 473 - 77 = 396 كتابًا."
+                "explanation": "بعد الاستعارة: ⁦473 - 77 = 396⁩ كتابًا."
               }
             ]
           },
@@ -24254,7 +24254,7 @@ window.CURRICULUM_DATA_AR = {
                 "1,165"
               ],
               "correctIndex": 0,
-              "explanation": "415 + 238 - 512 = 141 طائرًا"
+              "explanation": "⁦415 + 238 - 512 = 141⁩ طائرًا"
             }
           ]
         }
@@ -24273,7 +24273,7 @@ window.CURRICULUM_DATA_AR = {
               "4,600"
             ],
             "correctIndex": 0,
-            "explanation": "4,300 - 800 + 1,200 = 4,700 شجرة"
+            "explanation": "⁦4,300 - 800 + 1,200 = 4,700⁩ شجرة"
           },
           {
             "id": "fp-u2-5-2",
@@ -24285,7 +24285,7 @@ window.CURRICULUM_DATA_AR = {
               "140,225"
             ],
             "correctIndex": 0,
-            "explanation": "173,500 - 27,385 - 6,890 = 139,225 نملة"
+            "explanation": "⁦173,500 - 27,385 - 6,890 = 139,225⁩ نملة"
           },
           {
             "id": "fp-u2-5-3",
@@ -24297,7 +24297,7 @@ window.CURRICULUM_DATA_AR = {
               "282,762"
             ],
             "correctIndex": 0,
-            "explanation": "429,999 + 108,951 - 256,088 = 282,862 نسمة"
+            "explanation": "⁦429,999 + 108,951 - 256,088 = 282,862⁩ نسمة"
           },
           {
             "id": "fp-u2-5-4",
@@ -24309,7 +24309,7 @@ window.CURRICULUM_DATA_AR = {
               "24,000"
             ],
             "correctIndex": 0,
-            "explanation": "ثمن الأسمنت = 3 × 6,500 = 19,500؛ الباقي = 48,000 - 17,500 - 19,500 = 11,000 جنيه"
+            "explanation": "ثمن الأسمنت ⁦= 3 × 6,500 = 19,500⁩؛ الباقي ⁦= 48,000 - 17,500 - 19,500 = 11,000⁩ جنيه"
           },
           {
             "id": "fp-u2-5-5",
@@ -24321,7 +24321,7 @@ window.CURRICULUM_DATA_AR = {
               "660"
             ],
             "correctIndex": 0,
-            "explanation": "250 + 120 + 190 = 560 طابعًا"
+            "explanation": "⁦250 + 120 + 190 = 560⁩ طابعًا"
           },
           {
             "id": "fp-u2-5-6",
@@ -24333,7 +24333,7 @@ window.CURRICULUM_DATA_AR = {
               "750"
             ],
             "correctIndex": 0,
-            "explanation": "6,850 - 5,450 - 550 = 850 جنيهًا"
+            "explanation": "⁦6,850 - 5,450 - 550 = 850⁩ جنيهًا"
           },
           {
             "id": "fp-u2-5-7",
@@ -24345,7 +24345,7 @@ window.CURRICULUM_DATA_AR = {
               "2,250"
             ],
             "correctIndex": 0,
-            "explanation": "7,000 - 3,250 - 1,750 = 2,000 جنيه"
+            "explanation": "⁦7,000 - 3,250 - 1,750 = 2,000⁩ جنيه"
           },
           {
             "id": "fp-u2-5-8",
@@ -24357,7 +24357,7 @@ window.CURRICULUM_DATA_AR = {
               "1,030"
             ],
             "correctIndex": 0,
-            "explanation": "3,500 - 750 - 720 = 2,030 جنيهًا"
+            "explanation": "⁦3,500 - 750 - 720 = 2,030⁩ جنيهًا"
           },
           {
             "id": "fp-u2-5-9",
@@ -24369,7 +24369,7 @@ window.CURRICULUM_DATA_AR = {
               "8,100"
             ],
             "correctIndex": 0,
-            "explanation": "نقاط الأخ = 4,450 + 3,600 = 8,050؛ المجموع = 4,450 + 8,050 = 12,500 نقطة"
+            "explanation": "نقاط الأخ ⁦= 4,450 + 3,600 = 8,050⁩؛ المجموع ⁦= 4,450 + 8,050 = 12,500⁩ نقطة"
           },
           {
             "id": "fp-u2-5-10",
@@ -24381,7 +24381,7 @@ window.CURRICULUM_DATA_AR = {
               "70,500"
             ],
             "correctIndex": 0,
-            "explanation": "14,000 + 14,000 + 56,000 = 84,000 جنيه"
+            "explanation": "⁦14,000 + 14,000 + 56,000 = 84,000⁩ جنيه"
           }
         ]
       },
@@ -24404,7 +24404,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "2,350 - 875 + 1,200 = 2,675 راكبًا"
+            "explanation": "⁦2,350 - 875 + 1,200 = 2,675⁩ راكبًا"
           },
           {
             "id": "q-u2-5-2",
@@ -24419,13 +24419,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "1,619 - 519 + 350 = 1,450 عاملًا"
+            "explanation": "⁦1,619 - 519 + 350 = 1,450⁩ عاملًا"
           },
           {
             "id": "q-u2-5-3",
             "number": 3,
             "governorate": "الإسكندرية 2026",
-            "question": "كلمة «الباقي» في المسألة تدل غالبًا على عملية ..... ",
+            "question": "كلمة «الباقي» في المسألة تدل غالبًا على عملية ⁦.....⁩ ",
             "options": [
               "الجمع",
               "الطرح",
@@ -24440,7 +24440,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u2-5-4",
             "number": 4,
             "governorate": "الدقهلية 2026",
-            "question": "كلمة «إجمالي» في المسألة تدل غالبًا على عملية ..... ",
+            "question": "كلمة «إجمالي» في المسألة تدل غالبًا على عملية ⁦.....⁩ ",
             "options": [
               "الجمع",
               "الطرح",
@@ -24464,7 +24464,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "5,400 + 2,750 - 3,600 = 4,550 زائرًا"
+            "explanation": "⁦5,400 + 2,750 - 3,600 = 4,550⁩ زائرًا"
           },
           {
             "id": "q-u2-5-6",
@@ -24479,7 +24479,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "950 - 275 - 180 = 495 جنيهًا"
+            "explanation": "⁦950 - 275 - 180 = 495⁩ جنيهًا"
           },
           {
             "id": "q-u2-5-7",
@@ -24494,7 +24494,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "12,000 - 2,500 - 7,000 = 2,500 لعبة"
+            "explanation": "⁦12,000 - 2,500 - 7,000 = 2,500⁩ لعبة"
           },
           {
             "id": "q-u2-5-8",
@@ -24509,7 +24509,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "145 + 168 + 87 = 400 صفحة"
+            "explanation": "⁦145 + 168 + 87 = 400⁩ صفحة"
           },
           {
             "id": "q-u2-5-9",
@@ -24524,7 +24524,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "8,000 - 3,450 + 2,100 = 6,650 لترًا"
+            "explanation": "⁦8,000 - 3,450 + 2,100 = 6,650⁩ لترًا"
           },
           {
             "id": "q-u2-5-10",
@@ -24539,12 +24539,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "1,275 + 1,580 - 2,000 = 855 كجم"
+            "explanation": "⁦1,275 + 1,580 - 2,000 = 855⁩ كجم"
           }
         ]
       }
     },
-{
+    {
       "id": "u3-l1",
       "number": "الدرس 1",
       "title": "قياس الطول",
@@ -24584,7 +24584,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u3-1-1",
-              "question": "الوحدة المناسبة لقياس طول سور المدرسة هي ..... ",
+              "question": "الوحدة المناسبة لقياس طول سور المدرسة هي ⁦.....⁩ ",
               "options": [
                 "المتر",
                 "الملليمتر",
@@ -24596,7 +24596,7 @@ window.CURRICULUM_DATA_AR = {
             },
             {
               "id": "chk-u3-1-2",
-              "question": "الوحدة المناسبة لقياس طول سن القلم هي ..... ",
+              "question": "الوحدة المناسبة لقياس طول سن القلم هي ⁦.....⁩ ",
               "options": [
                 "المتر",
                 "السنتيمتر",
@@ -24611,45 +24611,45 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u3-1-2",
           "title": "الجزء 2: التحويل بين وحدات قياس الطول",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">العلاقات بين وحدات قياس الطول:</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 km = 1,000 m &nbsp;•&nbsp; 1 m = 10 dm &nbsp;•&nbsp; 1 dm = 10 cm</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">1 cm = 10 mm &nbsp;•&nbsp; 1 m = 100 cm &nbsp;•&nbsp; 1 m = 1,000 mm</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نستخدم عملية <strong>الضرب</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نستخدم عملية <strong>القسمة</strong>.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ خطأ شائع:</p><p class=\"text-xs text-rose-800 mt-1\">عند التحويل بين الوحدات المترية لقياس الطول لا نستخدم القسمة بدلًا من الضرب أو العكس.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">العلاقات بين وحدات قياس الطول:</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">⁦1 km = 1,000 m⁩ &nbsp;•&nbsp; ⁦1 m = 10 dm⁩ &nbsp;•&nbsp; ⁦1 dm = 10 cm⁩</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">⁦1 cm = 10 mm⁩ &nbsp;•&nbsp; ⁦1 m = 100 cm⁩ &nbsp;•&nbsp; ⁦1 m = 1,000 mm⁩</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نستخدم عملية <strong>الضرب</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نستخدم عملية <strong>القسمة</strong>.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ خطأ شائع:</p><p class=\"text-xs text-rose-800 mt-1\">عند التحويل بين الوحدات المترية لقياس الطول لا نستخدم القسمة بدلًا من الضرب أو العكس.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول 2 (سلاح التلميذ ص 89)",
             "problem": "أكمل ما يلي:",
             "steps": [
               {
-                "item": "3 كم = ..... م",
-                "explanation": "3 كم = 3,000 م؛ لأن: 3 × 1,000 = 3,000 (من الأكبر للأصغر: ضرب)."
+                "item": "3 كم ⁦= .....⁩ م",
+                "explanation": "3 كم ⁦= 3,000⁩ م؛ لأن: ⁦3 × 1,000 = 3,000 (⁩من الأكبر للأصغر: ضرب)."
               },
               {
-                "item": "16 م = ..... ديسم",
-                "explanation": "16 م = 160 ديسم؛ لأن: 16 × 10 = 160."
+                "item": "16 م ⁦= .....⁩ ديسم",
+                "explanation": "16 م ⁦= 160⁩ ديسم؛ لأن: ⁦16 × 10 = 160.⁩"
               },
               {
-                "item": "32 ديسم = ..... سم",
-                "explanation": "32 ديسم = 320 سم؛ لأن: 32 × 10 = 320."
+                "item": "32 ديسم ⁦= .....⁩ سم",
+                "explanation": "32 ديسم ⁦= 320⁩ سم؛ لأن: ⁦32 × 10 = 320.⁩"
               },
               {
-                "item": "25 م = ..... سم",
-                "explanation": "25 م = 2,500 سم؛ لأن: 25 × 100 = 2,500."
+                "item": "25 م ⁦= .....⁩ سم",
+                "explanation": "25 م ⁦= 2,500⁩ سم؛ لأن: ⁦25 × 100 = 2,500.⁩"
               },
               {
-                "item": "440 سم = ..... ديسم",
-                "explanation": "440 سم = 44 ديسم؛ لأن: 440 ÷ 10 = 44 (من الأصغر للأكبر: قسمة)."
+                "item": "440 سم ⁦= .....⁩ ديسم",
+                "explanation": "440 سم ⁦= 44⁩ ديسم؛ لأن: ⁦440 ÷ 10 = 44 (⁩من الأصغر للأكبر: قسمة)."
               },
               {
-                "item": "15,000 م = ..... كم",
-                "explanation": "15,000 م = 15 كم؛ لأن: 15,000 ÷ 1,000 = 15."
+                "item": "15,000 م ⁦= .....⁩ كم",
+                "explanation": "15,000 م ⁦= 15⁩ كم؛ لأن: ⁦15,000 ÷ 1,000 = 15.⁩"
               },
               {
-                "item": "1,200 سم = ..... م",
-                "explanation": "1,200 سم = 12 م؛ لأن: 1,200 ÷ 100 = 12."
+                "item": "1,200 سم ⁦= .....⁩ م",
+                "explanation": "1,200 سم ⁦= 12⁩ م؛ لأن: ⁦1,200 ÷ 100 = 12.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-1-3",
-              "question": "7 كم = ..... م",
+              "question": "7 كم ⁦= .....⁩ م",
               "options": [
                 "70",
                 "700",
@@ -24657,11 +24657,11 @@ window.CURRICULUM_DATA_AR = {
                 "70,000"
               ],
               "correctIndex": 2,
-              "explanation": "7 × 1,000 = 7,000 م."
+              "explanation": "⁦7 × 1,000 = 7,000⁩ م."
             },
             {
               "id": "chk-u3-1-4",
-              "question": "900 سم = ..... م",
+              "question": "900 سم ⁦= .....⁩ م",
               "options": [
                 "9",
                 "90",
@@ -24669,21 +24669,21 @@ window.CURRICULUM_DATA_AR = {
                 "9,000"
               ],
               "correctIndex": 0,
-              "explanation": "900 ÷ 100 = 9 م."
+              "explanation": "⁦900 ÷ 100 = 9⁩ م."
             }
           ]
         },
         {
           "id": "part-u3-1-3",
           "title": "الجزء 3: كتابة الطول بوحدتين والمقارنة والترتيب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكن كتابة الطول الواحد بوحدتين معًا بتفكيك القياس إلى جزأين:</p><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">349 cm = 300 cm + 49 cm = 3 m 49 cm</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">2,815 m = 2,000 m + 815 m = 2 km 815 m</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">5 m 98 cm = 500 cm + 98 cm = 598 cm</p></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">عند المقارنة أو الترتيب يجب تحويل جميع الوحدات إلى نفس الوحدة أولًا.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكن كتابة الطول الواحد بوحدتين معًا بتفكيك القياس إلى جزأين:</p><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦349 cm = 300 cm + 49 cm = 3 m 49 cm⁩</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦2,815 m = 2,000 m + 815 m = 2 km 815 m⁩</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦5 m 98 cm = 500 cm + 98 cm = 598 cm⁩</p></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">عند المقارنة أو الترتيب يجب تحويل جميع الوحدات إلى نفس الوحدة أولًا.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 90)",
             "problem": "رتّب الأطوال التالية تصاعديًا: 5 أمتار، 5,000 سم، 5 كيلومترات، 5 سم",
             "steps": [
               {
                 "item": "نحوّل الجميع إلى نفس الوحدة (السم)",
-                "explanation": "5 أمتار = 500 سم، 5 كيلومترات = 500,000 سم، ويبقى 5,000 سم و5 سم كما هما."
+                "explanation": "5 أمتار ⁦= 500⁩ سم، 5 كيلومترات ⁦= 500,000⁩ سم، ويبقى 5,000 سم و5 سم كما هما."
               },
               {
                 "item": "نقارن",
@@ -24698,7 +24698,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u3-1-5",
-              "question": "2 م، 6 سم = ..... سم",
+              "question": "2 م، 6 سم ⁦= .....⁩ سم",
               "options": [
                 "26",
                 "206",
@@ -24706,18 +24706,18 @@ window.CURRICULUM_DATA_AR = {
                 "2,006"
               ],
               "correctIndex": 1,
-              "explanation": "2 م = 200 سم، 200 + 6 = 206 سم."
+              "explanation": "2 م ⁦= 200⁩ سم، ⁦200 + 6 = 206⁩ سم."
             },
             {
               "id": "chk-u3-1-6",
-              "question": "أكمل باستخدام (> أو < أو =): 5 كم ..... 4,000 م",
+              "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 5 كم ⁦..... 4,000⁩ م",
               "options": [
                 ">",
                 "<",
-                "="
+                "⁦=⁩"
               ],
               "correctIndex": 0,
-              "explanation": "5 كم = 5,000 م، و 5,000 > 4,000."
+              "explanation": "5 كم ⁦= 5,000⁩ م، و 5,000 > 4,000."
             }
           ]
         }
@@ -24727,7 +24727,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u3-1-1",
-            "question": "وحدة قياس الأطوال والمسافات الطويلة جدًا هي ..... ",
+            "question": "وحدة قياس الأطوال والمسافات الطويلة جدًا هي ⁦.....⁩ ",
             "options": [
               "المتر",
               "الكيلومتر",
@@ -24739,7 +24739,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-1-2",
-            "question": "1 م = ..... سم",
+            "question": "1 م ⁦= .....⁩ سم",
             "options": [
               "10",
               "100",
@@ -24751,7 +24751,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-1-3",
-            "question": "4 كم، 300 م = ..... م",
+            "question": "4 كم، 300 م ⁦= .....⁩ م",
             "options": [
               "700",
               "4,300",
@@ -24759,11 +24759,11 @@ window.CURRICULUM_DATA_AR = {
               "3,400"
             ],
             "correctIndex": 1,
-            "explanation": "4 كم = 4,000 م، 4,000 + 300 = 4,300 م."
+            "explanation": "4 كم ⁦= 4,000⁩ م، ⁦4,000 + 300 = 4,300⁩ م."
           },
           {
             "id": "fp-u3-1-4",
-            "question": "7,056 م = ..... كم، ..... م",
+            "question": "7,056 م ⁦= .....⁩ كم، ⁦.....⁩ م",
             "options": [
               "7 كم، 56 م",
               "70 كم، 56 م",
@@ -24771,11 +24771,11 @@ window.CURRICULUM_DATA_AR = {
               "705 كم، 6 م"
             ],
             "correctIndex": 0,
-            "explanation": "7,056 = 7,000 + 56 = 7 كم و56 م."
+            "explanation": "⁦7,056 = 7,000 + 56 = 7⁩ كم و56 م."
           },
           {
             "id": "fp-u3-1-5",
-            "question": "عند التحويل من وحدة أكبر إلى وحدة أصغر نستخدم عملية ..... ",
+            "question": "عند التحويل من وحدة أكبر إلى وحدة أصغر نستخدم عملية ⁦.....⁩ ",
             "options": [
               "القسمة",
               "الضرب",
@@ -24787,7 +24787,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-1-6",
-            "question": "98 سم = ..... مم",
+            "question": "98 سم ⁦= .....⁩ مم",
             "options": [
               "9.8",
               "980",
@@ -24795,11 +24795,11 @@ window.CURRICULUM_DATA_AR = {
               "908"
             ],
             "correctIndex": 1,
-            "explanation": "98 × 10 = 980 مم."
+            "explanation": "⁦98 × 10 = 980⁩ مم."
           },
           {
             "id": "fp-u3-1-7",
-            "question": "17 م = ..... سم",
+            "question": "17 م ⁦= .....⁩ سم",
             "options": [
               "170",
               "1,700",
@@ -24807,11 +24807,11 @@ window.CURRICULUM_DATA_AR = {
               "107"
             ],
             "correctIndex": 1,
-            "explanation": "17 × 100 = 1,700 سم."
+            "explanation": "⁦17 × 100 = 1,700⁩ سم."
           },
           {
             "id": "fp-u3-1-8",
-            "question": "320 مم = ..... سم",
+            "question": "320 مم ⁦= .....⁩ سم",
             "options": [
               "32",
               "3,200",
@@ -24819,11 +24819,11 @@ window.CURRICULUM_DATA_AR = {
               "3.2"
             ],
             "correctIndex": 0,
-            "explanation": "من وحدة أصغر إلى أكبر: قسمة؛ 320 ÷ 10 = 32 سم."
+            "explanation": "من وحدة أصغر إلى أكبر: قسمة؛ ⁦320 ÷ 10 = 32⁩ سم."
           },
           {
             "id": "fp-u3-1-9",
-            "question": "طار عصفور لأعلى مسافة 412 سم. المسافة بالأمتار والسنتيمترات معًا = ..... ",
+            "question": "طار عصفور لأعلى مسافة 412 سم. المسافة بالأمتار والسنتيمترات معًا ⁦= .....⁩ ",
             "options": [
               "41 م، 2 سم",
               "4 م، 12 سم",
@@ -24831,7 +24831,7 @@ window.CURRICULUM_DATA_AR = {
               "40 م، 12 سم"
             ],
             "correctIndex": 1,
-            "explanation": "412 سم = 400 سم + 12 سم = 4 م و12 سم."
+            "explanation": "412 سم ⁦= 400⁩ سم ⁦+ 12⁩ سم ⁦= 4⁩ م و12 سم."
           },
           {
             "id": "fp-u3-1-10",
@@ -24843,7 +24843,7 @@ window.CURRICULUM_DATA_AR = {
               "يكفي ويزيد 2 سم"
             ],
             "correctIndex": 2,
-            "explanation": "420 مم = 42 سم، و42 > 20؛ يكفي ويزيد 42 - 20 = 22 سم."
+            "explanation": "420 مم ⁦= 42⁩ سم، و42 > 20؛ يكفي ويزيد ⁦42 - 20 = 22⁩ سم."
           }
         ]
       },
@@ -24857,7 +24857,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-1-1",
             "number": 1,
             "governorate": "الدقهلية 2026",
-            "question": "7 كم = ..... م",
+            "question": "7 كم ⁦= .....⁩ م",
             "options": [
               "700",
               "7,000",
@@ -24866,13 +24866,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "7 × 1,000 = 7,000 م."
+            "explanation": "⁦7 × 1,000 = 7,000⁩ م."
           },
           {
             "id": "q-u3-1-2",
             "number": 2,
             "governorate": "الإسماعيلية 2024",
-            "question": "لكتابة 50 مم بالسنتيمترات ..... ",
+            "question": "لكتابة 50 مم بالسنتيمترات ⁦.....⁩ ",
             "options": [
               "نضرب في 10",
               "نقسم على 10",
@@ -24881,13 +24881,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "من وحدة أصغر (مم) إلى أكبر (سم): نقسم على 10؛ 50 ÷ 10 = 5 سم."
+            "explanation": "من وحدة أصغر (مم) إلى أكبر (سم): نقسم على 10؛ ⁦50 ÷ 10 = 5⁩ سم."
           },
           {
             "id": "q-u3-1-3",
             "number": 3,
             "governorate": "البحر الأحمر 2026",
-            "question": "8 م، 46 سم = ..... سم",
+            "question": "8 م، 46 سم ⁦= .....⁩ سم",
             "options": [
               "846",
               "684",
@@ -24896,13 +24896,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "8 م = 800 سم، 800 + 46 = 846 سم."
+            "explanation": "8 م ⁦= 800⁩ سم، ⁦800 + 46 = 846⁩ سم."
           },
           {
             "id": "q-u3-1-4",
             "number": 4,
             "governorate": "القاهرة 2026",
-            "question": "6 كيلومترات، 65 مترًا = ..... مترًا",
+            "question": "6 كيلومترات، 65 مترًا ⁦= .....⁩ مترًا",
             "options": [
               "566",
               "665",
@@ -24911,13 +24911,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "6 كم = 6,000 م، 6,000 + 65 = 6,065 م."
+            "explanation": "6 كم ⁦= 6,000⁩ م، ⁦6,000 + 65 = 6,065⁩ م."
           },
           {
             "id": "q-u3-1-5",
             "number": 5,
             "governorate": "الإسكندرية 2026",
-            "question": "825 سم = ..... أمتار + 25 سم",
+            "question": "825 سم ⁦= .....⁩ أمتار ⁦+ 25⁩ سم",
             "options": [
               "52",
               "10",
@@ -24926,13 +24926,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "825 سم = 800 سم + 25 سم = 8 م + 25 سم."
+            "explanation": "825 سم ⁦= 800⁩ سم ⁦+ 25⁩ سم ⁦= 8⁩ م ⁦+ 25⁩ سم."
           },
           {
             "id": "q-u3-1-6",
             "number": 6,
             "governorate": "الفيوم 2026",
-            "question": "5,000 متر = ..... كم",
+            "question": "5,000 متر ⁦= .....⁩ كم",
             "options": [
               "50",
               "500",
@@ -24941,13 +24941,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "5,000 ÷ 1,000 = 5 كم."
+            "explanation": "⁦5,000 ÷ 1,000 = 5⁩ كم."
           },
           {
             "id": "q-u3-1-7",
             "number": 7,
             "governorate": "الأقصر 2026",
-            "question": "130 سم = ..... ديسم",
+            "question": "130 سم ⁦= .....⁩ ديسم",
             "options": [
               "13",
               "130",
@@ -24956,7 +24956,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "130 ÷ 10 = 13 ديسم."
+            "explanation": "⁦130 ÷ 10 = 13⁩ ديسم."
           },
           {
             "id": "q-u3-1-8",
@@ -24971,7 +24971,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "5 × 100 = 500 سم."
+            "explanation": "⁦5 × 100 = 500⁩ سم."
           },
           {
             "id": "q-u3-1-9",
@@ -24986,7 +24986,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "15 م = 1,500 سم، 1,500 + 80 = 1,580 سم."
+            "explanation": "15 م ⁦= 1,500⁩ سم، ⁦1,500 + 80 = 1,580⁩ سم."
           },
           {
             "id": "q-u3-1-10",
@@ -25006,7 +25006,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u3-l2",
       "number": "الدرس 2",
       "title": "قياس الكتلة",
@@ -25042,7 +25042,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u3-2-1",
-              "question": "الوحدة المناسبة لقياس كتلة فيل هي ..... ",
+              "question": "الوحدة المناسبة لقياس كتلة فيل هي ⁦.....⁩ ",
               "options": [
                 "الجرام",
                 "الكيلوجرام",
@@ -25054,7 +25054,7 @@ window.CURRICULUM_DATA_AR = {
             },
             {
               "id": "chk-u3-2-2",
-              "question": "الوحدة المناسبة لقياس كتلة خاتم من الذهب هي ..... ",
+              "question": "الوحدة المناسبة لقياس كتلة خاتم من الذهب هي ⁦.....⁩ ",
               "options": [
                 "الطن",
                 "الكيلوجرام",
@@ -25069,41 +25069,41 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u3-2-2",
           "title": "الجزء 2: التحويل بين وحدات قياس الكتلة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 ton = 1,000 kg &nbsp;•&nbsp; 1 kg = 1,000 g</p><p class=\"font-mono text-sky-800 text-xs mt-2\" dir=\"rtl\">(معلومة إضافية: عند التحويل من الطن إلى الجرام نضرب في 1,000,000)</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نضرب في 1,000.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نقسم على 1,000.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ خطأ شائع:</p><p class=\"text-xs text-rose-800 mt-1\">عند تحويل 7 كجم و20 جم إلى جرامات فقط لا تدمج الأرقام مباشرة. تذكّر أن الكيلوجرام = 1,000 جرام: 7 كجم و20 جم = 7,020 جم وليس 720 جم.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">⁦1 ton = 1,000 kg⁩ &nbsp;•&nbsp; ⁦1 kg = 1,000 g⁩</p><p class=\"font-mono text-sky-800 text-xs mt-2\" dir=\"rtl\">(معلومة إضافية: عند التحويل من الطن إلى الجرام نضرب في 1,000,000)</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نضرب في 1,000.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نقسم على 1,000.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ خطأ شائع:</p><p class=\"text-xs text-rose-800 mt-1\">عند تحويل 7 كجم و20 جم إلى جرامات فقط لا تدمج الأرقام مباشرة. تذكّر أن الكيلوجرام ⁦= 1,000⁩ جرام: 7 كجم و20 جم ⁦= 7,020⁩ جم وليس 720 جم.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 95)",
             "problem": "أكمل ما يلي:",
             "steps": [
               {
-                "item": "7 كجم = ..... جم",
-                "explanation": "7 كجم = 7,000 جم؛ لأن: 7 × 1,000 = 7,000."
+                "item": "7 كجم ⁦= .....⁩ جم",
+                "explanation": "7 كجم ⁦= 7,000⁩ جم؛ لأن: ⁦7 × 1,000 = 7,000.⁩"
               },
               {
-                "item": "14 طنًا = ..... كجم",
-                "explanation": "14 طنًا = 14,000 كجم؛ لأن: 14 × 1,000 = 14,000."
+                "item": "14 طنًا ⁦= .....⁩ كجم",
+                "explanation": "14 طنًا ⁦= 14,000⁩ كجم؛ لأن: ⁦14 × 1,000 = 14,000.⁩"
               },
               {
-                "item": "90,000 جم = ..... كجم",
-                "explanation": "90,000 جم = 90 كجم؛ لأن: 90,000 ÷ 1,000 = 90."
+                "item": "90,000 جم ⁦= .....⁩ كجم",
+                "explanation": "90,000 جم ⁦= 90⁩ كجم؛ لأن: ⁦90,000 ÷ 1,000 = 90.⁩"
               },
               {
-                "item": "34,000 كجم = ..... طنًا",
-                "explanation": "34,000 كجم = 34 طنًا؛ لأن: 34,000 ÷ 1,000 = 34."
+                "item": "34,000 كجم ⁦= .....⁩ طنًا",
+                "explanation": "34,000 كجم ⁦= 34⁩ طنًا؛ لأن: ⁦34,000 ÷ 1,000 = 34.⁩"
               },
               {
-                "item": "نصف كجم = ..... جم",
-                "explanation": "نصف كجم = 500 جم؛ لأن 1,000 ÷ 2 = 500."
+                "item": "نصف كجم ⁦= .....⁩ جم",
+                "explanation": "نصف كجم ⁦= 500⁩ جم؛ لأن ⁦1,000 ÷ 2 = 500.⁩"
               },
               {
-                "item": "ربع طن = ..... كجم",
-                "explanation": "ربع طن = 250 كجم؛ لأن 1,000 ÷ 4 = 250."
+                "item": "ربع طن ⁦= .....⁩ كجم",
+                "explanation": "ربع طن ⁦= 250⁩ كجم؛ لأن ⁦1,000 ÷ 4 = 250.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-2-3",
-              "question": "9 كجم = ..... جم",
+              "question": "9 كجم ⁦= .....⁩ جم",
               "options": [
                 "90",
                 "900",
@@ -25111,11 +25111,11 @@ window.CURRICULUM_DATA_AR = {
                 "90,000"
               ],
               "correctIndex": 2,
-              "explanation": "9 × 1,000 = 9,000 جم."
+              "explanation": "⁦9 × 1,000 = 9,000⁩ جم."
             },
             {
               "id": "chk-u3-2-4",
-              "question": "12,000 جم = ..... كجم",
+              "question": "12,000 جم ⁦= .....⁩ كجم",
               "options": [
                 "12",
                 "120",
@@ -25123,29 +25123,29 @@ window.CURRICULUM_DATA_AR = {
                 "12,000"
               ],
               "correctIndex": 0,
-              "explanation": "12,000 ÷ 1,000 = 12 كجم."
+              "explanation": "⁦12,000 ÷ 1,000 = 12⁩ كجم."
             }
           ]
         },
         {
           "id": "part-u3-2-3",
           "title": "الجزء 3: جمع الكتل وطرحها ومقارنتها",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">عند إجراء عملية الجمع أو الطرح أو المقارنة أو الترتيب يجب تحويل جميع الوحدات إلى نفس الوحدة أولًا.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">12 kg + 150 g = 12,000 g + 150 g = 12,150 g</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">3 tons - 570 kg = 3,000 kg - 570 kg = 2,430 kg</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">عند إجراء عملية الجمع أو الطرح أو المقارنة أو الترتيب يجب تحويل جميع الوحدات إلى نفس الوحدة أولًا.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦12 kg + 150 g = 12,000 g + 150 g = 12,150 g⁩</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦3 tons - 570 kg = 3,000 kg - 570 kg = 2,430 kg⁩</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 96)",
             "problem": "اشترت إيمان 4 كيلوجرامات و250 جرامًا من الفراولة. أعد كتابة هذه الكتلة بالجرامات.",
             "steps": [
               {
                 "item": "نحوّل الكيلوجرامات إلى جرامات",
-                "explanation": "4 كجم = 4 × 1,000 = 4,000 جم."
+                "explanation": "4 كجم ⁦= 4 × 1,000 = 4,000⁩ جم."
               },
               {
                 "item": "نجمع",
-                "explanation": "4,000 + 250 = 4,250 جم."
+                "explanation": "⁦4,000 + 250 = 4,250⁩ جم."
               },
               {
                 "item": "الإجابة",
-                "explanation": "4 كيلوجرامات و250 جرامًا = 4,250 جم."
+                "explanation": "4 كيلوجرامات و250 جرامًا ⁦= 4,250⁩ جم."
               }
             ]
           },
@@ -25159,11 +25159,11 @@ window.CURRICULUM_DATA_AR = {
                 "متساويتان"
               ],
               "correctIndex": 0,
-              "explanation": "3 كجم = 3,000 جم > 2,700 جم، فالقطة الأولى أثقل."
+              "explanation": "3 كجم ⁦= 3,000⁩ جم > 2,700 جم، فالقطة الأولى أثقل."
             },
             {
               "id": "chk-u3-2-6",
-              "question": "2 كجم + 456 جم = ..... ",
+              "question": "2 كجم ⁦+ 456⁩ جم ⁦= .....⁩ ",
               "options": [
                 "2,456 جم",
                 "458 جم",
@@ -25171,7 +25171,7 @@ window.CURRICULUM_DATA_AR = {
                 "24,056 جم"
               ],
               "correctIndex": 0,
-              "explanation": "2 كجم = 2,000 جم، 2,000 + 456 = 2,456 جم."
+              "explanation": "2 كجم ⁦= 2,000⁩ جم، ⁦2,000 + 456 = 2,456⁩ جم."
             }
           ]
         }
@@ -25181,7 +25181,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u3-2-1",
-            "question": "1 طن = ..... كجم",
+            "question": "1 طن ⁦= .....⁩ كجم",
             "options": [
               "100",
               "1,000",
@@ -25193,7 +25193,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-2-2",
-            "question": "2 طن = ..... كجم",
+            "question": "2 طن ⁦= .....⁩ كجم",
             "options": [
               "2",
               "20",
@@ -25201,11 +25201,11 @@ window.CURRICULUM_DATA_AR = {
               "2,000"
             ],
             "correctIndex": 3,
-            "explanation": "2 × 1,000 = 2,000 كجم."
+            "explanation": "⁦2 × 1,000 = 2,000⁩ كجم."
           },
           {
             "id": "fp-u3-2-3",
-            "question": "3 كجم، 300 جم = ..... جم",
+            "question": "3 كجم، 300 جم ⁦= .....⁩ جم",
             "options": [
               "303",
               "330",
@@ -25213,11 +25213,11 @@ window.CURRICULUM_DATA_AR = {
               "300,300"
             ],
             "correctIndex": 2,
-            "explanation": "3 كجم = 3,000 جم، 3,000 + 300 = 3,300 جم."
+            "explanation": "3 كجم ⁦= 3,000⁩ جم، ⁦3,000 + 300 = 3,300⁩ جم."
           },
           {
             "id": "fp-u3-2-4",
-            "question": "8,000 جم = 7 كجم + ..... ",
+            "question": "8,000 جم ⁦= 7⁩ كجم ⁦+ .....⁩ ",
             "options": [
               "1 جم",
               "1,000 جم",
@@ -25225,11 +25225,11 @@ window.CURRICULUM_DATA_AR = {
               "1,000 كجم"
             ],
             "correctIndex": 1,
-            "explanation": "8,000 - 7,000 = 1,000 جم."
+            "explanation": "⁦8,000 - 7,000 = 1,000⁩ جم."
           },
           {
             "id": "fp-u3-2-5",
-            "question": "تستهلك أسرة 2,500 جرام من السكر أسبوعيًا. الكتلة بالكيلوجرامات والجرامات = ..... ",
+            "question": "تستهلك أسرة 2,500 جرام من السكر أسبوعيًا. الكتلة بالكيلوجرامات والجرامات ⁦= .....⁩ ",
             "options": [
               "2 كجم، 500 جم",
               "25 كجم",
@@ -25237,33 +25237,33 @@ window.CURRICULUM_DATA_AR = {
               "250 كجم"
             ],
             "correctIndex": 0,
-            "explanation": "2,500 = 2,000 + 500 = 2 كجم و500 جم."
+            "explanation": "⁦2,500 = 2,000 + 500 = 2⁩ كجم و500 جم."
           },
           {
             "id": "fp-u3-2-6",
-            "question": "أكمل باستخدام (> أو < أو =): 4 كجم ..... 4,000 جم",
+            "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 4 كجم ⁦..... 4,000⁩ جم",
             "options": [
               ">",
               "<",
-              "="
+              "⁦=⁩"
             ],
             "correctIndex": 2,
-            "explanation": "4 كجم = 4 × 1,000 = 4,000 جم."
+            "explanation": "4 كجم ⁦= 4 × 1,000 = 4,000⁩ جم."
           },
           {
             "id": "fp-u3-2-7",
-            "question": "أكمل باستخدام (> أو < أو =): 5 أطنان ..... 4,555 كجم",
+            "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 5 أطنان ⁦..... 4,555⁩ كجم",
             "options": [
               ">",
               "<",
-              "="
+              "⁦=⁩"
             ],
             "correctIndex": 0,
-            "explanation": "5 أطنان = 5,000 كجم > 4,555 كجم."
+            "explanation": "5 أطنان ⁦= 5,000⁩ كجم > 4,555 كجم."
           },
           {
             "id": "fp-u3-2-8",
-            "question": "إذا كان: 5,000 جم = 2 كجم + س، فإن قيمة س بالجرام = ..... ",
+            "question": "إذا كان: 5,000 جم ⁦= 2⁩ كجم ⁦+⁩ س، فإن قيمة س بالجرام ⁦= .....⁩ ",
             "options": [
               "3,000",
               "2,000",
@@ -25271,11 +25271,11 @@ window.CURRICULUM_DATA_AR = {
               "300"
             ],
             "correctIndex": 0,
-            "explanation": "س = 5,000 - 2,000 = 3,000 جم."
+            "explanation": "س ⁦= 5,000 - 2,000 = 3,000⁩ جم."
           },
           {
             "id": "fp-u3-2-9",
-            "question": "باع بقال كمية من الزبد كتلتها 15 كيلوجرامًا و50 جرامًا. الكتلة بالجرامات = ..... ",
+            "question": "باع بقال كمية من الزبد كتلتها 15 كيلوجرامًا و50 جرامًا. الكتلة بالجرامات ⁦= .....⁩ ",
             "options": [
               "15,050 جم",
               "1,550 جم",
@@ -25283,7 +25283,7 @@ window.CURRICULUM_DATA_AR = {
               "150,050 جم"
             ],
             "correctIndex": 0,
-            "explanation": "15 كجم = 15,000 جم، 15,000 + 50 = 15,050 جم."
+            "explanation": "15 كجم ⁦= 15,000⁩ جم، ⁦15,000 + 50 = 15,050⁩ جم."
           },
           {
             "id": "fp-u3-2-10",
@@ -25295,7 +25295,7 @@ window.CURRICULUM_DATA_AR = {
               "تكفي ويزيد 1,000 جم"
             ],
             "correctIndex": 2,
-            "explanation": "6 كجم = 6,000 جم، و6,000 - 5,875 = 125 جم زيادة."
+            "explanation": "6 كجم ⁦= 6,000⁩ جم، و⁦6,000 - 5,875 = 125⁩ جم زيادة."
           }
         ]
       },
@@ -25309,7 +25309,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-2-1",
             "number": 1,
             "governorate": "أسيوط 2026",
-            "question": "الوحدة المناسبة لقياس كتلة خاتم من الذهب هي ..... ",
+            "question": "الوحدة المناسبة لقياس كتلة خاتم من الذهب هي ⁦.....⁩ ",
             "options": [
               "الطن",
               "الكيلوجرام",
@@ -25324,7 +25324,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-2-2",
             "number": 2,
             "governorate": "بورسعيد 2026",
-            "question": "45 طنًا = ..... كجم",
+            "question": "45 طنًا ⁦= .....⁩ كجم",
             "options": [
               "45,000",
               "4,500",
@@ -25333,13 +25333,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "45 × 1,000 = 45,000 كجم."
+            "explanation": "⁦45 × 1,000 = 45,000⁩ كجم."
           },
           {
             "id": "q-u3-2-3",
             "number": 3,
             "governorate": "القاهرة 2026",
-            "question": "20 كجم = ..... جم",
+            "question": "20 كجم ⁦= .....⁩ جم",
             "options": [
               "200,000",
               "20,000",
@@ -25348,13 +25348,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "20 × 1,000 = 20,000 جم."
+            "explanation": "⁦20 × 1,000 = 20,000⁩ جم."
           },
           {
             "id": "q-u3-2-4",
             "number": 4,
             "governorate": "المنوفية 2026",
-            "question": "8,000 جم = ..... كجم",
+            "question": "8,000 جم ⁦= .....⁩ كجم",
             "options": [
               "8",
               "80",
@@ -25363,28 +25363,28 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "8,000 ÷ 1,000 = 8 كجم."
+            "explanation": "⁦8,000 ÷ 1,000 = 8⁩ كجم."
           },
           {
             "id": "q-u3-2-5",
             "number": 5,
             "governorate": "القليوبية 2025",
-            "question": "أكمل باستخدام (> أو < أو =): 3,500 جم ..... 3 كجم",
+            "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 3,500 جم ⁦..... 3⁩ كجم",
             "options": [
-              "=",
+              "⁦=⁩",
               ">",
               "<",
               "غير ذلك"
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "3 كجم = 3,000 جم، و3,500 > 3,000."
+            "explanation": "3 كجم ⁦= 3,000⁩ جم، و3,500 > 3,000."
           },
           {
             "id": "q-u3-2-6",
             "number": 6,
             "governorate": "بورسعيد 2026",
-            "question": "3 كيلوجرام - 1,500 جرام = ..... جرام",
+            "question": "3 كيلوجرام - 1,500 جرام ⁦= .....⁩ جرام",
             "options": [
               "1,500",
               "2,500",
@@ -25393,13 +25393,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "3 كجم = 3,000 جم، 3,000 - 1,500 = 1,500 جم."
+            "explanation": "3 كجم ⁦= 3,000⁩ جم، ⁦3,000 - 1,500 = 1,500⁩ جم."
           },
           {
             "id": "q-u3-2-7",
             "number": 7,
             "governorate": "القاهرة 2025",
-            "question": "إذا كانت: 8,000 جم = 5 كجم + س، فإن قيمة س = ..... ",
+            "question": "إذا كانت: 8,000 جم ⁦= 5⁩ كجم ⁦+⁩ س، فإن قيمة س ⁦= .....⁩ ",
             "options": [
               "3 جم",
               "3,000 جم",
@@ -25408,13 +25408,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "س = 8,000 - 5,000 = 3,000 جم."
+            "explanation": "س ⁦= 8,000 - 5,000 = 3,000⁩ جم."
           },
           {
             "id": "q-u3-2-8",
             "number": 8,
             "governorate": "الأقصر 2026",
-            "question": "2 كيلوجرام + 350 جرامًا = ..... جرامًا",
+            "question": "2 كيلوجرام ⁦+ 350⁩ جرامًا ⁦= .....⁩ جرامًا",
             "options": [
               "2,350",
               "3,250",
@@ -25423,13 +25423,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "2 كجم = 2,000 جم، 2,000 + 350 = 2,350 جم."
+            "explanation": "2 كجم ⁦= 2,000⁩ جم، ⁦2,000 + 350 = 2,350⁩ جم."
           },
           {
             "id": "q-u3-2-9",
             "number": 9,
             "governorate": "الأقصر 2026",
-            "question": "5 كجم + 9 جم = ..... جم",
+            "question": "5 كجم ⁦+ 9⁩ جم ⁦= .....⁩ جم",
             "options": [
               "509",
               "590",
@@ -25438,13 +25438,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "5 كجم = 5,000 جم، 5,000 + 9 = 5,009 جم."
+            "explanation": "5 كجم ⁦= 5,000⁩ جم، ⁦5,000 + 9 = 5,009⁩ جم."
           },
           {
             "id": "q-u3-2-10",
             "number": 10,
             "governorate": "القليوبية 2025",
-            "question": "9 كيلوجرامات ونصف = ..... جم",
+            "question": "9 كيلوجرامات ونصف ⁦= .....⁩ جم",
             "options": [
               "95",
               "950",
@@ -25453,12 +25453,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "9 كجم = 9,000 جم ونصف كجم = 500 جم؛ 9,000 + 500 = 9,500 جم."
+            "explanation": "9 كجم ⁦= 9,000⁩ جم ونصف كجم ⁦= 500⁩ جم؛ ⁦9,000 + 500 = 9,500⁩ جم."
           }
         ]
       }
     },
-{
+    {
       "id": "u3-l3",
       "number": "الدرس 3",
       "title": "وحدات قياس السعة",
@@ -25471,30 +25471,30 @@ window.CURRICULUM_DATA_AR = {
           "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">ما السعة؟</h4><p class=\"text-sm text-sky-800\">هي مقدار ما تحتويه زجاجة أو كوب أو أنبوبة من سائل.</p></div><p class=\"text-base text-gray-700 leading-relaxed\">تُقاس السعة بعدة وحدات، وهي:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">1) اللتر (ل)</h4><p class=\"text-xs text-emerald-800\">وحدة قياس سعة الأوعية الكبيرة، مثل: قارورة الماء، وزجاجة العصير، وعلبة الحليب.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">2) الملليلتر (ملل)</h4><p class=\"text-xs text-amber-800\">وحدة قياس سعة الأوعية الصغيرة، مثل: زجاجة الدواء، وفنجان القهوة، وقطرة العين.</p></div></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 صندوق المفردات:</p><p class=\"text-xs text-blue-800 mt-1\">السعة، اللتر، الملليلتر.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول 1 (سلاح التلميذ ص 100)",
-            "problem": "أكمل ما يلي: (1 لتر = 1,000 ملل)",
+            "problem": "أكمل ما يلي: (1 لتر ⁦= 1,000⁩ ملل)",
             "steps": [
               {
-                "item": "7 لترات = ..... ملل",
-                "explanation": "7 لترات = 7,000 ملل؛ لأن: 7 × 1,000 = 7,000."
+                "item": "7 لترات ⁦= .....⁩ ملل",
+                "explanation": "7 لترات ⁦= 7,000⁩ ملل؛ لأن: ⁦7 × 1,000 = 7,000.⁩"
               },
               {
-                "item": "25 لترًا = ..... ملل",
-                "explanation": "25 لترًا = 25,000 ملل؛ لأن: 25 × 1,000 = 25,000."
+                "item": "25 لترًا ⁦= .....⁩ ملل",
+                "explanation": "25 لترًا ⁦= 25,000⁩ ملل؛ لأن: ⁦25 × 1,000 = 25,000.⁩"
               },
               {
-                "item": "5,000 ملل = ..... لترات",
-                "explanation": "5,000 ملل = 5 لترات؛ لأن: 5,000 ÷ 1,000 = 5."
+                "item": "5,000 ملل ⁦= .....⁩ لترات",
+                "explanation": "5,000 ملل ⁦= 5⁩ لترات؛ لأن: ⁦5,000 ÷ 1,000 = 5.⁩"
               },
               {
-                "item": "40,000 ملل = ..... لترًا",
-                "explanation": "40,000 ملل = 40 لترًا؛ لأن: 40,000 ÷ 1,000 = 40."
+                "item": "40,000 ملل ⁦= .....⁩ لترًا",
+                "explanation": "40,000 ملل ⁦= 40⁩ لترًا؛ لأن: ⁦40,000 ÷ 1,000 = 40.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-3-1",
-              "question": "السعة هي مقدار ما تحتويه الزجاجة أو الكوب من ..... ",
+              "question": "السعة هي مقدار ما تحتويه الزجاجة أو الكوب من ⁦.....⁩ ",
               "options": [
                 "سائل",
                 "صلب",
@@ -25506,7 +25506,7 @@ window.CURRICULUM_DATA_AR = {
             },
             {
               "id": "chk-u3-3-2",
-              "question": "الوحدة المناسبة لقياس سعة قطرة العين هي ..... ",
+              "question": "الوحدة المناسبة لقياس سعة قطرة العين هي ⁦.....⁩ ",
               "options": [
                 "اللتر",
                 "الملليلتر",
@@ -25521,33 +25521,33 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u3-3-2",
           "title": "الجزء 2: التحويل بين اللتر والملليلتر",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-base\" dir=\"ltr\">1 L = 1,000 mL</p><p class=\"text-xs text-sky-800 mt-1\" dir=\"rtl\">من اللتر إلى الملليلتر نضرب في 1,000، ومن الملليلتر إلى اللتر نقسم على 1,000.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">9,425 mL = 9,000 mL + 425 mL = 9 L 425 mL</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">ربع لتر = 250 ملل &nbsp;•&nbsp; نصف لتر = 500 ملل</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-base\" dir=\"ltr\">⁦1 L = 1,000 mL⁩</p><p class=\"text-xs text-sky-800 mt-1\" dir=\"rtl\">من اللتر إلى الملليلتر نضرب في 1,000، ومن الملليلتر إلى اللتر نقسم على 1,000.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦9,425 mL = 9,000 mL + 425 mL = 9 L 425 mL⁩</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">ربع لتر ⁦= 250⁩ ملل &nbsp;•&nbsp; نصف لتر ⁦= 500⁩ ملل</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 102)",
             "problem": "أكمل ما يلي:",
             "steps": [
               {
-                "item": "9,425 ملل = ..... لترًا و ..... ملل",
-                "explanation": "9,425 ملل = 9,000 ملل + 425 ملل = 9 لترات و425 ملل."
+                "item": "9,425 ملل ⁦= .....⁩ لترًا و ⁦.....⁩ ملل",
+                "explanation": "9,425 ملل ⁦= 9,000⁩ ملل ⁦+ 425⁩ ملل ⁦= 9⁩ لترات و425 ملل."
               },
               {
-                "item": "15 لترًا ونصفًا = ..... ملل",
-                "explanation": "15 لترًا = 15,000 ملل ونصف لتر = 500 ملل؛ 15,000 + 500 = 15,500 ملل."
+                "item": "15 لترًا ونصفًا ⁦= .....⁩ ملل",
+                "explanation": "15 لترًا ⁦= 15,000⁩ ملل ونصف لتر ⁦= 500⁩ ملل؛ ⁦15,000 + 500 = 15,500⁩ ملل."
               },
               {
-                "item": "4 لترات، 234 ملل = ..... ملل",
-                "explanation": "4 لترات = 4,000 ملل، 4,000 + 234 = 4,234 ملل."
+                "item": "4 لترات، 234 ملل ⁦= .....⁩ ملل",
+                "explanation": "4 لترات ⁦= 4,000⁩ ملل، ⁦4,000 + 234 = 4,234⁩ ملل."
               },
               {
-                "item": "90,000 ملل = ..... لترًا",
-                "explanation": "90,000 ÷ 1,000 = 90 لترًا."
+                "item": "90,000 ملل ⁦= .....⁩ لترًا",
+                "explanation": "⁦90,000 ÷ 1,000 = 90⁩ لترًا."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-3-3",
-              "question": "8 لترات = ..... ملل",
+              "question": "8 لترات ⁦= .....⁩ ملل",
               "options": [
                 "80",
                 "800",
@@ -25555,11 +25555,11 @@ window.CURRICULUM_DATA_AR = {
                 "80,000"
               ],
               "correctIndex": 2,
-              "explanation": "8 × 1,000 = 8,000 ملل."
+              "explanation": "⁦8 × 1,000 = 8,000⁩ ملل."
             },
             {
               "id": "chk-u3-3-4",
-              "question": "ربع لتر = ..... ملل",
+              "question": "ربع لتر ⁦= .....⁩ ملل",
               "options": [
                 "250",
                 "500",
@@ -25567,36 +25567,36 @@ window.CURRICULUM_DATA_AR = {
                 "4"
               ],
               "correctIndex": 0,
-              "explanation": "1,000 ÷ 4 = 250 ملل."
+              "explanation": "⁦1,000 ÷ 4 = 250⁩ ملل."
             }
           ]
         },
         {
           "id": "part-u3-3-3",
           "title": "الجزء 3: جمع السعات وطرحها وحل المسائل",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">يجب تحويل جميع الوحدات إلى نفس الوحدة عند الجمع أو الطرح أو المقارنة أو الترتيب.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">(3 L 140 mL) + 900 mL = 3 L + 1,040 mL = 4 L 40 mL</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">(6 L 100 mL) - 600 mL = 6,100 - 600 = 5,500 mL = 5 L 500 mL</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">يجب تحويل جميع الوحدات إلى نفس الوحدة عند الجمع أو الطرح أو المقارنة أو الترتيب.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦(3 L 140 mL) + 900 mL = 3 L + 1,040 mL = 4 L 40 mL⁩</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">⁦(6 L 100 mL) - 600 mL = 6,100 - 600 = 5,500 mL = 5 L 500 mL⁩</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 103)",
             "problem": "شربت لارا 500 ملليلتر من عصير البرتقال في وجبة الإفطار. إذا كان هناك 3 لترات من العصير قبل الإفطار، فما مقدار العصير المتبقي؟",
             "steps": [
               {
                 "item": "نحوّل إلى نفس الوحدة",
-                "explanation": "3 لترات = 3 × 1,000 = 3,000 ملل."
+                "explanation": "3 لترات ⁦= 3 × 1,000 = 3,000⁩ ملل."
               },
               {
                 "item": "نطرح",
-                "explanation": "3,000 - 500 = 2,500 ملل."
+                "explanation": "⁦3,000 - 500 = 2,500⁩ ملل."
               },
               {
                 "item": "الإجابة",
-                "explanation": "مقدار العصير المتبقي = 2,500 ملل = 2 لتر و500 ملل."
+                "explanation": "مقدار العصير المتبقي ⁦= 2,500⁩ ملل ⁦= 2⁩ لتر و500 ملل."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-3-5",
-              "question": "برميل ماء سعته 35 لترًا. كمية الماء بالملليلترات = ..... ",
+              "question": "برميل ماء سعته 35 لترًا. كمية الماء بالملليلترات ⁦= .....⁩ ",
               "options": [
                 "3,500 ملل",
                 "35,000 ملل",
@@ -25604,7 +25604,7 @@ window.CURRICULUM_DATA_AR = {
                 "350,000 ملل"
               ],
               "correctIndex": 1,
-              "explanation": "35 × 1,000 = 35,000 ملل."
+              "explanation": "⁦35 × 1,000 = 35,000⁩ ملل."
             },
             {
               "id": "chk-u3-3-6",
@@ -25616,7 +25616,7 @@ window.CURRICULUM_DATA_AR = {
                 "يكفي ويزيد 10 لترات"
               ],
               "correctIndex": 2,
-              "explanation": "الاستهلاك: 5 × 2,000 = 10,000 ملل = 10 لترات؛ 12 - 10 = 2 لتر زيادة، فيكفي."
+              "explanation": "الاستهلاك: ⁦5 × 2,000 = 10,000⁩ ملل ⁦= 10⁩ لترات؛ ⁦12 - 10 = 2⁩ لتر زيادة، فيكفي."
             }
           ]
         }
@@ -25626,7 +25626,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u3-3-1",
-            "question": "من وحدات قياس السعة ..... ",
+            "question": "من وحدات قياس السعة ⁦.....⁩ ",
             "options": [
               "الطن",
               "المتر",
@@ -25638,7 +25638,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-3-2",
-            "question": "1 لتر = ..... ملل",
+            "question": "1 لتر ⁦= .....⁩ ملل",
             "options": [
               "10",
               "100",
@@ -25650,7 +25650,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-3-3",
-            "question": "7 لترات + 620 ملل = ..... ملل",
+            "question": "7 لترات ⁦+ 620⁩ ملل ⁦= .....⁩ ملل",
             "options": [
               "7,020",
               "7,062",
@@ -25658,11 +25658,11 @@ window.CURRICULUM_DATA_AR = {
               "76,000"
             ],
             "correctIndex": 2,
-            "explanation": "7 لترات = 7,000 ملل، 7,000 + 620 = 7,620 ملل."
+            "explanation": "7 لترات ⁦= 7,000⁩ ملل، ⁦7,000 + 620 = 7,620⁩ ملل."
           },
           {
             "id": "fp-u3-3-4",
-            "question": "9 لترات - 3,000 ملل = ..... ملل",
+            "question": "9 لترات - 3,000 ملل ⁦= .....⁩ ملل",
             "options": [
               "6,000",
               "600",
@@ -25670,11 +25670,11 @@ window.CURRICULUM_DATA_AR = {
               "60"
             ],
             "correctIndex": 0,
-            "explanation": "9 لترات = 9,000 ملل، 9,000 - 3,000 = 6,000 ملل."
+            "explanation": "9 لترات ⁦= 9,000⁩ ملل، ⁦9,000 - 3,000 = 6,000⁩ ملل."
           },
           {
             "id": "fp-u3-3-5",
-            "question": "نصف لتر = ..... ملليلتر",
+            "question": "نصف لتر ⁦= .....⁩ ملليلتر",
             "options": [
               "1,000",
               "500",
@@ -25682,11 +25682,11 @@ window.CURRICULUM_DATA_AR = {
               "100"
             ],
             "correctIndex": 1,
-            "explanation": "1,000 ÷ 2 = 500 ملل."
+            "explanation": "⁦1,000 ÷ 2 = 500⁩ ملل."
           },
           {
             "id": "fp-u3-3-6",
-            "question": "10,230 ملل = ..... لترات، ..... ملل",
+            "question": "10,230 ملل ⁦= .....⁩ لترات، ⁦.....⁩ ملل",
             "options": [
               "10 لترات، 230 ملل",
               "1 لتر، 230 ملل",
@@ -25694,11 +25694,11 @@ window.CURRICULUM_DATA_AR = {
               "10 لترات، 23 ملل"
             ],
             "correctIndex": 0,
-            "explanation": "10,230 = 10,000 + 230 = 10 لترات و230 ملل."
+            "explanation": "⁦10,230 = 10,000 + 230 = 10⁩ لترات و230 ملل."
           },
           {
             "id": "fp-u3-3-7",
-            "question": "3 لترات + (لتران، 500 ملل) = ..... ملل",
+            "question": "3 لترات ⁦+ (⁩لتران، 500 ملل⁦) = .....⁩ ملل",
             "options": [
               "5,500",
               "3,500",
@@ -25706,11 +25706,11 @@ window.CURRICULUM_DATA_AR = {
               "5,050"
             ],
             "correctIndex": 0,
-            "explanation": "3,000 + 2,000 + 500 = 5,500 ملل."
+            "explanation": "⁦3,000 + 2,000 + 500 = 5,500⁩ ملل."
           },
           {
             "id": "fp-u3-3-8",
-            "question": "(7 لترات، 150 ملل) - 780 ملل = ..... ملل",
+            "question": "(7 لترات، 150 ملل) - 780 ملل ⁦= .....⁩ ملل",
             "options": [
               "6,370",
               "6,930",
@@ -25718,7 +25718,7 @@ window.CURRICULUM_DATA_AR = {
               "370"
             ],
             "correctIndex": 0,
-            "explanation": "7,150 - 780 = 6,370 ملل."
+            "explanation": "⁦7,150 - 780 = 6,370⁩ ملل."
           },
           {
             "id": "fp-u3-3-9",
@@ -25734,7 +25734,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-3-10",
-            "question": "يحتوي حوض سمك على 5 لترات و245 ملليلترًا من الماء، ويمكن أن يحتوي على 10 لترات. مقدار الماء الإضافي اللازم لملئه = ..... ",
+            "question": "يحتوي حوض سمك على 5 لترات و245 ملليلترًا من الماء، ويمكن أن يحتوي على 10 لترات. مقدار الماء الإضافي اللازم لملئه ⁦= .....⁩ ",
             "options": [
               "4,755 ملل",
               "5,245 ملل",
@@ -25742,7 +25742,7 @@ window.CURRICULUM_DATA_AR = {
               "5,755 ملل"
             ],
             "correctIndex": 0,
-            "explanation": "10 لترات = 10,000 ملل؛ 10,000 - 5,245 = 4,755 ملل."
+            "explanation": "10 لترات ⁦= 10,000⁩ ملل؛ ⁦10,000 - 5,245 = 4,755⁩ ملل."
           }
         ]
       },
@@ -25756,7 +25756,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-3-1",
             "number": 1,
             "governorate": "القليوبية 2026",
-            "question": "9 لترات = ..... ملل",
+            "question": "9 لترات ⁦= .....⁩ ملل",
             "options": [
               "9,000",
               "900",
@@ -25765,13 +25765,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "9 × 1,000 = 9,000 ملل."
+            "explanation": "⁦9 × 1,000 = 9,000⁩ ملل."
           },
           {
             "id": "q-u3-3-2",
             "number": 2,
             "governorate": "الإسكندرية 2026",
-            "question": "من وحدات قياس السعة ..... ",
+            "question": "من وحدات قياس السعة ⁦.....⁩ ",
             "options": [
               "الطن",
               "المتر",
@@ -25786,7 +25786,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-3-3",
             "number": 3,
             "governorate": "أسيوط 2026",
-            "question": "7 لترات + 620 ملل = ..... ملل",
+            "question": "7 لترات ⁦+ 620⁩ ملل ⁦= .....⁩ ملل",
             "options": [
               "7,020",
               "7,062",
@@ -25795,13 +25795,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "7,000 + 620 = 7,620 ملل."
+            "explanation": "⁦7,000 + 620 = 7,620⁩ ملل."
           },
           {
             "id": "q-u3-3-4",
             "number": 4,
             "governorate": "سوهاج 2026",
-            "question": "9 لترات - 3,000 ملل = ..... ملل",
+            "question": "9 لترات - 3,000 ملل ⁦= .....⁩ ملل",
             "options": [
               "6,000",
               "600",
@@ -25810,13 +25810,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "9,000 - 3,000 = 6,000 ملل."
+            "explanation": "⁦9,000 - 3,000 = 6,000⁩ ملل."
           },
           {
             "id": "q-u3-3-5",
             "number": 5,
             "governorate": "الفيوم 2026",
-            "question": "3 لترات و68 ملليلترًا = ..... ملل",
+            "question": "3 لترات و68 ملليلترًا ⁦= .....⁩ ملل",
             "options": [
               "3,707",
               "3,700",
@@ -25825,13 +25825,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "3 لترات = 3,000 ملل، 3,000 + 68 = 3,068 ملل."
+            "explanation": "3 لترات ⁦= 3,000⁩ ملل، ⁦3,000 + 68 = 3,068⁩ ملل."
           },
           {
             "id": "q-u3-3-6",
             "number": 6,
             "governorate": "القاهرة 2026",
-            "question": "علبة زيت سعتها 1 لتر و500 ملل، فإن سعتها بالملليلترات = ..... ملل",
+            "question": "علبة زيت سعتها 1 لتر و500 ملل، فإن سعتها بالملليلترات ⁦= .....⁩ ملل",
             "options": [
               "150",
               "1,150",
@@ -25840,13 +25840,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "1 لتر = 1,000 ملل، 1,000 + 500 = 1,500 ملل."
+            "explanation": "1 لتر ⁦= 1,000⁩ ملل، ⁦1,000 + 500 = 1,500⁩ ملل."
           },
           {
             "id": "q-u3-3-7",
             "number": 7,
             "governorate": "بورسعيد 2026",
-            "question": "نصف لتر = ..... ملليلتر",
+            "question": "نصف لتر ⁦= .....⁩ ملليلتر",
             "options": [
               "1,000",
               "500",
@@ -25855,13 +25855,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "1,000 ÷ 2 = 500 ملل."
+            "explanation": "⁦1,000 ÷ 2 = 500⁩ ملل."
           },
           {
             "id": "q-u3-3-8",
             "number": 8,
             "governorate": "بني سويف 2026",
-            "question": "علبة عصير سعتها 4 لترات، فإن سعتها بالملليلتر = ..... ملل",
+            "question": "علبة عصير سعتها 4 لترات، فإن سعتها بالملليلتر ⁦= .....⁩ ملل",
             "options": [
               "250",
               "1,000",
@@ -25870,7 +25870,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "4 × 1,000 = 4,000 ملل."
+            "explanation": "⁦4 × 1,000 = 4,000⁩ ملل."
           },
           {
             "id": "q-u3-3-9",
@@ -25885,7 +25885,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "3 لترات = 3,000 ملل، 3,000 + 200 = 3,200 ملل."
+            "explanation": "3 لترات ⁦= 3,000⁩ ملل، ⁦3,000 + 200 = 3,200⁩ ملل."
           },
           {
             "id": "q-u3-3-10",
@@ -25905,7 +25905,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u3-l4",
       "number": "الدرس 4",
       "title": "وحدات قياس الوقت",
@@ -25926,7 +25926,7 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "نعد الدقائق",
-                "explanation": "نعد بالقفز بمقدار 5 بداية من العدد 12: العدد 2 يعني 5 + 5 = 10 دقائق."
+                "explanation": "نعد بالقفز بمقدار 5 بداية من العدد 12: العدد 2 يعني ⁦5 + 5 = 10⁩ دقائق."
               },
               {
                 "item": "نقرأ الوقت",
@@ -25937,7 +25937,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u3-4-1",
-              "question": "في الساعة ذات العقارب، يشير العقرب القصير إلى ..... ",
+              "question": "في الساعة ذات العقارب، يشير العقرب القصير إلى ⁦.....⁩ ",
               "options": [
                 "الدقائق",
                 "الساعات",
@@ -25949,7 +25949,7 @@ window.CURRICULUM_DATA_AR = {
             },
             {
               "id": "chk-u3-4-2",
-              "question": "يستغرق عقرب الدقائق للحركة بين كل عددين متتاليين ..... ",
+              "question": "يستغرق عقرب الدقائق للحركة بين كل عددين متتاليين ⁦.....⁩ ",
               "options": [
                 "دقيقة واحدة",
                 "5 دقائق",
@@ -25964,33 +25964,33 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u3-4-2",
           "title": "الجزء 2: وحدات قياس الوقت والعلاقة بينها",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يُقاس الوقت بعدة وحدات، منها: الأسبوع، واليوم، والساعة، والدقيقة، والثانية.</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 week = 7 days &nbsp;•&nbsp; 1 day = 24 hours</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">1 hour = 60 minutes &nbsp;•&nbsp; 1 minute = 60 seconds</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نستخدم عملية <strong>الضرب</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نستخدم عملية <strong>القسمة</strong>.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ انتبه:</p><p class=\"text-xs text-rose-800 mt-1\">نصف الساعة = 30 دقيقة، ثلث الساعة = 20 دقيقة، ربع الساعة = 15 دقيقة.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يُقاس الوقت بعدة وحدات، منها: الأسبوع، واليوم، والساعة، والدقيقة، والثانية.</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">⁦1 week = 7 days⁩ &nbsp;•&nbsp; ⁦1 day = 24 hours⁩</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">⁦1 hour = 60 minutes⁩ &nbsp;•&nbsp; ⁦1 minute = 60 seconds⁩</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نستخدم عملية <strong>الضرب</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نستخدم عملية <strong>القسمة</strong>.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ انتبه:</p><p class=\"text-xs text-rose-800 mt-1\">نصف الساعة ⁦= 30⁩ دقيقة، ثلث الساعة ⁦= 20⁩ دقيقة، ربع الساعة ⁦= 15⁩ دقيقة.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول 2 (سلاح التلميذ ص 107)",
             "problem": "أكمل ما يلي:",
             "steps": [
               {
-                "item": "5 دقائق = ..... ثانية",
-                "explanation": "5 دقائق = 300 ثانية؛ لأن: 5 × 60 = 300."
+                "item": "5 دقائق ⁦= .....⁩ ثانية",
+                "explanation": "5 دقائق ⁦= 300⁩ ثانية؛ لأن: ⁦5 × 60 = 300.⁩"
               },
               {
-                "item": "3 أيام = ..... ساعة",
-                "explanation": "3 أيام = 72 ساعة؛ لأن: 3 × 24 = 24 + 24 + 24 = 72."
+                "item": "3 أيام ⁦= .....⁩ ساعة",
+                "explanation": "3 أيام ⁦= 72⁩ ساعة؛ لأن: ⁦3 × 24 = 24 + 24 + 24 = 72.⁩"
               },
               {
-                "item": "28 يومًا = ..... أسابيع",
-                "explanation": "28 يومًا = 4 أسابيع؛ لأن: 28 ÷ 7 = 4."
+                "item": "28 يومًا ⁦= .....⁩ أسابيع",
+                "explanation": "28 يومًا ⁦= 4⁩ أسابيع؛ لأن: ⁦28 ÷ 7 = 4.⁩"
               },
               {
-                "item": "ساعة وثلث = ..... دقيقة",
-                "explanation": "ساعة وثلث = 80 دقيقة؛ لأن: 60 + 20 = 80."
+                "item": "ساعة وثلث ⁦= .....⁩ دقيقة",
+                "explanation": "ساعة وثلث ⁦= 80⁩ دقيقة؛ لأن: ⁦60 + 20 = 80.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-4-3",
-              "question": "3 ساعات = ..... دقيقة",
+              "question": "3 ساعات ⁦= .....⁩ دقيقة",
               "options": [
                 "60",
                 "120",
@@ -25998,11 +25998,11 @@ window.CURRICULUM_DATA_AR = {
                 "300"
               ],
               "correctIndex": 2,
-              "explanation": "3 × 60 = 180 دقيقة."
+              "explanation": "⁦3 × 60 = 180⁩ دقيقة."
             },
             {
               "id": "chk-u3-4-4",
-              "question": "120 دقيقة = ..... ساعة",
+              "question": "120 دقيقة ⁦= .....⁩ ساعة",
               "options": [
                 "2",
                 "12",
@@ -26010,7 +26010,7 @@ window.CURRICULUM_DATA_AR = {
                 "1"
               ],
               "correctIndex": 0,
-              "explanation": "120 ÷ 60 = 2 ساعة."
+              "explanation": "⁦120 ÷ 60 = 2⁩ ساعة."
             }
           ]
         },
@@ -26023,27 +26023,27 @@ window.CURRICULUM_DATA_AR = {
             "problem": "أكمل ما يلي:",
             "steps": [
               {
-                "item": "3 أسابيع، 5 أيام = ..... يومًا",
-                "explanation": "3 أسابيع = 3 × 7 = 21 يومًا؛ 21 + 5 = 26 يومًا."
+                "item": "3 أسابيع، 5 أيام ⁦= .....⁩ يومًا",
+                "explanation": "3 أسابيع ⁦= 3 × 7 = 21⁩ يومًا؛ ⁦21 + 5 = 26⁩ يومًا."
               },
               {
-                "item": "4 ساعات، 35 دقيقة = ..... دقيقة",
-                "explanation": "4 ساعات = 4 × 60 = 240 دقيقة؛ 240 + 35 = 275 دقيقة."
+                "item": "4 ساعات، 35 دقيقة ⁦= .....⁩ دقيقة",
+                "explanation": "4 ساعات ⁦= 4 × 60 = 240⁩ دقيقة؛ ⁦240 + 35 = 275⁩ دقيقة."
               },
               {
-                "item": "6 دقائق، 20 ثانية = ..... ثانية",
-                "explanation": "6 دقائق = 6 × 60 = 360 ثانية؛ 360 + 20 = 380 ثانية."
+                "item": "6 دقائق، 20 ثانية ⁦= .....⁩ ثانية",
+                "explanation": "6 دقائق ⁦= 6 × 60 = 360⁩ ثانية؛ ⁦360 + 20 = 380⁩ ثانية."
               },
               {
-                "item": "يومان، 5 ساعات = ..... ساعة",
-                "explanation": "يومان = 2 × 24 = 48 ساعة؛ 48 + 5 = 53 ساعة."
+                "item": "يومان، 5 ساعات ⁦= .....⁩ ساعة",
+                "explanation": "يومان ⁦= 2 × 24 = 48⁩ ساعة؛ ⁦48 + 5 = 53⁩ ساعة."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-4-5",
-              "question": "ساعتان ونصف = ..... دقيقة",
+              "question": "ساعتان ونصف ⁦= .....⁩ دقيقة",
               "options": [
                 "150",
                 "120",
@@ -26051,11 +26051,11 @@ window.CURRICULUM_DATA_AR = {
                 "250"
               ],
               "correctIndex": 0,
-              "explanation": "ساعتان = 120 دقيقة، ونصف ساعة = 30 دقيقة؛ 120 + 30 = 150 دقيقة."
+              "explanation": "ساعتان ⁦= 120⁩ دقيقة، ونصف ساعة ⁦= 30⁩ دقيقة؛ ⁦120 + 30 = 150⁩ دقيقة."
             },
             {
               "id": "chk-u3-4-6",
-              "question": "أسبوع ويومان = ..... أيام",
+              "question": "أسبوع ويومان ⁦= .....⁩ أيام",
               "options": [
                 "9",
                 "14",
@@ -26063,7 +26063,7 @@ window.CURRICULUM_DATA_AR = {
                 "10"
               ],
               "correctIndex": 0,
-              "explanation": "أسبوع = 7 أيام؛ 7 + 2 = 9 أيام."
+              "explanation": "أسبوع ⁦= 7⁩ أيام؛ ⁦7 + 2 = 9⁩ أيام."
             }
           ]
         }
@@ -26073,7 +26073,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u3-4-1",
-            "question": "1 أسبوع = ..... أيام",
+            "question": "1 أسبوع ⁦= .....⁩ أيام",
             "options": [
               "5",
               "7",
@@ -26085,7 +26085,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-4-2",
-            "question": "1 دقيقة = ..... ثانية",
+            "question": "1 دقيقة ⁦= .....⁩ ثانية",
             "options": [
               "60",
               "100",
@@ -26097,7 +26097,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-4-3",
-            "question": "يومان = ..... ساعة",
+            "question": "يومان ⁦= .....⁩ ساعة",
             "options": [
               "24",
               "48",
@@ -26105,11 +26105,11 @@ window.CURRICULUM_DATA_AR = {
               "72"
             ],
             "correctIndex": 1,
-            "explanation": "2 × 24 = 48 ساعة."
+            "explanation": "⁦2 × 24 = 48⁩ ساعة."
           },
           {
             "id": "fp-u3-4-4",
-            "question": "6 ساعات = ..... دقيقة",
+            "question": "6 ساعات ⁦= .....⁩ دقيقة",
             "options": [
               "360",
               "60",
@@ -26117,11 +26117,11 @@ window.CURRICULUM_DATA_AR = {
               "300"
             ],
             "correctIndex": 0,
-            "explanation": "6 × 60 = 360 دقيقة."
+            "explanation": "⁦6 × 60 = 360⁩ دقيقة."
           },
           {
             "id": "fp-u3-4-5",
-            "question": "7 دقائق = ..... ثانية",
+            "question": "7 دقائق ⁦= .....⁩ ثانية",
             "options": [
               "420",
               "70",
@@ -26129,11 +26129,11 @@ window.CURRICULUM_DATA_AR = {
               "360"
             ],
             "correctIndex": 0,
-            "explanation": "7 × 60 = 420 ثانية."
+            "explanation": "⁦7 × 60 = 420⁩ ثانية."
           },
           {
             "id": "fp-u3-4-6",
-            "question": "48 ساعة = ..... يوم",
+            "question": "48 ساعة ⁦= .....⁩ يوم",
             "options": [
               "2",
               "4",
@@ -26141,11 +26141,11 @@ window.CURRICULUM_DATA_AR = {
               "48"
             ],
             "correctIndex": 0,
-            "explanation": "48 ÷ 24 = 2 يوم."
+            "explanation": "⁦48 ÷ 24 = 2⁩ يوم."
           },
           {
             "id": "fp-u3-4-7",
-            "question": "180 ثانية = ..... دقائق",
+            "question": "180 ثانية ⁦= .....⁩ دقائق",
             "options": [
               "3",
               "60",
@@ -26153,11 +26153,11 @@ window.CURRICULUM_DATA_AR = {
               "18"
             ],
             "correctIndex": 0,
-            "explanation": "180 ÷ 60 = 3 دقائق."
+            "explanation": "⁦180 ÷ 60 = 3⁩ دقائق."
           },
           {
             "id": "fp-u3-4-8",
-            "question": "يوم، 6 ساعات = ..... ساعة",
+            "question": "يوم، 6 ساعات ⁦= .....⁩ ساعة",
             "options": [
               "30",
               "26",
@@ -26165,29 +26165,29 @@ window.CURRICULUM_DATA_AR = {
               "42"
             ],
             "correctIndex": 0,
-            "explanation": "يوم = 24 ساعة؛ 24 + 6 = 30 ساعة."
+            "explanation": "يوم ⁦= 24⁩ ساعة؛ ⁦24 + 6 = 30⁩ ساعة."
           },
           {
             "id": "fp-u3-4-9",
-            "question": "أكمل باستخدام (> أو < أو =): 100 دقيقة ..... ساعتين",
+            "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 100 دقيقة ⁦.....⁩ ساعتين",
             "options": [
               ">",
               "<",
-              "="
+              "⁦=⁩"
             ],
             "correctIndex": 1,
-            "explanation": "ساعتان = 120 دقيقة، و100 < 120."
+            "explanation": "ساعتان ⁦= 120⁩ دقيقة، و100 < 120."
           },
           {
             "id": "fp-u3-4-10",
-            "question": "أكمل باستخدام (> أو < أو =): 4 أسابيع، يومان ..... 30 يومًا",
+            "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 4 أسابيع، يومان ⁦..... 30⁩ يومًا",
             "options": [
               ">",
               "<",
-              "="
+              "⁦=⁩"
             ],
             "correctIndex": 2,
-            "explanation": "4 أسابيع = 28 يومًا؛ 28 + 2 = 30 يومًا، فهما متساويان."
+            "explanation": "4 أسابيع ⁦= 28⁩ يومًا؛ ⁦28 + 2 = 30⁩ يومًا، فهما متساويان."
           }
         ]
       },
@@ -26201,7 +26201,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-4-1",
             "number": 1,
             "governorate": "بني سويف 2026",
-            "question": "يوم ونصف = ..... ساعة",
+            "question": "يوم ونصف ⁦= .....⁩ ساعة",
             "options": [
               "24",
               "30",
@@ -26210,13 +26210,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "يوم = 24 ساعة ونصف يوم = 12 ساعة؛ 24 + 12 = 36 ساعة."
+            "explanation": "يوم ⁦= 24⁩ ساعة ونصف يوم ⁦= 12⁩ ساعة؛ ⁦24 + 12 = 36⁩ ساعة."
           },
           {
             "id": "q-u3-4-2",
             "number": 2,
             "governorate": "سوهاج 2026",
-            "question": "8 أسابيع و4 أيام = ..... يومًا",
+            "question": "8 أسابيع و4 أيام ⁦= .....⁩ يومًا",
             "options": [
               "48",
               "56",
@@ -26225,13 +26225,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "8 أسابيع = 56 يومًا؛ 56 + 4 = 60 يومًا."
+            "explanation": "8 أسابيع ⁦= 56⁩ يومًا؛ ⁦56 + 4 = 60⁩ يومًا."
           },
           {
             "id": "q-u3-4-3",
             "number": 3,
             "governorate": "بني سويف 2026",
-            "question": "دقيقة وثلث = ..... ثانية",
+            "question": "دقيقة وثلث ⁦= .....⁩ ثانية",
             "options": [
               "30",
               "45",
@@ -26240,7 +26240,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "دقيقة = 60 ثانية وثلث دقيقة = 20 ثانية؛ 60 + 20 = 80 ثانية."
+            "explanation": "دقيقة ⁦= 60⁩ ثانية وثلث دقيقة ⁦= 20⁩ ثانية؛ ⁦60 + 20 = 80⁩ ثانية."
           },
           {
             "id": "q-u3-4-4",
@@ -26255,13 +26255,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "3 × 60 = 180 دقيقة."
+            "explanation": "⁦3 × 60 = 180⁩ دقيقة."
           },
           {
             "id": "q-u3-4-5",
             "number": 5,
             "governorate": "دمياط 2026",
-            "question": "يومان، وساعتان = ..... ساعة",
+            "question": "يومان، وساعتان ⁦= .....⁩ ساعة",
             "options": [
               "24",
               "48",
@@ -26270,13 +26270,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "يومان = 48 ساعة؛ 48 + 2 = 50 ساعة."
+            "explanation": "يومان ⁦= 48⁩ ساعة؛ ⁦48 + 2 = 50⁩ ساعة."
           },
           {
             "id": "q-u3-4-6",
             "number": 6,
             "governorate": "القليوبية 2026",
-            "question": "3 دقائق، وعشرون ثانية = ..... ثانية",
+            "question": "3 دقائق، وعشرون ثانية ⁦= .....⁩ ثانية",
             "options": [
               "20,000",
               "2,000",
@@ -26285,13 +26285,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "3 دقائق = 180 ثانية؛ 180 + 20 = 200 ثانية."
+            "explanation": "3 دقائق ⁦= 180⁩ ثانية؛ ⁦180 + 20 = 200⁩ ثانية."
           },
           {
             "id": "q-u3-4-7",
             "number": 7,
             "governorate": "السويس 2026",
-            "question": "ساعة ونصف ساعة = ..... دقيقة",
+            "question": "ساعة ونصف ساعة ⁦= .....⁩ دقيقة",
             "options": [
               "60",
               "75",
@@ -26300,13 +26300,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "60 + 30 = 90 دقيقة."
+            "explanation": "⁦60 + 30 = 90⁩ دقيقة."
           },
           {
             "id": "q-u3-4-8",
             "number": 8,
             "governorate": "المنوفية 2026",
-            "question": "أسبوعان ويوم = ..... يومًا",
+            "question": "أسبوعان ويوم ⁦= .....⁩ يومًا",
             "options": [
               "5",
               "7",
@@ -26315,13 +26315,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "أسبوعان = 14 يومًا؛ 14 + 1 = 15 يومًا."
+            "explanation": "أسبوعان ⁦= 14⁩ يومًا؛ ⁦14 + 1 = 15⁩ يومًا."
           },
           {
             "id": "q-u3-4-9",
             "number": 9,
             "governorate": "الجيزة 2026",
-            "question": "190 دقيقة = 3 ساعات، و ..... دقائق",
+            "question": "190 دقيقة ⁦= 3⁩ ساعات، و ⁦.....⁩ دقائق",
             "options": [
               "10",
               "20",
@@ -26330,13 +26330,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "3 ساعات = 180 دقيقة؛ 190 - 180 = 10 دقائق."
+            "explanation": "3 ساعات ⁦= 180⁩ دقيقة؛ ⁦190 - 180 = 10⁩ دقائق."
           },
           {
             "id": "q-u3-4-10",
             "number": 10,
             "governorate": "القليوبية 2026",
-            "question": "ساعة وربع = ..... دقيقة",
+            "question": "ساعة وربع ⁦= .....⁩ دقيقة",
             "options": [
               "30",
               "60",
@@ -26345,12 +26345,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "ساعة = 60 دقيقة وربع ساعة = 15 دقيقة؛ 60 + 15 = 75 دقيقة."
+            "explanation": "ساعة ⁦= 60⁩ دقيقة وربع ساعة ⁦= 15⁩ دقيقة؛ ⁦60 + 15 = 75⁩ دقيقة."
           }
         ]
       }
     },
-{
+    {
       "id": "u3-l5",
       "number": "الدرس 5",
       "title": "الوقت المنقضي",
@@ -26367,11 +26367,11 @@ window.CURRICULUM_DATA_AR = {
             "steps": [
               {
                 "item": "إستراتيجية خط الأعداد",
-                "explanation": "نبدأ بساعة و30 دقيقة، ثم نضيف 55 دقيقة على قفزات: 30 دقيقة لتصل إلى ساعتين كاملتين، ثم 25 دقيقة. مجموع القفزات: 55 دقيقة؛ فالمدة = ساعتان و25 دقيقة."
+                "explanation": "نبدأ بساعة و30 دقيقة، ثم نضيف 55 دقيقة على قفزات: 30 دقيقة لتصل إلى ساعتين كاملتين، ثم 25 دقيقة. مجموع القفزات: 55 دقيقة؛ فالمدة ⁦=⁩ ساعتان و25 دقيقة."
               },
               {
                 "item": "إستراتيجية التحويل",
-                "explanation": "نجمع الدقائق: 30 + 55 = 85 دقيقة = 60 + 25 = ساعة و25 دقيقة، ثم نضيف الساعة الناتجة إلى الساعة الموجودة: ساعتان و25 دقيقة."
+                "explanation": "نجمع الدقائق: ⁦30 + 55 = 85⁩ دقيقة ⁦= 60 + 25 =⁩ ساعة و25 دقيقة، ثم نضيف الساعة الناتجة إلى الساعة الموجودة: ساعتان و25 دقيقة."
               },
               {
                 "item": "الإجابة",
@@ -26382,7 +26382,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u3-5-1",
-              "question": "الوقت المنقضي هو المدة الزمنية من ..... النشاط إلى ..... ",
+              "question": "الوقت المنقضي هو المدة الزمنية من ⁦.....⁩ النشاط إلى ⁦.....⁩ ",
               "options": [
                 "بداية - نهاية",
                 "نهاية - بداية",
@@ -26394,7 +26394,7 @@ window.CURRICULUM_DATA_AR = {
             },
             {
               "id": "chk-u3-5-2",
-              "question": "لعبت هاجر في الحديقة ساعة و8 دقائق، ثم لعبت بألعاب الفيديو ربع ساعة. إجمالي مدة اللعب = ..... ",
+              "question": "لعبت هاجر في الحديقة ساعة و8 دقائق، ثم لعبت بألعاب الفيديو ربع ساعة. إجمالي مدة اللعب ⁦= .....⁩ ",
               "options": [
                 "ساعة و23 دقيقة",
                 "ساعة و15 دقيقة",
@@ -26402,25 +26402,25 @@ window.CURRICULUM_DATA_AR = {
                 "45 دقيقة"
               ],
               "correctIndex": 0,
-              "explanation": "ربع ساعة = 15 دقيقة؛ 8 + 15 = 23 دقيقة؛ الإجمالي ساعة و23 دقيقة."
+              "explanation": "ربع ساعة ⁦= 15⁩ دقيقة؛ ⁦8 + 15 = 23⁩ دقيقة؛ الإجمالي ساعة و23 دقيقة."
             }
           ]
         },
         {
           "id": "part-u3-5-2",
           "title": "الجزء 2: إيجاد الوقت المنقضي بين وقتين",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-r-4 border-rose-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ انتبه عند طرح الوقت:</p><p class=\"text-xs text-rose-800 mt-1\">لا نستلف 1 بـ 10 كما في الحساب العادي؛ نستلف <strong>1 ساعة = 60 دقيقة</strong>.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-indigo-900 mb-2\">العلاقات المهمة:</p><p class=\"font-mono text-indigo-800 text-sm text-center\" dir=\"rtl\">البداية = النهاية − الوقت المنقضي</p><p class=\"font-mono text-indigo-800 text-sm text-center mt-1\" dir=\"rtl\">النهاية = البداية + الوقت المنقضي</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-r-4 border-rose-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ انتبه عند طرح الوقت:</p><p class=\"text-xs text-rose-800 mt-1\">لا نستلف 1 بـ 10 كما في الحساب العادي؛ نستلف <strong>1 ساعة ⁦= 60⁩ دقيقة</strong>.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-indigo-900 mb-2\">العلاقات المهمة:</p><p class=\"font-mono text-indigo-800 text-sm text-center\" dir=\"rtl\">البداية ⁦=⁩ النهاية − الوقت المنقضي</p><p class=\"font-mono text-indigo-800 text-sm text-center mt-1\" dir=\"rtl\">النهاية ⁦=⁩ البداية ⁦+⁩ الوقت المنقضي</p></div></div>",
           "workedExample": {
             "title": "مثال محلول 5 (سلاح التلميذ ص 109)",
             "problem": "بدأت نور في إعداد الطعام الساعة 2:15 مساءً، وانتهت الساعة 3:07 مساءً. ما المدة التي استغرقتها نور في إعداد الطعام؟",
             "steps": [
               {
                 "item": "إستراتيجية خط الأعداد",
-                "explanation": "نبدأ من 2:15 ونقفز: +15 دقيقة إلى 2:30، ثم +30 دقيقة إلى 3:00، ثم +7 دقائق إلى 3:07. مجموع القفزات: 15 + 30 + 7 = 52 دقيقة."
+                "explanation": "نبدأ من 2:15 ونقفز: ⁦+15⁩ دقيقة إلى 2:30، ثم ⁦+30⁩ دقيقة إلى 3:00، ثم ⁦+7⁩ دقائق إلى 3:07. مجموع القفزات: ⁦15 + 30 + 7 = 52⁩ دقيقة."
               },
               {
                 "item": "إستراتيجية التحويل",
-                "explanation": "لا يمكن طرح 15 دقيقة من 7 دقائق؛ لذا نعيد تسمية 3:07 إلى ساعتين و67 دقيقة (استلفنا ساعة = 60 دقيقة)، ثم نطرح: 2:67 − 2:15 = 0:52."
+                "explanation": "لا يمكن طرح 15 دقيقة من 7 دقائق؛ لذا نعيد تسمية 3:07 إلى ساعتين و67 دقيقة (استلفنا ساعة ⁦= 60⁩ دقيقة)، ثم نطرح: 2:67 − 2:⁦15 = 0⁩:52."
               },
               {
                 "item": "الإجابة",
@@ -26431,7 +26431,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u3-5-3",
-              "question": "الوقت المنقضي من الساعة 3:20 صباحًا حتى الساعة 5:05 صباحًا = ..... ",
+              "question": "الوقت المنقضي من الساعة 3:20 صباحًا حتى الساعة 5:05 صباحًا ⁦= .....⁩ ",
               "options": [
                 "1:35",
                 "1:45",
@@ -26439,11 +26439,11 @@ window.CURRICULUM_DATA_AR = {
                 "2:05"
               ],
               "correctIndex": 1,
-              "explanation": "من 3:20 إلى 5:20 ساعتان، لكن النهاية 5:05 أي أقل بـ 15 دقيقة: ساعتان − 15 دقيقة = 1:45. أو بالقفز: 40 دقيقة إلى 4:00 ثم 65 دقيقة إلى 5:05؛ 40 + 65 = 105 دقيقة = 1:45."
+              "explanation": "من 3:20 إلى 5:20 ساعتان، لكن النهاية 5:05 أي أقل بـ 15 دقيقة: ساعتان − 15 دقيقة ⁦= 1⁩:45. أو بالقفز: 40 دقيقة إلى 4:00 ثم 65 دقيقة إلى 5:05؛ ⁦40 + 65 = 105⁩ دقيقة ⁦= 1⁩:45."
             },
             {
               "id": "chk-u3-5-4",
-              "question": "بدأ الشوط الأول من مباراة الساعة 8:45 مساءً وانتهى 9:33 مساءً. مدة الشوط = ..... دقيقة",
+              "question": "بدأ الشوط الأول من مباراة الساعة 8:45 مساءً وانتهى 9:33 مساءً. مدة الشوط ⁦= .....⁩ دقيقة",
               "options": [
                 "42",
                 "45",
@@ -26451,7 +26451,7 @@ window.CURRICULUM_DATA_AR = {
                 "53"
               ],
               "correctIndex": 2,
-              "explanation": "من 8:45 إلى 9:00 خمس عشرة دقيقة، ثم 33 دقيقة؛ 15 + 33 = 48 دقيقة."
+              "explanation": "من 8:45 إلى 9:00 خمس عشرة دقيقة، ثم 33 دقيقة؛ ⁦15 + 33 = 48⁩ دقيقة."
             }
           ]
         },
@@ -26464,23 +26464,23 @@ window.CURRICULUM_DATA_AR = {
             "problem": "أوجد ناتج ما يلي:",
             "steps": [
               {
-                "item": "3:12 + 7:20",
-                "explanation": "الدقائق: 12 + 20 = 32، الساعات: 3 + 7 = 10؛ الناتج 10:32."
+                "item": "3:⁦12 + 7⁩:20",
+                "explanation": "الدقائق: ⁦12 + 20 = 32⁩، الساعات: ⁦3 + 7 = 10⁩؛ الناتج 10:32."
               },
               {
-                "item": "3:25 + 45 دقيقة",
-                "explanation": "الدقائق: 25 + 45 = 70 دقيقة = ساعة و10 دقائق؛ الناتج 4:10."
+                "item": "3:⁦25 + 45⁩ دقيقة",
+                "explanation": "الدقائق: ⁦25 + 45 = 70⁩ دقيقة ⁦=⁩ ساعة و10 دقائق؛ الناتج 4:10."
               },
               {
                 "item": "9:30 - 50 دقيقة",
-                "explanation": "لا يمكن طرح 50 من 30؛ نستلف ساعة: 8:90 − 0:50 = 8:40."
+                "explanation": "لا يمكن طرح 50 من 30؛ نستلف ساعة: 8:90 − 0:⁦50 = 8⁩:40."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-5-5",
-              "question": "2:07 + 6:10 = ..... ",
+              "question": "2:⁦07 + 6⁩:⁦10 = .....⁩ ",
               "options": [
                 "8:17",
                 "8:07",
@@ -26488,11 +26488,11 @@ window.CURRICULUM_DATA_AR = {
                 "7:77"
               ],
               "correctIndex": 0,
-              "explanation": "الدقائق: 7 + 10 = 17، الساعات: 2 + 6 = 8؛ الناتج 8:17."
+              "explanation": "الدقائق: ⁦7 + 10 = 17⁩، الساعات: ⁦2 + 6 = 8⁩؛ الناتج 8:17."
             },
             {
               "id": "chk-u3-5-6",
-              "question": "5:30 - 3:15 = ..... ",
+              "question": "5:30 - 3:⁦15 = .....⁩ ",
               "options": [
                 "2:45",
                 "2:15",
@@ -26500,7 +26500,7 @@ window.CURRICULUM_DATA_AR = {
                 "8:45"
               ],
               "correctIndex": 1,
-              "explanation": "الدقائق: 30 - 15 = 15، الساعات: 5 - 3 = 2؛ الناتج 2:15."
+              "explanation": "الدقائق: ⁦30 - 15 = 15⁩، الساعات: ⁦5 - 3 = 2⁩؛ الناتج 2:15."
             }
           ]
         }
@@ -26510,7 +26510,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u3-5-1",
-            "question": "1:18 + 4:13 = ..... ",
+            "question": "1:⁦18 + 4⁩:⁦13 = .....⁩ ",
             "options": [
               "5:31",
               "5:21",
@@ -26518,11 +26518,11 @@ window.CURRICULUM_DATA_AR = {
               "4:31"
             ],
             "correctIndex": 0,
-            "explanation": "18 + 13 = 31 دقيقة، 1 + 4 = 5 ساعات."
+            "explanation": "⁦18 + 13 = 31⁩ دقيقة، ⁦1 + 4 = 5⁩ ساعات."
           },
           {
             "id": "fp-u3-5-2",
-            "question": "5:43 - 1:25 = ..... ",
+            "question": "5:43 - 1:⁦25 = .....⁩ ",
             "options": [
               "4:18",
               "4:22",
@@ -26530,11 +26530,11 @@ window.CURRICULUM_DATA_AR = {
               "3:18"
             ],
             "correctIndex": 0,
-            "explanation": "43 - 25 = 18 دقيقة، 5 - 1 = 4 ساعات."
+            "explanation": "⁦43 - 25 = 18⁩ دقيقة، ⁦5 - 1 = 4⁩ ساعات."
           },
           {
             "id": "fp-u3-5-3",
-            "question": "3:25 + 1:26 = ..... ",
+            "question": "3:⁦25 + 1⁩:⁦26 = .....⁩ ",
             "options": [
               "4:51",
               "4:41",
@@ -26542,11 +26542,11 @@ window.CURRICULUM_DATA_AR = {
               "4:11"
             ],
             "correctIndex": 0,
-            "explanation": "25 + 26 = 51 دقيقة، 3 + 1 = 4 ساعات."
+            "explanation": "⁦25 + 26 = 51⁩ دقيقة، ⁦3 + 1 = 4⁩ ساعات."
           },
           {
             "id": "fp-u3-5-4",
-            "question": "5:07 - 2:13 = ..... ",
+            "question": "5:07 - 2:⁦13 = .....⁩ ",
             "options": [
               "3:06",
               "2:54",
@@ -26554,11 +26554,11 @@ window.CURRICULUM_DATA_AR = {
               "3:54"
             ],
             "correctIndex": 1,
-            "explanation": "نستلف ساعة: 4:67 − 2:13 = 2:54."
+            "explanation": "نستلف ساعة: 4:67 − 2:⁦13 = 2⁩:54."
           },
           {
             "id": "fp-u3-5-5",
-            "question": "8:00 - 16 دقيقة = ..... ",
+            "question": "8:00 - 16 دقيقة ⁦= .....⁩ ",
             "options": [
               "7:44",
               "7:56",
@@ -26566,11 +26566,11 @@ window.CURRICULUM_DATA_AR = {
               "6:44"
             ],
             "correctIndex": 0,
-            "explanation": "نستلف ساعة: 7:60 − 0:16 = 7:44."
+            "explanation": "نستلف ساعة: 7:60 − 0:⁦16 = 7⁩:44."
           },
           {
             "id": "fp-u3-5-6",
-            "question": "قام أحد المتسابقين بالجري لمدة ساعتين و45 دقيقة، فإذا بدأ الجري الساعة 9:10 صباحًا فإنه ينتهي الساعة ..... صباحًا",
+            "question": "قام أحد المتسابقين بالجري لمدة ساعتين و45 دقيقة، فإذا بدأ الجري الساعة 9:10 صباحًا فإنه ينتهي الساعة ⁦.....⁩ صباحًا",
             "options": [
               "12:00",
               "11:55",
@@ -26578,11 +26578,11 @@ window.CURRICULUM_DATA_AR = {
               "10:55"
             ],
             "correctIndex": 1,
-            "explanation": "النهاية = البداية + المنقضي: 9:10 + 2:45 = 11:55."
+            "explanation": "النهاية ⁦=⁩ البداية ⁦+⁩ المنقضي: 9:⁦10 + 2⁩:⁦45 = 11⁩:55."
           },
           {
             "id": "fp-u3-5-7",
-            "question": "ذاكر فادي الرياضيات لمدة ساعة و10 دقائق وانتهى الساعة 7:00 مساءً. بدأ المذاكرة الساعة ..... مساءً",
+            "question": "ذاكر فادي الرياضيات لمدة ساعة و10 دقائق وانتهى الساعة 7:00 مساءً. بدأ المذاكرة الساعة ⁦.....⁩ مساءً",
             "options": [
               "6:50",
               "6:40",
@@ -26590,11 +26590,11 @@ window.CURRICULUM_DATA_AR = {
               "5:10"
             ],
             "correctIndex": 2,
-            "explanation": "البداية = النهاية − المنقضي: 7:00 − 1:10 = 5:50."
+            "explanation": "البداية ⁦=⁩ النهاية − المنقضي: 7:00 − 1:⁦10 = 5⁩:50."
           },
           {
             "id": "fp-u3-5-8",
-            "question": "قرأت مريم 48 دقيقة في الصباح، ثم تابعت القراءة في المساء ساعة و30 دقيقة. المدة التي استغرقتها في القراءة = ..... ",
+            "question": "قرأت مريم 48 دقيقة في الصباح، ثم تابعت القراءة في المساء ساعة و30 دقيقة. المدة التي استغرقتها في القراءة ⁦= .....⁩ ",
             "options": [
               "ساعتان و18 دقيقة",
               "ساعة و18 دقيقة",
@@ -26602,7 +26602,7 @@ window.CURRICULUM_DATA_AR = {
               "ساعة و78 دقيقة"
             ],
             "correctIndex": 0,
-            "explanation": "48 + 30 = 78 دقيقة = ساعة و18 دقيقة؛ + ساعة = ساعتان و18 دقيقة."
+            "explanation": "⁦48 + 30 = 78⁩ دقيقة ⁦=⁩ ساعة و18 دقيقة؛ ⁦+⁩ ساعة ⁦=⁩ ساعتان و18 دقيقة."
           },
           {
             "id": "fp-u3-5-9",
@@ -26614,11 +26614,11 @@ window.CURRICULUM_DATA_AR = {
               "1,000"
             ],
             "correctIndex": 2,
-            "explanation": "10 × 60 = 600 ثانية."
+            "explanation": "⁦10 × 60 = 600⁩ ثانية."
           },
           {
             "id": "fp-u3-5-10",
-            "question": "بدأت حفلة عيد ميلاد الساعة 6:12 مساءً وانتهت 9:05 مساءً. مدة الحفلة = ..... ",
+            "question": "بدأت حفلة عيد ميلاد الساعة 6:12 مساءً وانتهت 9:05 مساءً. مدة الحفلة ⁦= .....⁩ ",
             "options": [
               "2:53",
               "3:07",
@@ -26626,7 +26626,7 @@ window.CURRICULUM_DATA_AR = {
               "3:53"
             ],
             "correctIndex": 0,
-            "explanation": "من 6:12 إلى 9:05: نستلف ساعة → 8:65 − 6:12 = 2:53."
+            "explanation": "من 6:12 إلى 9:05: نستلف ساعة → 8:65 − 6:⁦12 = 2⁩:53."
           }
         ]
       },
@@ -26640,7 +26640,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-5-1",
             "number": 1,
             "governorate": "الفيوم 2024",
-            "question": "3:12 + 2:27 = ..... ",
+            "question": "3:⁦12 + 2⁩:⁦27 = .....⁩ ",
             "options": [
               "5:00",
               "5:39",
@@ -26649,13 +26649,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "12 + 27 = 39 دقيقة، 3 + 2 = 5 ساعات."
+            "explanation": "⁦12 + 27 = 39⁩ دقيقة، ⁦3 + 2 = 5⁩ ساعات."
           },
           {
             "id": "q-u3-5-2",
             "number": 2,
             "governorate": "القليوبية 2026",
-            "question": "الوقت المنقضي من الساعة 7:30 صباحًا حتى الساعة 10:45 صباحًا هو ..... ",
+            "question": "الوقت المنقضي من الساعة 7:30 صباحًا حتى الساعة 10:45 صباحًا هو ⁦.....⁩ ",
             "options": [
               "3:00",
               "3:15",
@@ -26670,7 +26670,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-5-3",
             "number": 3,
             "governorate": "القاهرة 2024",
-            "question": "تحرك قطار الساعة 6:15 صباحًا ووصل إلى المحطة التالية الساعة 7:00 صباحًا. الزمن المستغرق = ..... دقيقة",
+            "question": "تحرك قطار الساعة 6:15 صباحًا ووصل إلى المحطة التالية الساعة 7:00 صباحًا. الزمن المستغرق ⁦= .....⁩ دقيقة",
             "options": [
               "30",
               "40",
@@ -26685,7 +26685,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-5-4",
             "number": 4,
             "governorate": "سوهاج 2025",
-            "question": "8:45 - 45 دقيقة = ..... ",
+            "question": "8:45 - 45 دقيقة ⁦= .....⁩ ",
             "options": [
               "7:40",
               "8:00",
@@ -26694,13 +26694,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "8:45 − 0:45 = 8:00."
+            "explanation": "8:45 − 0:⁦45 = 8⁩:00."
           },
           {
             "id": "q-u3-5-5",
             "number": 5,
             "governorate": "دمياط 2026",
-            "question": "غادرت عاملات النمل المستعمرة الساعة 7:30 صباحًا وعادت 9:15 صباحًا. المدة المستغرقة = ..... ",
+            "question": "غادرت عاملات النمل المستعمرة الساعة 7:30 صباحًا وعادت 9:15 صباحًا. المدة المستغرقة ⁦= .....⁩ ",
             "options": [
               "ساعة و45 دقيقة",
               "ساعتان و15 دقيقة",
@@ -26739,13 +26739,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "300 ÷ 60 = 5 ساعات."
+            "explanation": "⁦300 ÷ 60 = 5⁩ ساعات."
           },
           {
             "id": "q-u3-5-8",
             "number": 8,
             "governorate": "الشرقية 2024",
-            "question": "استخدمت أميرة جهاز الكمبيوتر ساعتين يوم السبت و4 ساعات يوم الأحد و3 ساعات يوم الاثنين. مجموع الدقائق = ..... ",
+            "question": "استخدمت أميرة جهاز الكمبيوتر ساعتين يوم السبت و4 ساعات يوم الأحد و3 ساعات يوم الاثنين. مجموع الدقائق ⁦= .....⁩ ",
             "options": [
               "540",
               "480",
@@ -26754,28 +26754,28 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "المجموع 9 ساعات؛ 9 × 60 = 540 دقيقة."
+            "explanation": "المجموع 9 ساعات؛ ⁦9 × 60 = 540⁩ دقيقة."
           },
           {
             "id": "q-u3-5-9",
             "number": 9,
             "governorate": "أسيوط 2026",
-            "question": "قرأت ريم قصة 25 دقيقة في الصباح و48 دقيقة في المساء. المدة التي استغرقتها = ..... ",
+            "question": "قرأت ريم قصة 25 دقيقة في الصباح و48 دقيقة في المساء. المدة التي استغرقتها ⁦= .....⁩ ",
             "options": [
-              "73 دقيقة = ساعة و13 دقيقة",
-              "63 دقيقة = ساعة و3 دقائق",
+              "73 دقيقة ⁦=⁩ ساعة و13 دقيقة",
+              "63 دقيقة ⁦=⁩ ساعة و3 دقائق",
               "ساعة و23 دقيقة",
-              "83 دقيقة = ساعة و23 دقيقة"
+              "83 دقيقة ⁦=⁩ ساعة و23 دقيقة"
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "25 + 48 = 73 دقيقة = 60 + 13 = ساعة و13 دقيقة."
+            "explanation": "⁦25 + 48 = 73⁩ دقيقة ⁦= 60 + 13 =⁩ ساعة و13 دقيقة."
           },
           {
             "id": "q-u3-5-10",
             "number": 10,
             "governorate": "أسيوط 2025",
-            "question": "غادرت عاملات النمل الساعة 6:30 صباحًا بحثًا عن طعام وعادت 7:42 صباحًا. المدة المستغرقة = ..... ",
+            "question": "غادرت عاملات النمل الساعة 6:30 صباحًا بحثًا عن طعام وعادت 7:42 صباحًا. المدة المستغرقة ⁦= .....⁩ ",
             "options": [
               "ساعة و12 دقيقة",
               "ساعة و42 دقيقة",
@@ -26789,7 +26789,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u3-l6",
       "number": "الدرس 6",
       "title": "تطبيقات القياس 1",
@@ -26799,14 +26799,14 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u3-6-1",
           "title": "الجزء 1: تطبيقات على الطول",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 خطوات الحل:</p><p class=\"text-xs text-blue-800 mt-1\">حوّل وحدات القياس إلى نفس الوحدة أولًا، ثم قارن أو اجمع أو اطرح أو اقسم حسب المطلوب. تذكّر: الكيلومتر = 1,000 م، والمتر = 100 سم.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 خطوات الحل:</p><p class=\"text-xs text-blue-800 mt-1\">حوّل وحدات القياس إلى نفس الوحدة أولًا، ثم قارن أو اجمع أو اطرح أو اقسم حسب المطلوب. تذكّر: الكيلومتر ⁦= 1,000⁩ م، والمتر ⁦= 100⁩ سم.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول 1 و2 (سلاح التلميذ ص 114)",
             "problem": "سارت نملة من المستعمرة (أ) مسافة 2 كيلومتر في يوم واحد، وسارت نملة أخرى من المستعمرة (ب) مسافة 3,000 متر في يوم واحد. أي النملتين سارت مسافة أطول؟ وما مجموع المسافتين بالكيلومتر؟",
             "steps": [
               {
                 "item": "نحوّل لنفس الوحدة",
-                "explanation": "سارت نملة المستعمرة (أ) مسافة 2 كيلومتر = 2,000 متر."
+                "explanation": "سارت نملة المستعمرة (أ) مسافة 2 كيلومتر ⁦= 2,000⁩ متر."
               },
               {
                 "item": "نقارن",
@@ -26814,109 +26814,109 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "مجموع المسافتين",
-                "explanation": "2,000 + 3,000 = 5,000 م = 5 كم."
+                "explanation": "⁦2,000 + 3,000 = 5,000⁩ م ⁦= 5⁩ كم."
               },
               {
                 "item": "مثال آخر: مع هاني خيط طوله 20 مترًا يريد تقسيمه إلى 5 أجزاء متساوية",
-                "explanation": "طول كل جزء بالمتر: 20 ÷ 5 = 4 م؛ وبالسنتيمتر: 4 × 100 = 400 سم."
+                "explanation": "طول كل جزء بالمتر: ⁦20 ÷ 5 = 4⁩ م؛ وبالسنتيمتر: ⁦4 × 100 = 400⁩ سم."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-6-1",
-              "question": "أحمد لديه قطعة خشب طولها 12 مترًا، يريد تقطيعها إلى 3 أطوال متساوية. طول كل قطعة = ..... ",
+              "question": "أحمد لديه قطعة خشب طولها 12 مترًا، يريد تقطيعها إلى 3 أطوال متساوية. طول كل قطعة ⁦= .....⁩ ",
               "options": [
-                "4 م = 400 سم",
-                "3 م = 300 سم",
-                "6 م = 600 سم",
-                "36 م = 3,600 سم"
+                "4 م ⁦= 400⁩ سم",
+                "3 م ⁦= 300⁩ سم",
+                "6 م ⁦= 600⁩ سم",
+                "36 م ⁦= 3,600⁩ سم"
               ],
               "correctIndex": 0,
-              "explanation": "12 ÷ 3 = 4 م، و4 × 100 = 400 سم."
+              "explanation": "⁦12 ÷ 3 = 4⁩ م، و⁦4 × 100 = 400⁩ سم."
             },
             {
               "id": "chk-u3-6-2",
-              "question": "طار عصفور 25,000 متر بالتساوي خلال خمسة أيام. المسافة في اليوم الواحد = ..... ",
+              "question": "طار عصفور 25,000 متر بالتساوي خلال خمسة أيام. المسافة في اليوم الواحد ⁦= .....⁩ ",
               "options": [
-                "5,000 م = 5 كم",
-                "2,500 م = 2 كم ونصف",
-                "50,000 م = 50 كم",
+                "5,000 م ⁦= 5⁩ كم",
+                "2,500 م ⁦= 2⁩ كم ونصف",
+                "50,000 م ⁦= 50⁩ كم",
                 "500 م"
               ],
               "correctIndex": 0,
-              "explanation": "25,000 ÷ 5 = 5,000 م = 5 كم."
+              "explanation": "⁦25,000 ÷ 5 = 5,000⁩ م ⁦= 5⁩ كم."
             }
           ]
         },
         {
           "id": "part-u3-6-2",
           "title": "الجزء 2: تطبيقات على الكتلة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">الكيلوجرام = 1,000 جم، والطن = 1,000 كجم. وحّد الوحدات قبل الحساب.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">الكيلوجرام ⁦= 1,000⁩ جم، والطن ⁦= 1,000⁩ كجم. وحّد الوحدات قبل الحساب.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول 3 (سلاح التلميذ ص 114)",
             "problem": "اشترت ريهام طماطم كتلتها 3 كيلوجرامات و750 جرامًا، واشترت خيارًا كتلته أقل من كتلة الطماطم بمقدار 1,175 جرامًا. احسب كتلتي الطماطم والخيار معًا.",
             "steps": [
               {
                 "item": "كتلة الطماطم بالجرامات",
-                "explanation": "3 كيلوجرامات و750 جرامًا = 3,750 جم."
+                "explanation": "3 كيلوجرامات و750 جرامًا ⁦= 3,750⁩ جم."
               },
               {
                 "item": "كتلة الخيار",
-                "explanation": "3,750 − 1,175 = 2,575 جم."
+                "explanation": "3,750 − ⁦1,175 = 2,575⁩ جم."
               },
               {
                 "item": "الإجابة",
-                "explanation": "كتلتا الطماطم والخيار معًا = 3,750 + 2,575 = 6,325 جم."
+                "explanation": "كتلتا الطماطم والخيار معًا ⁦= 3,750 + 2,575 = 6,325⁩ جم."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-6-3",
-              "question": "ثلاث كتل مقدارها 950 جم، 2 كجم، 150 جم. مجموع الكتل الثلاث = ..... ",
+              "question": "ثلاث كتل مقدارها 950 جم، 2 كجم، 150 جم. مجموع الكتل الثلاث ⁦= .....⁩ ",
               "options": [
-                "3,100 جم = 3 كجم و100 جم",
+                "3,100 جم ⁦= 3⁩ كجم و100 جم",
                 "1,102 جم",
                 "3,000 جم",
                 "2 كجم و250 جم"
               ],
               "correctIndex": 0,
-              "explanation": "2 كجم = 2,000 جم؛ 950 + 2,000 + 150 = 3,100 جم = 3 كجم و100 جم."
+              "explanation": "2 كجم ⁦= 2,000⁩ جم؛ ⁦950 + 2,000 + 150 = 3,100⁩ جم ⁦= 3⁩ كجم و100 جم."
             },
             {
               "id": "chk-u3-6-4",
-              "question": "قط كتلته 5 كيلوجرامات وتزداد كتلته 500 جرام كل أسبوع. كتلته بعد ستة أسابيع = ..... ",
+              "question": "قط كتلته 5 كيلوجرامات وتزداد كتلته 500 جرام كل أسبوع. كتلته بعد ستة أسابيع ⁦= .....⁩ ",
               "options": [
-                "8 كجم = 8,000 جم",
+                "8 كجم ⁦= 8,000⁩ جم",
                 "5 كجم و500 جم",
-                "3 كجم = 3,000 جم",
+                "3 كجم ⁦= 3,000⁩ جم",
                 "11 كجم"
               ],
               "correctIndex": 0,
-              "explanation": "الزيادة: 6 × 500 = 3,000 جم = 3 كجم؛ 5 + 3 = 8 كجم = 8,000 جم."
+              "explanation": "الزيادة: ⁦6 × 500 = 3,000⁩ جم ⁦= 3⁩ كجم؛ ⁦5 + 3 = 8⁩ كجم ⁦= 8,000⁩ جم."
             }
           ]
         },
         {
           "id": "part-u3-6-3",
           "title": "الجزء 3: تطبيقات على السعة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">اللتر = 1,000 ملل. عند حساب الكمية الناقصة لملء وعاء: السعة الكلية − الكمية الموجودة.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">اللتر ⁦= 1,000⁩ ملل. عند حساب الكمية الناقصة لملء وعاء: السعة الكلية − الكمية الموجودة.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 115)",
             "problem": "إناء سعته 5 لترات و150 ملل، سُكب بداخله 2,000 ملل من العصير. ما الكمية التي يجب إضافتها ليمتلئ الإناء بالكامل؟",
             "steps": [
               {
                 "item": "سعة الإناء بالملليلتر",
-                "explanation": "5 لترات و150 ملل = 5,150 ملل."
+                "explanation": "5 لترات و150 ملل ⁦= 5,150⁩ ملل."
               },
               {
                 "item": "الكمية المطلوب إضافتها",
-                "explanation": "5,150 − 2,000 = 3,150 ملل."
+                "explanation": "5,150 − ⁦2,000 = 3,150⁩ ملل."
               },
               {
                 "item": "مثال آخر: حوض سعته 100 لتر سُكب بداخله 40,000 ملليلتر من الماء",
-                "explanation": "40,000 ملل = 40 لترًا؛ الكمية اللازمة لملء الحوض = 100 − 40 = 60 لترًا."
+                "explanation": "40,000 ملل ⁦= 40⁩ لترًا؛ الكمية اللازمة لملء الحوض ⁦= 100⁩ − ⁦40 = 60⁩ لترًا."
               }
             ]
           },
@@ -26931,7 +26931,7 @@ window.CURRICULUM_DATA_AR = {
                 "120 لترًا"
               ],
               "correctIndex": 0,
-              "explanation": "30,000 ملل = 30 لترًا؛ 90 − 30 = 60 لترًا."
+              "explanation": "30,000 ملل ⁦= 30⁩ لترًا؛ 90 − ⁦30 = 60⁩ لترًا."
             },
             {
               "id": "chk-u3-6-6",
@@ -26943,7 +26943,7 @@ window.CURRICULUM_DATA_AR = {
                 "6,000 ملل"
               ],
               "correctIndex": 0,
-              "explanation": "الإجمالي: 4 × 2 = 8 لترات = 8,000 ملل؛ المتبقي 2,829 ملل؛ المشروب: 8,000 − 2,829 = 5,171 ملل."
+              "explanation": "الإجمالي: ⁦4 × 2 = 8⁩ لترات ⁦= 8,000⁩ ملل؛ المتبقي 2,829 ملل؛ المشروب: 8,000 − ⁦2,829 = 5,171⁩ ملل."
             }
           ]
         }
@@ -26953,7 +26953,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u3-6-1",
-            "question": "شريطان من القماش طولهما 45 سم و350 مم. الفرق بين طوليهما = ..... ",
+            "question": "شريطان من القماش طولهما 45 سم و350 مم. الفرق بين طوليهما ⁦= .....⁩ ",
             "options": [
               "10 سم",
               "100 مم",
@@ -26961,11 +26961,11 @@ window.CURRICULUM_DATA_AR = {
               "305 مم"
             ],
             "correctIndex": 0,
-            "explanation": "350 مم = 35 سم؛ 45 − 35 = 10 سم."
+            "explanation": "350 مم ⁦= 35⁩ سم؛ 45 − ⁦35 = 10⁩ سم."
           },
           {
             "id": "fp-u3-6-2",
-            "question": "جرى أحمد 2 كم و175 م في اليوم الأول، و3 كم و450 م في اليوم الثاني. إجمالي المسافة = ..... ",
+            "question": "جرى أحمد 2 كم و175 م في اليوم الأول، و3 كم و450 م في اليوم الثاني. إجمالي المسافة ⁦= .....⁩ ",
             "options": [
               "5 كم و625 م",
               "5,525 م",
@@ -26973,11 +26973,11 @@ window.CURRICULUM_DATA_AR = {
               "5 كم و525 م"
             ],
             "correctIndex": 0,
-            "explanation": "2,175 + 3,450 = 5,625 م = 5 كم و625 م."
+            "explanation": "⁦2,175 + 3,450 = 5,625⁩ م ⁦= 5⁩ كم و625 م."
           },
           {
             "id": "fp-u3-6-3",
-            "question": "شريط قماش طوله 40 مترًا قُسّم إلى 5 قطع متساوية. طول كل قطعة بالسنتيمتر = ..... ",
+            "question": "شريط قماش طوله 40 مترًا قُسّم إلى 5 قطع متساوية. طول كل قطعة بالسنتيمتر ⁦= .....⁩ ",
             "options": [
               "800 سم",
               "80 سم",
@@ -26985,11 +26985,11 @@ window.CURRICULUM_DATA_AR = {
               "8,000 سم"
             ],
             "correctIndex": 0,
-            "explanation": "40 ÷ 5 = 8 م = 800 سم."
+            "explanation": "⁦40 ÷ 5 = 8⁩ م ⁦= 800⁩ سم."
           },
           {
             "id": "fp-u3-6-4",
-            "question": "كتلة إحدى مستعمرات النمل الأسود 3,493 جرامًا. بالكيلوجرامات والجرامات = ..... ",
+            "question": "كتلة إحدى مستعمرات النمل الأسود 3,493 جرامًا. بالكيلوجرامات والجرامات ⁦= .....⁩ ",
             "options": [
               "3 كجم و493 جم",
               "34 كجم و93 جم",
@@ -26997,11 +26997,11 @@ window.CURRICULUM_DATA_AR = {
               "349 كجم و3 جم"
             ],
             "correctIndex": 0,
-            "explanation": "3,493 = 3,000 + 493 = 3 كجم و493 جم."
+            "explanation": "⁦3,493 = 3,000 + 493 = 3⁩ كجم و493 جم."
           },
           {
             "id": "fp-u3-6-5",
-            "question": "كمية برتقال كتلتها 18 كيلوجرامًا وُضعت بالتساوي في أكياس، كل كيس 2,000 جرام. عدد الأكياس = ..... ",
+            "question": "كمية برتقال كتلتها 18 كيلوجرامًا وُضعت بالتساوي في أكياس، كل كيس 2,000 جرام. عدد الأكياس ⁦= .....⁩ ",
             "options": [
               "9",
               "18",
@@ -27009,11 +27009,11 @@ window.CURRICULUM_DATA_AR = {
               "90"
             ],
             "correctIndex": 0,
-            "explanation": "18 كجم = 18,000 جم؛ 18,000 ÷ 2,000 = 9 أكياس."
+            "explanation": "18 كجم ⁦= 18,000⁩ جم؛ ⁦18,000 ÷ 2,000 = 9⁩ أكياس."
           },
           {
             "id": "fp-u3-6-6",
-            "question": "إناء سعته 5 لترات و150 ملل به 2,000 ملل. الكمية اللازمة لامتلائه = ..... ",
+            "question": "إناء سعته 5 لترات و150 ملل به 2,000 ملل. الكمية اللازمة لامتلائه ⁦= .....⁩ ",
             "options": [
               "3,150 ملل",
               "3,000 ملل",
@@ -27021,11 +27021,11 @@ window.CURRICULUM_DATA_AR = {
               "5,150 ملل"
             ],
             "correctIndex": 0,
-            "explanation": "5,150 − 2,000 = 3,150 ملل."
+            "explanation": "5,150 − ⁦2,000 = 3,150⁩ ملل."
           },
           {
             "id": "fp-u3-6-7",
-            "question": "عبوة بها 6 لترات و850 ملل من الزيت، وأخرى بها 11 لترًا. مقدار الزيت في العبوتين بالملليلترات = ..... ",
+            "question": "عبوة بها 6 لترات و850 ملل من الزيت، وأخرى بها 11 لترًا. مقدار الزيت في العبوتين بالملليلترات ⁦= .....⁩ ",
             "options": [
               "17,850 ملل",
               "17,085 ملل",
@@ -27033,7 +27033,7 @@ window.CURRICULUM_DATA_AR = {
               "18,850 ملل"
             ],
             "correctIndex": 0,
-            "explanation": "6,850 + 11,000 = 17,850 ملل."
+            "explanation": "⁦6,850 + 11,000 = 17,850⁩ ملل."
           },
           {
             "id": "fp-u3-6-8",
@@ -27045,11 +27045,11 @@ window.CURRICULUM_DATA_AR = {
               "1,000 ملل"
             ],
             "correctIndex": 0,
-            "explanation": "3 لترات = 3,000 ملل؛ 3,000 − 1,458 = 1,542 ملل."
+            "explanation": "3 لترات ⁦= 3,000⁩ ملل؛ 3,000 − ⁦1,458 = 1,542⁩ ملل."
           },
           {
             "id": "fp-u3-6-9",
-            "question": "اشترت زينة 8 كجم سكر و10 كجم دقيق و500 جرام كاكاو و225 جرامًا مكسرات و275 جرامًا جوز هند. مجموع الكتلة بالكيلوجرام = ..... ",
+            "question": "اشترت زينة 8 كجم سكر و10 كجم دقيق و500 جرام كاكاو و225 جرامًا مكسرات و275 جرامًا جوز هند. مجموع الكتلة بالكيلوجرام ⁦= .....⁩ ",
             "options": [
               "19 كجم",
               "18 كجم و500 جم",
@@ -27057,11 +27057,11 @@ window.CURRICULUM_DATA_AR = {
               "19 كجم و500 جم"
             ],
             "correctIndex": 0,
-            "explanation": "الجرامات: 500 + 225 + 275 = 1,000 جم = 1 كجم؛ 8 + 10 + 1 = 19 كجم."
+            "explanation": "الجرامات: ⁦500 + 225 + 275 = 1,000⁩ جم ⁦= 1⁩ كجم؛ ⁦8 + 10 + 1 = 19⁩ كجم."
           },
           {
             "id": "fp-u3-6-10",
-            "question": "نملة في قاع بئر عمقه 20 مترًا، تتسلق كل يوم 4 أمتار وتنزلق كل ليلة مترين. عدد الأيام اللازمة للخروج = ..... ",
+            "question": "نملة في قاع بئر عمقه 20 مترًا، تتسلق كل يوم 4 أمتار وتنزلق كل ليلة مترين. عدد الأيام اللازمة للخروج ⁦= .....⁩ ",
             "options": [
               "9 أيام",
               "10 أيام",
@@ -27092,13 +27092,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "عمرو: 100 + 55 = 155 سم < 165 سم؛ الفرق 165 − 155 = 10 سم."
+            "explanation": "عمرو: ⁦100 + 55 = 155⁩ سم < 165 سم؛ الفرق 165 − ⁦155 = 10⁩ سم."
           },
           {
             "id": "q-u3-6-2",
             "number": 2,
             "governorate": "القليوبية 2020",
-            "question": "ازداد طول خالد 8 سم في السنة الواحدة، وطوله الآن متر و20 سم. كان طوله قبل سنة = ..... ",
+            "question": "ازداد طول خالد 8 سم في السنة الواحدة، وطوله الآن متر و20 سم. كان طوله قبل سنة ⁦= .....⁩ ",
             "options": [
               "112 سم",
               "128 سم",
@@ -27107,13 +27107,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "متر و20 سم = 120 سم؛ 120 − 8 = 112 سم."
+            "explanation": "متر و20 سم ⁦= 120⁩ سم؛ 120 − ⁦8 = 112⁩ سم."
           },
           {
             "id": "q-u3-6-3",
             "number": 3,
             "governorate": "البحيرة 2024",
-            "question": "طول صف النمل في المستعمرة الأولى 30 سنتيمترًا وفي الثانية 500 ملليمتر. طول الصفين معًا بالسنتيمتر = ..... ",
+            "question": "طول صف النمل في المستعمرة الأولى 30 سنتيمترًا وفي الثانية 500 ملليمتر. طول الصفين معًا بالسنتيمتر ⁦= .....⁩ ",
             "options": [
               "80 سم",
               "530 سم",
@@ -27122,13 +27122,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "500 مم = 50 سم؛ 30 + 50 = 80 سم."
+            "explanation": "500 مم ⁦= 50⁩ سم؛ ⁦30 + 50 = 80⁩ سم."
           },
           {
             "id": "q-u3-6-4",
             "number": 4,
             "governorate": "الدقهلية 2026",
-            "question": "اشترى حسام 6 كيلوجرامات برتقال و1,200 جرام فراولة. ما اشتراه بالجرام = ..... ",
+            "question": "اشترى حسام 6 كيلوجرامات برتقال و1,200 جرام فراولة. ما اشتراه بالجرام ⁦= .....⁩ ",
             "options": [
               "7,200 جم",
               "6,200 جم",
@@ -27137,7 +27137,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "6 كجم = 6,000 جم؛ 6,000 + 1,200 = 7,200 جم."
+            "explanation": "6 كجم ⁦= 6,000⁩ جم؛ ⁦6,000 + 1,200 = 7,200⁩ جم."
           },
           {
             "id": "q-u3-6-5",
@@ -27152,7 +27152,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "30,000 ملل = 30 لترًا؛ 90 − 30 = 60 لترًا."
+            "explanation": "30,000 ملل ⁦= 30⁩ لترًا؛ 90 − ⁦30 = 60⁩ لترًا."
           },
           {
             "id": "q-u3-6-6",
@@ -27167,13 +27167,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "3,000 − 1,458 = 1,542 ملل."
+            "explanation": "3,000 − ⁦1,458 = 1,542⁩ ملل."
           },
           {
             "id": "q-u3-6-7",
             "number": 7,
             "governorate": "الأقصر 2026",
-            "question": "اشترت أميرة فاكهة كتلتها 6,500 جرام وأكلت منها 3 كجم. كتلة الكمية المتبقية = ..... ",
+            "question": "اشترت أميرة فاكهة كتلتها 6,500 جرام وأكلت منها 3 كجم. كتلة الكمية المتبقية ⁦= .....⁩ ",
             "options": [
               "3,500 جم",
               "6,200 جم",
@@ -27182,13 +27182,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "3 كجم = 3,000 جم؛ 6,500 − 3,000 = 3,500 جم."
+            "explanation": "3 كجم ⁦= 3,000⁩ جم؛ 6,500 − ⁦3,000 = 3,500⁩ جم."
           },
           {
             "id": "q-u3-6-8",
             "number": 8,
             "governorate": "الفيوم 2026",
-            "question": "يمشي عماد مسافة 2 كيلومتر و500 متر كل يوم. المسافة يوميًا بالمتر = ..... ",
+            "question": "يمشي عماد مسافة 2 كيلومتر و500 متر كل يوم. المسافة يوميًا بالمتر ⁦= .....⁩ ",
             "options": [
               "2,500 م",
               "2,050 م",
@@ -27197,13 +27197,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "2 كم = 2,000 م؛ 2,000 + 500 = 2,500 م."
+            "explanation": "2 كم ⁦= 2,000⁩ م؛ ⁦2,000 + 500 = 2,500⁩ م."
           },
           {
             "id": "q-u3-6-9",
             "number": 9,
             "governorate": "السويس 2025",
-            "question": "حوض سمك سعته 100 لتر يُراد تفريغه بالتساوي على 10 أحواض صغيرة. سعة كل حوض صغير = ..... ",
+            "question": "حوض سمك سعته 100 لتر يُراد تفريغه بالتساوي على 10 أحواض صغيرة. سعة كل حوض صغير ⁦= .....⁩ ",
             "options": [
               "10 لترات",
               "1 لتر",
@@ -27212,7 +27212,7 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "100 ÷ 10 = 10 لترات."
+            "explanation": "⁦100 ÷ 10 = 10⁩ لترات."
           },
           {
             "id": "q-u3-6-10",
@@ -27227,12 +27227,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "50 طنًا = 50,000 كجم > 90 كجم > 50 جم (0.05 كجم)."
+            "explanation": "50 طنًا ⁦= 50,000⁩ كجم > 90 كجم > 50 جم (0.05 كجم)."
           }
         ]
       }
     },
-{
+    {
       "id": "u3-l7",
       "number": "الدرس 7",
       "title": "تطبيقات القياس 2",
@@ -27242,29 +27242,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u3-7-1",
           "title": "الجزء 1: تطبيقات على الوقت",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">الساعة = 60 دقيقة. حوّل كل المدد إلى نفس الوحدة قبل الجمع أو الطرح أو المقارنة.</p></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">الساعة ⁦= 60⁩ دقيقة. حوّل كل المدد إلى نفس الوحدة قبل الجمع أو الطرح أو المقارنة.</p></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 115)",
             "problem": "تمارس أماني رياضة السباحة يوميًا لمدة نصف ساعة. احسب عدد الدقائق التي تقضيها أماني في السباحة في 7 أيام.",
             "steps": [
               {
                 "item": "نصف ساعة بالدقائق",
-                "explanation": "نصف ساعة = 30 دقيقة."
+                "explanation": "نصف ساعة ⁦= 30⁩ دقيقة."
               },
               {
                 "item": "الإجابة",
-                "explanation": "عدد الدقائق في 7 أيام = 7 × 30 = 210 دقائق."
+                "explanation": "عدد الدقائق في 7 أيام ⁦= 7 × 30 = 210⁩ دقائق."
               },
               {
                 "item": "مثال آخر: تنام ياسمين 8 ساعات يوميًا، فإذا نامت في أحد الأيام 5 ساعات وربعًا، فما عدد الدقائق المتبقية حتى تكمل عدد ساعات نومها؟",
-                "explanation": "عدد دقائق النوم يوميًا = 8 × 60 = 480 دقيقة؛ نامت 5 ساعات وربعًا = 300 + 15 = 315 دقيقة؛ المتبقي = 480 − 315 = 165 دقيقة."
+                "explanation": "عدد دقائق النوم يوميًا ⁦= 8 × 60 = 480⁩ دقيقة؛ نامت 5 ساعات وربعًا ⁦= 300 + 15 = 315⁩ دقيقة؛ المتبقي ⁦= 480⁩ − ⁦315 = 165⁩ دقيقة."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-7-1",
-              "question": "تعمل عاملات النمل في المتوسط 12 ساعة يوميًا. عدد الساعات التي تعملها خلال 3 أيام = ..... ",
+              "question": "تعمل عاملات النمل في المتوسط 12 ساعة يوميًا. عدد الساعات التي تعملها خلال 3 أيام ⁦= .....⁩ ",
               "options": [
                 "36 ساعة",
                 "15 ساعة",
@@ -27272,11 +27272,11 @@ window.CURRICULUM_DATA_AR = {
                 "72 ساعة"
               ],
               "correctIndex": 0,
-              "explanation": "12 × 3 = 36 ساعة."
+              "explanation": "⁦12 × 3 = 36⁩ ساعة."
             },
             {
               "id": "chk-u3-7-2",
-              "question": "يقضي حمزة 40 ساعة في العمل كل أسبوع (5 أيام عمل). عدد الساعات في اليوم الواحد = ..... ",
+              "question": "يقضي حمزة 40 ساعة في العمل كل أسبوع (5 أيام عمل). عدد الساعات في اليوم الواحد ⁦= .....⁩ ",
               "options": [
                 "8 ساعات",
                 "5 ساعات",
@@ -27284,7 +27284,7 @@ window.CURRICULUM_DATA_AR = {
                 "35 ساعة"
               ],
               "correctIndex": 0,
-              "explanation": "40 ÷ 5 = 8 ساعات."
+              "explanation": "⁦40 ÷ 5 = 8⁩ ساعات."
             }
           ]
         },
@@ -27298,7 +27298,7 @@ window.CURRICULUM_DATA_AR = {
             "steps": [
               {
                 "item": "نوحّد الوحدات",
-                "explanation": "9 أسابيع = 9 × 7 = 63 يومًا."
+                "explanation": "9 أسابيع ⁦= 9 × 7 = 63⁩ يومًا."
               },
               {
                 "item": "نقارن",
@@ -27306,7 +27306,7 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الفرق",
-                "explanation": "63 − 42 = 21 يومًا."
+                "explanation": "63 − ⁦42 = 21⁩ يومًا."
               }
             ]
           },
@@ -27320,7 +27320,7 @@ window.CURRICULUM_DATA_AR = {
                 "متساويتان"
               ],
               "correctIndex": 0,
-              "explanation": "9 ساعات = 540 دقيقة > 250 دقيقة."
+              "explanation": "9 ساعات ⁦= 540⁩ دقيقة > 250 دقيقة."
             },
             {
               "id": "chk-u3-7-4",
@@ -27332,7 +27332,7 @@ window.CURRICULUM_DATA_AR = {
                 "7 لترات"
               ],
               "correctIndex": 0,
-              "explanation": "يوميًا: 4 × 500 = 2,000 ملل = 2 لتر؛ أسبوعيًا: 7 × 2 = 14 لترًا."
+              "explanation": "يوميًا: ⁦4 × 500 = 2,000⁩ ملل ⁦= 2⁩ لتر؛ أسبوعيًا: ⁦7 × 2 = 14⁩ لترًا."
             }
           ]
         },
@@ -27346,22 +27346,22 @@ window.CURRICULUM_DATA_AR = {
             "steps": [
               {
                 "item": "مجموع مدد الأفلام الثلاثة",
-                "explanation": "الدقائق: 22 + 12 + 57 = 91 دقيقة = ساعة و31 دقيقة؛ الساعات: 1 + 2 + 1 = 4؛ الإجمالي 5 ساعات و31 دقيقة > 5 ساعات؛ فليس لديها الوقت الكافي."
+                "explanation": "الدقائق: ⁦22 + 12 + 57 = 91⁩ دقيقة ⁦=⁩ ساعة و31 دقيقة؛ الساعات: ⁦1 + 2 + 1 = 4⁩؛ الإجمالي 5 ساعات و31 دقيقة > 5 ساعات؛ فليس لديها الوقت الكافي."
               },
               {
                 "item": "أقصر فيلمين",
-                "explanation": "الأول (1:22) والثالث (1:57): المجموع 2 ساعة و79 دقيقة = 3 ساعات و19 دقيقة."
+                "explanation": "الأول (1:22) والثالث (1:57): المجموع 2 ساعة و79 دقيقة ⁦= 3⁩ ساعات و19 دقيقة."
               },
               {
                 "item": "وقت الانتهاء",
-                "explanation": "النهاية = البداية + المنقضي: 5:30 + 3:19 = 8:49 مساءً."
+                "explanation": "النهاية ⁦=⁩ البداية ⁦+⁩ المنقضي: 5:⁦30 + 3⁩:⁦19 = 8⁩:49 مساءً."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u3-7-5",
-              "question": "غادر محمد المنزل الساعة 8:00 مساءً وعاد الساعة 10:20 مساءً. المدة التي قضاها خارج المنزل = ..... ",
+              "question": "غادر محمد المنزل الساعة 8:00 مساءً وعاد الساعة 10:20 مساءً. المدة التي قضاها خارج المنزل ⁦= .....⁩ ",
               "options": [
                 "ساعتان و20 دقيقة",
                 "ساعتان",
@@ -27369,11 +27369,11 @@ window.CURRICULUM_DATA_AR = {
                 "3 ساعات"
               ],
               "correctIndex": 0,
-              "explanation": "من 8:00 إلى 10:20 = ساعتان و20 دقيقة."
+              "explanation": "من 8:00 إلى 10:⁦20 =⁩ ساعتان و20 دقيقة."
             },
             {
               "id": "chk-u3-7-6",
-              "question": "زارت ندى المكتبة لمدة 4 ساعات و45 دقيقة. المدة بالدقائق = ..... ",
+              "question": "زارت ندى المكتبة لمدة 4 ساعات و45 دقيقة. المدة بالدقائق ⁦= .....⁩ ",
               "options": [
                 "285 دقيقة",
                 "245 دقيقة",
@@ -27381,7 +27381,7 @@ window.CURRICULUM_DATA_AR = {
                 "180 دقيقة"
               ],
               "correctIndex": 0,
-              "explanation": "4 × 60 = 240؛ 240 + 45 = 285 دقيقة."
+              "explanation": "⁦4 × 60 = 240⁩؛ ⁦240 + 45 = 285⁩ دقيقة."
             }
           ]
         }
@@ -27398,11 +27398,11 @@ window.CURRICULUM_DATA_AR = {
               "تساويا"
             ],
             "correctIndex": 0,
-            "explanation": "3 أسابيع = 21 يومًا < 23 يومًا؛ نبيل أقصر."
+            "explanation": "3 أسابيع ⁦= 21⁩ يومًا < 23 يومًا؛ نبيل أقصر."
           },
           {
             "id": "fp-u3-7-2",
-            "question": "بدأ محمود العمل في مزرعته 8:06 صباحًا وانتهى 11:32 صباحًا. المدة = ..... ",
+            "question": "بدأ محمود العمل في مزرعته 8:06 صباحًا وانتهى 11:32 صباحًا. المدة ⁦= .....⁩ ",
             "options": [
               "3 ساعات و26 دقيقة",
               "3 ساعات و38 دقيقة",
@@ -27414,7 +27414,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u3-7-3",
-            "question": "تأخذ عاملات النمل 240 غفوة في اليوم، تستمر كل غفوة دقيقة واحدة. عدد الساعات التي تستغرقها في الغفوات = ..... ",
+            "question": "تأخذ عاملات النمل 240 غفوة في اليوم، تستمر كل غفوة دقيقة واحدة. عدد الساعات التي تستغرقها في الغفوات ⁦= .....⁩ ",
             "options": [
               "4 ساعات",
               "24 ساعة",
@@ -27422,11 +27422,11 @@ window.CURRICULUM_DATA_AR = {
               "6 ساعات"
             ],
             "correctIndex": 0,
-            "explanation": "240 دقيقة ÷ 60 = 4 ساعات."
+            "explanation": "240 دقيقة ⁦÷ 60 = 4⁩ ساعات."
           },
           {
             "id": "fp-u3-7-4",
-            "question": "8 كجم + 8 جم = ..... جم",
+            "question": "8 كجم ⁦+ 8⁩ جم ⁦= .....⁩ جم",
             "options": [
               "8,008",
               "8,080",
@@ -27434,11 +27434,11 @@ window.CURRICULUM_DATA_AR = {
               "8,000"
             ],
             "correctIndex": 0,
-            "explanation": "8 كجم = 8,000 جم؛ 8,000 + 8 = 8,008 جم."
+            "explanation": "8 كجم ⁦= 8,000⁩ جم؛ ⁦8,000 + 8 = 8,008⁩ جم."
           },
           {
             "id": "fp-u3-7-5",
-            "question": "3 أمتار و45 سم = ..... سم",
+            "question": "3 أمتار و45 سم ⁦= .....⁩ سم",
             "options": [
               "345",
               "42",
@@ -27446,11 +27446,11 @@ window.CURRICULUM_DATA_AR = {
               "3,045"
             ],
             "correctIndex": 0,
-            "explanation": "3 م = 300 سم؛ 300 + 45 = 345 سم."
+            "explanation": "3 م ⁦= 300⁩ سم؛ ⁦300 + 45 = 345⁩ سم."
           },
           {
             "id": "fp-u3-7-6",
-            "question": "7 لترات، 150 ملليلترًا − 780 ملليلترًا = ..... ملل",
+            "question": "7 لترات، 150 ملليلترًا − 780 ملليلترًا ⁦= .....⁩ ملل",
             "options": [
               "6,370",
               "6,000",
@@ -27458,11 +27458,11 @@ window.CURRICULUM_DATA_AR = {
               "370"
             ],
             "correctIndex": 0,
-            "explanation": "7,150 − 780 = 6,370 ملل."
+            "explanation": "7,150 − ⁦780 = 6,370⁩ ملل."
           },
           {
             "id": "fp-u3-7-7",
-            "question": "4,000 م = ..... كم",
+            "question": "4,000 م ⁦= .....⁩ كم",
             "options": [
               "4",
               "40",
@@ -27470,23 +27470,23 @@ window.CURRICULUM_DATA_AR = {
               "4,000"
             ],
             "correctIndex": 0,
-            "explanation": "4,000 ÷ 1,000 = 4 كم."
+            "explanation": "⁦4,000 ÷ 1,000 = 4⁩ كم."
           },
           {
             "id": "fp-u3-7-8",
-            "question": "أكمل باستخدام (> أو < أو =): 3 لترات ..... 3,000 ملل",
+            "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 3 لترات ⁦..... 3,000⁩ ملل",
             "options": [
               ">",
               "<",
-              "=",
+              "⁦=⁩",
               "غير ذلك"
             ],
             "correctIndex": 2,
-            "explanation": "3 لترات = 3 × 1,000 = 3,000 ملل."
+            "explanation": "3 لترات ⁦= 3 × 1,000 = 3,000⁩ ملل."
           },
           {
             "id": "fp-u3-7-9",
-            "question": "دقيقة واحدة + 10 ثوانٍ = ..... ثانية",
+            "question": "دقيقة واحدة ⁦+ 10⁩ ثوانٍ ⁦= .....⁩ ثانية",
             "options": [
               "70",
               "10",
@@ -27494,11 +27494,11 @@ window.CURRICULUM_DATA_AR = {
               "15"
             ],
             "correctIndex": 0,
-            "explanation": "دقيقة = 60 ثانية؛ 60 + 10 = 70 ثانية."
+            "explanation": "دقيقة ⁦= 60⁩ ثانية؛ ⁦60 + 10 = 70⁩ ثانية."
           },
           {
             "id": "fp-u3-7-10",
-            "question": "تُقدّر كتلة مستعمرة نمل بـ 14 كجم و89 جم. كتابة هذه الكتلة بالجرامات = ..... ",
+            "question": "تُقدّر كتلة مستعمرة نمل بـ 14 كجم و89 جم. كتابة هذه الكتلة بالجرامات ⁦= .....⁩ ",
             "options": [
               "14,089 جم",
               "14,890 جم",
@@ -27506,7 +27506,7 @@ window.CURRICULUM_DATA_AR = {
               "1,489 جم"
             ],
             "correctIndex": 0,
-            "explanation": "14 كجم = 14,000 جم؛ 14,000 + 89 = 14,089 جم."
+            "explanation": "14 كجم ⁦= 14,000⁩ جم؛ ⁦14,000 + 89 = 14,089⁩ جم."
           }
         ]
       },
@@ -27520,7 +27520,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u3-7-1",
             "number": 1,
             "governorate": "الفيوم 2026",
-            "question": "غادر محمد المنزل الساعة 8:00 مساءً، ثم عاد إليه الساعة 10:20 مساءً. المدة التي قضاها خارج المنزل = ..... ",
+            "question": "غادر محمد المنزل الساعة 8:00 مساءً، ثم عاد إليه الساعة 10:20 مساءً. المدة التي قضاها خارج المنزل ⁦= .....⁩ ",
             "options": [
               "ساعتان و20 دقيقة",
               "ساعة و20 دقيقة",
@@ -27529,13 +27529,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "من 8:00 إلى 10:20 = ساعتان و20 دقيقة."
+            "explanation": "من 8:00 إلى 10:⁦20 =⁩ ساعتان و20 دقيقة."
           },
           {
             "id": "q-u3-7-2",
             "number": 2,
             "governorate": "القاهرة 2026",
-            "question": "تمارس أماني السباحة وتقضي نصف ساعة كل يوم. مجموع الدقائق التي تقضيها في 4 أيام = ..... ",
+            "question": "تمارس أماني السباحة وتقضي نصف ساعة كل يوم. مجموع الدقائق التي تقضيها في 4 أيام ⁦= .....⁩ ",
             "options": [
               "120",
               "60",
@@ -27544,13 +27544,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "4 × 30 = 120 دقيقة."
+            "explanation": "⁦4 × 30 = 120⁩ دقيقة."
           },
           {
             "id": "q-u3-7-3",
             "number": 3,
             "governorate": "القاهرة 2026",
-            "question": "تعمل عاملات النمل في المتوسط 12 ساعة يوميًا. عدد الساعات التي تعملها خلال 3 أيام = ..... ",
+            "question": "تعمل عاملات النمل في المتوسط 12 ساعة يوميًا. عدد الساعات التي تعملها خلال 3 أيام ⁦= .....⁩ ",
             "options": [
               "36",
               "15",
@@ -27559,13 +27559,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "12 × 3 = 36 ساعة."
+            "explanation": "⁦12 × 3 = 36⁩ ساعة."
           },
           {
             "id": "q-u3-7-4",
             "number": 4,
             "governorate": "سوهاج 2026",
-            "question": "ذاكرت ريم الرياضيات ساعة و30 دقيقة، وذاكرت اللغة العربية 55 دقيقة. المدة التي استغرقتها = ..... ",
+            "question": "ذاكرت ريم الرياضيات ساعة و30 دقيقة، وذاكرت اللغة العربية 55 دقيقة. المدة التي استغرقتها ⁦= .....⁩ ",
             "options": [
               "ساعتان و25 دقيقة",
               "ساعة و85 دقيقة",
@@ -27574,13 +27574,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "30 + 55 = 85 دقيقة = ساعة و25 دقيقة؛ + ساعة = ساعتان و25 دقيقة."
+            "explanation": "⁦30 + 55 = 85⁩ دقيقة ⁦=⁩ ساعة و25 دقيقة؛ ⁦+⁩ ساعة ⁦=⁩ ساعتان و25 دقيقة."
           },
           {
             "id": "q-u3-7-5",
             "number": 5,
             "governorate": "الجيزة 2026",
-            "question": "8 كجم + 8 جم = ..... جم",
+            "question": "8 كجم ⁦+ 8⁩ جم ⁦= .....⁩ جم",
             "options": [
               "8,000",
               "8,008",
@@ -27589,13 +27589,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "8,000 + 8 = 8,008 جم."
+            "explanation": "⁦8,000 + 8 = 8,008⁩ جم."
           },
           {
             "id": "q-u3-7-6",
             "number": 6,
             "governorate": "دمياط 2026",
-            "question": "3 أمتار و45 سم = ..... سم",
+            "question": "3 أمتار و45 سم ⁦= .....⁩ سم",
             "options": [
               "42",
               "104",
@@ -27604,13 +27604,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "300 + 45 = 345 سم."
+            "explanation": "⁦300 + 45 = 345⁩ سم."
           },
           {
             "id": "q-u3-7-7",
             "number": 7,
             "governorate": "الفيوم 2024",
-            "question": "7 لترات و150 ملليلترًا − 780 ملليلترًا = ..... ملل",
+            "question": "7 لترات و150 ملليلترًا − 780 ملليلترًا ⁦= .....⁩ ملل",
             "options": [
               "6,370",
               "6,000",
@@ -27619,13 +27619,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "7,150 − 780 = 6,370 ملل."
+            "explanation": "7,150 − ⁦780 = 6,370⁩ ملل."
           },
           {
             "id": "q-u3-7-8",
             "number": 8,
             "governorate": "سوهاج 2026",
-            "question": "4,000 م = ..... كم",
+            "question": "4,000 م ⁦= .....⁩ كم",
             "options": [
               "4",
               "40",
@@ -27634,13 +27634,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "4,000 ÷ 1,000 = 4 كم."
+            "explanation": "⁦4,000 ÷ 1,000 = 4⁩ كم."
           },
           {
             "id": "q-u3-7-9",
             "number": 9,
             "governorate": "الفيوم 2026",
-            "question": "دقيقة واحدة + 10 ثوانٍ = ..... ثانية",
+            "question": "دقيقة واحدة ⁦+ 10⁩ ثوانٍ ⁦= .....⁩ ثانية",
             "options": [
               "10",
               "110",
@@ -27649,13 +27649,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "60 + 10 = 70 ثانية."
+            "explanation": "⁦60 + 10 = 70⁩ ثانية."
           },
           {
             "id": "q-u3-7-10",
             "number": 10,
             "governorate": "القاهرة 2026",
-            "question": "تُقدّر كتلة مستعمرة نمل بـ 14 كجم و89 جم. كتابة هذه الكتلة بالجرامات = ..... جم",
+            "question": "تُقدّر كتلة مستعمرة نمل بـ 14 كجم و89 جم. كتابة هذه الكتلة بالجرامات ⁦= .....⁩ جم",
             "options": [
               "14,890",
               "14,809",
@@ -27664,12 +27664,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "14,000 + 89 = 14,089 جم."
+            "explanation": "⁦14,000 + 89 = 14,089⁩ جم."
           }
         ]
       }
     },
-{
+    {
       "id": "u4-l1",
       "number": "الدرس 1",
       "title": "إيجاد المحيط",
@@ -27679,29 +27679,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u4-1-1",
           "title": "الجزء 1: ما هو المحيط؟ محيط المستطيل",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">المستطيل شكل رباعي كل ضلعين متقابلين فيه متساويان في الطول. لدى أحمد حديقة مستطيلة طولها 6 أمتار وعرضها 4 أمتار، ويريد بناء سور حولها. لإيجاد طول السور نحسب طول الخط الخارجي الذي يحد الحديقة، ويسمى <b>المحيط</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">قوانين محيط المستطيل (الطول = ل، العرض = ع)</h4><div class=\"text-sm text-sky-800\"><p>1) المحيط = ل + ع + ل + ع</p><p>2) المحيط = (ل × 2) + (ع × 2)</p><p>3) المحيط = 2 × (ل + ع)</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: حديقة أحمد</h4><div class=\"text-sm text-emerald-800\"><p>المحيط = 2 × (4 + 6) = 2 × 10 = 20</p><p>إذن طول السور الذي يحتاجه أحمد = 20 مترًا.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• محيط أي شكل = مجموع أطوال أضلاعه.</p><p>• يقاس المحيط بوحدات الطول: كم، م، ديسم، سم ...</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">المستطيل شكل رباعي كل ضلعين متقابلين فيه متساويان في الطول. لدى أحمد حديقة مستطيلة طولها 6 أمتار وعرضها 4 أمتار، ويريد بناء سور حولها. لإيجاد طول السور نحسب طول الخط الخارجي الذي يحد الحديقة، ويسمى <b>المحيط</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">قوانين محيط المستطيل (الطول ⁦=⁩ ل، العرض ⁦=⁩ ع)</h4><div class=\"text-sm text-sky-800\"><p>1) المحيط ⁦=⁩ ل ⁦+⁩ ع ⁦+⁩ ل ⁦+⁩ ع</p><p>2) المحيط ⁦= (⁩ل ⁦× 2) + (⁩ع ⁦× 2)⁩</p><p>3) المحيط ⁦= 2 × (⁩ل ⁦+⁩ ع)</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: حديقة أحمد</h4><div class=\"text-sm text-emerald-800\"><p>المحيط ⁦= 2 × (4 + 6) = 2 × 10 = 20⁩</p><p>إذن طول السور الذي يحتاجه أحمد ⁦= 20⁩ مترًا.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• محيط أي شكل ⁦=⁩ مجموع أطوال أضلاعه.</p><p>• يقاس المحيط بوحدات الطول: كم، م، ديسم، سم ⁦...⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 126)",
             "problem": "مستطيل طوله 6 م وعرضه 4 م. احسب محيطه.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نكتب القانون: المحيط = 2 × (الطول + العرض)."
+                "explanation": "نكتب القانون: المحيط ⁦= 2 × (⁩الطول ⁦+⁩ العرض)."
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "نعوض: 2 × (6 + 4) = 2 × 10."
+                "explanation": "نعوض: ⁦2 × (6 + 4) = 2 × 10.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المحيط = 20 م."
+                "explanation": "المحيط ⁦= 20⁩ م."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u4-1-1",
-              "question": "مستطيل طوله 9 سم وعرضه 4 سم. محيطه = ..... سم",
+              "question": "مستطيل طوله 9 سم وعرضه 4 سم. محيطه ⁦= .....⁩ سم",
               "options": [
                 "13",
                 "26",
@@ -27709,36 +27709,36 @@ window.CURRICULUM_DATA_AR = {
                 "18"
               ],
               "correctIndex": 1,
-              "explanation": "2 × (9 + 4) = 2 × 13 = 26 سم."
+              "explanation": "⁦2 × (9 + 4) = 2 × 13 = 26⁩ سم."
             }
           ]
         },
         {
           "id": "part-u4-1-2",
           "title": "الجزء 2: محيط المربع",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">المربع مستطيل أضلاعه الأربعة متساوية في الطول، لذلك هو حالة خاصة من المستطيل.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">قانون محيط المربع (طول الضلع = ض)</h4><div class=\"text-sm text-violet-800\"><p>المحيط = ض + ض + ض + ض = ض × 4</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>أ) مربع طول ضلعه 3 ديسم: المحيط = 3 × 4 = 12 ديسم.</p><p>ب) مربع طول ضلعه 5 م: المحيط = 5 × 4 = 20 م.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">ملاحظة</h4><div class=\"text-sm text-amber-800\"><p>يمكنك استخدام قوانين محيط المستطيل مع المربع أيضًا، والناتج واحد.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">المربع مستطيل أضلاعه الأربعة متساوية في الطول، لذلك هو حالة خاصة من المستطيل.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">قانون محيط المربع (طول الضلع ⁦=⁩ ض)</h4><div class=\"text-sm text-violet-800\"><p>المحيط ⁦=⁩ ض ⁦+⁩ ض ⁦+⁩ ض ⁦+⁩ ض ⁦=⁩ ض ⁦× 4⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>أ) مربع طول ضلعه 3 ديسم: المحيط ⁦= 3 × 4 = 12⁩ ديسم.</p><p>ب) مربع طول ضلعه 5 م: المحيط ⁦= 5 × 4 = 20⁩ م.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">ملاحظة</h4><div class=\"text-sm text-amber-800\"><p>يمكنك استخدام قوانين محيط المستطيل مع المربع أيضًا، والناتج واحد.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 127)",
             "problem": "احسب محيط مربع طول ضلعه 5 م.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نكتب القانون: المحيط = طول الضلع × 4."
+                "explanation": "نكتب القانون: المحيط ⁦=⁩ طول الضلع ⁦× 4.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "نعوض: 5 × 4."
+                "explanation": "نعوض: ⁦5 × 4.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المحيط = 20 م."
+                "explanation": "المحيط ⁦= 20⁩ م."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u4-1-2",
-              "question": "مربع طول ضلعه 11 سم. محيطه = ..... سم",
+              "question": "مربع طول ضلعه 11 سم. محيطه ⁦= .....⁩ سم",
               "options": [
                 "22",
                 "33",
@@ -27746,25 +27746,25 @@ window.CURRICULUM_DATA_AR = {
                 "121"
               ],
               "correctIndex": 2,
-              "explanation": "11 × 4 = 44 سم."
+              "explanation": "⁦11 × 4 = 44⁩ سم."
             }
           ]
         },
         {
           "id": "part-u4-1-3",
           "title": "الجزء 3: تطبيقات حياتية على المحيط",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">ملعب مستطيل</h4><div class=\"text-sm text-sky-800\"><p>طول الملعب 100 م وعرضه 50 م. اللاعب الذي يجري دورة كاملة حوله يقطع: 2 × (50 + 100) = 2 × 150 = 300 مترًا.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">منضدة محيطها 12 مترًا</h4><div class=\"text-sm text-emerald-800\"><p>نصف المحيط = 12 ÷ 2 = 6 م. نختار عددين مجموعهما 6 فيكونان بعدي المستطيل: 5 و1، أو 4 و2، أو 3 و3 (مربع).</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">شباك مربع طول ضلعه 3 أمتار</h4><div class=\"text-sm text-rose-800\"><p>الألومنيوم اللازم للإطار = 3 × 4 = 12 مترًا.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">ملعب مستطيل</h4><div class=\"text-sm text-sky-800\"><p>طول الملعب 100 م وعرضه 50 م. اللاعب الذي يجري دورة كاملة حوله يقطع: ⁦2 × (50 + 100) = 2 × 150 = 300⁩ مترًا.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">منضدة محيطها 12 مترًا</h4><div class=\"text-sm text-emerald-800\"><p>نصف المحيط ⁦= 12 ÷ 2 = 6⁩ م. نختار عددين مجموعهما 6 فيكونان بعدي المستطيل: 5 و1، أو 4 و2، أو 3 و3 (مربع).</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">شباك مربع طول ضلعه 3 أمتار</h4><div class=\"text-sm text-rose-800\"><p>الألومنيوم اللازم للإطار ⁦= 3 × 4 = 12⁩ مترًا.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 128)",
             "problem": "ملعب مستطيل طوله 100 م وعرضه 50 م. كم مترًا يقطعها اللاعب إذا جرى حوله دورة كاملة؟",
             "steps": [
               {
                 "item": "الفكرة",
-                "explanation": "دورة كاملة حول الملعب = محيط الملعب."
+                "explanation": "دورة كاملة حول الملعب ⁦=⁩ محيط الملعب."
               },
               {
                 "item": "الحساب",
-                "explanation": "2 × (50 + 100) = 2 × 150 = 300."
+                "explanation": "⁦2 × (50 + 100) = 2 × 150 = 300.⁩"
               },
               {
                 "item": "الناتج",
@@ -27783,7 +27783,7 @@ window.CURRICULUM_DATA_AR = {
                 "3 م و4 م"
               ],
               "correctIndex": 1,
-              "explanation": "نصف المحيط = 6، و4 + 2 = 6."
+              "explanation": "نصف المحيط ⁦= 6⁩، و⁦4 + 2 = 6.⁩"
             }
           ]
         }
@@ -27793,7 +27793,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u4-1-1",
-            "question": "محيط أي شكل = ..... ",
+            "question": "محيط أي شكل ⁦= .....⁩ ",
             "options": [
               "مجموع أطوال أضلاعه",
               "حاصل ضرب أضلاعه",
@@ -27805,7 +27805,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u4-1-2",
-            "question": "من وحدات قياس المحيط ..... ",
+            "question": "من وحدات قياس المحيط ⁦.....⁩ ",
             "options": [
               "السنتيمتر",
               "السنتيمتر المربع",
@@ -27817,19 +27817,19 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u4-1-3",
-            "question": "محيط المستطيل = ..... ",
+            "question": "محيط المستطيل ⁦= .....⁩ ",
             "options": [
-              "ل × ع",
-              "2 × (ل + ع)",
-              "ل + ع",
-              "ل × 4"
+              "ل ⁦×⁩ ع",
+              "⁦2 × (⁩ل ⁦+⁩ ع)",
+              "ل ⁦+⁩ ع",
+              "ل ⁦× 4⁩"
             ],
             "correctIndex": 1,
-            "explanation": "المحيط = 2 × (الطول + العرض)."
+            "explanation": "المحيط ⁦= 2 × (⁩الطول ⁦+⁩ العرض)."
           },
           {
             "id": "fp-u4-1-4",
-            "question": "محيط المربع = طول الضلع × ..... ",
+            "question": "محيط المربع ⁦=⁩ طول الضلع ⁦× .....⁩ ",
             "options": [
               "2",
               "3",
@@ -27841,7 +27841,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u4-1-5",
-            "question": "مربع طول ضلعه 11 سم، فإن محيطه = ..... سم",
+            "question": "مربع طول ضلعه 11 سم، فإن محيطه ⁦= .....⁩ سم",
             "options": [
               "22",
               "44",
@@ -27849,11 +27849,11 @@ window.CURRICULUM_DATA_AR = {
               "33"
             ],
             "correctIndex": 1,
-            "explanation": "11 × 4 = 44 سم."
+            "explanation": "⁦11 × 4 = 44⁩ سم."
           },
           {
             "id": "fp-u4-1-6",
-            "question": "مستطيل بعداه 5 م و2 م، فإن محيطه = ..... م",
+            "question": "مستطيل بعداه 5 م و2 م، فإن محيطه ⁦= .....⁩ م",
             "options": [
               "10",
               "7",
@@ -27861,11 +27861,11 @@ window.CURRICULUM_DATA_AR = {
               "20"
             ],
             "correctIndex": 2,
-            "explanation": "2 × (5 + 2) = 14 م."
+            "explanation": "⁦2 × (5 + 2) = 14⁩ م."
           },
           {
             "id": "fp-u4-1-7",
-            "question": "حديقة مربعة طول ضلعها 12 مترًا، فإن محيطها = ..... م",
+            "question": "حديقة مربعة طول ضلعها 12 مترًا، فإن محيطها ⁦= .....⁩ م",
             "options": [
               "24",
               "36",
@@ -27873,11 +27873,11 @@ window.CURRICULUM_DATA_AR = {
               "48"
             ],
             "correctIndex": 3,
-            "explanation": "12 × 4 = 48 م."
+            "explanation": "⁦12 × 4 = 48⁩ م."
           },
           {
             "id": "fp-u4-1-8",
-            "question": "رسم ياسين صورة مستطيلة طولها 9 سم وعرضها 4 سم، فإن محيطها = ..... سم",
+            "question": "رسم ياسين صورة مستطيلة طولها 9 سم وعرضها 4 سم، فإن محيطها ⁦= .....⁩ سم",
             "options": [
               "13",
               "36",
@@ -27885,7 +27885,7 @@ window.CURRICULUM_DATA_AR = {
               "18"
             ],
             "correctIndex": 2,
-            "explanation": "2 × (9 + 4) = 26 سم."
+            "explanation": "⁦2 × (9 + 4) = 26⁩ سم."
           },
           {
             "id": "fp-u4-1-9",
@@ -27897,11 +27897,11 @@ window.CURRICULUM_DATA_AR = {
               "لا يمكن المقارنة"
             ],
             "correctIndex": 1,
-            "explanation": "محيط المربع 8 × 4 = 32، ومحيط المستطيل 2 × (5 + 4) = 18، والأصغر هو المستطيل."
+            "explanation": "محيط المربع ⁦8 × 4 = 32⁩، ومحيط المستطيل ⁦2 × (5 + 4) = 18⁩، والأصغر هو المستطيل."
           },
           {
             "id": "fp-u4-1-10",
-            "question": "قال مروان: محيط مستطيل طوله 50 سم وعرضه 40 سم يساوي 90 سم. الصواب أن المحيط = ..... سم",
+            "question": "قال مروان: محيط مستطيل طوله 50 سم وعرضه 40 سم يساوي 90 سم. الصواب أن المحيط ⁦= .....⁩ سم",
             "options": [
               "90",
               "180",
@@ -27909,7 +27909,7 @@ window.CURRICULUM_DATA_AR = {
               "200"
             ],
             "correctIndex": 1,
-            "explanation": "مروان جمع الطول والعرض فقط وهذا نصف المحيط. المحيط = 2 × (50 + 40) = 180 سم."
+            "explanation": "مروان جمع الطول والعرض فقط وهذا نصف المحيط. المحيط ⁦= 2 × (50 + 40) = 180⁩ سم."
           }
         ]
       },
@@ -27923,37 +27923,37 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u4-1-1",
             "number": 1,
             "governorate": "قنا 2026",
-            "question": "مستطيل طوله L وعرضه W، فإن محيطه = ..... ",
+            "question": "مستطيل طوله L وعرضه W، فإن محيطه ⁦= .....⁩ ",
             "options": [
-              "L + W",
-              "L × W",
-              "(L + W) × 2",
-              "(L × 2) + W"
+              "⁦L + W⁩",
+              "⁦L × W⁩",
+              "⁦(L + W) × 2⁩",
+              "⁦(L × 2) + W⁩"
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "محيط المستطيل = (الطول + العرض) × 2."
+            "explanation": "محيط المستطيل ⁦= (⁩الطول ⁦+⁩ العرض⁦) × 2.⁩"
           },
           {
             "id": "q-u4-1-2",
             "number": 2,
             "governorate": "الجيزة 2026",
-            "question": "محيط المربع الذي طول ضلعه (S) هو ..... ",
+            "question": "محيط المربع الذي طول ضلعه (S) هو ⁦.....⁩ ",
             "options": [
-              "S + S",
-              "S × S",
-              "S + 4",
-              "S × 4"
+              "⁦S + S⁩",
+              "⁦S × S⁩",
+              "⁦S + 4⁩",
+              "⁦S × 4⁩"
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "محيط المربع = طول الضلع × 4."
+            "explanation": "محيط المربع ⁦=⁩ طول الضلع ⁦× 4.⁩"
           },
           {
             "id": "q-u4-1-3",
             "number": 3,
             "governorate": "القاهرة 2026",
-            "question": "مستطيل طوله 7 سم وعرضه 5 سم، فإن محيطه = ..... سم",
+            "question": "مستطيل طوله 7 سم وعرضه 5 سم، فإن محيطه ⁦= .....⁩ سم",
             "options": [
               "12",
               "24",
@@ -27962,13 +27962,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "2 × (7 + 5) = 24 سم."
+            "explanation": "⁦2 × (7 + 5) = 24⁩ سم."
           },
           {
             "id": "q-u4-1-4",
             "number": 4,
             "governorate": "المنوفية 2026",
-            "question": "مربع طول ضلعه 5 سم، فإن محيطه = ..... سم",
+            "question": "مربع طول ضلعه 5 سم، فإن محيطه ⁦= .....⁩ سم",
             "options": [
               "20",
               "28",
@@ -27977,13 +27977,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "5 × 4 = 20 سم."
+            "explanation": "⁦5 × 4 = 20⁩ سم."
           },
           {
             "id": "q-u4-1-5",
             "number": 5,
             "governorate": "بورسعيد 2026",
-            "question": "مستطيل أبعاده 40 سم و10 سم، فإن محيطه = ..... سم",
+            "question": "مستطيل أبعاده 40 سم و10 سم، فإن محيطه ⁦= .....⁩ سم",
             "options": [
               "50",
               "100",
@@ -27992,13 +27992,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "2 × (40 + 10) = 100 سم."
+            "explanation": "⁦2 × (40 + 10) = 100⁩ سم."
           },
           {
             "id": "q-u4-1-6",
             "number": 6,
             "governorate": "الشرقية 2026",
-            "question": "محيط المستطيل الذي بعداه 5 سم و3 سم = ..... سم",
+            "question": "محيط المستطيل الذي بعداه 5 سم و3 سم ⁦= .....⁩ سم",
             "options": [
               "16",
               "17",
@@ -28007,28 +28007,28 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "2 × (5 + 3) = 16 سم."
+            "explanation": "⁦2 × (5 + 3) = 16⁩ سم."
           },
           {
             "id": "q-u4-1-7",
             "number": 7,
             "governorate": "الأقصر 2026",
-            "question": "مربع طول ضلعه 8 وحدات، فإن محيطه = ..... وحدة",
+            "question": "مربع طول ضلعه 8 وحدات، فإن محيطه ⁦= .....⁩ وحدة",
             "options": [
-              "8 + 4",
-              "8 × 8",
-              "8 × 4",
+              "⁦8 + 4⁩",
+              "⁦8 × 8⁩",
+              "⁦8 × 4⁩",
               "8 − 4"
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "محيط المربع = 8 × 4."
+            "explanation": "محيط المربع ⁦= 8 × 4.⁩"
           },
           {
             "id": "q-u4-1-8",
             "number": 8,
             "governorate": "المنوفية 2026",
-            "question": "قطعة أرض مستطيلة طولها 6 م وعرضها 4 م، فإن محيطها = ..... م",
+            "question": "قطعة أرض مستطيلة طولها 6 م وعرضها 4 م، فإن محيطها ⁦= .....⁩ م",
             "options": [
               "20",
               "30",
@@ -28037,13 +28037,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "2 × (6 + 4) = 20 م."
+            "explanation": "⁦2 × (6 + 4) = 20⁩ م."
           },
           {
             "id": "q-u4-1-9",
             "number": 9,
             "governorate": "الإسماعيلية 2026",
-            "question": "حديقة مربعة طول ضلعها 20 مترًا. محيط الحديقة = ..... م",
+            "question": "حديقة مربعة طول ضلعها 20 مترًا. محيط الحديقة ⁦= .....⁩ م",
             "options": [
               "40",
               "60",
@@ -28052,13 +28052,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "20 × 4 = 80 م."
+            "explanation": "⁦20 × 4 = 80⁩ م."
           },
           {
             "id": "q-u4-1-10",
             "number": 10,
             "governorate": "الغربية 2026",
-            "question": "صالة ألعاب رياضية مستطيلة طولها 7 أمتار وعرضها 4 أمتار. محيطها = ..... م",
+            "question": "صالة ألعاب رياضية مستطيلة طولها 7 أمتار وعرضها 4 أمتار. محيطها ⁦= .....⁩ م",
             "options": [
               "11",
               "28",
@@ -28067,12 +28067,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "2 × (7 + 4) = 22 م."
+            "explanation": "⁦2 × (7 + 4) = 22⁩ م."
           }
         ]
       }
     },
-{
+    {
       "id": "u4-l2",
       "number": "الدرس 2",
       "title": "إيجاد المساحة",
@@ -28082,29 +28082,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u4-2-1",
           "title": "الجزء 1: ما هي المساحة؟ مساحة المستطيل",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">قام محمود بتبليط أرضية غرفة ببلاطات مربعة طول ضلع كل منها وحدة واحدة. عدد البلاطات التي استخدمها يساوي <b>المساحة</b>، أي عدد الوحدات المربعة التي تغطي الشكل.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">قانون مساحة المستطيل (الطول = ل، العرض = ع)</h4><div class=\"text-sm text-sky-800\"><p>المساحة = الطول × العرض = ل × ع</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: غرفة محمود</h4><div class=\"text-sm text-emerald-800\"><p>الطول 5 وحدات والعرض 3 وحدات: المساحة = 5 × 3 = 15 وحدة مربعة، أي استخدم 15 بلاطة.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>تقاس المساحة بالوحدات المربعة مثل: كم²، م²، ديسم²، سم².</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">قام محمود بتبليط أرضية غرفة ببلاطات مربعة طول ضلع كل منها وحدة واحدة. عدد البلاطات التي استخدمها يساوي <b>المساحة</b>، أي عدد الوحدات المربعة التي تغطي الشكل.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">قانون مساحة المستطيل (الطول ⁦=⁩ ل، العرض ⁦=⁩ ع)</h4><div class=\"text-sm text-sky-800\"><p>المساحة ⁦=⁩ الطول ⁦×⁩ العرض ⁦=⁩ ل ⁦×⁩ ع</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: غرفة محمود</h4><div class=\"text-sm text-emerald-800\"><p>الطول 5 وحدات والعرض 3 وحدات: المساحة ⁦= 5 × 3 = 15⁩ وحدة مربعة، أي استخدم 15 بلاطة.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>تقاس المساحة بالوحدات المربعة مثل: كم²، م²، ديسم²، سم².</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 132)",
             "problem": "غرفة طولها 5 وحدات وعرضها 3 وحدات. كم بلاطة مربعة (ضلعها وحدة) تغطي أرضيتها؟",
             "steps": [
               {
                 "item": "الفكرة",
-                "explanation": "عدد البلاطات = المساحة = الطول × العرض."
+                "explanation": "عدد البلاطات ⁦=⁩ المساحة ⁦=⁩ الطول ⁦×⁩ العرض."
               },
               {
                 "item": "الحساب",
-                "explanation": "5 × 3 = 15."
+                "explanation": "⁦5 × 3 = 15.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المساحة = 15 وحدة مربعة، أي 15 بلاطة."
+                "explanation": "المساحة ⁦= 15⁩ وحدة مربعة، أي 15 بلاطة."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u4-2-1",
-              "question": "مستطيل طوله 9 سم وعرضه 5 سم. مساحته = ..... سم²",
+              "question": "مستطيل طوله 9 سم وعرضه 5 سم. مساحته ⁦= .....⁩ سم²",
               "options": [
                 "14",
                 "45",
@@ -28112,36 +28112,36 @@ window.CURRICULUM_DATA_AR = {
                 "28"
               ],
               "correctIndex": 1,
-              "explanation": "9 × 5 = 45 سم²."
+              "explanation": "⁦9 × 5 = 45⁩ سم²."
             }
           ]
         },
         {
           "id": "part-u4-2-2",
           "title": "الجزء 2: مساحة المربع",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">قانون مساحة المربع (طول الضلع = ض)</h4><div class=\"text-sm text-violet-800\"><p>المساحة = طول الضلع × نفسه = ض × ض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>مربع طول ضلعه 3 وحدات: المساحة = 3 × 3 = 9 وحدات مربعة.</p><p>مربع طول ضلعه 6 م: المساحة = 6 × 6 = 36 م².</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">قانون مساحة المربع (طول الضلع ⁦=⁩ ض)</h4><div class=\"text-sm text-violet-800\"><p>المساحة ⁦=⁩ طول الضلع ⁦×⁩ نفسه ⁦=⁩ ض ⁦×⁩ ض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>مربع طول ضلعه 3 وحدات: المساحة ⁦= 3 × 3 = 9⁩ وحدات مربعة.</p><p>مربع طول ضلعه 6 م: المساحة ⁦= 6 × 6 = 36⁩ م².</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 133)",
             "problem": "احسب مساحة مربع طول ضلعه 6 م.",
             "steps": [
               {
                 "item": "القانون",
-                "explanation": "المساحة = طول الضلع × نفسه."
+                "explanation": "المساحة ⁦=⁩ طول الضلع ⁦×⁩ نفسه."
               },
               {
                 "item": "الحساب",
-                "explanation": "6 × 6 = 36."
+                "explanation": "⁦6 × 6 = 36.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المساحة = 36 م²."
+                "explanation": "المساحة ⁦= 36⁩ م²."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u4-2-2",
-              "question": "مربع طول ضلعه 5 دم. مساحته = ..... دم²",
+              "question": "مربع طول ضلعه 5 دم. مساحته ⁦= .....⁩ دم²",
               "options": [
                 "10",
                 "20",
@@ -28149,7 +28149,7 @@ window.CURRICULUM_DATA_AR = {
                 "15"
               ],
               "correctIndex": 2,
-              "explanation": "5 × 5 = 25 ديسم²."
+              "explanation": "⁦5 × 5 = 25⁩ ديسم²."
             }
           ]
         },
@@ -28159,15 +28159,15 @@ window.CURRICULUM_DATA_AR = {
           "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">متى نحسب المحيط؟</h4><div class=\"text-sm text-rose-800\"><p>عندما نحتاج طول الإطار الخارجي حول الشكل (سور، حبل، إطار).</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">متى نحسب المساحة؟</h4><div class=\"text-sm text-sky-800\"><p>عندما نحتاج الفراغ داخل الشكل (تبليط، تغطية، تلوين).</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لا تنسَ الوحدات</h4><div class=\"text-sm text-amber-800\"><p>وحدات المحيط: كم، م، ديسم، سم. أما وحدات المساحة فهي: كم²، م²، ديسم²، سم².</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 133)",
-            "problem": "قطعة قماش مستطيلة 9 م × 2 م. ما محيطها وما مساحتها؟",
+            "problem": "قطعة قماش مستطيلة 9 م ⁦× 2⁩ م. ما محيطها وما مساحتها؟",
             "steps": [
               {
                 "item": "المحيط",
-                "explanation": "2 × (9 + 2) = 22 م (طول الإطار الخارجي)."
+                "explanation": "⁦2 × (9 + 2) = 22⁩ م (طول الإطار الخارجي)."
               },
               {
                 "item": "المساحة",
-                "explanation": "9 × 2 = 18 م² (الفراغ داخل الشكل)."
+                "explanation": "⁦9 × 2 = 18⁩ م² (الفراغ داخل الشكل)."
               },
               {
                 "item": "الناتج",
@@ -28178,7 +28178,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u4-2-3",
-              "question": "نحتاج لمعرفة طول السور الذي يحيط بحديقة، فنحسب ..... ",
+              "question": "نحتاج لمعرفة طول السور الذي يحيط بحديقة، فنحسب ⁦.....⁩ ",
               "options": [
                 "المساحة",
                 "المحيط",
@@ -28196,7 +28196,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u4-2-1",
-            "question": "تقاس المساحة بوحدات ..... ",
+            "question": "تقاس المساحة بوحدات ⁦.....⁩ ",
             "options": [
               "الطول",
               "مربعة",
@@ -28208,19 +28208,19 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u4-2-2",
-            "question": "مساحة المستطيل = ..... ",
+            "question": "مساحة المستطيل ⁦= .....⁩ ",
             "options": [
-              "ل + ع",
-              "2 × (ل + ع)",
-              "ل × ع",
-              "ل × 4"
+              "ل ⁦+⁩ ع",
+              "⁦2 × (⁩ل ⁦+⁩ ع)",
+              "ل ⁦×⁩ ع",
+              "ل ⁦× 4⁩"
             ],
             "correctIndex": 2,
-            "explanation": "المساحة = الطول × العرض."
+            "explanation": "المساحة ⁦=⁩ الطول ⁦×⁩ العرض."
           },
           {
             "id": "fp-u4-2-3",
-            "question": "مساحة مربع طول ضلعه 6 م = ..... م²",
+            "question": "مساحة مربع طول ضلعه 6 م ⁦= .....⁩ م²",
             "options": [
               "24",
               "12",
@@ -28228,11 +28228,11 @@ window.CURRICULUM_DATA_AR = {
               "66"
             ],
             "correctIndex": 2,
-            "explanation": "6 × 6 = 36 م²."
+            "explanation": "⁦6 × 6 = 36⁩ م²."
           },
           {
             "id": "fp-u4-2-4",
-            "question": "مساحة مستطيل طوله 5 أمتار وعرضه 3 أمتار = ..... م²",
+            "question": "مساحة مستطيل طوله 5 أمتار وعرضه 3 أمتار ⁦= .....⁩ م²",
             "options": [
               "8",
               "16",
@@ -28240,11 +28240,11 @@ window.CURRICULUM_DATA_AR = {
               "30"
             ],
             "correctIndex": 2,
-            "explanation": "5 × 3 = 15 م²."
+            "explanation": "⁦5 × 3 = 15⁩ م²."
           },
           {
             "id": "fp-u4-2-5",
-            "question": "غرفة أرضيتها مربعة الشكل طول ضلعها 4 أمتار. مساحة أرضيتها = ..... م²",
+            "question": "غرفة أرضيتها مربعة الشكل طول ضلعها 4 أمتار. مساحة أرضيتها ⁦= .....⁩ م²",
             "options": [
               "8",
               "16",
@@ -28252,11 +28252,11 @@ window.CURRICULUM_DATA_AR = {
               "20"
             ],
             "correctIndex": 1,
-            "explanation": "4 × 4 = 16 م²."
+            "explanation": "⁦4 × 4 = 16⁩ م²."
           },
           {
             "id": "fp-u4-2-6",
-            "question": "صورة مربعة طول ضلعها 8 سم. مساحة قطعة الزجاج التي تغطيها = ..... سم²",
+            "question": "صورة مربعة طول ضلعها 8 سم. مساحة قطعة الزجاج التي تغطيها ⁦= .....⁩ سم²",
             "options": [
               "32",
               "16",
@@ -28264,11 +28264,11 @@ window.CURRICULUM_DATA_AR = {
               "88"
             ],
             "correctIndex": 2,
-            "explanation": "8 × 8 = 64 سم²."
+            "explanation": "⁦8 × 8 = 64⁩ سم²."
           },
           {
             "id": "fp-u4-2-7",
-            "question": "طاولة قياسها 8 أمتار في 6 أمتار. مساحة قطعة الزجاج اللازمة لها = ..... م²",
+            "question": "طاولة قياسها 8 أمتار في 6 أمتار. مساحة قطعة الزجاج اللازمة لها ⁦= .....⁩ م²",
             "options": [
               "28",
               "48",
@@ -28276,11 +28276,11 @@ window.CURRICULUM_DATA_AR = {
               "42"
             ],
             "correctIndex": 1,
-            "explanation": "8 × 6 = 48 م²."
+            "explanation": "⁦8 × 6 = 48⁩ م²."
           },
           {
             "id": "fp-u4-2-8",
-            "question": "لوحة رهف مربعة طول ضلعها 30 سم، ولوحة محمد مستطيلة 40 سم × 20 سم. أيهما أكبر مساحة؟",
+            "question": "لوحة رهف مربعة طول ضلعها 30 سم، ولوحة محمد مستطيلة 40 سم ⁦× 20⁩ سم. أيهما أكبر مساحة؟",
             "options": [
               "لوحة رهف (900 سم²)",
               "لوحة محمد (800 سم²)",
@@ -28288,11 +28288,11 @@ window.CURRICULUM_DATA_AR = {
               "لا يمكن المعرفة"
             ],
             "correctIndex": 0,
-            "explanation": "مساحة لوحة رهف 30 × 30 = 900 سم²، ومساحة لوحة محمد 40 × 20 = 800 سم²."
+            "explanation": "مساحة لوحة رهف ⁦30 × 30 = 900⁩ سم²، ومساحة لوحة محمد ⁦40 × 20 = 800⁩ سم²."
           },
           {
             "id": "fp-u4-2-9",
-            "question": "قال أحمد: مساحة مستطيل طوله 20 م وعرضه 10 م تساوي 60 م². الصواب أن المساحة = ..... م²",
+            "question": "قال أحمد: مساحة مستطيل طوله 20 م وعرضه 10 م تساوي 60 م². الصواب أن المساحة ⁦= .....⁩ م²",
             "options": [
               "60",
               "200",
@@ -28300,11 +28300,11 @@ window.CURRICULUM_DATA_AR = {
               "400"
             ],
             "correctIndex": 1,
-            "explanation": "أحمد استخدم قانون المحيط. المساحة = 20 × 10 = 200 م²."
+            "explanation": "أحمد استخدم قانون المحيط. المساحة ⁦= 20 × 10 = 200⁩ م²."
           },
           {
             "id": "fp-u4-2-10",
-            "question": "ورقة مستطيلة طولها 15 سم وعرضها 10 سم، قص منها محمود مربعًا مساحته 64 سم². مساحة الجزء المتبقي = ..... سم²",
+            "question": "ورقة مستطيلة طولها 15 سم وعرضها 10 سم، قص منها محمود مربعًا مساحته 64 سم². مساحة الجزء المتبقي ⁦= .....⁩ سم²",
             "options": [
               "86",
               "150",
@@ -28312,7 +28312,7 @@ window.CURRICULUM_DATA_AR = {
               "74"
             ],
             "correctIndex": 0,
-            "explanation": "مساحة الورقة 15 × 10 = 150 سم²، والمتبقي 150 − 64 = 86 سم²."
+            "explanation": "مساحة الورقة ⁦15 × 10 = 150⁩ سم²، والمتبقي 150 − ⁦64 = 86⁩ سم²."
           }
         ]
       },
@@ -28326,7 +28326,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u4-2-1",
             "number": 1,
             "governorate": "سلاح التلميذ ص 135",
-            "question": "من وحدات قياس المساحة ..... ",
+            "question": "من وحدات قياس المساحة ⁦.....⁩ ",
             "options": [
               "السنتيمتر",
               "السنتيمتر المربع",
@@ -28341,22 +28341,22 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u4-2-2",
             "number": 2,
             "governorate": "الإسماعيلية 2026",
-            "question": "مستطيل طوله L وعرضه W، فإن مساحته = ..... ",
+            "question": "مستطيل طوله L وعرضه W، فإن مساحته ⁦= .....⁩ ",
             "options": [
-              "L + W",
-              "L × W",
-              "2 × (L + W)",
-              "L + (2 × W)"
+              "⁦L + W⁩",
+              "⁦L × W⁩",
+              "⁦2 × (L + W)⁩",
+              "⁦L + (2 × W)⁩"
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "المساحة = الطول × العرض."
+            "explanation": "المساحة ⁦=⁩ الطول ⁦×⁩ العرض."
           },
           {
             "id": "q-u4-2-3",
             "number": 3,
             "governorate": "السويس 2026",
-            "question": "مربع طول ضلعه 3 سم، فإن مساحته = ..... سم²",
+            "question": "مربع طول ضلعه 3 سم، فإن مساحته ⁦= .....⁩ سم²",
             "options": [
               "6",
               "9",
@@ -28365,13 +28365,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "3 × 3 = 9 سم²."
+            "explanation": "⁦3 × 3 = 9⁩ سم²."
           },
           {
             "id": "q-u4-2-4",
             "number": 4,
             "governorate": "القاهرة 2026",
-            "question": "مستطيل طوله 8 سم وعرضه 4 سم، فإن مساحته = ..... سم²",
+            "question": "مستطيل طوله 8 سم وعرضه 4 سم، فإن مساحته ⁦= .....⁩ سم²",
             "options": [
               "24",
               "28",
@@ -28380,13 +28380,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "8 × 4 = 32 سم²."
+            "explanation": "⁦8 × 4 = 32⁩ سم²."
           },
           {
             "id": "q-u4-2-5",
             "number": 5,
             "governorate": "الجيزة 2026",
-            "question": "مربع طول ضلعه 7 أمتار، فإن مساحته = ..... م²",
+            "question": "مربع طول ضلعه 7 أمتار، فإن مساحته ⁦= .....⁩ م²",
             "options": [
               "10",
               "14",
@@ -28395,28 +28395,28 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "7 × 7 = 49 م²."
+            "explanation": "⁦7 × 7 = 49⁩ م²."
           },
           {
             "id": "q-u4-2-6",
             "number": 6,
             "governorate": "البحر الأحمر 2026",
-            "question": "مستطيل طوله 6 سم وعرضه 2 سم، فإن مساحته = ..... سم²",
+            "question": "مستطيل طوله 6 سم وعرضه 2 سم، فإن مساحته ⁦= .....⁩ سم²",
             "options": [
-              "6 + (2 × 2)",
-              "2 × (6 + 2)",
-              "6 × 2",
-              "6 + 2"
+              "⁦6 + (2 × 2)⁩",
+              "⁦2 × (6 + 2)⁩",
+              "⁦6 × 2⁩",
+              "⁦6 + 2⁩"
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "المساحة = 6 × 2 = 12 سم²."
+            "explanation": "المساحة ⁦= 6 × 2 = 12⁩ سم²."
           },
           {
             "id": "q-u4-2-7",
             "number": 7,
             "governorate": "سوهاج 2026",
-            "question": "مربع طول ضلعه 8 سم، فإن مساحته = ..... سم²",
+            "question": "مربع طول ضلعه 8 سم، فإن مساحته ⁦= .....⁩ سم²",
             "options": [
               "16",
               "32",
@@ -28425,13 +28425,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "8 × 8 = 64 سم²."
+            "explanation": "⁦8 × 8 = 64⁩ سم²."
           },
           {
             "id": "q-u4-2-8",
             "number": 8,
             "governorate": "الإسماعيلية 2026",
-            "question": "مستطيل طوله 7 م وعرضه 5 م، فإن مساحته = ..... م²",
+            "question": "مستطيل طوله 7 م وعرضه 5 م، فإن مساحته ⁦= .....⁩ م²",
             "options": [
               "12",
               "24",
@@ -28440,28 +28440,28 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "7 × 5 = 35 م²."
+            "explanation": "⁦7 × 5 = 35⁩ م²."
           },
           {
             "id": "q-u4-2-9",
             "number": 9,
             "governorate": "سلاح التلميذ ص 135",
-            "question": "مربع طول ضلعه L، فإن مساحته = ..... ",
+            "question": "مربع طول ضلعه L، فإن مساحته ⁦= .....⁩ ",
             "options": [
-              "2 × L",
-              "L × L",
-              "3 × L",
-              "4 × L"
+              "⁦2 × L⁩",
+              "⁦L × L⁩",
+              "⁦3 × L⁩",
+              "⁦4 × L⁩"
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "مساحة المربع = L × L."
+            "explanation": "مساحة المربع ⁦= L × L.⁩"
           },
           {
             "id": "q-u4-2-10",
             "number": 10,
             "governorate": "سلاح التلميذ ص 135",
-            "question": "مستطيل طوله 9 سم وعرضه 5 سم، فإن مساحته = ..... سم²",
+            "question": "مستطيل طوله 9 سم وعرضه 5 سم، فإن مساحته ⁦= .....⁩ سم²",
             "options": [
               "14",
               "28",
@@ -28470,12 +28470,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "9 × 5 = 45 سم²."
+            "explanation": "⁦9 × 5 = 45⁩ سم²."
           }
         ]
       }
     },
-{
+    {
       "id": "u4-l3",
       "number": "الدرس 3",
       "title": "أبعاد مجهولة",
@@ -28485,29 +28485,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u4-3-1",
           "title": "الجزء 1: إيجاد البعد المجهول بمعلومية المحيط",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">إذا كان البعد المجهول هو الطول ل</h4><div class=\"text-sm text-sky-800\"><p>نصف المحيط = المحيط ÷ 2</p><p>الطول = نصف المحيط − العرض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إذا كان البعد المجهول هو العرض ع</h4><div class=\"text-sm text-emerald-800\"><p>العرض = نصف المحيط − الطول</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-amber-800\"><p>مستطيل محيطه 18 سم وعرضه 3 سم. نصف المحيط = 18 ÷ 2 = 9 سم، والطول = 9 − 3 = 6 سم.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">إذا كان البعد المجهول هو الطول ل</h4><div class=\"text-sm text-sky-800\"><p>نصف المحيط ⁦=⁩ المحيط ⁦÷ 2⁩</p><p>الطول ⁦=⁩ نصف المحيط − العرض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إذا كان البعد المجهول هو العرض ع</h4><div class=\"text-sm text-emerald-800\"><p>العرض ⁦=⁩ نصف المحيط − الطول</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-amber-800\"><p>مستطيل محيطه 18 سم وعرضه 3 سم. نصف المحيط ⁦= 18 ÷ 2 = 9⁩ سم، والطول ⁦= 9⁩ − ⁦3 = 6⁩ سم.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 138)",
             "problem": "مستطيل محيطه 22 م وعرضه 5 م. أوجد طوله.",
             "steps": [
               {
                 "item": "نصف المحيط",
-                "explanation": "22 ÷ 2 = 11 م."
+                "explanation": "⁦22 ÷ 2 = 11⁩ م."
               },
               {
                 "item": "الطول",
-                "explanation": "11 − 5 = 6 م."
+                "explanation": "11 − ⁦5 = 6⁩ م."
               },
               {
                 "item": "التحقق",
-                "explanation": "2 × (6 + 5) = 22 م ✔"
+                "explanation": "⁦2 × (6 + 5) = 22⁩ م ✔"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u4-3-1",
-              "question": "مستطيل محيطه 24 سم وعرضه 4 سم. طوله = ..... سم",
+              "question": "مستطيل محيطه 24 سم وعرضه 4 سم. طوله ⁦= .....⁩ سم",
               "options": [
                 "8",
                 "20",
@@ -28515,36 +28515,36 @@ window.CURRICULUM_DATA_AR = {
                 "6"
               ],
               "correctIndex": 0,
-              "explanation": "نصف المحيط 12، والطول 12 − 4 = 8 سم."
+              "explanation": "نصف المحيط 12، والطول 12 − ⁦4 = 8⁩ سم."
             }
           ]
         },
         {
           "id": "part-u4-3-2",
           "title": "الجزء 2: إيجاد البعد المجهول بمعلومية المساحة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">إذا كان البعد المجهول هو الطول</h4><div class=\"text-sm text-sky-800\"><p>الطول = المساحة ÷ العرض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إذا كان البعد المجهول هو العرض</h4><div class=\"text-sm text-emerald-800\"><p>العرض = المساحة ÷ الطول</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-amber-800\"><p>مستطيل مساحته 16 سم² وعرضه 2 سم: الطول = 16 ÷ 2 = 8 سم. ومستطيل مساحته 18 م² وطوله 9 م: العرض = 18 ÷ 9 = 2 م.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">إذا كان البعد المجهول هو الطول</h4><div class=\"text-sm text-sky-800\"><p>الطول ⁦=⁩ المساحة ⁦÷⁩ العرض</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إذا كان البعد المجهول هو العرض</h4><div class=\"text-sm text-emerald-800\"><p>العرض ⁦=⁩ المساحة ⁦÷⁩ الطول</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-amber-800\"><p>مستطيل مساحته 16 سم² وعرضه 2 سم: الطول ⁦= 16 ÷ 2 = 8⁩ سم. ومستطيل مساحته 18 م² وطوله 9 م: العرض ⁦= 18 ÷ 9 = 2⁩ م.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 138)",
             "problem": "مستطيل مساحته 30 سم² وعرضه 5 سم. أوجد طوله.",
             "steps": [
               {
                 "item": "القانون",
-                "explanation": "الطول = المساحة ÷ العرض."
+                "explanation": "الطول ⁦=⁩ المساحة ⁦÷⁩ العرض."
               },
               {
                 "item": "الحساب",
-                "explanation": "30 ÷ 5 = 6."
+                "explanation": "⁦30 ÷ 5 = 6.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "الطول = 6 سم."
+                "explanation": "الطول ⁦= 6⁩ سم."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u4-3-2",
-              "question": "مستطيل مساحته 30 م² وطوله 6 م. عرضه = ..... م",
+              "question": "مستطيل مساحته 30 م² وطوله 6 م. عرضه ⁦= .....⁩ م",
               "options": [
                 "24",
                 "36",
@@ -28552,25 +28552,25 @@ window.CURRICULUM_DATA_AR = {
                 "180"
               ],
               "correctIndex": 2,
-              "explanation": "30 ÷ 6 = 5 م."
+              "explanation": "⁦30 ÷ 6 = 5⁩ م."
             }
           ]
         },
         {
           "id": "part-u4-3-3",
           "title": "الجزء 3: طول ضلع المربع المجهول",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">بمعلومية المحيط</h4><div class=\"text-sm text-violet-800\"><p>طول الضلع = المحيط ÷ 4. مثال: مربع محيطه 12 سم، ضلعه = 12 ÷ 4 = 3 سم.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">بمعلومية المساحة</h4><div class=\"text-sm text-emerald-800\"><p>نبحث عن عدد إذا ضربناه في نفسه كان الناتج المساحة. مثال: مساحة المربع 25 سم²، فالضلع 5 سم لأن 5 × 5 = 25.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">بمعلومية المحيط</h4><div class=\"text-sm text-violet-800\"><p>طول الضلع ⁦=⁩ المحيط ⁦÷ 4.⁩ مثال: مربع محيطه 12 سم، ضلعه ⁦= 12 ÷ 4 = 3⁩ سم.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">بمعلومية المساحة</h4><div class=\"text-sm text-emerald-800\"><p>نبحث عن عدد إذا ضربناه في نفسه كان الناتج المساحة. مثال: مساحة المربع 25 سم²، فالضلع 5 سم لأن ⁦5 × 5 = 25.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 139)",
             "problem": "مربع محيطه 36 سم. أوجد طول ضلعه ومساحته.",
             "steps": [
               {
                 "item": "الضلع",
-                "explanation": "36 ÷ 4 = 9 سم."
+                "explanation": "⁦36 ÷ 4 = 9⁩ سم."
               },
               {
                 "item": "المساحة",
-                "explanation": "9 × 9 = 81 سم²."
+                "explanation": "⁦9 × 9 = 81⁩ سم²."
               },
               {
                 "item": "الناتج",
@@ -28581,7 +28581,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u4-3-3",
-              "question": "مربع مساحته 64 م². طول ضلعه = ..... م",
+              "question": "مربع مساحته 64 م². طول ضلعه ⁦= .....⁩ م",
               "options": [
                 "8",
                 "16",
@@ -28589,7 +28589,7 @@ window.CURRICULUM_DATA_AR = {
                 "4"
               ],
               "correctIndex": 0,
-              "explanation": "8 × 8 = 64."
+              "explanation": "⁦8 × 8 = 64.⁩"
             }
           ]
         }
@@ -28599,7 +28599,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u4-3-1",
-            "question": "مستطيل محيطه 18 سم وعرضه 3 سم. نصف المحيط = ..... سم",
+            "question": "مستطيل محيطه 18 سم وعرضه 3 سم. نصف المحيط ⁦= .....⁩ سم",
             "options": [
               "9",
               "6",
@@ -28607,11 +28607,11 @@ window.CURRICULUM_DATA_AR = {
               "36"
             ],
             "correctIndex": 0,
-            "explanation": "نصف المحيط = 18 ÷ 2 = 9 سم."
+            "explanation": "نصف المحيط ⁦= 18 ÷ 2 = 9⁩ سم."
           },
           {
             "id": "fp-u4-3-2",
-            "question": "مستطيل محيطه 18 سم وعرضه 3 سم. طوله = ..... سم",
+            "question": "مستطيل محيطه 18 سم وعرضه 3 سم. طوله ⁦= .....⁩ سم",
             "options": [
               "15",
               "6",
@@ -28619,11 +28619,11 @@ window.CURRICULUM_DATA_AR = {
               "27"
             ],
             "correctIndex": 1,
-            "explanation": "الطول = نصف المحيط − العرض = 9 − 3 = 6 سم."
+            "explanation": "الطول ⁦=⁩ نصف المحيط − العرض ⁦= 9⁩ − ⁦3 = 6⁩ سم."
           },
           {
             "id": "fp-u4-3-3",
-            "question": "مستطيل مساحته 16 سم² وعرضه 2 سم. طوله = ..... سم",
+            "question": "مستطيل مساحته 16 سم² وعرضه 2 سم. طوله ⁦= .....⁩ سم",
             "options": [
               "14",
               "32",
@@ -28631,11 +28631,11 @@ window.CURRICULUM_DATA_AR = {
               "18"
             ],
             "correctIndex": 2,
-            "explanation": "الطول = المساحة ÷ العرض = 16 ÷ 2 = 8 سم."
+            "explanation": "الطول ⁦=⁩ المساحة ⁦÷⁩ العرض ⁦= 16 ÷ 2 = 8⁩ سم."
           },
           {
             "id": "fp-u4-3-4",
-            "question": "مستطيل مساحته 18 م² وطوله 9 م. عرضه = ..... م",
+            "question": "مستطيل مساحته 18 م² وطوله 9 م. عرضه ⁦= .....⁩ م",
             "options": [
               "9",
               "2",
@@ -28643,11 +28643,11 @@ window.CURRICULUM_DATA_AR = {
               "162"
             ],
             "correctIndex": 1,
-            "explanation": "العرض = 18 ÷ 9 = 2 م."
+            "explanation": "العرض ⁦= 18 ÷ 9 = 2⁩ م."
           },
           {
             "id": "fp-u4-3-5",
-            "question": "مربع محيطه 12 سم. طول ضلعه = ..... سم",
+            "question": "مربع محيطه 12 سم. طول ضلعه ⁦= .....⁩ سم",
             "options": [
               "3",
               "4",
@@ -28655,11 +28655,11 @@ window.CURRICULUM_DATA_AR = {
               "8"
             ],
             "correctIndex": 0,
-            "explanation": "طول الضلع = المحيط ÷ 4 = 12 ÷ 4 = 3 سم."
+            "explanation": "طول الضلع ⁦=⁩ المحيط ⁦÷ 4 = 12 ÷ 4 = 3⁩ سم."
           },
           {
             "id": "fp-u4-3-6",
-            "question": "مربع مساحته 25 سم². طول ضلعه = ..... سم",
+            "question": "مربع مساحته 25 سم². طول ضلعه ⁦= .....⁩ سم",
             "options": [
               "5",
               "12",
@@ -28667,11 +28667,11 @@ window.CURRICULUM_DATA_AR = {
               "10"
             ],
             "correctIndex": 0,
-            "explanation": "5 × 5 = 25، إذن طول الضلع 5 سم."
+            "explanation": "⁦5 × 5 = 25⁩، إذن طول الضلع 5 سم."
           },
           {
             "id": "fp-u4-3-7",
-            "question": "مستطيل مساحته 28 سم² وعرضه 4 سم. طوله ومحيطه هما ..... ",
+            "question": "مستطيل مساحته 28 سم² وعرضه 4 سم. طوله ومحيطه هما ⁦.....⁩ ",
             "options": [
               "7 سم و22 سم",
               "7 سم و11 سم",
@@ -28679,11 +28679,11 @@ window.CURRICULUM_DATA_AR = {
               "32 سم و72 سم"
             ],
             "correctIndex": 0,
-            "explanation": "الطول = 28 ÷ 4 = 7 سم، والمحيط = 2 × (4 + 7) = 22 سم."
+            "explanation": "الطول ⁦= 28 ÷ 4 = 7⁩ سم، والمحيط ⁦= 2 × (4 + 7) = 22⁩ سم."
           },
           {
             "id": "fp-u4-3-8",
-            "question": "مربع محيطه 36 سم. طول ضلعه ومساحته هما ..... ",
+            "question": "مربع محيطه 36 سم. طول ضلعه ومساحته هما ⁦.....⁩ ",
             "options": [
               "9 سم و81 سم²",
               "9 سم و36 سم²",
@@ -28691,11 +28691,11 @@ window.CURRICULUM_DATA_AR = {
               "32 سم و1,024 سم²"
             ],
             "correctIndex": 0,
-            "explanation": "الضلع = 36 ÷ 4 = 9 سم، والمساحة = 9 × 9 = 81 سم²."
+            "explanation": "الضلع ⁦= 36 ÷ 4 = 9⁩ سم، والمساحة ⁦= 9 × 9 = 81⁩ سم²."
           },
           {
             "id": "fp-u4-3-9",
-            "question": "قال إبراهيم: مستطيل مساحته 24 سم² وطوله 6 سم، فعرضه 18 سم. الصواب أن العرض = ..... سم",
+            "question": "قال إبراهيم: مستطيل مساحته 24 سم² وطوله 6 سم، فعرضه 18 سم. الصواب أن العرض ⁦= .....⁩ سم",
             "options": [
               "4",
               "18",
@@ -28703,11 +28703,11 @@ window.CURRICULUM_DATA_AR = {
               "144"
             ],
             "correctIndex": 0,
-            "explanation": "العرض = المساحة ÷ الطول = 24 ÷ 6 = 4 سم. إبراهيم طرح بدل أن يقسم."
+            "explanation": "العرض ⁦=⁩ المساحة ⁦÷⁩ الطول ⁦= 24 ÷ 6 = 4⁩ سم. إبراهيم طرح بدل أن يقسم."
           },
           {
             "id": "fp-u4-3-10",
-            "question": "حديقة مستطيلة محيطها 116 مترًا وطولها 50 مترًا. عرضها = ..... م",
+            "question": "حديقة مستطيلة محيطها 116 مترًا وطولها 50 مترًا. عرضها ⁦= .....⁩ م",
             "options": [
               "8",
               "66",
@@ -28715,7 +28715,7 @@ window.CURRICULUM_DATA_AR = {
               "108"
             ],
             "correctIndex": 0,
-            "explanation": "نصف المحيط = 58، والعرض = 58 − 50 = 8 م."
+            "explanation": "نصف المحيط ⁦= 58⁩، والعرض ⁦= 58⁩ − ⁦50 = 8⁩ م."
           }
         ]
       },
@@ -28729,7 +28729,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u4-3-1",
             "number": 1,
             "governorate": "القاهرة 2026",
-            "question": "مربع محيطه 36 سم، فإن طول ضلعه = ..... سم",
+            "question": "مربع محيطه 36 سم، فإن طول ضلعه ⁦= .....⁩ سم",
             "options": [
               "6",
               "7",
@@ -28738,13 +28738,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 3,
             "points": 1,
-            "explanation": "طول الضلع = 36 ÷ 4 = 9 سم."
+            "explanation": "طول الضلع ⁦= 36 ÷ 4 = 9⁩ سم."
           },
           {
             "id": "q-u4-3-2",
             "number": 2,
             "governorate": "أسيوط 2026",
-            "question": "مستطيل مساحته 54 سم² وطوله 9 سم، فإن عرضه = ..... سم",
+            "question": "مستطيل مساحته 54 سم² وطوله 9 سم، فإن عرضه ⁦= .....⁩ سم",
             "options": [
               "8",
               "7",
@@ -28753,13 +28753,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "العرض = 54 ÷ 9 = 6 سم."
+            "explanation": "العرض ⁦= 54 ÷ 9 = 6⁩ سم."
           },
           {
             "id": "q-u4-3-3",
             "number": 3,
             "governorate": "سوهاج 2026",
-            "question": "مربع مساحته 100 سم²، فإن طول ضلعه = ..... سم",
+            "question": "مربع مساحته 100 سم²، فإن طول ضلعه ⁦= .....⁩ سم",
             "options": [
               "8",
               "9",
@@ -28768,13 +28768,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "10 × 10 = 100، إذن الضلع 10 سم."
+            "explanation": "⁦10 × 10 = 100⁩، إذن الضلع 10 سم."
           },
           {
             "id": "q-u4-3-4",
             "number": 4,
             "governorate": "الإسكندرية 2025",
-            "question": "مستطيل محيطه 20 سم وعرضه 4 سم، فإن طوله = ..... سم",
+            "question": "مستطيل محيطه 20 سم وعرضه 4 سم، فإن طوله ⁦= .....⁩ سم",
             "options": [
               "5",
               "6",
@@ -28783,13 +28783,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "نصف المحيط = 10، والطول = 10 − 4 = 6 سم."
+            "explanation": "نصف المحيط ⁦= 10⁩، والطول ⁦= 10⁩ − ⁦4 = 6⁩ سم."
           },
           {
             "id": "q-u4-3-5",
             "number": 5,
             "governorate": "قنا 2026",
-            "question": "مربع محيطه 12 سم، فإن مساحته = ..... سم²",
+            "question": "مربع محيطه 12 سم، فإن مساحته ⁦= .....⁩ سم²",
             "options": [
               "3",
               "9",
@@ -28798,13 +28798,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "الضلع = 12 ÷ 4 = 3 سم، والمساحة = 3 × 3 = 9 سم²."
+            "explanation": "الضلع ⁦= 12 ÷ 4 = 3⁩ سم، والمساحة ⁦= 3 × 3 = 9⁩ سم²."
           },
           {
             "id": "q-u4-3-6",
             "number": 6,
             "governorate": "الفيوم 2026",
-            "question": "حديقة مربعة الشكل محيطها 16 م، فإن طول ضلعها = ..... م",
+            "question": "حديقة مربعة الشكل محيطها 16 م، فإن طول ضلعها ⁦= .....⁩ م",
             "options": [
               "4",
               "8",
@@ -28813,13 +28813,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "16 ÷ 4 = 4 م."
+            "explanation": "⁦16 ÷ 4 = 4⁩ م."
           },
           {
             "id": "q-u4-3-7",
             "number": 7,
             "governorate": "المنوفية 2026",
-            "question": "مستطيل مساحته 36 سم² وعرضه 4 سم، فإن طوله = ..... سم",
+            "question": "مستطيل مساحته 36 سم² وعرضه 4 سم، فإن طوله ⁦= .....⁩ سم",
             "options": [
               "9",
               "8",
@@ -28828,13 +28828,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "الطول = 36 ÷ 4 = 9 سم."
+            "explanation": "الطول ⁦= 36 ÷ 4 = 9⁩ سم."
           },
           {
             "id": "q-u4-3-8",
             "number": 8,
             "governorate": "سلاح التلميذ ص 141",
-            "question": "مربع محيطه 28 سم، فإن طول ضلعه = ..... سم",
+            "question": "مربع محيطه 28 سم، فإن طول ضلعه ⁦= .....⁩ سم",
             "options": [
               "6",
               "7",
@@ -28843,13 +28843,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "28 ÷ 4 = 7 سم."
+            "explanation": "⁦28 ÷ 4 = 7⁩ سم."
           },
           {
             "id": "q-u4-3-9",
             "number": 9,
             "governorate": "سلاح التلميذ ص 141",
-            "question": "مربع مساحته 64 سم²، فإن طول ضلعه = ..... سم",
+            "question": "مربع مساحته 64 سم²، فإن طول ضلعه ⁦= .....⁩ سم",
             "options": [
               "4",
               "8",
@@ -28858,13 +28858,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 1,
             "points": 1,
-            "explanation": "8 × 8 = 64، إذن الضلع 8 سم."
+            "explanation": "⁦8 × 8 = 64⁩، إذن الضلع 8 سم."
           },
           {
             "id": "q-u4-3-10",
             "number": 10,
             "governorate": "سلاح التلميذ ص 141",
-            "question": "مستطيل محيطه 24 م وعرضه 4 م، فإن طوله = ..... م",
+            "question": "مستطيل محيطه 24 م وعرضه 4 م، فإن طوله ⁦= .....⁩ م",
             "options": [
               "12",
               "20",
@@ -28873,12 +28873,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 2,
             "points": 1,
-            "explanation": "نصف المحيط = 12، والطول = 12 − 4 = 8 م."
+            "explanation": "نصف المحيط ⁦= 12⁩، والطول ⁦= 12⁩ − ⁦4 = 8⁩ م."
           }
         ]
       }
     },
-{
+    {
       "id": "u4-l4",
       "number": "الدرس 4",
       "title": "الأشكال الهندسية المركبة",
@@ -28888,29 +28888,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u4-4-1",
           "title": "الجزء 1: التعرف على الأشكال المركبة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>الشكل المركب</b> هو شكل يتكون من أشكال هندسية بسيطة مثل المربعات والمستطيلات.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">محيط الشكل المركب</h4><div class=\"text-sm text-sky-800\"><p>المحيط = مجموع أطوال أضلاعه. مثال: حديقة مروان: 8 + 8 + 10 + 4 + 2 + 4 = 36 مترًا.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>الشكل المركب</b> هو شكل يتكون من أشكال هندسية بسيطة مثل المربعات والمستطيلات.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">محيط الشكل المركب</h4><div class=\"text-sm text-sky-800\"><p>المحيط ⁦=⁩ مجموع أطوال أضلاعه. مثال: حديقة مروان: ⁦8 + 8 + 10 + 4 + 2 + 4 = 36⁩ مترًا.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 144)",
             "problem": "حديقة مروان أضلاعها 8 و8 و10 و4 و2 و4 م. أوجد محيطها.",
             "steps": [
               {
                 "item": "القاعدة",
-                "explanation": "محيط أي شكل = مجموع أطوال أضلاعه."
+                "explanation": "محيط أي شكل ⁦=⁩ مجموع أطوال أضلاعه."
               },
               {
                 "item": "الحساب",
-                "explanation": "8 + 8 + 10 + 4 + 2 + 4."
+                "explanation": "⁦8 + 8 + 10 + 4 + 2 + 4.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المحيط = 36 م."
+                "explanation": "المحيط ⁦= 36⁩ م."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u4-4-1",
-              "question": "محيط الشكل المركب = ..... ",
+              "question": "محيط الشكل المركب ⁦= .....⁩ ",
               "options": [
                 "مجموع أطوال أضلاعه الخارجية",
                 "مساحته",
@@ -28925,18 +28925,18 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u4-4-2",
           "title": "الجزء 2: مساحة الشكل المركب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الطريقة الأولى: التقسيم</h4><div class=\"text-sm text-emerald-800\"><p>نقسم الشكل إلى مربع ومستطيل، ونحسب مساحة كل شكل، ثم نجمع. مساحة المربع 8 × 8 = 64 م²، ومساحة المستطيل 4 × 2 = 8 م²، فتكون مساحة الحديقة 64 + 8 = 72 م².</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">الطريقة الثانية: الطرح</h4><div class=\"text-sm text-violet-800\"><p>نكمل الشكل ليصبح مستطيلًا كبيرًا (8 × 10 = 80 م²)، ثم نطرح المستطيل الصغير المضاف (8 م²): 80 − 8 = 72 م².</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>مساحة الشكل المركب لا تتغير عند تقسيمه بطرق مختلفة.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الطريقة الأولى: التقسيم</h4><div class=\"text-sm text-emerald-800\"><p>نقسم الشكل إلى مربع ومستطيل، ونحسب مساحة كل شكل، ثم نجمع. مساحة المربع ⁦8 × 8 = 64⁩ م²، ومساحة المستطيل ⁦4 × 2 = 8⁩ م²، فتكون مساحة الحديقة ⁦64 + 8 = 72⁩ م².</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">الطريقة الثانية: الطرح</h4><div class=\"text-sm text-violet-800\"><p>نكمل الشكل ليصبح مستطيلًا كبيرًا ⁦(8 × 10 = 80⁩ م²)، ثم نطرح المستطيل الصغير المضاف (8 م²): 80 − ⁦8 = 72⁩ م².</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>مساحة الشكل المركب لا تتغير عند تقسيمه بطرق مختلفة.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 144-145)",
             "problem": "أوجد مساحة حديقة مروان بالتقسيم.",
             "steps": [
               {
                 "item": "المربع",
-                "explanation": "8 × 8 = 64 م²."
+                "explanation": "⁦8 × 8 = 64⁩ م²."
               },
               {
                 "item": "المستطيل",
-                "explanation": "4 × 2 = 8 م²."
+                "explanation": "⁦4 × 2 = 8⁩ م²."
               },
               {
                 "item": "الناتج",
@@ -28947,7 +28947,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u4-4-2",
-              "question": "مربع ضلعه 8 م ومستطيل 4 م × 2 م. مجموع مساحتيهما = ..... م²",
+              "question": "مربع ضلعه 8 م ومستطيل 4 م ⁦× 2⁩ م. مجموع مساحتيهما ⁦= .....⁩ م²",
               "options": [
                 "72",
                 "64",
@@ -28955,14 +28955,14 @@ window.CURRICULUM_DATA_AR = {
                 "12"
               ],
               "correctIndex": 0,
-              "explanation": "64 + 8 = 72 م²."
+              "explanation": "⁦64 + 8 = 72⁩ م²."
             }
           ]
         },
         {
           "id": "part-u4-4-3",
           "title": "الجزء 3: دمج الأشكال والتطبيقات",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">دمج شكلين</h4><div class=\"text-sm text-rose-800\"><p>يمكن دمج شكلين لتكوين شكل مركب واحد بأكثر من طريقة. مساحة الشكل الناتج = مجموع مساحتي الشكلين.</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>شكلان مساحتاهما 21 سم² و10 سم²: مساحة الشكل المركب = 21 + 10 = 31 سم².</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">دمج شكلين</h4><div class=\"text-sm text-rose-800\"><p>يمكن دمج شكلين لتكوين شكل مركب واحد بأكثر من طريقة. مساحة الشكل الناتج ⁦=⁩ مجموع مساحتي الشكلين.</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>شكلان مساحتاهما 21 سم² و10 سم²: مساحة الشكل المركب ⁦= 21 + 10 = 31⁩ سم².</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 145)",
             "problem": "شكلان مساحتاهما 21 سم² و10 سم² دُمجا في شكل واحد. ما مساحة الشكل المركب؟",
@@ -28973,7 +28973,7 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الحساب",
-                "explanation": "21 + 10."
+                "explanation": "⁦21 + 10.⁩"
               },
               {
                 "item": "الناتج",
@@ -28984,7 +28984,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u4-4-3",
-              "question": "شكلان مساحتاهما 27 م² و5 م². مساحة الشكل المركب = ..... م²",
+              "question": "شكلان مساحتاهما 27 م² و5 م². مساحة الشكل المركب ⁦= .....⁩ م²",
               "options": [
                 "22",
                 "32",
@@ -28992,7 +28992,7 @@ window.CURRICULUM_DATA_AR = {
                 "35"
               ],
               "correctIndex": 1,
-              "explanation": "27 + 5 = 32 م²."
+              "explanation": "⁦27 + 5 = 32⁩ م²."
             }
           ]
         }
@@ -29002,7 +29002,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u4-4-1",
-            "question": "الشكل المركب هو شكل يتكون من ..... ",
+            "question": "الشكل المركب هو شكل يتكون من ⁦.....⁩ ",
             "options": [
               "أشكال هندسية بسيطة مثل المربعات والمستطيلات",
               "دائرة فقط",
@@ -29014,7 +29014,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u4-4-2",
-            "question": "حديقة مروان تتكون من مربع ضلعه 8 م ومستطيل 4 م × 2 م. مساحتها = ..... م²",
+            "question": "حديقة مروان تتكون من مربع ضلعه 8 م ومستطيل 4 م ⁦× 2⁩ م. مساحتها ⁦= .....⁩ م²",
             "options": [
               "72",
               "64",
@@ -29022,11 +29022,11 @@ window.CURRICULUM_DATA_AR = {
               "12"
             ],
             "correctIndex": 0,
-            "explanation": "64 + 8 = 72 م²."
+            "explanation": "⁦64 + 8 = 72⁩ م²."
           },
           {
             "id": "fp-u4-4-3",
-            "question": "مستطيل كبير 8 م × 10 م أُزيل منه مستطيل صغير مساحته 8 م². مساحة الشكل المتبقي = ..... م²",
+            "question": "مستطيل كبير 8 م ⁦× 10⁩ م أُزيل منه مستطيل صغير مساحته 8 م². مساحة الشكل المتبقي ⁦= .....⁩ م²",
             "options": [
               "80",
               "72",
@@ -29034,11 +29034,11 @@ window.CURRICULUM_DATA_AR = {
               "18"
             ],
             "correctIndex": 1,
-            "explanation": "80 − 8 = 72 م²."
+            "explanation": "80 − ⁦8 = 72⁩ م²."
           },
           {
             "id": "fp-u4-4-4",
-            "question": "محيط شكل مركب أطوال أضلاعه 8 و9 و3 و7 و5 و2 سم = ..... سم",
+            "question": "محيط شكل مركب أطوال أضلاعه 8 و9 و3 و7 و5 و2 سم ⁦= .....⁩ سم",
             "options": [
               "34",
               "28",
@@ -29046,11 +29046,11 @@ window.CURRICULUM_DATA_AR = {
               "24"
             ],
             "correctIndex": 0,
-            "explanation": "المحيط = مجموع الأضلاع = 8 + 9 + 3 + 7 + 5 + 2 = 34 سم."
+            "explanation": "المحيط ⁦=⁩ مجموع الأضلاع ⁦= 8 + 9 + 3 + 7 + 5 + 2 = 34⁩ سم."
           },
           {
             "id": "fp-u4-4-5",
-            "question": "شكل مركب: مستطيل كبير مساحته 72 م² أُزيل منه مستطيل صغير مساحته 35 م². مساحة الشكل = ..... م²",
+            "question": "شكل مركب: مستطيل كبير مساحته 72 م² أُزيل منه مستطيل صغير مساحته 35 م². مساحة الشكل ⁦= .....⁩ م²",
             "options": [
               "107",
               "37",
@@ -29058,11 +29058,11 @@ window.CURRICULUM_DATA_AR = {
               "27"
             ],
             "correctIndex": 1,
-            "explanation": "72 − 35 = 37 م²."
+            "explanation": "72 − ⁦35 = 37⁩ م²."
           },
           {
             "id": "fp-u4-4-6",
-            "question": "شكل مركب من مستطيلين مساحتاهما 21 سم² و10 سم². مساحته = ..... سم²",
+            "question": "شكل مركب من مستطيلين مساحتاهما 21 سم² و10 سم². مساحته ⁦= .....⁩ سم²",
             "options": [
               "31",
               "11",
@@ -29070,11 +29070,11 @@ window.CURRICULUM_DATA_AR = {
               "41"
             ],
             "correctIndex": 0,
-            "explanation": "21 + 10 = 31 سم²."
+            "explanation": "⁦21 + 10 = 31⁩ سم²."
           },
           {
             "id": "fp-u4-4-7",
-            "question": "عند تقسيم الشكل المركب بطرق مختلفة، فإن مساحته ..... ",
+            "question": "عند تقسيم الشكل المركب بطرق مختلفة، فإن مساحته ⁦.....⁩ ",
             "options": [
               "لا تتغير",
               "تزيد",
@@ -29086,7 +29086,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u4-4-8",
-            "question": "حسبت منى مساحة شكل 87 سم²، وحسبت علا 66 سم² (45 + 21). أيهما على صواب؟",
+            "question": "حسبت منى مساحة شكل 87 سم²، وحسبت علا 66 سم² ⁦(45 + 21).⁩ أيهما على صواب؟",
             "options": [
               "علا، لأنها قسمت الشكل بصورة صحيحة",
               "منى",
@@ -29098,7 +29098,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u4-4-9",
-            "question": "دمجنا شكلين مساحتاهما 27 م² و5 م². مساحة الشكل الناتج = ..... م²",
+            "question": "دمجنا شكلين مساحتاهما 27 م² و5 م². مساحة الشكل الناتج ⁦= .....⁩ م²",
             "options": [
               "22",
               "135",
@@ -29106,11 +29106,11 @@ window.CURRICULUM_DATA_AR = {
               "31"
             ],
             "correctIndex": 2,
-            "explanation": "27 + 5 = 32 م²."
+            "explanation": "⁦27 + 5 = 32⁩ م²."
           },
           {
             "id": "fp-u4-4-10",
-            "question": "شكل مركب من مربع ضلعه 3 سم ومستطيل 9 سم × 2 سم. مساحته = ..... سم²",
+            "question": "شكل مركب من مربع ضلعه 3 سم ومستطيل 9 سم ⁦× 2⁩ سم. مساحته ⁦= .....⁩ سم²",
             "options": [
               "27",
               "11",
@@ -29118,7 +29118,7 @@ window.CURRICULUM_DATA_AR = {
               "18"
             ],
             "correctIndex": 0,
-            "explanation": "9 + 18 = 27 سم²."
+            "explanation": "⁦9 + 18 = 27⁩ سم²."
           }
         ]
       },
@@ -29132,7 +29132,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u4-4-1",
             "number": 1,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "شكل مركب من مستطيل 10 سم × 3 سم ومستطيل 4 سم × 2 سم. مساحته = ..... سم²",
+            "question": "شكل مركب من مستطيل 10 سم ⁦× 3⁩ سم ومستطيل 4 سم ⁦× 2⁩ سم. مساحته ⁦= .....⁩ سم²",
             "options": [
               "38",
               "30",
@@ -29141,13 +29141,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "30 + 8 = 38 سم²."
+            "explanation": "⁦30 + 8 = 38⁩ سم²."
           },
           {
             "id": "q-u4-4-2",
             "number": 2,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "شكل مركب من مستطيل 6 سم × 5 سم ومستطيل 3 سم × 1 سم. مساحته = ..... سم²",
+            "question": "شكل مركب من مستطيل 6 سم ⁦× 5⁩ سم ومستطيل 3 سم ⁦× 1⁩ سم. مساحته ⁦= .....⁩ سم²",
             "options": [
               "33",
               "30",
@@ -29156,13 +29156,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "30 + 3 = 33 سم²."
+            "explanation": "⁦30 + 3 = 33⁩ سم²."
           },
           {
             "id": "q-u4-4-3",
             "number": 3,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "مستطيل كبير 8 م × 10 م أُزيل منه مستطيل صغير 3 م × 5 م. مساحة الشكل = ..... م²",
+            "question": "مستطيل كبير 8 م ⁦× 10⁩ م أُزيل منه مستطيل صغير 3 م ⁦× 5⁩ م. مساحة الشكل ⁦= .....⁩ م²",
             "options": [
               "65",
               "80",
@@ -29171,13 +29171,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "80 − 15 = 65 م²."
+            "explanation": "80 − ⁦15 = 65⁩ م²."
           },
           {
             "id": "q-u4-4-4",
             "number": 4,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "شكل مركب من مستطيل 7 سم × 5 سم ومستطيل 3 سم × 2 سم. مساحته = ..... سم²",
+            "question": "شكل مركب من مستطيل 7 سم ⁦× 5⁩ سم ومستطيل 3 سم ⁦× 2⁩ سم. مساحته ⁦= .....⁩ سم²",
             "options": [
               "41",
               "35",
@@ -29186,13 +29186,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "35 + 6 = 41 سم²."
+            "explanation": "⁦35 + 6 = 41⁩ سم²."
           },
           {
             "id": "q-u4-4-5",
             "number": 5,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "محيط حديقة مروان التي أطوال أضلاعها 8 و8 و10 و4 و2 و4 م = ..... م",
+            "question": "محيط حديقة مروان التي أطوال أضلاعها 8 و8 و10 و4 و2 و4 م ⁦= .....⁩ م",
             "options": [
               "36",
               "32",
@@ -29201,13 +29201,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "8 + 8 + 10 + 4 + 2 + 4 = 36 م."
+            "explanation": "⁦8 + 8 + 10 + 4 + 2 + 4 = 36⁩ م."
           },
           {
             "id": "q-u4-4-6",
             "number": 6,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "مستطيل كبير 8 سم × 9 سم أُزيل منه جزء مساحته 12 سم². مساحة الجزء المتبقي = ..... سم²",
+            "question": "مستطيل كبير 8 سم ⁦× 9⁩ سم أُزيل منه جزء مساحته 12 سم². مساحة الجزء المتبقي ⁦= .....⁩ سم²",
             "options": [
               "60",
               "84",
@@ -29216,13 +29216,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "72 − 12 = 60 سم²."
+            "explanation": "72 − ⁦12 = 60⁩ سم²."
           },
           {
             "id": "q-u4-4-7",
             "number": 7,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "غرفة رامي 5 م × 4 م، وغرفة والده 7 م × 4 م. تزيد مساحة غرفة الوالد على غرفة رامي بمقدار ..... م²",
+            "question": "غرفة رامي 5 م ⁦× 4⁩ م، وغرفة والده 7 م ⁦× 4⁩ م. تزيد مساحة غرفة الوالد على غرفة رامي بمقدار ⁦.....⁩ م²",
             "options": [
               "8",
               "2",
@@ -29231,13 +29231,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "28 − 20 = 8 م²."
+            "explanation": "28 − ⁦20 = 8⁩ م²."
           },
           {
             "id": "q-u4-4-8",
             "number": 8,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "أراد شريف إحاطة قطعة أرض أطوال أضلاعها 8 و9 و6 و14 و15 و6 م بسور. طول السور = ..... م",
+            "question": "أراد شريف إحاطة قطعة أرض أطوال أضلاعها 8 و9 و6 و14 و15 و6 م بسور. طول السور ⁦= .....⁩ م",
             "options": [
               "58",
               "52",
@@ -29246,13 +29246,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "8 + 9 + 6 + 14 + 15 + 6 = 58 م."
+            "explanation": "⁦8 + 9 + 6 + 14 + 15 + 6 = 58⁩ م."
           },
           {
             "id": "q-u4-4-9",
             "number": 9,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "شكل مركب من مستطيل 4 سم × 2 سم ومستطيل 2 سم × 1 سم. مساحته = ..... سم²",
+            "question": "شكل مركب من مستطيل 4 سم ⁦× 2⁩ سم ومستطيل 2 سم ⁦× 1⁩ سم. مساحته ⁦= .....⁩ سم²",
             "options": [
               "10",
               "8",
@@ -29261,13 +29261,13 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "8 + 2 = 10 سم²."
+            "explanation": "⁦8 + 2 = 10⁩ سم²."
           },
           {
             "id": "q-u4-4-10",
             "number": 10,
             "governorate": "سلاح التلميذ ص 147-148",
-            "question": "شكل مركب من مستطيل 2 م × 3 م ومستطيل 2 م × 6 م. مساحته = ..... م²",
+            "question": "شكل مركب من مستطيل 2 م ⁦× 3⁩ م ومستطيل 2 م ⁦× 6⁩ م. مساحته ⁦= .....⁩ م²",
             "options": [
               "18",
               "12",
@@ -29276,12 +29276,12 @@ window.CURRICULUM_DATA_AR = {
             ],
             "correctIndex": 0,
             "points": 1,
-            "explanation": "6 + 12 = 18 م²."
+            "explanation": "⁦6 + 12 = 18⁩ م²."
           }
         ]
       }
     },
-{
+    {
       "id": "u5-l1",
       "number": "الدرس 1",
       "title": "مقارنة الأعداد باستخدام الضرب",
@@ -29291,18 +29291,18 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-1-1",
           "title": "الجزء 1: المقارنة بين عددين باستخدام الضرب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">مع أمنية 5 جنيهات ومع أخيها يوسف 15 جنيهًا. يمكننا مقارنة العددين 5 و15 بالضرب: نكرر العدد الأصغر (5) عدة مرات متساوية حتى نصل إلى العدد الأكبر (15).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">كيف نقارن؟</h4><div class=\"text-sm text-sky-800\"><p>5 + 5 + 5 = 15، أي أن 3 × 5 = 15.</p><p>15 تساوي <b>3 أضعاف</b> العدد 5.</p><p>إذن: ما مع يوسف يساوي 3 أضعاف ما مع أمنية.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• للتعبير عن المقارنة بالضرب نستخدم الكلمات: <b>أضعاف</b> أو <b>أمثال</b> أو <b>مرات</b>.</p><p>• يمكن التعبير عن مسألة الضرب بالجمع المتكرر: 5 + 5 + 5 = 3 × 5.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">مع أمنية 5 جنيهات ومع أخيها يوسف 15 جنيهًا. يمكننا مقارنة العددين 5 و15 بالضرب: نكرر العدد الأصغر (5) عدة مرات متساوية حتى نصل إلى العدد الأكبر (15).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">كيف نقارن؟</h4><div class=\"text-sm text-sky-800\"><p>⁦5 + 5 + 5 = 15⁩، أي أن ⁦3 × 5 = 15.⁩</p><p>15 تساوي <b>3 أضعاف</b> العدد 5.</p><p>إذن: ما مع يوسف يساوي 3 أضعاف ما مع أمنية.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• للتعبير عن المقارنة بالضرب نستخدم الكلمات: <b>أضعاف</b> أو <b>أمثال</b> أو <b>مرات</b>.</p><p>• يمكن التعبير عن مسألة الضرب بالجمع المتكرر: ⁦5 + 5 + 5 = 3 × 5.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 156)",
             "problem": "مع أمنية 5 جنيهات ومع أخيها يوسف 15 جنيهًا. قارن بين ما معهما باستخدام عملية الضرب.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نكرر العدد 5 حتى نصل إلى 15: 5 + 5 + 5 = 15."
+                "explanation": "نكرر العدد 5 حتى نصل إلى 15: ⁦5 + 5 + 5 = 15.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "نكتبها ضربًا: 3 × 5 = 15."
+                "explanation": "نكتبها ضربًا: ⁦3 × 5 = 15.⁩"
               },
               {
                 "item": "الناتج",
@@ -29313,7 +29313,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u5-1-1",
-              "question": "15 تساوي ..... أضعاف العدد 3",
+              "question": "15 تساوي ⁦.....⁩ أضعاف العدد 3",
               "options": [
                 "3",
                 "4",
@@ -29321,21 +29321,21 @@ window.CURRICULUM_DATA_AR = {
                 "12"
               ],
               "correctIndex": 2,
-              "explanation": "3 × 5 = 15، إذن 15 تساوي 5 أضعاف العدد 3."
+              "explanation": "⁦3 × 5 = 15⁩، إذن 15 تساوي 5 أضعاف العدد 3."
             }
           ]
         },
         {
           "id": "part-u5-1-2",
           "title": "الجزء 2: حقائق الضرب والجمع المتكرر",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم حقائق الضرب لمعرفة كم مرة يتكرر العدد الأصغر داخل العدد الأكبر، ويمكن كتابة الجمع المتكرر على صورة ضرب.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>أ) 24 و8: 8 × 3 = 24، إذن 24 تساوي 3 أمثال العدد 8.</p><p>ب) 30 و6: 6 × 5 = 30، إذن 30 تساوي 5 مرات العدد 6.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">من الجمع المتكرر إلى الضرب</h4><div class=\"text-sm text-violet-800\"><p>9 + 9 = 2 × 9</p><p>6 + 6 + 6 + 6 + 6 = 5 × 6</p><p>20 = 5 + 5 + 5 + 5، أي 20 = 4 × 5</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم حقائق الضرب لمعرفة كم مرة يتكرر العدد الأصغر داخل العدد الأكبر، ويمكن كتابة الجمع المتكرر على صورة ضرب.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>أ) 24 و8: ⁦8 × 3 = 24⁩، إذن 24 تساوي 3 أمثال العدد 8.</p><p>ب) 30 و6: ⁦6 × 5 = 30⁩، إذن 30 تساوي 5 مرات العدد 6.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">من الجمع المتكرر إلى الضرب</h4><div class=\"text-sm text-violet-800\"><p>⁦9 + 9 = 2 × 9⁩</p><p>⁦6 + 6 + 6 + 6 + 6 = 5 × 6⁩</p><p>⁦20 = 5 + 5 + 5 + 5⁩، أي ⁦20 = 4 × 5⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 157)",
             "problem": "قارن بين العددين 24 و8 باستخدام حقائق الضرب.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نبحث عن حقيقة ضرب: 8 × 3 = 24."
+                "explanation": "نبحث عن حقيقة ضرب: ⁦8 × 3 = 24.⁩"
               },
               {
                 "item": "الناتج",
@@ -29346,33 +29346,33 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u5-1-2",
-              "question": "11 + 11 + 11 + 11 = 44 مسألة الضرب التي تعبّر عنها هي .....",
+              "question": "⁦11 + 11 + 11 + 11 = 44⁩ مسألة الضرب التي تعبّر عنها هي ⁦.....⁩",
               "options": [
-                "11 × 4 = 44",
-                "11 × 11 = 44",
-                "4 × 4 = 44",
-                "44 × 11 = 4"
+                "⁦11 × 4 = 44⁩",
+                "⁦11 × 11 = 44⁩",
+                "⁦4 × 4 = 44⁩",
+                "⁦44 × 11 = 4⁩"
               ],
               "correctIndex": 0,
-              "explanation": "العدد 11 تكرر 4 مرات، إذن 11 × 4 = 44."
+              "explanation": "العدد 11 تكرر 4 مرات، إذن ⁦11 × 4 = 44.⁩"
             }
           ]
         },
         {
           "id": "part-u5-1-3",
           "title": "الجزء 3: مخطط الشرائط وإيجاد العدد المجهول",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">مخطط الشرائط يمثل العدد الأكبر بعدد من المربعات المتساوية، في كل مربع العدد الأصغر. عدد المربعات يخبرنا بعدد الأضعاف.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة من الكتاب</h4><div class=\"text-sm text-sky-800\"><p>أ) 5 مربعات في كل منها 4: العدد 20 يساوي 5 أمثال العدد 4.</p><p>ب) 8 مربعات في كل منها 7: العدد 56 يساوي 8 أضعاف العدد 7.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إيجاد العدد المجهول</h4><div class=\"text-sm text-emerald-800\"><p>• 7 أضعاف العدد 6 يساوي 6 × 7 = 42.</p><p>• العدد 18 يساوي 3 أمثال العدد ...: 6 × 3 = 18، إذن العدد 6.</p><p>• العدد 40 يساوي ... أضعاف العدد 4: 4 × 10 = 40، إذن 10.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نصيحة</h4><div class=\"text-sm text-amber-800\"><p>إذا كان العدد الناقص في مسألة الضرب مجهولًا استخدم مثلث حقائق الضرب لإيجاده.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">مخطط الشرائط يمثل العدد الأكبر بعدد من المربعات المتساوية، في كل مربع العدد الأصغر. عدد المربعات يخبرنا بعدد الأضعاف.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة من الكتاب</h4><div class=\"text-sm text-sky-800\"><p>أ) 5 مربعات في كل منها 4: العدد 20 يساوي 5 أمثال العدد 4.</p><p>ب) 8 مربعات في كل منها 7: العدد 56 يساوي 8 أضعاف العدد 7.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">إيجاد العدد المجهول</h4><div class=\"text-sm text-emerald-800\"><p>• 7 أضعاف العدد 6 يساوي ⁦6 × 7 = 42.⁩</p><p>• العدد 18 يساوي 3 أمثال العدد ⁦...⁩: ⁦6 × 3 = 18⁩، إذن العدد 6.</p><p>• العدد 40 يساوي ⁦...⁩ أضعاف العدد 4: ⁦4 × 10 = 40⁩، إذن 10.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نصيحة</h4><div class=\"text-sm text-amber-800\"><p>إذا كان العدد الناقص في مسألة الضرب مجهولًا استخدم مثلث حقائق الضرب لإيجاده.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 157)",
-            "problem": "في مخطط الشرائط 8 مربعات في كل منها العدد 7. أكمل: العدد ..... يساوي ..... أضعاف العدد 7.",
+            "problem": "في مخطط الشرائط 8 مربعات في كل منها العدد 7. أكمل: العدد ⁦.....⁩ يساوي ⁦.....⁩ أضعاف العدد 7.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "عدد المربعات = 8، وكل مربع قيمته 7."
+                "explanation": "عدد المربعات ⁦= 8⁩، وكل مربع قيمته 7."
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "7 × 8 = 56."
+                "explanation": "⁦7 × 8 = 56.⁩"
               },
               {
                 "item": "الناتج",
@@ -29383,7 +29383,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u5-1-3",
-              "question": "العدد 56 يساوي ..... أضعاف العدد 7",
+              "question": "العدد 56 يساوي ⁦.....⁩ أضعاف العدد 7",
               "options": [
                 "6",
                 "7",
@@ -29391,7 +29391,7 @@ window.CURRICULUM_DATA_AR = {
                 "9"
               ],
               "correctIndex": 2,
-              "explanation": "7 × 8 = 56، إذن 56 تساوي 8 أضعاف العدد 7."
+              "explanation": "⁦7 × 8 = 56⁩، إذن 56 تساوي 8 أضعاف العدد 7."
             }
           ]
         }
@@ -29401,8 +29401,8 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u5-1-1",
-            "question": "4 + 4 + 4 = 4 × .....",
-            "explanation": "العدد 4 تكرر 3 مرات، إذن 4 × 3.",
+            "question": "⁦4 + 4 + 4 = 4 × .....⁩",
+            "explanation": "العدد 4 تكرر 3 مرات، إذن ⁦4 × 3.⁩",
             "options": [
               "3",
               "4",
@@ -29413,8 +29413,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-2",
-            "question": "7 + 7 = ..... × 7",
-            "explanation": "العدد 7 تكرر مرتين، إذن 2 × 7 = 14.",
+            "question": "⁦7 + 7 = ..... × 7⁩",
+            "explanation": "العدد 7 تكرر مرتين، إذن ⁦2 × 7 = 14.⁩",
             "options": [
               "7",
               "2",
@@ -29425,20 +29425,20 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-3",
-            "question": "مسألة الضرب التي تُعبّر عن: 44 = 11 + 11 + 11 + 11 هي .....",
-            "explanation": "11 تكرر 4 مرات: 11 × 4 = 44.",
+            "question": "مسألة الضرب التي تُعبّر عن: ⁦44 = 11 + 11 + 11 + 11⁩ هي ⁦.....⁩",
+            "explanation": "11 تكرر 4 مرات: ⁦11 × 4 = 44.⁩",
             "options": [
-              "11 × 11 = 44",
-              "4 × 4 = 44",
-              "11 × 4 = 44",
-              "44 × 4 = 11"
+              "⁦11 × 11 = 44⁩",
+              "⁦4 × 4 = 44⁩",
+              "⁦11 × 4 = 44⁩",
+              "⁦44 × 4 = 11⁩"
             ],
             "correctIndex": 2
           },
           {
             "id": "fp-u5-1-4",
-            "question": "العدد 15 يساوي ..... أضعاف العدد 3",
-            "explanation": "3 × 5 = 15.",
+            "question": "العدد 15 يساوي ⁦.....⁩ أضعاف العدد 3",
+            "explanation": "⁦3 × 5 = 15.⁩",
             "options": [
               "5",
               "3",
@@ -29449,8 +29449,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-5",
-            "question": "العدد 18 يساوي ..... أمثال العدد 2",
-            "explanation": "2 × 9 = 18.",
+            "question": "العدد 18 يساوي ⁦.....⁩ أمثال العدد 2",
+            "explanation": "⁦2 × 9 = 18.⁩",
             "options": [
               "8",
               "16",
@@ -29461,8 +29461,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-6",
-            "question": "العدد 36 يساوي ..... مرات العدد 4",
-            "explanation": "4 × 9 = 36.",
+            "question": "العدد 36 يساوي ⁦.....⁩ مرات العدد 4",
+            "explanation": "⁦4 × 9 = 36.⁩",
             "options": [
               "8",
               "9",
@@ -29473,8 +29473,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-7",
-            "question": "العدد 35 يساوي ..... أضعاف العدد 7",
-            "explanation": "7 × 5 = 35، وفي مخطط الشرائط 5 مربعات في كل منها 7.",
+            "question": "العدد 35 يساوي ⁦.....⁩ أضعاف العدد 7",
+            "explanation": "⁦7 × 5 = 35⁩، وفي مخطط الشرائط 5 مربعات في كل منها 7.",
             "options": [
               "4",
               "6",
@@ -29485,8 +29485,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-8",
-            "question": "ضعف العدد 11 هو .....",
-            "explanation": "ضعف العدد 11 = 2 × 11 = 22.",
+            "question": "ضعف العدد 11 هو ⁦.....⁩",
+            "explanation": "ضعف العدد ⁦11 = 2 × 11 = 22.⁩",
             "options": [
               "22",
               "11",
@@ -29497,8 +29497,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-9",
-            "question": "العدد الذي 5 أضعافه يساوي 35 هو .....",
-            "explanation": "35 ÷ 5 = 7، لأن 7 × 5 = 35.",
+            "question": "العدد الذي 5 أضعافه يساوي 35 هو ⁦.....⁩",
+            "explanation": "⁦35 ÷ 5 = 7⁩، لأن ⁦7 × 5 = 35.⁩",
             "options": [
               "5",
               "30",
@@ -29509,8 +29509,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-1-10",
-            "question": "ارتفاع الباب 8 أقدام وارتفاع المكتب 2 قدم. ارتفاع الباب يساوي ..... أضعاف ارتفاع المكتب",
-            "explanation": "2 × 4 = 8.",
+            "question": "ارتفاع الباب 8 أقدام وارتفاع المكتب 2 قدم. ارتفاع الباب يساوي ⁦.....⁩ أضعاف ارتفاع المكتب",
+            "explanation": "⁦2 × 4 = 8.⁩",
             "options": [
               "2",
               "4",
@@ -29531,9 +29531,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-1",
             "number": 1,
             "governorate": "قنا 2026",
-            "question": "العدد 10 يساوي ..... أضعاف العدد 2",
+            "question": "العدد 10 يساوي ⁦.....⁩ أضعاف العدد 2",
             "points": 1,
-            "explanation": "2 × 5 = 10.",
+            "explanation": "⁦2 × 5 = 10.⁩",
             "options": [
               "5",
               "4",
@@ -29546,9 +29546,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-2",
             "number": 2,
             "governorate": "الجيزة 2026",
-            "question": "العدد 12 يساوي ..... أمثال العدد 2",
+            "question": "العدد 12 يساوي ⁦.....⁩ أمثال العدد 2",
             "points": 1,
-            "explanation": "2 × 6 = 12.",
+            "explanation": "⁦2 × 6 = 12.⁩",
             "options": [
               "5",
               "10",
@@ -29561,9 +29561,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-3",
             "number": 3,
             "governorate": "القاهرة 2026",
-            "question": "العدد 18 يساوي ..... أضعاف العدد 6",
+            "question": "العدد 18 يساوي ⁦.....⁩ أضعاف العدد 6",
             "points": 1,
-            "explanation": "6 × 3 = 18.",
+            "explanation": "⁦6 × 3 = 18.⁩",
             "options": [
               "2",
               "3",
@@ -29576,9 +29576,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-4",
             "number": 4,
             "governorate": "الإسكندرية 2026",
-            "question": "العدد 20 يساوي ..... أمثال العدد 5",
+            "question": "العدد 20 يساوي ⁦.....⁩ أمثال العدد 5",
             "points": 1,
-            "explanation": "5 × 4 = 20.",
+            "explanation": "⁦5 × 4 = 20.⁩",
             "options": [
               "3",
               "15",
@@ -29591,9 +29591,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-5",
             "number": 5,
             "governorate": "المنيا 2026",
-            "question": "العدد 48 يساوي 6 أضعاف العدد .....",
+            "question": "العدد 48 يساوي 6 أضعاف العدد ⁦.....⁩",
             "points": 1,
-            "explanation": "48 ÷ 6 = 8، لأن 8 × 6 = 48.",
+            "explanation": "⁦48 ÷ 6 = 8⁩، لأن ⁦8 × 6 = 48.⁩",
             "options": [
               "6",
               "7",
@@ -29606,9 +29606,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-6",
             "number": 6,
             "governorate": "الدقهلية 2026",
-            "question": "العدد 70 يساوي ..... مرات العدد 10",
+            "question": "العدد 70 يساوي ⁦.....⁩ مرات العدد 10",
             "points": 1,
-            "explanation": "10 × 7 = 70.",
+            "explanation": "⁦10 × 7 = 70.⁩",
             "options": [
               "7",
               "6",
@@ -29621,9 +29621,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-7",
             "number": 7,
             "governorate": "الغربية 2026",
-            "question": "4 أضعاف العدد 12 يساوي .....",
+            "question": "4 أضعاف العدد 12 يساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "12 × 4 = 48.",
+            "explanation": "⁦12 × 4 = 48.⁩",
             "options": [
               "16",
               "48",
@@ -29636,9 +29636,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-8",
             "number": 8,
             "governorate": "أسيوط 2026",
-            "question": "العدد الذي 7 أضعافه يساوي 63 هو .....",
+            "question": "العدد الذي 7 أضعافه يساوي 63 هو ⁦.....⁩",
             "points": 1,
-            "explanation": "63 ÷ 7 = 9، لأن 9 × 7 = 63.",
+            "explanation": "⁦63 ÷ 7 = 9⁩، لأن ⁦9 × 7 = 63.⁩",
             "options": [
               "8",
               "56",
@@ -29651,9 +29651,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-9",
             "number": 9,
             "governorate": "سوهاج 2026",
-            "question": "تستطيع النملة رفع وزن يعادل 50 ضعف وزن جسمها. إذا كان وزن النملة 5 مليجرام فإن الوزن الذي يمكن رفعه = ..... مليجرام",
+            "question": "تستطيع النملة رفع وزن يعادل 50 ضعف وزن جسمها. إذا كان وزن النملة 5 مليجرام فإن الوزن الذي يمكن رفعه ⁦= .....⁩ مليجرام",
             "points": 1,
-            "explanation": "5 × 50 = 250 مليجرامًا.",
+            "explanation": "⁦5 × 50 = 250⁩ مليجرامًا.",
             "options": [
               "55",
               "250",
@@ -29666,9 +29666,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-1-10",
             "number": 10,
             "governorate": "الشرقية 2026",
-            "question": "في مخطط الشرائط 4 مربعات في كل منها العدد 4. العدد 16 يساوي ..... أضعاف العدد 4",
+            "question": "في مخطط الشرائط 4 مربعات في كل منها العدد 4. العدد 16 يساوي ⁦.....⁩ أضعاف العدد 4",
             "points": 1,
-            "explanation": "4 × 4 = 16.",
+            "explanation": "⁦4 × 4 = 16.⁩",
             "options": [
               "3",
               "5",
@@ -29680,7 +29680,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u5-l2",
       "number": "الدرس 2",
       "title": "تكوين معادلات للمقارنة باستخدام الضرب",
@@ -29690,7 +29690,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-2-1",
           "title": "الجزء 1: من الكلمات إلى الرموز",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا تكوين معادلات للمقارنة باستخدام عملية الضرب. نستبدل العدد المجهول في جملة المقارنة بأحد الرموز: (a، b، c، ...). والكلمات (أمثال، أضعاف، مرات) تعني استخدام عملية الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">فمثلًا</h4><div class=\"text-sm text-sky-800\"><p>• 3 أمثال عدد ما تساوي 12: &nbsp; 12 = a × 3</p><p>• عدد ما يساوي 5 أضعاف العدد 7: &nbsp; 7 × 5 = b</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• المعادلة جملة عددية فيها رمز يمثل العدد المجهول.</p><p>• ضعف العدد يعني 2 × العدد.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا تكوين معادلات للمقارنة باستخدام عملية الضرب. نستبدل العدد المجهول في جملة المقارنة بأحد الرموز: (a، b، c، ⁦...).⁩ والكلمات (أمثال، أضعاف، مرات) تعني استخدام عملية الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">فمثلًا</h4><div class=\"text-sm text-sky-800\"><p>• 3 أمثال عدد ما تساوي 12: &nbsp; ⁦12 = a × 3⁩</p><p>• عدد ما يساوي 5 أضعاف العدد 7: &nbsp; ⁦7 × 5 = b⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>• المعادلة جملة عددية فيها رمز يمثل العدد المجهول.</p><p>• ضعف العدد يعني ⁦2 ×⁩ العدد.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 161)",
             "problem": "كوّن معادلة تعبّر عن: 28 تساوي 4 أضعاف عدد ما.",
@@ -29701,33 +29701,33 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "4 أضعاف العدد a تعني 4 × a."
+                "explanation": "4 أضعاف العدد a تعني ⁦4 × a.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المعادلة: 28 = 4 × a."
+                "explanation": "المعادلة: ⁦28 = 4 × a.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-2-1",
-              "question": "المعادلة التي تعبّر عن (عدد ما يساوي 5 أضعاف العدد 7) هي .....",
+              "question": "المعادلة التي تعبّر عن (عدد ما يساوي 5 أضعاف العدد 7) هي ⁦.....⁩",
               "options": [
-                "b = 7 × 5",
-                "b = 7 + 5",
-                "b = 7 ÷ 5",
-                "5 = b × 7"
+                "⁦b = 7 × 5⁩",
+                "⁦b = 7 + 5⁩",
+                "⁦b = 7 ÷ 5⁩",
+                "⁦5 = b × 7⁩"
               ],
               "correctIndex": 0,
-              "explanation": "عدد ما = b، و5 أضعاف العدد 7 تعني 7 × 5."
+              "explanation": "عدد ما ⁦= b⁩، و5 أضعاف العدد 7 تعني ⁦7 × 5.⁩"
             }
           ]
         },
         {
           "id": "part-u5-2-2",
           "title": "الجزء 2: كتابة معادلة لجملة مقارنة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نقرأ جملة المقارنة، ونرمز للعدد المجهول بحرف، ثم نكتب المعادلة بالضرب.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة من الكتاب</h4><div class=\"text-sm text-emerald-800\"><p>أ) 28 تساوي 4 أضعاف عدد ما: نرمز للعدد بالرمز a، فتكون المعادلة 28 = 4 × a.</p><p>ب) عدد ما يساوي 3 أمثال العدد 2: نرمز للعدد بالرمز d، فتكون المعادلة d = 3 × 2.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">مثال آخر</h4><div class=\"text-sm text-violet-800\"><p>عدد ما يساوي 9 أضعاف العدد 2: c = 9 × 2.</p><p>10 تساوي 5 أضعاف عدد ما: 10 = 5 × b.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نقرأ جملة المقارنة، ونرمز للعدد المجهول بحرف، ثم نكتب المعادلة بالضرب.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة من الكتاب</h4><div class=\"text-sm text-emerald-800\"><p>أ) 28 تساوي 4 أضعاف عدد ما: نرمز للعدد بالرمز a، فتكون المعادلة ⁦28 = 4 × a.⁩</p><p>ب) عدد ما يساوي 3 أمثال العدد 2: نرمز للعدد بالرمز d، فتكون المعادلة ⁦d = 3 × 2.⁩</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">مثال آخر</h4><div class=\"text-sm text-violet-800\"><p>عدد ما يساوي 9 أضعاف العدد 2: ⁦c = 9 × 2.⁩</p><p>10 تساوي 5 أضعاف عدد ما: ⁦10 = 5 × b.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 161)",
             "problem": "كوّن معادلة تعبّر عن: عدد ما يساوي 3 أمثال العدد 2.",
@@ -29738,33 +29738,33 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "3 أمثال العدد 2 تعني 3 × 2."
+                "explanation": "3 أمثال العدد 2 تعني ⁦3 × 2.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المعادلة: d = 3 × 2."
+                "explanation": "المعادلة: ⁦d = 3 × 2.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-2-2",
-              "question": "المعادلة التي تعبّر عن (28 تساوي 4 أضعاف عدد ما) هي .....",
+              "question": "المعادلة التي تعبّر عن (28 تساوي 4 أضعاف عدد ما) هي ⁦.....⁩",
               "options": [
-                "28 = 4 × a",
-                "28 = 4 + a",
-                "a = 28 × 4",
-                "4 = 28 × a"
+                "⁦28 = 4 × a⁩",
+                "⁦28 = 4 + a⁩",
+                "⁦a = 28 × 4⁩",
+                "⁦4 = 28 × a⁩"
               ],
               "correctIndex": 0,
-              "explanation": "العدد المجهول a، و4 أضعافه = 4 × a، وهي تساوي 28."
+              "explanation": "العدد المجهول a، و4 أضعافه ⁦= 4 × a⁩، وهي تساوي 28."
             }
           ]
         },
         {
           "id": "part-u5-2-3",
           "title": "الجزء 3: تكوين معادلة من مسألة كلامية",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسائل الكلامية نرمز للمجهول بحرف يمثل ما نبحث عنه، ثم نكتب معادلة الضرب التي تصف العلاقة. والتعبير اللفظي هو كتابة المعادلة بالكلمات باستخدام (أمثال، أضعاف، مرات).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين</h4><div class=\"text-sm text-sky-800\"><p>نرمز لعدد أقلام ندى بالرمز n، فتكون المعادلة: n = 5 × 3.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">ادّخر مصطفى هذا الشهر 6 أضعاف الشهر السابق</h4><div class=\"text-sm text-emerald-800\"><p>إذا ادّخر هذا الشهر 42 جنيهًا، نرمز لما ادّخره الشهر السابق بالرمز a، فتكون المعادلة: 6 × a = 42.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسائل الكلامية نرمز للمجهول بحرف يمثل ما نبحث عنه، ثم نكتب معادلة الضرب التي تصف العلاقة. والتعبير اللفظي هو كتابة المعادلة بالكلمات باستخدام (أمثال، أضعاف، مرات).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين</h4><div class=\"text-sm text-sky-800\"><p>نرمز لعدد أقلام ندى بالرمز n، فتكون المعادلة: ⁦n = 5 × 3.⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">ادّخر مصطفى هذا الشهر 6 أضعاف الشهر السابق</h4><div class=\"text-sm text-emerald-800\"><p>إذا ادّخر هذا الشهر 42 جنيهًا، نرمز لما ادّخره الشهر السابق بالرمز a، فتكون المعادلة: ⁦6 × a = 42.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 162)",
             "problem": "مع ياسمين 3 أقلام، ومع ندى 5 أضعاف ما مع ياسمين. اكتب معادلة تعبّر عن عدد الأقلام مع ندى.",
@@ -29775,26 +29775,26 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "5 أضعاف ما مع ياسمين = 5 × 3."
+                "explanation": "5 أضعاف ما مع ياسمين ⁦= 5 × 3.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المعادلة: n = 5 × 3."
+                "explanation": "المعادلة: ⁦n = 5 × 3.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-2-3",
-              "question": "مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين. المعادلة التي تعبّر عن عدد أقلام ندى (n) هي .....",
+              "question": "مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين. المعادلة التي تعبّر عن عدد أقلام ندى (n) هي ⁦.....⁩",
               "options": [
-                "n = 5 × 3",
-                "n = 5 + 3",
-                "n = 3 ÷ 5",
-                "3 = n × 5"
+                "⁦n = 5 × 3⁩",
+                "⁦n = 5 + 3⁩",
+                "⁦n = 3 ÷ 5⁩",
+                "⁦3 = n × 5⁩"
               ],
               "correctIndex": 0,
-              "explanation": "5 أضعاف ما مع ياسمين = 5 × 3."
+              "explanation": "5 أضعاف ما مع ياسمين ⁦= 5 × 3.⁩"
             }
           ]
         }
@@ -29804,104 +29804,104 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u5-2-1",
-            "question": "نرمز للعدد المجهول بالرمز a. المعادلة التي تعبّر عن (عدد ما يساوي 5 أضعاف العدد 6) هي .....",
-            "explanation": "عدد ما = a، و5 أضعاف العدد 6 = 5 × 6.",
+            "question": "نرمز للعدد المجهول بالرمز a. المعادلة التي تعبّر عن (عدد ما يساوي 5 أضعاف العدد 6) هي ⁦.....⁩",
+            "explanation": "عدد ما ⁦= a⁩، و5 أضعاف العدد ⁦6 = 5 × 6.⁩",
             "options": [
-              "a = 5 × 6",
-              "a = 5 + 6",
-              "a = 6 ÷ 5",
-              "5 = a × 6"
+              "⁦a = 5 × 6⁩",
+              "⁦a = 5 + 6⁩",
+              "⁦a = 6 ÷ 5⁩",
+              "⁦5 = a × 6⁩"
             ],
             "correctIndex": 0
           },
           {
             "id": "fp-u5-2-2",
-            "question": "المعادلة التي تعبّر عن (27 تساوي 9 أضعاف عدد ما) هي .....",
-            "explanation": "9 أضعاف العدد المجهول b = 9 × b، وتساوي 27.",
+            "question": "المعادلة التي تعبّر عن (27 تساوي 9 أضعاف عدد ما) هي ⁦.....⁩",
+            "explanation": "9 أضعاف العدد المجهول ⁦b = 9 × b⁩، وتساوي 27.",
             "options": [
-              "27 = 9 + b",
-              "b = 27 × 9",
-              "27 = 9 × b",
-              "9 = 27 × b"
+              "⁦27 = 9 + b⁩",
+              "⁦b = 27 × 9⁩",
+              "⁦27 = 9 × b⁩",
+              "⁦9 = 27 × b⁩"
             ],
             "correctIndex": 2
           },
           {
             "id": "fp-u5-2-3",
-            "question": "المعادلة التي تعبّر عن (عدد ما يساوي 7 أضعاف العدد 4) هي .....",
-            "explanation": "عدد ما = c، و7 أضعاف العدد 4 = 7 × 4.",
+            "question": "المعادلة التي تعبّر عن (عدد ما يساوي 7 أضعاف العدد 4) هي ⁦.....⁩",
+            "explanation": "عدد ما ⁦= c⁩، و7 أضعاف العدد ⁦4 = 7 × 4.⁩",
             "options": [
-              "c = 7 + 4",
-              "c = 7 × 4",
-              "c = 7 ÷ 4",
-              "7 = c × 4"
+              "⁦c = 7 + 4⁩",
+              "⁦c = 7 × 4⁩",
+              "⁦c = 7 ÷ 4⁩",
+              "⁦7 = c × 4⁩"
             ],
             "correctIndex": 1
           },
           {
             "id": "fp-u5-2-4",
-            "question": "المعادلة التي تعبّر عن (العدد 12 يساوي ضعف عدد ما) هي .....",
-            "explanation": "ضعف العدد d يعني 2 × d.",
+            "question": "المعادلة التي تعبّر عن (العدد 12 يساوي ضعف عدد ما) هي ⁦.....⁩",
+            "explanation": "ضعف العدد d يعني ⁦2 × d.⁩",
             "options": [
-              "12 = 2 + d",
-              "d = 12 × 2",
-              "12 = d ÷ 2",
-              "12 = 2 × d"
+              "⁦12 = 2 + d⁩",
+              "⁦d = 12 × 2⁩",
+              "⁦12 = d ÷ 2⁩",
+              "⁦12 = 2 × d⁩"
             ],
             "correctIndex": 3
           },
           {
             "id": "fp-u5-2-5",
-            "question": "المعادلة التي تعبّر عن (48 تساوي 6 أضعاف عدد ما) هي .....",
-            "explanation": "6 أضعاف العدد y = 6 × y.",
+            "question": "المعادلة التي تعبّر عن (48 تساوي 6 أضعاف عدد ما) هي ⁦.....⁩",
+            "explanation": "6 أضعاف العدد ⁦y = 6 × y.⁩",
             "options": [
-              "48 = 6 × y",
-              "48 = 6 + y",
-              "y = 48 × 6",
-              "6 = 48 × y"
+              "⁦48 = 6 × y⁩",
+              "⁦48 = 6 + y⁩",
+              "⁦y = 48 × 6⁩",
+              "⁦6 = 48 × y⁩"
             ],
             "correctIndex": 0
           },
           {
             "id": "fp-u5-2-6",
-            "question": "المعادلة التي تعبّر عن (عدد ما يساوي ضعف العدد 7) هي .....",
-            "explanation": "ضعف العدد 7 = 2 × 7.",
+            "question": "المعادلة التي تعبّر عن (عدد ما يساوي ضعف العدد 7) هي ⁦.....⁩",
+            "explanation": "ضعف العدد ⁦7 = 2 × 7.⁩",
             "options": [
-              "f = 2 + 7",
-              "f = 7 ÷ 2",
-              "f = 2 × 7",
-              "7 = f × 2"
+              "⁦f = 2 + 7⁩",
+              "⁦f = 7 ÷ 2⁩",
+              "⁦f = 2 × 7⁩",
+              "⁦7 = f × 2⁩"
             ],
             "correctIndex": 2
           },
           {
             "id": "fp-u5-2-7",
-            "question": "المعادلة التي تعبّر عن (3 أمثال عدد ما تساوي 27) هي .....",
-            "explanation": "3 أمثال العدد x = 3 × x.",
+            "question": "المعادلة التي تعبّر عن (3 أمثال عدد ما تساوي 27) هي ⁦.....⁩",
+            "explanation": "3 أمثال العدد ⁦x = 3 × x.⁩",
             "options": [
-              "3 + x = 27",
-              "3 × x = 27",
-              "3 × 27 = x",
-              "x ÷ 3 = 27"
+              "⁦3 + x = 27⁩",
+              "⁦3 × x = 27⁩",
+              "⁦3 × 27 = x⁩",
+              "⁦x ÷ 3 = 27⁩"
             ],
             "correctIndex": 1
           },
           {
             "id": "fp-u5-2-8",
-            "question": "المعادلة التي تعبّر عن (عدد ما يساوي 5 أمثال العدد 10) هي .....",
-            "explanation": "5 أمثال العدد 10 = 5 × 10.",
+            "question": "المعادلة التي تعبّر عن (عدد ما يساوي 5 أمثال العدد 10) هي ⁦.....⁩",
+            "explanation": "5 أمثال العدد ⁦10 = 5 × 10.⁩",
             "options": [
-              "a = 5 × 10",
-              "a × 5 = 10",
-              "a = 10 ÷ 5",
-              "a = 10 + 5"
+              "⁦a = 5 × 10⁩",
+              "⁦a × 5 = 10⁩",
+              "⁦a = 10 ÷ 5⁩",
+              "⁦a = 10 + 5⁩"
             ],
             "correctIndex": 0
           },
           {
             "id": "fp-u5-2-9",
-            "question": "التعبير اللفظي الذي يُعبّر عن 12 = 6 × c هو .....",
-            "explanation": "6 × c تعني 6 أمثال العدد c، وهي تساوي 12.",
+            "question": "التعبير اللفظي الذي يُعبّر عن ⁦12 = 6 × c⁩ هو ⁦.....⁩",
+            "explanation": "⁦6 × c⁩ تعني 6 أمثال العدد c، وهي تساوي 12.",
             "options": [
               "12 تساوي 6 زائد العدد c",
               "c تساوي 6 أمثال العدد 12",
@@ -29912,13 +29912,13 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-2-10",
-            "question": "مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين. إذا رمزنا لعدد أقلام ندى بالرمز n فإن المعادلة هي .....",
-            "explanation": "عدد أقلام ندى = 5 × 3.",
+            "question": "مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما مع ياسمين. إذا رمزنا لعدد أقلام ندى بالرمز n فإن المعادلة هي ⁦.....⁩",
+            "explanation": "عدد أقلام ندى ⁦= 5 × 3.⁩",
             "options": [
-              "n = 5 + 3",
-              "n = 5 × 3",
-              "n = 3 ÷ 5",
-              "3 = n × 5"
+              "⁦n = 5 + 3⁩",
+              "⁦n = 5 × 3⁩",
+              "⁦n = 3 ÷ 5⁩",
+              "⁦3 = n × 5⁩"
             ],
             "correctIndex": 1
           }
@@ -29936,12 +29936,12 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "قنا 2026",
             "question": "قرأت مريم 8 صفحات، وقرأت أمل 3 أمثال ما قرأته مريم. إذا رمزنا لعدد صفحات أمل بالرمز m فأي المعادلات تمثل ذلك؟",
             "points": 1,
-            "explanation": "3 أمثال 8 تعني 3 × 8.",
+            "explanation": "3 أمثال 8 تعني ⁦3 × 8.⁩",
             "options": [
-              "m = 3 × 8",
-              "m = 3 + 8",
-              "m × 3 = 8",
-              "8 + 3 = m"
+              "⁦m = 3 × 8⁩",
+              "⁦m = 3 + 8⁩",
+              "⁦m × 3 = 8⁩",
+              "⁦8 + 3 = m⁩"
             ],
             "correctIndex": 0
           },
@@ -29949,14 +29949,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-2",
             "number": 2,
             "governorate": "الجيزة 2026",
-            "question": "المعادلة التي تُعبّر عن (4 أمثال عدد ما يساوي 8) هي .....",
+            "question": "المعادلة التي تُعبّر عن (4 أمثال عدد ما يساوي 8) هي ⁦.....⁩",
             "points": 1,
-            "explanation": "4 أمثال العدد n = 4 × n، وتساوي 8.",
+            "explanation": "4 أمثال العدد ⁦n = 4 × n⁩، وتساوي 8.",
             "options": [
-              "n − 4 = 8",
-              "n × 8 = 4",
-              "8 × 4 = n",
-              "4 × n = 8"
+              "n − ⁦4 = 8⁩",
+              "⁦n × 8 = 4⁩",
+              "⁦8 × 4 = n⁩",
+              "⁦4 × n = 8⁩"
             ],
             "correctIndex": 3
           },
@@ -29964,14 +29964,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-3",
             "number": 3,
             "governorate": "القاهرة 2026",
-            "question": "المعادلة التي تُعبّر عن (72 تساوي 8 أضعاف عدد ما) هي .....",
+            "question": "المعادلة التي تُعبّر عن (72 تساوي 8 أضعاف عدد ما) هي ⁦.....⁩",
             "points": 1,
-            "explanation": "8 أضعاف العدد a = 8 × a، وتساوي 72.",
+            "explanation": "8 أضعاف العدد ⁦a = 8 × a⁩، وتساوي 72.",
             "options": [
-              "72 = 8 + a",
-              "72 = 8 × a",
-              "a = 72 × 8",
-              "8 = 72 × a"
+              "⁦72 = 8 + a⁩",
+              "⁦72 = 8 × a⁩",
+              "⁦a = 72 × 8⁩",
+              "⁦8 = 72 × a⁩"
             ],
             "correctIndex": 1
           },
@@ -29979,14 +29979,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-4",
             "number": 4,
             "governorate": "قنا 2026",
-            "question": "لدى أحمد 18 قلمًا، وهي 3 أضعاف عدد الأقلام مع يوسف. المعادلة التي تمثل ذلك (a عدد أقلام يوسف) هي .....",
+            "question": "لدى أحمد 18 قلمًا، وهي 3 أضعاف عدد الأقلام مع يوسف. المعادلة التي تمثل ذلك (a عدد أقلام يوسف) هي ⁦.....⁩",
             "points": 1,
-            "explanation": "3 أضعاف ما مع يوسف = 3 × a، وهي تساوي 18.",
+            "explanation": "3 أضعاف ما مع يوسف ⁦= 3 × a⁩، وهي تساوي 18.",
             "options": [
-              "18 = 3 + a",
-              "a = 18 × 3",
-              "18 = 3 × a",
-              "3 = 18 × a"
+              "⁦18 = 3 + a⁩",
+              "⁦a = 18 × 3⁩",
+              "⁦18 = 3 × a⁩",
+              "⁦3 = 18 × a⁩"
             ],
             "correctIndex": 2
           },
@@ -29994,14 +29994,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-5",
             "number": 5,
             "governorate": "القليوبية 2026",
-            "question": "مع ندى 6 حبات مانجو، ومع سلمى 18 حبة. المعادلة التي تعبّر عن (كم مرة يماثل ما مع سلمى ما مع ندى؟) هي .....",
+            "question": "مع ندى 6 حبات مانجو، ومع سلمى 18 حبة. المعادلة التي تعبّر عن (كم مرة يماثل ما مع سلمى ما مع ندى؟) هي ⁦.....⁩",
             "points": 1,
-            "explanation": "ما مع سلمى يساوي a مرة ما مع ندى: 6 × a = 18.",
+            "explanation": "ما مع سلمى يساوي a مرة ما مع ندى: ⁦6 × a = 18.⁩",
             "options": [
-              "6 × a = 18",
-              "6 + a = 18",
-              "a = 6 × 18",
-              "18 × a = 6"
+              "⁦6 × a = 18⁩",
+              "⁦6 + a = 18⁩",
+              "⁦a = 6 × 18⁩",
+              "⁦18 × a = 6⁩"
             ],
             "correctIndex": 0
           },
@@ -30009,14 +30009,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-6",
             "number": 6,
             "governorate": "الإسكندرية 2026",
-            "question": "المعادلة التي تُعبّر عن (25 تساوي 5 أضعاف عدد ما) هي .....",
+            "question": "المعادلة التي تُعبّر عن (25 تساوي 5 أضعاف عدد ما) هي ⁦.....⁩",
             "points": 1,
-            "explanation": "5 أضعاف العدد a = 5 × a.",
+            "explanation": "5 أضعاف العدد ⁦a = 5 × a.⁩",
             "options": [
-              "25 = 5 + a",
-              "a = 25 × 5",
-              "25 = 5 × a",
-              "5 = 25 × a"
+              "⁦25 = 5 + a⁩",
+              "⁦a = 25 × 5⁩",
+              "⁦25 = 5 × a⁩",
+              "⁦5 = 25 × a⁩"
             ],
             "correctIndex": 2
           },
@@ -30024,9 +30024,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-7",
             "number": 7,
             "governorate": "المنوفية 2025",
-            "question": "التعبير اللفظي الذي يُعبّر عن x = 4 × 7 هو .....",
+            "question": "التعبير اللفظي الذي يُعبّر عن ⁦x = 4 × 7⁩ هو ⁦.....⁩",
             "points": 1,
-            "explanation": "4 × 7 تعني 4 أضعاف العدد 7.",
+            "explanation": "⁦4 × 7⁩ تعني 4 أضعاف العدد 7.",
             "options": [
               "عدد ما يساوي 4 زائد 7",
               "عدد ما يساوي 4 أضعاف العدد 7",
@@ -30039,14 +30039,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-8",
             "number": 8,
             "governorate": "الغربية 2026",
-            "question": "سعر القلم 8 جنيهات وسعر الكتاب ضعف سعر القلم. إذا رمزنا لسعر الكتاب بالرمز b فإن المعادلة هي .....",
+            "question": "سعر القلم 8 جنيهات وسعر الكتاب ضعف سعر القلم. إذا رمزنا لسعر الكتاب بالرمز b فإن المعادلة هي ⁦.....⁩",
             "points": 1,
-            "explanation": "ضعف سعر القلم = 2 × 8.",
+            "explanation": "ضعف سعر القلم ⁦= 2 × 8.⁩",
             "options": [
-              "b = 2 + 8",
-              "b = 8 ÷ 2",
-              "2 = b × 8",
-              "b = 2 × 8"
+              "⁦b = 2 + 8⁩",
+              "⁦b = 8 ÷ 2⁩",
+              "⁦2 = b × 8⁩",
+              "⁦b = 2 × 8⁩"
             ],
             "correctIndex": 3
           },
@@ -30054,14 +30054,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-9",
             "number": 9,
             "governorate": "الدقهلية 2026",
-            "question": "جرت شيرين حول الملعب 4 مرات، وجرت مريم ضعف عدد مرات شيرين. المعادلة التي تعبّر عن عدد مرات مريم (k) هي .....",
+            "question": "جرت شيرين حول الملعب 4 مرات، وجرت مريم ضعف عدد مرات شيرين. المعادلة التي تعبّر عن عدد مرات مريم (k) هي ⁦.....⁩",
             "points": 1,
-            "explanation": "ضعف 4 = 2 × 4.",
+            "explanation": "ضعف ⁦4 = 2 × 4.⁩",
             "options": [
-              "k = 2 × 4",
-              "k = 2 + 4",
-              "k = 4 ÷ 2",
-              "4 = k × 2"
+              "⁦k = 2 × 4⁩",
+              "⁦k = 2 + 4⁩",
+              "⁦k = 4 ÷ 2⁩",
+              "⁦4 = k × 2⁩"
             ],
             "correctIndex": 0
           },
@@ -30069,21 +30069,21 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-2-10",
             "number": 10,
             "governorate": "المنيا 2026",
-            "question": "المعادلة التي تُعبّر عن (24 تساوي 4 أضعاف عدد ما) هي .....",
+            "question": "المعادلة التي تُعبّر عن (24 تساوي 4 أضعاف عدد ما) هي ⁦.....⁩",
             "points": 1,
-            "explanation": "4 أضعاف العدد d = 4 × d.",
+            "explanation": "4 أضعاف العدد ⁦d = 4 × d.⁩",
             "options": [
-              "24 = 4 + d",
-              "d = 24 × 4",
-              "24 = 4 × d",
-              "4 = 24 × d"
+              "⁦24 = 4 + d⁩",
+              "⁦d = 24 × 4⁩",
+              "⁦24 = 4 × d⁩",
+              "⁦4 = 24 × d⁩"
             ],
             "correctIndex": 2
           }
         ]
       }
     },
-{
+    {
       "id": "u5-l3",
       "number": "الدرس 3",
       "title": "حل معادلات للمقارنة باستخدام الضرب",
@@ -30093,10 +30093,10 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-3-1",
           "title": "الجزء 1: ما معنى حل المعادلة؟ المجهول حاصل الضرب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>حل المعادلة</b> هو إيجاد قيمة الرمز المجهول الذي يجعل المعادلة صحيحة. إذا كان الرمز المجهول في المعادلة هو <b>حاصل الضرب</b> فإننا نستخدم عملية <b>الضرب</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>• b = 7 × 5، إذن b = 35.</p><p>• f = 2 × 6، إذن f = 12.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">للتحقق من صحة الحل</h4><div class=\"text-sm text-amber-800\"><p>عوّض بقيمة المجهول في المعادلة الأصلية، فإذا تساوى طرفاها كان الحل صحيحًا.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>حل المعادلة</b> هو إيجاد قيمة الرمز المجهول الذي يجعل المعادلة صحيحة. إذا كان الرمز المجهول في المعادلة هو <b>حاصل الضرب</b> فإننا نستخدم عملية <b>الضرب</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>• ⁦b = 7 × 5⁩، إذن ⁦b = 35.⁩</p><p>• ⁦f = 2 × 6⁩، إذن ⁦f = 12.⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">للتحقق من صحة الحل</h4><div class=\"text-sm text-amber-800\"><p>عوّض بقيمة المجهول في المعادلة الأصلية، فإذا تساوى طرفاها كان الحل صحيحًا.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 162)",
-            "problem": "أوجد قيمة الرمز المجهول في كل من المعادلات: f = 2 × 6.",
+            "problem": "أوجد قيمة الرمز المجهول في كل من المعادلات: ⁦f = 2 × 6.⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
@@ -30104,18 +30104,18 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "f = 2 × 6."
+                "explanation": "⁦f = 2 × 6.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "f = 12."
+                "explanation": "⁦f = 12.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-3-1",
-              "question": "إذا كان: f = 2 × 6 فإن قيمة f تساوي .....",
+              "question": "إذا كان: ⁦f = 2 × 6⁩ فإن قيمة f تساوي ⁦.....⁩",
               "options": [
                 "8",
                 "12",
@@ -30123,17 +30123,17 @@ window.CURRICULUM_DATA_AR = {
                 "3"
               ],
               "correctIndex": 1,
-              "explanation": "المجهول هو حاصل الضرب: f = 2 × 6 = 12."
+              "explanation": "المجهول هو حاصل الضرب: ⁦f = 2 × 6 = 12.⁩"
             }
           ]
         },
         {
           "id": "part-u5-3-2",
           "title": "الجزء 2: المجهول أحد عوامل الضرب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">إذا كان الرمز المجهول في المعادلة هو <b>أحد عوامل الضرب</b> فإننا نستخدم عملية <b>القسمة</b>: نقسم حاصل الضرب على العامل المعلوم.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>• 3 × a = 12: &nbsp; a = 12 ÷ 3 = 4.</p><p>• a × 7 = 42: &nbsp; a = 42 ÷ 7 = 6.</p><p>• 55 = 5 × c: &nbsp; c = 55 ÷ 5 = 11.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لا تنسَ</h4><div class=\"text-sm text-amber-800\"><p>إذا كان المجهول حاصل الضرب فاضرب، وإذا كان أحد العوامل فاقسم.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">إذا كان الرمز المجهول في المعادلة هو <b>أحد عوامل الضرب</b> فإننا نستخدم عملية <b>القسمة</b>: نقسم حاصل الضرب على العامل المعلوم.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>• ⁦3 × a = 12⁩: &nbsp; ⁦a = 12 ÷ 3 = 4.⁩</p><p>• ⁦a × 7 = 42⁩: &nbsp; ⁦a = 42 ÷ 7 = 6.⁩</p><p>• ⁦55 = 5 × c⁩: &nbsp; ⁦c = 55 ÷ 5 = 11.⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لا تنسَ</h4><div class=\"text-sm text-amber-800\"><p>إذا كان المجهول حاصل الضرب فاضرب، وإذا كان أحد العوامل فاقسم.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 162)",
-            "problem": "أوجد قيمة الرمز المجهول في المعادلة: a × 7 = 42.",
+            "problem": "أوجد قيمة الرمز المجهول في المعادلة: ⁦a × 7 = 42.⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
@@ -30141,18 +30141,18 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "a = 42 ÷ 7."
+                "explanation": "⁦a = 42 ÷ 7.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "a = 6."
+                "explanation": "⁦a = 6.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-3-2",
-              "question": "قيمة a في المعادلة a × 7 = 42 تساوي .....",
+              "question": "قيمة a في المعادلة ⁦a × 7 = 42⁩ تساوي ⁦.....⁩",
               "options": [
                 "35",
                 "6",
@@ -30160,36 +30160,36 @@ window.CURRICULUM_DATA_AR = {
                 "294"
               ],
               "correctIndex": 1,
-              "explanation": "a = 42 ÷ 7 = 6."
+              "explanation": "⁦a = 42 ÷ 7 = 6.⁩"
             }
           ]
         },
         {
           "id": "part-u5-3-3",
           "title": "الجزء 3: كتابة المعادلة وحلها في المسائل الكلامية",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسائل الكلامية نكتب معادلة الضرب، ثم نحلها، ثم نكتب الجواب بجملة كاملة.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما معها</h4><div class=\"text-sm text-sky-800\"><p>المعادلة: n = 5 × 3، والحل: n = 15.</p><p>وبالتالي فإن: عدد الأقلام مع ندى = 15 قلمًا.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: ادّخار مصطفى</h4><div class=\"text-sm text-emerald-800\"><p>ادّخر هذا الشهر 42 جنيهًا وهي 6 أضعاف ما ادّخره الشهر السابق (a): 6 × a = 42.</p><p>a = 42 ÷ 6 = 7.</p><p>وبالتالي فإن: المبلغ الذي ادّخره الشهر السابق = 7 جنيهات.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسائل الكلامية نكتب معادلة الضرب، ثم نحلها، ثم نكتب الجواب بجملة كاملة.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: مع ياسمين 3 أقلام ومع ندى 5 أضعاف ما معها</h4><div class=\"text-sm text-sky-800\"><p>المعادلة: ⁦n = 5 × 3⁩، والحل: ⁦n = 15.⁩</p><p>وبالتالي فإن: عدد الأقلام مع ندى ⁦= 15⁩ قلمًا.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: ادّخار مصطفى</h4><div class=\"text-sm text-emerald-800\"><p>ادّخر هذا الشهر 42 جنيهًا وهي 6 أضعاف ما ادّخره الشهر السابق (a): ⁦6 × a = 42.⁩</p><p>⁦a = 42 ÷ 6 = 7.⁩</p><p>وبالتالي فإن: المبلغ الذي ادّخره الشهر السابق ⁦= 7⁩ جنيهات.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 162)",
             "problem": "ادّخر مصطفى هذا الشهر 6 أضعاف ما ادّخره الشهر السابق. فإذا ادّخر هذا الشهر 42 جنيهًا، فما المبلغ الذي ادّخره الشهر السابق؟",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نرمز للمبلغ السابق بالرمز a: 6 × a = 42."
+                "explanation": "نرمز للمبلغ السابق بالرمز a: ⁦6 × a = 42.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "a = 42 ÷ 6 = 7."
+                "explanation": "⁦a = 42 ÷ 6 = 7.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "المبلغ الذي ادّخره الشهر السابق = 7 جنيهات."
+                "explanation": "المبلغ الذي ادّخره الشهر السابق ⁦= 7⁩ جنيهات."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-3-3",
-              "question": "ادّخر مصطفى هذا الشهر 42 جنيهًا، وهي 6 أضعاف ما ادّخره الشهر السابق. المبلغ الذي ادّخره الشهر السابق = ..... جنيهات",
+              "question": "ادّخر مصطفى هذا الشهر 42 جنيهًا، وهي 6 أضعاف ما ادّخره الشهر السابق. المبلغ الذي ادّخره الشهر السابق ⁦= .....⁩ جنيهات",
               "options": [
                 "6",
                 "7",
@@ -30197,7 +30197,7 @@ window.CURRICULUM_DATA_AR = {
                 "36"
               ],
               "correctIndex": 1,
-              "explanation": "6 × a = 42، إذن a = 42 ÷ 6 = 7."
+              "explanation": "⁦6 × a = 42⁩، إذن ⁦a = 42 ÷ 6 = 7.⁩"
             }
           ]
         }
@@ -30207,8 +30207,8 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u5-3-1",
-            "question": "إذا كان: 4 × 3 = a فإن قيمة a تساوي .....",
-            "explanation": "a = 4 × 3 = 12.",
+            "question": "إذا كان: ⁦4 × 3 = a⁩ فإن قيمة a تساوي ⁦.....⁩",
+            "explanation": "⁦a = 4 × 3 = 12.⁩",
             "options": [
               "12",
               "7",
@@ -30219,8 +30219,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-2",
-            "question": "قيمة n في المعادلة 3 × n = 21 تساوي .....",
-            "explanation": "n = 21 ÷ 3 = 7.",
+            "question": "قيمة n في المعادلة ⁦3 × n = 21⁩ تساوي ⁦.....⁩",
+            "explanation": "⁦n = 21 ÷ 3 = 7.⁩",
             "options": [
               "6",
               "18",
@@ -30231,8 +30231,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-3",
-            "question": "قيمة b في المعادلة b × 7 = 35 تساوي .....",
-            "explanation": "b = 35 ÷ 7 = 5.",
+            "question": "قيمة b في المعادلة ⁦b × 7 = 35⁩ تساوي ⁦.....⁩",
+            "explanation": "⁦b = 35 ÷ 7 = 5.⁩",
             "options": [
               "4",
               "5",
@@ -30243,8 +30243,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-4",
-            "question": "إذا كان: 7 × 8 = m فإن قيمة m تساوي .....",
-            "explanation": "m = 7 × 8 = 56.",
+            "question": "إذا كان: ⁦7 × 8 = m⁩ فإن قيمة m تساوي ⁦.....⁩",
+            "explanation": "⁦m = 7 × 8 = 56.⁩",
             "options": [
               "15",
               "54",
@@ -30255,8 +30255,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-5",
-            "question": "قيمة c في المعادلة 2 × c = 16 تساوي .....",
-            "explanation": "c = 16 ÷ 2 = 8.",
+            "question": "قيمة c في المعادلة ⁦2 × c = 16⁩ تساوي ⁦.....⁩",
+            "explanation": "⁦c = 16 ÷ 2 = 8.⁩",
             "options": [
               "8",
               "6",
@@ -30267,8 +30267,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-6",
-            "question": "قيمة f في المعادلة f × 6 = 12 تساوي .....",
-            "explanation": "f = 12 ÷ 6 = 2.",
+            "question": "قيمة f في المعادلة ⁦f × 6 = 12⁩ تساوي ⁦.....⁩",
+            "explanation": "⁦f = 12 ÷ 6 = 2.⁩",
             "options": [
               "6",
               "3",
@@ -30279,8 +30279,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-7",
-            "question": "إذا كان: 5 × 6 = z فإن قيمة z تساوي .....",
-            "explanation": "z = 5 × 6 = 30.",
+            "question": "إذا كان: ⁦5 × 6 = z⁩ فإن قيمة z تساوي ⁦.....⁩",
+            "explanation": "⁦z = 5 × 6 = 30.⁩",
             "options": [
               "11",
               "30",
@@ -30291,8 +30291,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-8",
-            "question": "قيمة a في المعادلة 4 × a = 36 تساوي .....",
-            "explanation": "a = 36 ÷ 4 = 9.",
+            "question": "قيمة a في المعادلة ⁦4 × a = 36⁩ تساوي ⁦.....⁩",
+            "explanation": "⁦a = 36 ÷ 4 = 9.⁩",
             "options": [
               "9",
               "8",
@@ -30303,8 +30303,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-9",
-            "question": "قيمة d في المعادلة d × 9 = 90 تساوي .....",
-            "explanation": "d = 90 ÷ 9 = 10.",
+            "question": "قيمة d في المعادلة ⁦d × 9 = 90⁩ تساوي ⁦.....⁩",
+            "explanation": "⁦d = 90 ÷ 9 = 10.⁩",
             "options": [
               "9",
               "81",
@@ -30315,8 +30315,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-3-10",
-            "question": "إذا كان: 45 = b × 9 فإن قيمة b تساوي .....",
-            "explanation": "b = 45 ÷ 9 = 5.",
+            "question": "إذا كان: ⁦45 = b × 9⁩ فإن قيمة b تساوي ⁦.....⁩",
+            "explanation": "⁦b = 45 ÷ 9 = 5.⁩",
             "options": [
               "6",
               "5",
@@ -30337,9 +30337,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-1",
             "number": 1,
             "governorate": "الدقهلية 2026",
-            "question": "إذا كان: b × 2 = 14 فإن قيمة b = .....",
+            "question": "إذا كان: ⁦b × 2 = 14⁩ فإن قيمة ⁦b = .....⁩",
             "points": 1,
-            "explanation": "b = 14 ÷ 2 = 7.",
+            "explanation": "⁦b = 14 ÷ 2 = 7.⁩",
             "options": [
               "9",
               "7",
@@ -30352,9 +30352,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-2",
             "number": 2,
             "governorate": "المنوفية 2026",
-            "question": "إذا كان: 40 = a × 8 فإن قيمة a = .....",
+            "question": "إذا كان: ⁦40 = a × 8⁩ فإن قيمة ⁦a = .....⁩",
             "points": 1,
-            "explanation": "a = 40 ÷ 8 = 5.",
+            "explanation": "⁦a = 40 ÷ 8 = 5.⁩",
             "options": [
               "8",
               "32",
@@ -30367,9 +30367,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-3",
             "number": 3,
             "governorate": "الغربية 2026",
-            "question": "قيمة c في المعادلة: 30 = 5 × c تساوي .....",
+            "question": "قيمة c في المعادلة: ⁦30 = 5 × c⁩ تساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "c = 30 ÷ 5 = 6.",
+            "explanation": "⁦c = 30 ÷ 5 = 6.⁩",
             "options": [
               "3",
               "4",
@@ -30382,9 +30382,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-4",
             "number": 4,
             "governorate": "الإسكندرية 2026",
-            "question": "إذا كان: a × 7 = 63 فإن قيمة a = .....",
+            "question": "إذا كان: ⁦a × 7 = 63⁩ فإن قيمة ⁦a = .....⁩",
             "points": 1,
-            "explanation": "a = 63 ÷ 7 = 9.",
+            "explanation": "⁦a = 63 ÷ 7 = 9.⁩",
             "options": [
               "9",
               "6",
@@ -30397,9 +30397,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-5",
             "number": 5,
             "governorate": "الفيوم 2026",
-            "question": "قيمة المجهول في المعادلة: 10 × m = 50 تساوي .....",
+            "question": "قيمة المجهول في المعادلة: ⁦10 × m = 50⁩ تساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "m = 50 ÷ 10 = 5.",
+            "explanation": "⁦m = 50 ÷ 10 = 5.⁩",
             "options": [
               "15",
               "5",
@@ -30412,9 +30412,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-6",
             "number": 6,
             "governorate": "البحيرة 2026",
-            "question": "قيمة h في المعادلة 4 × h = 16 تساوي .....",
+            "question": "قيمة h في المعادلة ⁦4 × h = 16⁩ تساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "h = 16 ÷ 4 = 4.",
+            "explanation": "⁦h = 16 ÷ 4 = 4.⁩",
             "options": [
               "3",
               "12",
@@ -30427,9 +30427,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-7",
             "number": 7,
             "governorate": "القاهرة 2026",
-            "question": "قيمة a في المعادلة a × 2 = 22 تساوي .....",
+            "question": "قيمة a في المعادلة ⁦a × 2 = 22⁩ تساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "a = 22 ÷ 2 = 11.",
+            "explanation": "⁦a = 22 ÷ 2 = 11.⁩",
             "options": [
               "10",
               "20",
@@ -30442,9 +30442,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-8",
             "number": 8,
             "governorate": "قنا 2026",
-            "question": "لدى أحمد 18 قلمًا، وهي 3 أضعاف عدد الأقلام مع يوسف. عدد الأقلام مع يوسف = ..... أقلام",
+            "question": "لدى أحمد 18 قلمًا، وهي 3 أضعاف عدد الأقلام مع يوسف. عدد الأقلام مع يوسف ⁦= .....⁩ أقلام",
             "points": 1,
-            "explanation": "3 × a = 18، إذن a = 18 ÷ 3 = 6.",
+            "explanation": "⁦3 × a = 18⁩، إذن ⁦a = 18 ÷ 3 = 6.⁩",
             "options": [
               "6",
               "3",
@@ -30457,9 +30457,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-9",
             "number": 9,
             "governorate": "القليوبية 2026",
-            "question": "مع ندى 6 حبات مانجو ومع سلمى 18 حبة. ما معنى ما مع سلمى بالنسبة لما مع ندى؟ يساوي ..... أمثاله",
+            "question": "مع ندى 6 حبات مانجو ومع سلمى 18 حبة. ما معنى ما مع سلمى بالنسبة لما مع ندى؟ يساوي ⁦.....⁩ أمثاله",
             "points": 1,
-            "explanation": "6 × a = 18، إذن a = 18 ÷ 6 = 3.",
+            "explanation": "⁦6 × a = 18⁩، إذن ⁦a = 18 ÷ 6 = 3.⁩",
             "options": [
               "2",
               "3",
@@ -30472,9 +30472,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-3-10",
             "number": 10,
             "governorate": "أسيوط 2026",
-            "question": "فندق من 30 طابقًا يساوي 5 أضعاف عدد طوابق المبنى المجاور له. عدد طوابق المبنى المجاور = ..... طوابق",
+            "question": "فندق من 30 طابقًا يساوي 5 أضعاف عدد طوابق المبنى المجاور له. عدد طوابق المبنى المجاور ⁦= .....⁩ طوابق",
             "points": 1,
-            "explanation": "30 = 5 × m، إذن m = 30 ÷ 5 = 6.",
+            "explanation": "⁦30 = 5 × m⁩، إذن ⁦m = 30 ÷ 5 = 6.⁩",
             "options": [
               "5",
               "25",
@@ -30486,7 +30486,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u5-l4",
       "number": "الدرس 4",
       "title": "خواص عملية الضرب",
@@ -30496,22 +30496,22 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-4-1",
           "title": "الجزء 1: خاصية الإبدال",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية الإبدال:</b> عند ضرب أي عددين بأي ترتيب فإن ناتج الضرب لا يتغير. ويمكن التحقق بالمصفوفات: 3 صفوف في كل منها 4 مربعات تعطي نفس عدد المربعات لـ 4 صفوف في كل منها 3 مربعات.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>3 × 4 = 12، و 4 × 3 = 12.</p><p>وبالتالي فإن: 3 × 4 = 4 × 3.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكّر</h4><div class=\"text-sm text-amber-800\"><p>الإبدال يغيّر ترتيب العددين ولا يغيّر الناتج.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية الإبدال:</b> عند ضرب أي عددين بأي ترتيب فإن ناتج الضرب لا يتغير. ويمكن التحقق بالمصفوفات: 3 صفوف في كل منها 4 مربعات تعطي نفس عدد المربعات لـ 4 صفوف في كل منها 3 مربعات.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>⁦3 × 4 = 12⁩، و ⁦4 × 3 = 12.⁩</p><p>وبالتالي فإن: ⁦3 × 4 = 4 × 3.⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكّر</h4><div class=\"text-sm text-amber-800\"><p>الإبدال يغيّر ترتيب العددين ولا يغيّر الناتج.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 168)",
-            "problem": "أوجد ناتج 3 × 4 و 4 × 3 باستخدام المصفوفات، ثم قارن بين الناتجين.",
+            "problem": "أوجد ناتج ⁦3 × 4⁩ و ⁦4 × 3⁩ باستخدام المصفوفات، ثم قارن بين الناتجين.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "المصفوفة الأولى: 3 صفوف في كل صف 4 مربعات، إذن 3 × 4 = 12."
+                "explanation": "المصفوفة الأولى: 3 صفوف في كل صف 4 مربعات، إذن ⁦3 × 4 = 12.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "المصفوفة الثانية: 4 صفوف في كل صف 3 مربعات، إذن 4 × 3 = 12."
+                "explanation": "المصفوفة الثانية: 4 صفوف في كل صف 3 مربعات، إذن ⁦4 × 3 = 12.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "3 × 4 = 4 × 3 = 12، وهذه خاصية الإبدال."
+                "explanation": "⁦3 × 4 = 4 × 3 = 12⁩، وهذه خاصية الإبدال."
               }
             ]
           },
@@ -30520,23 +30520,23 @@ window.CURRICULUM_DATA_AR = {
               "id": "chk-u5-4-1",
               "question": "أي مما يلي يمثل خاصية الإبدال؟",
               "options": [
-                "6 × 5 = 5 × 6",
-                "6 × 5 = 6 + 5",
-                "6 × 1 = 6",
-                "6 × 0 = 0"
+                "⁦6 × 5 = 5 × 6⁩",
+                "⁦6 × 5 = 6 + 5⁩",
+                "⁦6 × 1 = 6⁩",
+                "⁦6 × 0 = 0⁩"
               ],
               "correctIndex": 0,
-              "explanation": "في خاصية الإبدال نغيّر ترتيب العددين فيبقى الناتج نفسه: 6 × 5 = 5 × 6."
+              "explanation": "في خاصية الإبدال نغيّر ترتيب العددين فيبقى الناتج نفسه: ⁦6 × 5 = 5 × 6.⁩"
             }
           ]
         },
         {
           "id": "part-u5-4-2",
           "title": "الجزء 2: العنصر المحايد الضربي",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية العنصر المحايد الضربي:</b> عند ضرب أي عدد في 1 فإن ناتج الضرب يكون نفس العدد. أي أن <b>العنصر المحايد الضربي هو 1</b>.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>4 × 1 = 4، &nbsp; 12 × 1 = 12، &nbsp; 46 × 1 = 46.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية العنصر المحايد الضربي:</b> عند ضرب أي عدد في 1 فإن ناتج الضرب يكون نفس العدد. أي أن <b>العنصر المحايد الضربي هو 1</b>.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>⁦4 × 1 = 4⁩، &nbsp; ⁦12 × 1 = 12⁩، &nbsp; ⁦46 × 1 = 46.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 168)",
-            "problem": "أكمل مع ذكر اسم الخاصية: 46 × 1 = .....",
+            "problem": "أكمل مع ذكر اسم الخاصية: ⁦46 × 1 = .....⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
@@ -30544,14 +30544,14 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الناتج",
-                "explanation": "46 × 1 = 46، واسم الخاصية: العنصر المحايد الضربي."
+                "explanation": "⁦46 × 1 = 46⁩، واسم الخاصية: العنصر المحايد الضربي."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-4-2",
-              "question": "46 × 1 = .....",
+              "question": "⁦46 × 1 = .....⁩",
               "options": [
                 "1",
                 "47",
@@ -30559,17 +30559,17 @@ window.CURRICULUM_DATA_AR = {
                 "0"
               ],
               "correctIndex": 2,
-              "explanation": "عند ضرب أي عدد في 1 يكون الناتج نفس العدد: 46 × 1 = 46."
+              "explanation": "عند ضرب أي عدد في 1 يكون الناتج نفس العدد: ⁦46 × 1 = 46.⁩"
             }
           ]
         },
         {
           "id": "part-u5-4-3",
           "title": "الجزء 3: خاصية الضرب في صفر",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية الضرب في صفر:</b> عند ضرب أي عدد في 0 فإن ناتج الضرب يكون صفرًا (0).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>6 × 0 = 0، &nbsp; 0 × 15 = 0، &nbsp; 19 × 0 = 0.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>ناتج ضرب أي عدد في صفر يكون صفرًا وليس نفس العدد. فمثلًا: 2 × 0 = 0 وليست 2.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>خاصية الضرب في صفر:</b> عند ضرب أي عدد في 0 فإن ناتج الضرب يكون صفرًا (0).</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>⁦6 × 0 = 0⁩، &nbsp; ⁦0 × 15 = 0⁩، &nbsp; ⁦19 × 0 = 0.⁩</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>ناتج ضرب أي عدد في صفر يكون صفرًا وليس نفس العدد. فمثلًا: ⁦2 × 0 = 0⁩ وليست 2.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 168)",
-            "problem": "أكمل مع ذكر اسم الخاصية: 19 × 0 = .....",
+            "problem": "أكمل مع ذكر اسم الخاصية: ⁦19 × 0 = .....⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
@@ -30577,14 +30577,14 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الناتج",
-                "explanation": "19 × 0 = 0، واسم الخاصية: الضرب في صفر."
+                "explanation": "⁦19 × 0 = 0⁩، واسم الخاصية: الضرب في صفر."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-4-3",
-              "question": "19 × 0 = .....",
+              "question": "⁦19 × 0 = .....⁩",
               "options": [
                 "19",
                 "1",
@@ -30592,7 +30592,7 @@ window.CURRICULUM_DATA_AR = {
                 "190"
               ],
               "correctIndex": 2,
-              "explanation": "ناتج ضرب أي عدد في صفر يكون صفرًا: 19 × 0 = 0."
+              "explanation": "ناتج ضرب أي عدد في صفر يكون صفرًا: ⁦19 × 0 = 0.⁩"
             }
           ]
         }
@@ -30602,7 +30602,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u5-4-1",
-            "question": "4 × 0 = .....",
+            "question": "⁦4 × 0 = .....⁩",
             "explanation": "ناتج ضرب أي عدد في صفر يكون صفرًا.",
             "options": [
               "4",
@@ -30614,7 +30614,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-2",
-            "question": "12 × 1 = .....",
+            "question": "⁦12 × 1 = .....⁩",
             "explanation": "ضرب أي عدد في 1 يعطي نفس العدد.",
             "options": [
               "1",
@@ -30626,7 +30626,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-3",
-            "question": "1 × 758 = .....",
+            "question": "⁦1 × 758 = .....⁩",
             "explanation": "ضرب أي عدد في 1 يعطي نفس العدد.",
             "options": [
               "758",
@@ -30638,8 +30638,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-4",
-            "question": "6 × ..... = 4 × 6",
-            "explanation": "بخاصية الإبدال: 6 × 4 = 4 × 6.",
+            "question": "⁦6 × ..... = 4 × 6⁩",
+            "explanation": "بخاصية الإبدال: ⁦6 × 4 = 4 × 6.⁩",
             "options": [
               "6",
               "24",
@@ -30650,8 +30650,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-5",
-            "question": "..... × 3 = 3 × 7",
-            "explanation": "بخاصية الإبدال: 7 × 3 = 3 × 7.",
+            "question": "⁦..... × 3 = 3 × 7⁩",
+            "explanation": "بخاصية الإبدال: ⁦7 × 3 = 3 × 7.⁩",
             "options": [
               "3",
               "7",
@@ -30662,8 +30662,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-6",
-            "question": "5 × a = 7 × 5، فإن قيمة a تساوي .....",
-            "explanation": "بخاصية الإبدال: 5 × 7 = 7 × 5، إذن a = 7.",
+            "question": "⁦5 × a = 7 × 5⁩، فإن قيمة a تساوي ⁦.....⁩",
+            "explanation": "بخاصية الإبدال: ⁦5 × 7 = 7 × 5⁩، إذن ⁦a = 7.⁩",
             "options": [
               "5",
               "35",
@@ -30674,8 +30674,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-7",
-            "question": "48 × y = 0، فإن قيمة y تساوي .....",
-            "explanation": "لا يكون ناتج الضرب صفرًا إلا إذا كان أحد العاملين صفرًا، إذن y = 0.",
+            "question": "⁦48 × y = 0⁩، فإن قيمة y تساوي ⁦.....⁩",
+            "explanation": "لا يكون ناتج الضرب صفرًا إلا إذا كان أحد العاملين صفرًا، إذن ⁦y = 0.⁩",
             "options": [
               "0",
               "1",
@@ -30686,8 +30686,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-8",
-            "question": "f × 31 = 31، فإن قيمة f تساوي .....",
-            "explanation": "العنصر المحايد الضربي هو 1: 1 × 31 = 31.",
+            "question": "⁦f × 31 = 31⁩، فإن قيمة f تساوي ⁦.....⁩",
+            "explanation": "العنصر المحايد الضربي هو 1: ⁦1 × 31 = 31.⁩",
             "options": [
               "0",
               "31",
@@ -30698,7 +30698,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-9",
-            "question": "اسم الخاصية في: 75 × 0 = 0 هو .....",
+            "question": "اسم الخاصية في: ⁦75 × 0 = 0⁩ هو ⁦.....⁩",
             "explanation": "أي عدد مضروب في صفر يعطي صفرًا، وهذه خاصية الضرب في صفر.",
             "options": [
               "الإبدال",
@@ -30710,7 +30710,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-4-10",
-            "question": "اسم الخاصية في: 45 × 1 = 45 هو .....",
+            "question": "اسم الخاصية في: ⁦45 × 1 = 45⁩ هو ⁦.....⁩",
             "explanation": "أي عدد مضروب في 1 يعطي نفس العدد، وهذه خاصية العنصر المحايد الضربي.",
             "options": [
               "الإبدال",
@@ -30732,7 +30732,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-1",
             "number": 1,
             "governorate": "ص 171",
-            "question": "26 × 14 = 14 × 26 تُسمّى خاصية .....",
+            "question": "⁦26 × 14 = 14 × 26⁩ تُسمّى خاصية ⁦.....⁩",
             "points": 1,
             "explanation": "تغيير ترتيب العددين دون تغيّر الناتج هو خاصية الإبدال.",
             "options": [
@@ -30747,7 +30747,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-2",
             "number": 2,
             "governorate": "ص 171",
-            "question": "العنصر المحايد الضربي هو .....",
+            "question": "العنصر المحايد الضربي هو ⁦.....⁩",
             "points": 1,
             "explanation": "العنصر المحايد الضربي هو 1.",
             "options": [
@@ -30762,7 +30762,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-3",
             "number": 3,
             "governorate": "ص 171",
-            "question": "0 = 99 × 0 تُسمّى خاصية .....",
+            "question": "⁦0 = 99 × 0⁩ تُسمّى خاصية ⁦.....⁩",
             "points": 1,
             "explanation": "أي عدد مضروب في صفر يساوي صفرًا.",
             "options": [
@@ -30777,14 +30777,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-4",
             "number": 4,
             "governorate": "ص 171",
-            "question": "3 × 9 ..... 9 × 3: العلامة المناسبة هي",
+            "question": "⁦3 × 9 ..... 9 × 3⁩: العلامة المناسبة هي",
             "points": 1,
-            "explanation": "بخاصية الإبدال: 3 × 9 = 9 × 3.",
+            "explanation": "بخاصية الإبدال: ⁦3 × 9 = 9 × 3.⁩",
             "options": [
               ">",
               "<",
               "غير ذلك",
-              "="
+              "⁦=⁩"
             ],
             "correctIndex": 3
           },
@@ -30792,9 +30792,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-5",
             "number": 5,
             "governorate": "ص 171",
-            "question": "العنصر المحايد الضربي مضافًا إليه 9 يساوي .....",
+            "question": "العنصر المحايد الضربي مضافًا إليه 9 يساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "1 + 9 = 10.",
+            "explanation": "⁦1 + 9 = 10.⁩",
             "options": [
               "0",
               "10",
@@ -30809,12 +30809,12 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "ص 171",
             "question": "أي الجمل التالية غير صحيحة؟",
             "points": 1,
-            "explanation": "7 × 0 = 0 وليست 7.",
+            "explanation": "⁦7 × 0 = 0⁩ وليست 7.",
             "options": [
-              "7 × 0 = 7",
-              "3 × 0 = 0",
-              "5 × 1 = 1 × 5",
-              "3 × 1 = 3"
+              "⁦7 × 0 = 7⁩",
+              "⁦3 × 0 = 0⁩",
+              "⁦5 × 1 = 1 × 5⁩",
+              "⁦3 × 1 = 3⁩"
             ],
             "correctIndex": 0
           },
@@ -30822,9 +30822,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-7",
             "number": 7,
             "governorate": "ص 171",
-            "question": "العنصر المحايد الجمعي مضروبًا في العنصر المحايد الضربي يساوي .....",
+            "question": "العنصر المحايد الجمعي مضروبًا في العنصر المحايد الضربي يساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "العنصر المحايد الجمعي هو 0، والضربي هو 1، و 0 × 1 = 0.",
+            "explanation": "العنصر المحايد الجمعي هو 0، والضربي هو 1، و ⁦0 × 1 = 0.⁩",
             "options": [
               "1",
               "10",
@@ -30837,7 +30837,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-8",
             "number": 8,
             "governorate": "ص 170",
-            "question": "9,248 × 1 = .....",
+            "question": "⁦9,248 × 1 = .....⁩",
             "points": 1,
             "explanation": "أي عدد مضروب في 1 يساوي نفس العدد.",
             "options": [
@@ -30852,9 +30852,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-9",
             "number": 9,
             "governorate": "ص 172",
-            "question": "اشترى خالد 3 صناديق من الكعك، في كل صندوق 8 قطع. عدد قطع الكعك = ..... قطعة",
+            "question": "اشترى خالد 3 صناديق من الكعك، في كل صندوق 8 قطع. عدد قطع الكعك ⁦= .....⁩ قطعة",
             "points": 1,
-            "explanation": "3 × 8 = 24، وبالإبدال 8 × 3 = 24.",
+            "explanation": "⁦3 × 8 = 24⁩، وبالإبدال ⁦8 × 3 = 24.⁩",
             "options": [
               "24",
               "11",
@@ -30867,9 +30867,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-4-10",
             "number": 10,
             "governorate": "ص 172",
-            "question": "في المعادلات: a × 1 = 5 ، a × 100 = b ، b × c = 0 ، قيمة c تساوي .....",
+            "question": "في المعادلات: ⁦a × 1 = 5⁩ ، ⁦a × 100 = b⁩ ، ⁦b × c = 0⁩ ، قيمة c تساوي ⁦.....⁩",
             "points": 1,
-            "explanation": "a = 5، و b = 500، ولا يكون 500 × c = 0 إلا إذا c = 0.",
+            "explanation": "⁦a = 5⁩، و ⁦b = 500⁩، ولا يكون ⁦500 × c = 0⁩ إلا إذا ⁦c = 0.⁩",
             "options": [
               "1",
               "0",
@@ -30881,7 +30881,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u5-l5",
       "number": "الدرس 5",
       "title": "أنماط الضرب في 10 و 100 و 1,000",
@@ -30891,14 +30891,14 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-5-1",
           "title": "الجزء 1: النمط في الضرب في 10",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا استخدام حقائق الضرب والأنماط لإيجاد ناتج ضرب عدد في 10 أو 100 أو 1,000. نبدأ بحقيقة الضرب الأساسية: 1 × 5 = 5.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الضرب في 10</h4><div class=\"text-sm text-sky-800\"><p>10 × 5 = 50: نضع <b>صفرًا واحدًا</b> على يمين العدد في ناتج الضرب.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نلاحظ</h4><div class=\"text-sm text-amber-800\"><p>كل ناتج ضرب يساوي 10 أضعاف (أمثال) ناتج الضرب الذي يسبقه.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا استخدام حقائق الضرب والأنماط لإيجاد ناتج ضرب عدد في 10 أو 100 أو 1,000. نبدأ بحقيقة الضرب الأساسية: ⁦1 × 5 = 5.⁩</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الضرب في 10</h4><div class=\"text-sm text-sky-800\"><p>⁦10 × 5 = 50⁩: نضع <b>صفرًا واحدًا</b> على يمين العدد في ناتج الضرب.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نلاحظ</h4><div class=\"text-sm text-amber-800\"><p>كل ناتج ضرب يساوي 10 أضعاف (أمثال) ناتج الضرب الذي يسبقه.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 169)",
-            "problem": "أكمل: 9 × 10 = .....",
+            "problem": "أكمل: ⁦9 × 10 = .....⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "حقيقة الضرب الأساسية: 9 × 1 = 9."
+                "explanation": "حقيقة الضرب الأساسية: ⁦9 × 1 = 9.⁩"
               },
               {
                 "item": "الخطوة 2",
@@ -30906,14 +30906,14 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الناتج",
-                "explanation": "9 × 10 = 90."
+                "explanation": "⁦9 × 10 = 90.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-5-1",
-              "question": "9 × 10 = .....",
+              "question": "⁦9 × 10 = .....⁩",
               "options": [
                 "19",
                 "90",
@@ -30921,32 +30921,32 @@ window.CURRICULUM_DATA_AR = {
                 "10"
               ],
               "correctIndex": 1,
-              "explanation": "نضع صفرًا واحدًا على يمين 9: 9 × 10 = 90."
+              "explanation": "نضع صفرًا واحدًا على يمين 9: ⁦9 × 10 = 90.⁩"
             }
           ]
         },
         {
           "id": "part-u5-5-2",
           "title": "الجزء 2: الضرب في 100 و 1,000",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">النمط يستمر عند الضرب في 100 وفي 1,000.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">النمط</h4><div class=\"text-sm text-emerald-800\"><p>1 × 5 = 5</p><p>10 × 5 = 50 &nbsp; (صفر واحد)</p><p>100 × 5 = 500 &nbsp; (صفران)</p><p>1,000 × 5 = 5,000 &nbsp; (ثلاثة أصفار)</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">القاعدة</h4><div class=\"text-sm text-amber-800\"><p>عدد الأصفار في ناتج الضرب = عدد الأصفار في العدد 10 أو 100 أو 1,000 (بالإضافة إلى أصفار العدد الآخر إن وُجدت).</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">النمط يستمر عند الضرب في 100 وفي 1,000.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">النمط</h4><div class=\"text-sm text-emerald-800\"><p>⁦1 × 5 = 5⁩</p><p>⁦10 × 5 = 50⁩ &nbsp; (صفر واحد)</p><p>⁦100 × 5 = 500⁩ &nbsp; (صفران)</p><p>⁦1,000 × 5 = 5,000⁩ &nbsp; (ثلاثة أصفار)</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">القاعدة</h4><div class=\"text-sm text-amber-800\"><p>عدد الأصفار في ناتج الضرب ⁦=⁩ عدد الأصفار في العدد 10 أو 100 أو 1,000 (بالإضافة إلى أصفار العدد الآخر إن وُجدت).</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 169)",
-            "problem": "أكمل: 11 × 1,000 = .....  و  3 × 100 = .....",
+            "problem": "أكمل: ⁦11 × 1,000 = .....⁩  و  ⁦3 × 100 = .....⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "عند الضرب في 1,000 نضع ثلاثة أصفار: 11 × 1,000 = 11,000."
+                "explanation": "عند الضرب في 1,000 نضع ثلاثة أصفار: ⁦11 × 1,000 = 11,000.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "عند الضرب في 100 نضع صفرين: 3 × 100 = 300."
+                "explanation": "عند الضرب في 100 نضع صفرين: ⁦3 × 100 = 300.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-5-2",
-              "question": "11 × 1,000 = .....",
+              "question": "⁦11 × 1,000 = .....⁩",
               "options": [
                 "1,100",
                 "110,000",
@@ -30954,32 +30954,32 @@ window.CURRICULUM_DATA_AR = {
                 "1,011"
               ],
               "correctIndex": 2,
-              "explanation": "نضع ثلاثة أصفار على يمين 11: 11 × 1,000 = 11,000."
+              "explanation": "نضع ثلاثة أصفار على يمين 11: ⁦11 × 1,000 = 11,000.⁩"
             }
           ]
         },
         {
           "id": "part-u5-5-3",
           "title": "الجزء 3: إيجاد العدد المجهول باستخدام النمط",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم النمط لإيجاد العدد المجهول في معادلات الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>7 × a = 700: لأن 7 × 100 = 700 فإن a = 100.</p><p>12 × b = 120: لأن 12 × 10 = 120 فإن b = 10.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">اكتشف الخطأ</h4><div class=\"text-sm text-rose-800\"><p>يقول أحمد: 5 × 1,000 = 500. والصحيح: 5 × 1,000 = 5,000 لأننا نضع ثلاثة أصفار لا صفرين.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم النمط لإيجاد العدد المجهول في معادلات الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>⁦7 × a = 700⁩: لأن ⁦7 × 100 = 700⁩ فإن ⁦a = 100.⁩</p><p>⁦12 × b = 120⁩: لأن ⁦12 × 10 = 120⁩ فإن ⁦b = 10.⁩</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">اكتشف الخطأ</h4><div class=\"text-sm text-rose-800\"><p>يقول أحمد: ⁦5 × 1,000 = 500.⁩ والصحيح: ⁦5 × 1,000 = 5,000⁩ لأننا نضع ثلاثة أصفار لا صفرين.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 169)",
-            "problem": "إذا كان: 7 × a = 700 ، فما قيمة a؟  وإذا كان: 12 × b = 120 ، فما قيمة b؟",
+            "problem": "إذا كان: ⁦7 × a = 700⁩ ، فما قيمة a؟  وإذا كان: ⁦12 × b = 120⁩ ، فما قيمة b؟",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "لأن 7 × 100 = 700 فإن a = 100."
+                "explanation": "لأن ⁦7 × 100 = 700⁩ فإن ⁦a = 100.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "لأن 12 × 10 = 120 فإن b = 10."
+                "explanation": "لأن ⁦12 × 10 = 120⁩ فإن ⁦b = 10.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-5-3",
-              "question": "إذا كان: 7 × a = 700 فإن قيمة a = .....",
+              "question": "إذا كان: ⁦7 × a = 700⁩ فإن قيمة ⁦a = .....⁩",
               "options": [
                 "10",
                 "1,000",
@@ -30987,7 +30987,7 @@ window.CURRICULUM_DATA_AR = {
                 "100"
               ],
               "correctIndex": 3,
-              "explanation": "7 × 100 = 700، إذن a = 100."
+              "explanation": "⁦7 × 100 = 700⁩، إذن ⁦a = 100.⁩"
             }
           ]
         }
@@ -30997,7 +30997,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u5-5-1",
-            "question": "3 × 10 = .....",
+            "question": "⁦3 × 10 = .....⁩",
             "explanation": "نضع صفرًا واحدًا: 30.",
             "options": [
               "13",
@@ -31009,7 +31009,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-2",
-            "question": "10 × 22 = .....",
+            "question": "⁦10 × 22 = .....⁩",
             "explanation": "نضع صفرًا على يمين 22: 220.",
             "options": [
               "220",
@@ -31021,7 +31021,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-3",
-            "question": "100 × 4 = .....",
+            "question": "⁦100 × 4 = .....⁩",
             "explanation": "نضع صفرين على يمين 4: 400.",
             "options": [
               "104",
@@ -31033,7 +31033,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-4",
-            "question": "16 × 100 = .....",
+            "question": "⁦16 × 100 = .....⁩",
             "explanation": "نضع صفرين على يمين 16: 1,600.",
             "options": [
               "160",
@@ -31045,7 +31045,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-5",
-            "question": "8 × 1,000 = .....",
+            "question": "⁦8 × 1,000 = .....⁩",
             "explanation": "نضع ثلاثة أصفار على يمين 8: 8,000.",
             "options": [
               "8,000",
@@ -31057,7 +31057,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-6",
-            "question": "456 × 100 = .....",
+            "question": "⁦456 × 100 = .....⁩",
             "explanation": "نضع صفرين على يمين 456: 45,600.",
             "options": [
               "4,560",
@@ -31069,7 +31069,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-7",
-            "question": "523 × 10 = .....",
+            "question": "⁦523 × 10 = .....⁩",
             "explanation": "نضع صفرًا على يمين 523: 5,230.",
             "options": [
               "533",
@@ -31081,7 +31081,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-8",
-            "question": "6 × 10,000 = .....",
+            "question": "⁦6 × 10,000 = .....⁩",
             "explanation": "نضع أربعة أصفار على يمين 6: 60,000.",
             "options": [
               "6,000",
@@ -31093,8 +31093,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-9",
-            "question": "..... × 7 = 700",
-            "explanation": "7 × 100 = 700.",
+            "question": "⁦..... × 7 = 700⁩",
+            "explanation": "⁦7 × 100 = 700.⁩",
             "options": [
               "100",
               "10",
@@ -31105,8 +31105,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-5-10",
-            "question": "15 × ..... = 15,000",
-            "explanation": "15 × 1,000 = 15,000.",
+            "question": "⁦15 × ..... = 15,000⁩",
+            "explanation": "⁦15 × 1,000 = 15,000.⁩",
             "options": [
               "100",
               "10",
@@ -31127,9 +31127,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-1",
             "number": 1,
             "governorate": "ص 169",
-            "question": "9 × 10 = .....",
+            "question": "⁦9 × 10 = .....⁩",
             "points": 1,
-            "explanation": "9 × 10 = 90.",
+            "explanation": "⁦9 × 10 = 90.⁩",
             "options": [
               "19",
               "900",
@@ -31142,9 +31142,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-2",
             "number": 2,
             "governorate": "ص 169",
-            "question": "3 × 100 = .....",
+            "question": "⁦3 × 100 = .....⁩",
             "points": 1,
-            "explanation": "3 × 100 = 300.",
+            "explanation": "⁦3 × 100 = 300.⁩",
             "options": [
               "30",
               "300",
@@ -31157,7 +31157,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-3",
             "number": 3,
             "governorate": "ص 171",
-            "question": "153 × 1,000 = .....",
+            "question": "⁦153 × 1,000 = .....⁩",
             "points": 1,
             "explanation": "نضع ثلاثة أصفار على يمين 153.",
             "options": [
@@ -31172,9 +31172,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-4",
             "number": 4,
             "governorate": "ص 171",
-            "question": "قيمة المجهول في المعادلة: ..... × 8 = 8,000 هي",
+            "question": "قيمة المجهول في المعادلة: ⁦..... × 8 = 8,000⁩ هي",
             "points": 1,
-            "explanation": "1,000 × 8 = 8,000.",
+            "explanation": "⁦1,000 × 8 = 8,000.⁩",
             "options": [
               "100",
               "10",
@@ -31187,9 +31187,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-5",
             "number": 5,
             "governorate": "ص 171",
-            "question": "9 × ..... = 9,000",
+            "question": "⁦9 × ..... = 9,000⁩",
             "points": 1,
-            "explanation": "9 × 1,000 = 9,000.",
+            "explanation": "⁦9 × 1,000 = 9,000.⁩",
             "options": [
               "100",
               "1,000",
@@ -31202,9 +31202,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-6",
             "number": 6,
             "governorate": "ص 171",
-            "question": "..... × 10 = 80",
+            "question": "⁦..... × 10 = 80⁩",
             "points": 1,
-            "explanation": "8 × 10 = 80.",
+            "explanation": "⁦8 × 10 = 80.⁩",
             "options": [
               "80",
               "18",
@@ -31217,9 +31217,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-7",
             "number": 7,
             "governorate": "ص 171",
-            "question": "19 × ..... = 1,900",
+            "question": "⁦19 × ..... = 1,900⁩",
             "points": 1,
-            "explanation": "19 × 100 = 1,900.",
+            "explanation": "⁦19 × 100 = 1,900.⁩",
             "options": [
               "100",
               "10",
@@ -31232,9 +31232,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-8",
             "number": 8,
             "governorate": "ص 171",
-            "question": "35 × ..... = 3,500",
+            "question": "⁦35 × ..... = 3,500⁩",
             "points": 1,
-            "explanation": "35 × 100 = 3,500.",
+            "explanation": "⁦35 × 100 = 3,500.⁩",
             "options": [
               "10",
               "100",
@@ -31247,9 +31247,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-9",
             "number": 9,
             "governorate": "ص 172",
-            "question": "اشترى أبانوب 6 شنط، سعر الشنطة الواحدة 100 جنيه. إجمالي ما دفعه = ..... جنيه",
+            "question": "اشترى أبانوب 6 شنط، سعر الشنطة الواحدة 100 جنيه. إجمالي ما دفعه ⁦= .....⁩ جنيه",
             "points": 1,
-            "explanation": "6 × 100 = 600 جنيه.",
+            "explanation": "⁦6 × 100 = 600⁩ جنيه.",
             "options": [
               "106",
               "60",
@@ -31262,9 +31262,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-5-10",
             "number": 10,
             "governorate": "ص 172",
-            "question": "في كل خلية نحل ملكة واحدة تضع 4,000 بيضة يوميًا. إجمالي عدد البيض في 10 خلايا = ..... بيضة",
+            "question": "في كل خلية نحل ملكة واحدة تضع 4,000 بيضة يوميًا. إجمالي عدد البيض في 10 خلايا ⁦= .....⁩ بيضة",
             "points": 1,
-            "explanation": "10 × 4,000 = 40,000 بيضة.",
+            "explanation": "⁦10 × 4,000 = 40,000⁩ بيضة.",
             "options": [
               "40,000",
               "4,010",
@@ -31276,7 +31276,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u5-l6",
       "number": "الدرس 6",
       "title": "خاصية الدمج في الضرب",
@@ -31286,18 +31286,18 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-6-1",
           "title": "الجزء 1: ما هي خاصية الدمج؟",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في قطار سريع بمدينة الملاهي 6 عربات، في كل عربة صفان من الكراسي، وفي كل صف 4 أشخاص. لإيجاد عدد الأشخاص نضرب 6 × 2 × 4 بإحدى طريقتين:</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الطريقة الأولى</h4><div class=\"text-sm text-sky-800\"><p>(6 × 2) × 4 = 12 × 4 = 48.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الطريقة الثانية</h4><div class=\"text-sm text-emerald-800\"><p>6 × (2 × 4) = 6 × 8 = 48.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نستنتج</h4><div class=\"text-sm text-amber-800\"><p>عند ضرب أي 3 أعداد فإن حاصل الضرب لا يتغير بتغيير مكان الأقواس. وهذه <b>خاصية الدمج</b>.</p><p>6 × (2 × 4) = (6 × 2) × 4 = 48 شخصًا.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في قطار سريع بمدينة الملاهي 6 عربات، في كل عربة صفان من الكراسي، وفي كل صف 4 أشخاص. لإيجاد عدد الأشخاص نضرب ⁦6 × 2 × 4⁩ بإحدى طريقتين:</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الطريقة الأولى</h4><div class=\"text-sm text-sky-800\"><p>⁦(6 × 2) × 4 = 12 × 4 = 48.⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الطريقة الثانية</h4><div class=\"text-sm text-emerald-800\"><p>⁦6 × (2 × 4) = 6 × 8 = 48.⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نستنتج</h4><div class=\"text-sm text-amber-800\"><p>عند ضرب أي 3 أعداد فإن حاصل الضرب لا يتغير بتغيير مكان الأقواس. وهذه <b>خاصية الدمج</b>.</p><p>⁦6 × (2 × 4) = (6 × 2) × 4 = 48⁩ شخصًا.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 174)",
             "problem": "قطار سريع من 6 عربات، في كل عربة صفان، وفي كل صف 4 أشخاص. كم شخصًا يركب القطار؟",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نكتب العملية: 6 × 2 × 4."
+                "explanation": "نكتب العملية: ⁦6 × 2 × 4.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "الطريقة الأولى: (6 × 2) × 4 = 12 × 4 = 48. الطريقة الثانية: 6 × (2 × 4) = 6 × 8 = 48."
+                "explanation": "الطريقة الأولى: ⁦(6 × 2) × 4 = 12 × 4 = 48.⁩ الطريقة الثانية: ⁦6 × (2 × 4) = 6 × 8 = 48.⁩"
               },
               {
                 "item": "الناتج",
@@ -31308,7 +31308,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u5-6-1",
-              "question": "(2 × 5) × 3 = 2 × (5 × 3) تعبّر عن خاصية .....",
+              "question": "⁦(2 × 5) × 3 = 2 × (5 × 3)⁩ تعبّر عن خاصية ⁦.....⁩",
               "options": [
                 "الدمج",
                 "الإبدال",
@@ -31323,10 +31323,10 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-6-2",
           "title": "الجزء 2: إكمال المعادلات باستخدام الدمج",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نكمل المعادلة بنقل الأقواس إلى العددين الآخرين دون تغيير ترتيب الأعداد.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>(4 × 2) × 5 = 4 × (2 × 5).</p><p>(6 × 3) × 7 = 6 × (3 × 7).</p><p>(8 × 5) × 9 = 8 × (5 × 9) = 8 × 45.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نصيحة</h4><div class=\"text-sm text-amber-800\"><p>لتسهيل الحل ابدأ بضرب العوامل الأصغر أولًا.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نكمل المعادلة بنقل الأقواس إلى العددين الآخرين دون تغيير ترتيب الأعداد.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>⁦(4 × 2) × 5 = 4 × (2 × 5).⁩</p><p>⁦(6 × 3) × 7 = 6 × (3 × 7).⁩</p><p>⁦(8 × 5) × 9 = 8 × (5 × 9) = 8 × 45.⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نصيحة</h4><div class=\"text-sm text-amber-800\"><p>لتسهيل الحل ابدأ بضرب العوامل الأصغر أولًا.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 174)",
-            "problem": "أكمل: (6 × 3) × ..... = 6 × (3 × 7)",
+            "problem": "أكمل: ⁦(6 × 3) × ..... = 6 × (3 × 7)⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
@@ -31334,14 +31334,14 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الناتج",
-                "explanation": "العدد الناقص = 7."
+                "explanation": "العدد الناقص ⁦= 7.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-6-2",
-              "question": "(4 × 3) × 2 = 4 × ( ..... × 2 )",
+              "question": "⁦(4 × 3) × 2 = 4 × ( ..... × 2 )⁩",
               "options": [
                 "4",
                 "2",
@@ -31349,25 +31349,25 @@ window.CURRICULUM_DATA_AR = {
                 "12"
               ],
               "correctIndex": 2,
-              "explanation": "بخاصية الدمج: (4 × 3) × 2 = 4 × (3 × 2)، إذن العدد الناقص 3."
+              "explanation": "بخاصية الدمج: ⁦(4 × 3) × 2 = 4 × (3 × 2)⁩، إذن العدد الناقص 3."
             }
           ]
         },
         {
           "id": "part-u5-6-3",
           "title": "الجزء 3: استخدام الإبدال والدمج معًا",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم الإبدال لتقريب الأعداد التي يكوّن ناتج ضربها 10 أو مضاعفات 10، ثم نستخدم الدمج لضربها أولًا.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: 2 × 7 × 50</h4><div class=\"text-sm text-sky-800\"><p>2 × 7 × 50 = 7 × 50 × 2 &nbsp; (الإبدال)</p><p>= 7 × (50 × 2) &nbsp; (الدمج)</p><p>= 7 × 100 = 700.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: 6 × 3 × 5</h4><div class=\"text-sm text-emerald-800\"><p>6 × 3 × 5 = 3 × 5 × 6 = 3 × (5 × 6) = 3 × 30 = 90.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم الإبدال لتقريب الأعداد التي يكوّن ناتج ضربها 10 أو مضاعفات 10، ثم نستخدم الدمج لضربها أولًا.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: ⁦2 × 7 × 50⁩</h4><div class=\"text-sm text-sky-800\"><p>⁦2 × 7 × 50 = 7 × 50 × 2⁩ &nbsp; (الإبدال)</p><p>⁦= 7 × (50 × 2)⁩ &nbsp; (الدمج)</p><p>⁦= 7 × 100 = 700.⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: ⁦6 × 3 × 5⁩</h4><div class=\"text-sm text-emerald-800\"><p>⁦6 × 3 × 5 = 3 × 5 × 6 = 3 × (5 × 6) = 3 × 30 = 90.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 175)",
-            "problem": "باستخدام خاصيتي الإبدال والدمج أوجد: 2 × 7 × 50",
+            "problem": "باستخدام خاصيتي الإبدال والدمج أوجد: ⁦2 × 7 × 50⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "2 × 7 × 50 = 7 × 50 × 2 (الإبدال)."
+                "explanation": "⁦2 × 7 × 50 = 7 × 50 × 2 (⁩الإبدال)."
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "= 7 × (50 × 2) (الدمج) = 7 × 100."
+                "explanation": "⁦= 7 × (50 × 2) (⁩الدمج⁦) = 7 × 100.⁩"
               },
               {
                 "item": "الناتج",
@@ -31378,7 +31378,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u5-6-3",
-              "question": "ناتج 5 × 7 × 2 = .....",
+              "question": "ناتج ⁦5 × 7 × 2 = .....⁩",
               "options": [
                 "14",
                 "35",
@@ -31386,7 +31386,7 @@ window.CURRICULUM_DATA_AR = {
                 "140"
               ],
               "correctIndex": 2,
-              "explanation": "5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70."
+              "explanation": "⁦5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70.⁩"
             }
           ]
         }
@@ -31396,8 +31396,8 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u5-6-1",
-            "question": "4 × 5 × 2 = .....",
-            "explanation": "(4 × 5) × 2 = 20 × 2 = 40.",
+            "question": "⁦4 × 5 × 2 = .....⁩",
+            "explanation": "⁦(4 × 5) × 2 = 20 × 2 = 40.⁩",
             "options": [
               "40",
               "20",
@@ -31408,8 +31408,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-2",
-            "question": "6 × 3 × 2 = .....",
-            "explanation": "(6 × 3) × 2 = 18 × 2 = 36.",
+            "question": "⁦6 × 3 × 2 = .....⁩",
+            "explanation": "⁦(6 × 3) × 2 = 18 × 2 = 36.⁩",
             "options": [
               "11",
               "18",
@@ -31420,8 +31420,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-3",
-            "question": "6 × 2 × 5 = .....",
-            "explanation": "6 × (2 × 5) = 6 × 10 = 60.",
+            "question": "⁦6 × 2 × 5 = .....⁩",
+            "explanation": "⁦6 × (2 × 5) = 6 × 10 = 60.⁩",
             "options": [
               "30",
               "60",
@@ -31432,8 +31432,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-4",
-            "question": "10 × 4 × 2 = .....",
-            "explanation": "10 × (4 × 2) = 10 × 8 = 80.",
+            "question": "⁦10 × 4 × 2 = .....⁩",
+            "explanation": "⁦10 × (4 × 2) = 10 × 8 = 80.⁩",
             "options": [
               "16",
               "40",
@@ -31444,8 +31444,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-5",
-            "question": "3 × 3 × 7 = .....",
-            "explanation": "(3 × 3) × 7 = 9 × 7 = 63.",
+            "question": "⁦3 × 3 × 7 = .....⁩",
+            "explanation": "⁦(3 × 3) × 7 = 9 × 7 = 63.⁩",
             "options": [
               "63",
               "13",
@@ -31456,8 +31456,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-6",
-            "question": "12 × 2 × 5 = .....",
-            "explanation": "12 × (2 × 5) = 12 × 10 = 120.",
+            "question": "⁦12 × 2 × 5 = .....⁩",
+            "explanation": "⁦12 × (2 × 5) = 12 × 10 = 120.⁩",
             "options": [
               "24",
               "120",
@@ -31468,8 +31468,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-7",
-            "question": "4 × 3 × 7 = .....",
-            "explanation": "(4 × 3) × 7 = 12 × 7 = 84.",
+            "question": "⁦4 × 3 × 7 = .....⁩",
+            "explanation": "⁦(4 × 3) × 7 = 12 × 7 = 84.⁩",
             "options": [
               "14",
               "28",
@@ -31480,8 +31480,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-8",
-            "question": "3 × 2 × 8 = .....",
-            "explanation": "(3 × 2) × 8 = 6 × 8 = 48.",
+            "question": "⁦3 × 2 × 8 = .....⁩",
+            "explanation": "⁦(3 × 2) × 8 = 6 × 8 = 48.⁩",
             "options": [
               "13",
               "16",
@@ -31492,8 +31492,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-9",
-            "question": "3 × 4 × 5 = .....",
-            "explanation": "3 × (4 × 5) = 3 × 20 = 60.",
+            "question": "⁦3 × 4 × 5 = .....⁩",
+            "explanation": "⁦3 × (4 × 5) = 3 × 20 = 60.⁩",
             "options": [
               "60",
               "12",
@@ -31504,8 +31504,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-6-10",
-            "question": "4 × 3 × 10 = .....",
-            "explanation": "(4 × 3) × 10 = 12 × 10 = 120.",
+            "question": "⁦4 × 3 × 10 = .....⁩",
+            "explanation": "⁦(4 × 3) × 10 = 12 × 10 = 120.⁩",
             "options": [
               "12",
               "43",
@@ -31526,7 +31526,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-1",
             "number": 1,
             "governorate": "الفيوم 2026",
-            "question": "(2 × 5) × 3 = 2 × (5 × 3) تُعبّر عن خاصية .....",
+            "question": "⁦(2 × 5) × 3 = 2 × (5 × 3)⁩ تُعبّر عن خاصية ⁦.....⁩",
             "points": 1,
             "explanation": "تغيّر مكان الأقواس فقط، وهذه خاصية الدمج.",
             "options": [
@@ -31541,9 +31541,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-2",
             "number": 2,
             "governorate": "الشرقية 2026",
-            "question": "(6 × ..... ) × 4 = 6 × (2 × 4)",
+            "question": "⁦(6 × ..... ) × 4 = 6 × (2 × 4)⁩",
             "points": 1,
-            "explanation": "بخاصية الدمج: (6 × 2) × 4 = 6 × (2 × 4)، إذن العدد الناقص 2.",
+            "explanation": "بخاصية الدمج: ⁦(6 × 2) × 4 = 6 × (2 × 4)⁩، إذن العدد الناقص 2.",
             "options": [
               "2",
               "4",
@@ -31556,9 +31556,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-3",
             "number": 3,
             "governorate": "سوهاج 2026",
-            "question": "120 = ..... × 30",
+            "question": "⁦120 = ..... × 30⁩",
             "points": 1,
-            "explanation": "120 ÷ 30 = 4، لأن 4 × 30 = 120.",
+            "explanation": "⁦120 ÷ 30 = 4⁩، لأن ⁦4 × 30 = 120.⁩",
             "options": [
               "3",
               "5",
@@ -31571,9 +31571,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-4",
             "number": 4,
             "governorate": "القليوبية 2025",
-            "question": "600 × 5 = .....",
+            "question": "⁦600 × 5 = .....⁩",
             "points": 1,
-            "explanation": "6 × 5 = 30، ونضع صفرين: 3,000.",
+            "explanation": "⁦6 × 5 = 30⁩، ونضع صفرين: 3,000.",
             "options": [
               "30",
               "300",
@@ -31586,14 +31586,14 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-5",
             "number": 5,
             "governorate": "أسوان 2025",
-            "question": "(10 × 5) × 6 = .....",
+            "question": "⁦(10 × 5) × 6 = .....⁩",
             "points": 1,
-            "explanation": "10 × 5 = 50، و 50 × 6 = 300.",
+            "explanation": "⁦10 × 5 = 50⁩، و ⁦50 × 6 = 300.⁩",
             "options": [
-              "40 × 6 = 240",
-              "50 × 6 = 300",
-              "10 × 11 = 110",
-              "6 × 15 = 90"
+              "⁦40 × 6 = 240⁩",
+              "⁦50 × 6 = 300⁩",
+              "⁦10 × 11 = 110⁩",
+              "⁦6 × 15 = 90⁩"
             ],
             "correctIndex": 1
           },
@@ -31601,9 +31601,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-6",
             "number": 6,
             "governorate": "المنوفية 2025",
-            "question": "(7 × 3) × 8 = ..... × 8",
+            "question": "⁦(7 × 3) × 8 = ..... × 8⁩",
             "points": 1,
-            "explanation": "7 × 3 = 21.",
+            "explanation": "⁦7 × 3 = 21.⁩",
             "options": [
               "7",
               "12",
@@ -31620,10 +31620,10 @@ window.CURRICULUM_DATA_AR = {
             "points": 1,
             "explanation": "تغيّر مكان الأقواس فقط، وهذه خاصية الدمج.",
             "options": [
-              "(9 × 2) × 7 = 9 × (2 × 7)",
-              "0 × 15 = 0",
-              "15 × 10 = 10 × 15",
-              "28 × 1 = 28"
+              "⁦(9 × 2) × 7 = 9 × (2 × 7)⁩",
+              "⁦0 × 15 = 0⁩",
+              "⁦15 × 10 = 10 × 15⁩",
+              "⁦28 × 1 = 28⁩"
             ],
             "correctIndex": 0
           },
@@ -31631,9 +31631,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-8",
             "number": 8,
             "governorate": "الجيزة 2026",
-            "question": "استخدم خاصيتي الإبدال والدمج لإيجاد ناتج: 5 × 7 × 2 = .....",
+            "question": "استخدم خاصيتي الإبدال والدمج لإيجاد ناتج: ⁦5 × 7 × 2 = .....⁩",
             "points": 1,
-            "explanation": "5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70.",
+            "explanation": "⁦5 × 7 × 2 = 7 × (5 × 2) = 7 × 10 = 70.⁩",
             "options": [
               "14",
               "35",
@@ -31646,9 +31646,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-9",
             "number": 9,
             "governorate": "أسيوط 2025",
-            "question": "ناتج 3 × 4 × 25 باستخدام خاصية الدمج = .....",
+            "question": "ناتج ⁦3 × 4 × 25⁩ باستخدام خاصية الدمج ⁦= .....⁩",
             "points": 1,
-            "explanation": "3 × (4 × 25) = 3 × 100 = 300.",
+            "explanation": "⁦3 × (4 × 25) = 3 × 100 = 300.⁩",
             "options": [
               "300",
               "75",
@@ -31661,9 +31661,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-6-10",
             "number": 10,
             "governorate": "ص 177",
-            "question": "25 × 7 × 4 = .....",
+            "question": "⁦25 × 7 × 4 = .....⁩",
             "points": 1,
-            "explanation": "7 × (25 × 4) = 7 × 100 = 700.",
+            "explanation": "⁦7 × (25 × 4) = 7 × 100 = 700.⁩",
             "options": [
               "70",
               "700",
@@ -31675,7 +31675,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u5-l7",
       "number": "الدرس 7",
       "title": "تطبيق الأنماط في عملية الضرب",
@@ -31685,29 +31685,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u5-7-1",
           "title": "الجزء 1: الضرب بتحليل العدد وخاصية الدمج",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لإيجاد ناتج 3 × 40 نحلّل العدد 40 إلى عوامله: 40 = 4 × 10، ثم نستخدم خاصية الدمج.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الطريقة الأولى: تحليل العدد</h4><div class=\"text-sm text-sky-800\"><p>3 × 40 = 3 × 4 × 10</p><p>= (3 × 4) × 10</p><p>= 12 × 10 = 120.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لإيجاد ناتج ⁦3 × 40⁩ نحلّل العدد 40 إلى عوامله: ⁦40 = 4 × 10⁩، ثم نستخدم خاصية الدمج.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الطريقة الأولى: تحليل العدد</h4><div class=\"text-sm text-sky-800\"><p>⁦3 × 40 = 3 × 4 × 10⁩</p><p>⁦= (3 × 4) × 10⁩</p><p>⁦= 12 × 10 = 120.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 175)",
-            "problem": "أوجد ناتج: 3 × 40 باستخدام تحليل العدد 40 إلى عوامله (4 × 10).",
+            "problem": "أوجد ناتج: ⁦3 × 40⁩ باستخدام تحليل العدد 40 إلى عوامله ⁦(4 × 10).⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نحلّل 40 = 4 × 10: 3 × 4 × 10."
+                "explanation": "نحلّل ⁦40 = 4 × 10⁩: ⁦3 × 4 × 10.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "(3 × 4) × 10 = 12 × 10."
+                "explanation": "⁦(3 × 4) × 10 = 12 × 10.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "3 × 40 = 120."
+                "explanation": "⁦3 × 40 = 120.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-7-1",
-              "question": "8 × 200 = 8 × 2 × 100 = 16 × 100 = .....",
+              "question": "⁦8 × 200 = 8 × 2 × 100 = 16 × 100 = .....⁩",
               "options": [
                 "160",
                 "1,600",
@@ -31715,21 +31715,21 @@ window.CURRICULUM_DATA_AR = {
                 "1,000"
               ],
               "correctIndex": 1,
-              "explanation": "16 × 100 = 1,600."
+              "explanation": "⁦16 × 100 = 1,600.⁩"
             }
           ]
         },
         {
           "id": "part-u5-7-2",
           "title": "الجزء 2: الضرب باستخدام حقائق الضرب وأنماط 10",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">الطريقة الثانية: نضرب الأرقام غير الصفرية، ثم نُنزل الأصفار إلى الناتج.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: 3 × 40</h4><div class=\"text-sm text-emerald-800\"><p>نضرب 3 × 4 = 12، ثم نُنزل الصفر: 3 × 40 = 120.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>لا تنسَ الأصفار الموجودة في حقيقة الضرب الأساسية. فمثلًا: 5,000 × 4 = 20,000 وليس 2,000، لأن 5 × 4 = 20 ثم نُنزل ثلاثة أصفار.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">الطريقة الثانية: نضرب الأرقام غير الصفرية، ثم نُنزل الأصفار إلى الناتج.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: ⁦3 × 40⁩</h4><div class=\"text-sm text-emerald-800\"><p>نضرب ⁦3 × 4 = 12⁩، ثم نُنزل الصفر: ⁦3 × 40 = 120.⁩</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>لا تنسَ الأصفار الموجودة في حقيقة الضرب الأساسية. فمثلًا: ⁦5,000 × 4 = 20,000⁩ وليس 2,000، لأن ⁦5 × 4 = 20⁩ ثم نُنزل ثلاثة أصفار.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 175)",
-            "problem": "أوجد ناتج: 5,000 × 4",
+            "problem": "أوجد ناتج: ⁦5,000 × 4⁩",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نضرب الأرقام الأساسية: 5 × 4 = 20."
+                "explanation": "نضرب الأرقام الأساسية: ⁦5 × 4 = 20.⁩"
               },
               {
                 "item": "الخطوة 2",
@@ -31737,14 +31737,14 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الناتج",
-                "explanation": "5,000 × 4 = 20,000."
+                "explanation": "⁦5,000 × 4 = 20,000.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-7-2",
-              "question": "5,000 × 4 = .....",
+              "question": "⁦5,000 × 4 = .....⁩",
               "options": [
                 "2,000",
                 "200,000",
@@ -31752,32 +31752,32 @@ window.CURRICULUM_DATA_AR = {
                 "9,000"
               ],
               "correctIndex": 2,
-              "explanation": "5 × 4 = 20 ثم نُنزل ثلاثة أصفار: 20,000."
+              "explanation": "⁦5 × 4 = 20⁩ ثم نُنزل ثلاثة أصفار: 20,000."
             }
           ]
         },
         {
           "id": "part-u5-7-3",
           "title": "الجزء 3: عدد العشرات والمسائل الكلامية",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عدد العشرات التي تكوّن العدد 80 هو 8 لأن 80 = 8 × 10. ونستخدم الضرب في 10 و 100 و 1,000 في المسائل الكلامية.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>• 120 = 12 عشرة.</p><p>• 500 متر في اليوم لمدة 9 أيام: 500 × 9 = 4,500 متر.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكّر</h4><div class=\"text-sm text-amber-800\"><p>اضرب الأرقام الأساسية أولًا ثم أضف الأصفار.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عدد العشرات التي تكوّن العدد 80 هو 8 لأن ⁦80 = 8 × 10.⁩ ونستخدم الضرب في 10 و 100 و 1,000 في المسائل الكلامية.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>• ⁦120 = 12⁩ عشرة.</p><p>• 500 متر في اليوم لمدة 9 أيام: ⁦500 × 9 = 4,500⁩ متر.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكّر</h4><div class=\"text-sm text-amber-800\"><p>اضرب الأرقام الأساسية أولًا ثم أضف الأصفار.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 177)",
             "problem": "اكتب عدد العشرات التي تكوّن العدد 120.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "120 = 12 × 10."
+                "explanation": "⁦120 = 12 × 10.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "120 = 12 عشرة."
+                "explanation": "⁦120 = 12⁩ عشرة."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u5-7-3",
-              "question": "230 = ..... عشرة",
+              "question": "⁦230 = .....⁩ عشرة",
               "options": [
                 "2,300",
                 "23",
@@ -31785,7 +31785,7 @@ window.CURRICULUM_DATA_AR = {
                 "32"
               ],
               "correctIndex": 1,
-              "explanation": "230 = 23 × 10، أي 23 عشرة."
+              "explanation": "⁦230 = 23 × 10⁩، أي 23 عشرة."
             }
           ]
         }
@@ -31795,8 +31795,8 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u5-7-1",
-            "question": "4 × 30 = .....",
-            "explanation": "4 × 3 = 12 ثم نُنزل صفرًا: 120.",
+            "question": "⁦4 × 30 = .....⁩",
+            "explanation": "⁦4 × 3 = 12⁩ ثم نُنزل صفرًا: 120.",
             "options": [
               "120",
               "34",
@@ -31807,8 +31807,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-2",
-            "question": "8 × 600 = .....",
-            "explanation": "8 × 6 = 48 ثم نُنزل صفرين: 4,800.",
+            "question": "⁦8 × 600 = .....⁩",
+            "explanation": "⁦8 × 6 = 48⁩ ثم نُنزل صفرين: 4,800.",
             "options": [
               "480",
               "4,800",
@@ -31819,8 +31819,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-3",
-            "question": "6 × 90 = .....",
-            "explanation": "6 × 9 = 54 ثم نُنزل صفرًا: 540.",
+            "question": "⁦6 × 90 = .....⁩",
+            "explanation": "⁦6 × 9 = 54⁩ ثم نُنزل صفرًا: 540.",
             "options": [
               "54",
               "5400",
@@ -31831,8 +31831,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-4",
-            "question": "3 × 4,000 = .....",
-            "explanation": "3 × 4 = 12 ثم نُنزل ثلاثة أصفار: 12,000.",
+            "question": "⁦3 × 4,000 = .....⁩",
+            "explanation": "⁦3 × 4 = 12⁩ ثم نُنزل ثلاثة أصفار: 12,000.",
             "options": [
               "12,000",
               "1,200",
@@ -31843,8 +31843,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-5",
-            "question": "4 × 700 = .....",
-            "explanation": "4 × 7 = 28 ثم نُنزل صفرين: 2,800.",
+            "question": "⁦4 × 700 = .....⁩",
+            "explanation": "⁦4 × 7 = 28⁩ ثم نُنزل صفرين: 2,800.",
             "options": [
               "280",
               "2,800",
@@ -31855,8 +31855,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-6",
-            "question": "3,000 × 6 = .....",
-            "explanation": "3 × 6 = 18 ثم نُنزل ثلاثة أصفار: 18,000.",
+            "question": "⁦3,000 × 6 = .....⁩",
+            "explanation": "⁦3 × 6 = 18⁩ ثم نُنزل ثلاثة أصفار: 18,000.",
             "options": [
               "1,800",
               "180,000",
@@ -31867,8 +31867,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-7",
-            "question": "2 × 7,000 = .....",
-            "explanation": "2 × 7 = 14 ثم نُنزل ثلاثة أصفار: 14,000.",
+            "question": "⁦2 × 7,000 = .....⁩",
+            "explanation": "⁦2 × 7 = 14⁩ ثم نُنزل ثلاثة أصفار: 14,000.",
             "options": [
               "1,400",
               "140,000",
@@ -31879,8 +31879,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-8",
-            "question": "200 × 5 = .....",
-            "explanation": "2 × 5 = 10 ثم نُنزل صفرين: 1,000.",
+            "question": "⁦200 × 5 = .....⁩",
+            "explanation": "⁦2 × 5 = 10⁩ ثم نُنزل صفرين: 1,000.",
             "options": [
               "1,000",
               "100",
@@ -31891,8 +31891,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-9",
-            "question": "8 × 5,000 = .....",
-            "explanation": "8 × 5 = 40 ثم نُنزل ثلاثة أصفار: 40,000.",
+            "question": "⁦8 × 5,000 = .....⁩",
+            "explanation": "⁦8 × 5 = 40⁩ ثم نُنزل ثلاثة أصفار: 40,000.",
             "options": [
               "4,000",
               "40,000",
@@ -31903,8 +31903,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u5-7-10",
-            "question": "120 = ..... عشرة",
-            "explanation": "120 = 12 × 10، أي 12 عشرة.",
+            "question": "⁦120 = .....⁩ عشرة",
+            "explanation": "⁦120 = 12 × 10⁩، أي 12 عشرة.",
             "options": [
               "1",
               "2",
@@ -31925,9 +31925,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-1",
             "number": 1,
             "governorate": "الإسكندرية 2026",
-            "question": "230 = ..... عشرة",
+            "question": "⁦230 = .....⁩ عشرة",
             "points": 1,
-            "explanation": "230 = 23 × 10، أي 23 عشرة.",
+            "explanation": "⁦230 = 23 × 10⁩، أي 23 عشرة.",
             "options": [
               "2",
               "23",
@@ -31940,9 +31940,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-2",
             "number": 2,
             "governorate": "سوهاج 2025",
-            "question": "7 × 9,000 = 7 × 9 × .....",
+            "question": "⁦7 × 9,000 = 7 × 9 × .....⁩",
             "points": 1,
-            "explanation": "9,000 = 9 × 1,000.",
+            "explanation": "⁦9,000 = 9 × 1,000.⁩",
             "options": [
               "1,000",
               "10",
@@ -31955,9 +31955,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-3",
             "number": 3,
             "governorate": "بني سويف 2026",
-            "question": "اشترت هبة 5 أمتار من القماش، ثمن المتر الواحد 30 جنيهًا. ما دفعته هبة = ..... جنيهًا",
+            "question": "اشترت هبة 5 أمتار من القماش، ثمن المتر الواحد 30 جنيهًا. ما دفعته هبة ⁦= .....⁩ جنيهًا",
             "points": 1,
-            "explanation": "5 × 30 = 150 جنيهًا.",
+            "explanation": "⁦5 × 30 = 150⁩ جنيهًا.",
             "options": [
               "35",
               "105",
@@ -31970,9 +31970,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-4",
             "number": 4,
             "governorate": "القاهرة 2026",
-            "question": "سارت مريم 500 متر كل يوم لمدة 9 أيام. إجمالي المسافة = ..... متر",
+            "question": "سارت مريم 500 متر كل يوم لمدة 9 أيام. إجمالي المسافة ⁦= .....⁩ متر",
             "points": 1,
-            "explanation": "500 × 9 = 4,500 متر.",
+            "explanation": "⁦500 × 9 = 4,500⁩ متر.",
             "options": [
               "450",
               "4,500",
@@ -31985,9 +31985,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-5",
             "number": 5,
             "governorate": "أسيوط 2026",
-            "question": "اشترت ندى 100 زجاجة عصير، سعر الزجاجة الواحدة 25 جنيهًا. ما دفعته ندى = ..... جنيه",
+            "question": "اشترت ندى 100 زجاجة عصير، سعر الزجاجة الواحدة 25 جنيهًا. ما دفعته ندى ⁦= .....⁩ جنيه",
             "points": 1,
-            "explanation": "100 × 25 = 2,500 جنيه.",
+            "explanation": "⁦100 × 25 = 2,500⁩ جنيه.",
             "options": [
               "125",
               "250",
@@ -32000,9 +32000,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-6",
             "number": 6,
             "governorate": "أسوان 2026",
-            "question": "ثمن الكتاب الواحد 55 جنيهًا. ثمن 10 كتب من نفس النوع = ..... جنيه",
+            "question": "ثمن الكتاب الواحد 55 جنيهًا. ثمن 10 كتب من نفس النوع ⁦= .....⁩ جنيه",
             "points": 1,
-            "explanation": "55 × 10 = 550 جنيهًا.",
+            "explanation": "⁦55 × 10 = 550⁩ جنيهًا.",
             "options": [
               "550",
               "65",
@@ -32015,9 +32015,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-7",
             "number": 7,
             "governorate": "ص 177",
-            "question": "عمارة سكنية من 10 طوابق، في كل طابق 5 شقق، وبكل شقة 4 غرف. عدد الغرف في العمارة = ..... غرفة",
+            "question": "عمارة سكنية من 10 طوابق، في كل طابق 5 شقق، وبكل شقة 4 غرف. عدد الغرف في العمارة ⁦= .....⁩ غرفة",
             "points": 1,
-            "explanation": "10 × 5 × 4 = 10 × 20 = 200 غرفة.",
+            "explanation": "⁦10 × 5 × 4 = 10 × 20 = 200⁩ غرفة.",
             "options": [
               "20",
               "200",
@@ -32030,9 +32030,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-8",
             "number": 8,
             "governorate": "ص 177",
-            "question": "يحتوي صندوق على 300 علبة قهوة. عدد العلب في 5 صناديق مشابهة = ..... علبة",
+            "question": "يحتوي صندوق على 300 علبة قهوة. عدد العلب في 5 صناديق مشابهة ⁦= .....⁩ علبة",
             "points": 1,
-            "explanation": "300 × 5 = 1,500 علبة.",
+            "explanation": "⁦300 × 5 = 1,500⁩ علبة.",
             "options": [
               "1,500",
               "305",
@@ -32047,7 +32047,7 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "ص 177",
             "question": "أنا عدد إذا ضربتني في 4، ثم ضربت الناتج في 5 كان الناتج النهائي 120. فمن أنا؟",
             "points": 1,
-            "explanation": "4 × 5 = 20 و 120 ÷ 20 = 6.",
+            "explanation": "⁦4 × 5 = 20⁩ و ⁦120 ÷ 20 = 6.⁩",
             "options": [
               "4",
               "5",
@@ -32060,9 +32060,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u5-7-10",
             "number": 10,
             "governorate": "ص 177",
-            "question": "في مزرعة موسى 3 صفوف من أشجار التفاح، في كل صف 4 أشجار، وفي كل شجرة 100 ثمرة. عدد الثمار = ..... ثمرة",
+            "question": "في مزرعة موسى 3 صفوف من أشجار التفاح، في كل صف 4 أشجار، وفي كل شجرة 100 ثمرة. عدد الثمار ⁦= .....⁩ ثمرة",
             "points": 1,
-            "explanation": "3 × 4 × 100 = 12 × 100 = 1,200 ثمرة.",
+            "explanation": "⁦3 × 4 × 100 = 12 × 100 = 1,200⁩ ثمرة.",
             "options": [
               "120",
               "1,200",
@@ -32074,7 +32074,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u6-l1-2",
       "number": "الدرسان 1 و 2",
       "title": "عوامل الأعداد والأعداد الأولية",
@@ -32084,14 +32084,14 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u6-1-1",
           "title": "الجزء 1: ما هي عوامل العدد؟",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يريد أحمد ترتيب 12 مربعًا لتكوين مستطيل. وجد 3 طرق مختلفة للترتيب: 1 × 12 = 12، و 2 × 6 = 12، و 3 × 4 = 12. كل عدد في هذه المعادلات يسمى <b>عاملًا</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">عوامل العدد</h4><div class=\"text-sm text-sky-800\"><p>عوامل العدد هي الأعداد التي يمكن ضربها لتكوين هذا العدد.</p><p>عوامل العدد 12 هي: 1، 2، 3، 4، 6، 12.</p><p>الأزواج (1 و 12) و (2 و 6) و (3 و 4) تسمى <b>أزواج عوامل</b> العدد 12.</p></div></div><div class=\"bg-white border-2 border-emerald-200 rounded-xl p-4 text-center\"><p class=\"font-bold text-emerald-800 mb-2\">مخطط التحليل (T) للعدد 12</p><div class=\"inline-block text-center\" dir=\"ltr\"><div class=\"font-bold text-lg\">12</div><table class=\"mx-auto border-t-2 border-gray-700 text-base\"><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">1</td><td class=\"px-4 text-sky-700 font-bold\">12</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">2</td><td class=\"px-4 text-sky-700 font-bold\">6</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">3</td><td class=\"px-4 text-sky-700 font-bold\">4</td></tr></table></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>العامل المكرر يُكتب مرة واحدة فقط. عوامل العدد 16 هي: 1، 2، 4، 8، 16 (وليس 1، 2، 4، 4، 8، 16).</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يريد أحمد ترتيب 12 مربعًا لتكوين مستطيل. وجد 3 طرق مختلفة للترتيب: ⁦1 × 12 = 12⁩، و ⁦2 × 6 = 12⁩، و ⁦3 × 4 = 12.⁩ كل عدد في هذه المعادلات يسمى <b>عاملًا</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">عوامل العدد</h4><div class=\"text-sm text-sky-800\"><p>عوامل العدد هي الأعداد التي يمكن ضربها لتكوين هذا العدد.</p><p>عوامل العدد 12 هي: 1، 2، 3، 4، 6، 12.</p><p>الأزواج (1 و 12) و (2 و 6) و (3 و 4) تسمى <b>أزواج عوامل</b> العدد 12.</p></div></div><div class=\"bg-white border-2 border-emerald-200 rounded-xl p-4 text-center\"><p class=\"font-bold text-emerald-800 mb-2\">مخطط التحليل (T) للعدد 12</p><div class=\"inline-block text-center\" dir=\"ltr\"><div class=\"font-bold text-lg\">12</div><table class=\"mx-auto border-t-2 border-gray-700 text-base\"><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">1</td><td class=\"px-4 text-sky-700 font-bold\">12</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">2</td><td class=\"px-4 text-sky-700 font-bold\">6</td></tr><tr><td class=\"px-4 border-r-2 border-gray-700 text-emerald-700 font-bold\">3</td><td class=\"px-4 text-sky-700 font-bold\">4</td></tr></table></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>العامل المكرر يُكتب مرة واحدة فقط. عوامل العدد 16 هي: 1، 2، 4، 8، 16 (وليس 1، 2، 4، 4، 8، 16).</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 186)",
             "problem": "اكتب عوامل العدد 18 باستخدام شجرة العوامل ومخطط التحليل وقوس قزح.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نبحث عن أزواج الضرب: 1 × 18 = 18، و 2 × 9 = 18، و 3 × 6 = 18."
+                "explanation": "نبحث عن أزواج الضرب: ⁦1 × 18 = 18⁩، و ⁦2 × 9 = 18⁩، و ⁦3 × 6 = 18.⁩"
               },
               {
                 "item": "الخطوة 2",
@@ -32106,7 +32106,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u6-1-1",
-              "question": "عوامل العدد 15 هي .....",
+              "question": "عوامل العدد 15 هي ⁦.....⁩",
               "options": [
                 "1, 3, 5",
                 "1, 3, 5, 15",
@@ -32114,14 +32114,14 @@ window.CURRICULUM_DATA_AR = {
                 "1, 5, 15"
               ],
               "correctIndex": 1,
-              "explanation": "1 × 15 = 15 و 3 × 5 = 15، إذن العوامل: 1، 3، 5، 15."
+              "explanation": "⁦1 × 15 = 15⁩ و ⁦3 × 5 = 15⁩، إذن العوامل: 1، 3، 5، 15."
             }
           ]
         },
         {
           "id": "part-u6-1-2",
           "title": "الجزء 2: كيف نجد عوامل العدد؟ (قواعد القسمة)",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">توجد قواعد تساعدنا على معرفة هل عدد ما هو أحد عوامل عدد آخر دون إجراء القسمة.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">القواعد</h4><div class=\"text-sm text-indigo-800\"><p>• العدد <b>2</b> عامل لكل عدد زوجي (آحاده 0 أو 2 أو 4 أو 6 أو 8).</p><p>• العدد <b>3</b> عامل للعدد إذا كان مجموع أرقامه يظهر عند العد بالقفز بمقدار 3. مثال: 63 لأن 6 + 3 = 9.</p><p>• العدد <b>5</b> عامل للعدد الذي رقم آحاده 0 أو 5.</p><p>• العدد <b>6</b> عامل للعدد إذا كان زوجيًا ومجموع أرقامه يظهر عند العد بالقفز بمقدار 3. مثال: 42.</p><p>• العدد <b>9</b> عامل للعدد إذا كان مجموع أرقامه يظهر عند العد بالقفز بمقدار 9. مثال: 45 لأن 4 + 5 = 9.</p><p>• العدد <b>10</b> عامل للعدد الذي رقم آحاده 0.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>جميع الأعداد التي رقم آحادها صفر تتضمن العوامل 2 و 5 و 10.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">توجد قواعد تساعدنا على معرفة هل عدد ما هو أحد عوامل عدد آخر دون إجراء القسمة.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">القواعد</h4><div class=\"text-sm text-indigo-800\"><p>• العدد <b>2</b> عامل لكل عدد زوجي (آحاده 0 أو 2 أو 4 أو 6 أو 8).</p><p>• العدد <b>3</b> عامل للعدد إذا كان مجموع أرقامه يظهر عند العد بالقفز بمقدار 3. مثال: 63 لأن ⁦6 + 3 = 9.⁩</p><p>• العدد <b>5</b> عامل للعدد الذي رقم آحاده 0 أو 5.</p><p>• العدد <b>6</b> عامل للعدد إذا كان زوجيًا ومجموع أرقامه يظهر عند العد بالقفز بمقدار 3. مثال: 42.</p><p>• العدد <b>9</b> عامل للعدد إذا كان مجموع أرقامه يظهر عند العد بالقفز بمقدار 9. مثال: 45 لأن ⁦4 + 5 = 9.⁩</p><p>• العدد <b>10</b> عامل للعدد الذي رقم آحاده 0.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>جميع الأعداد التي رقم آحادها صفر تتضمن العوامل 2 و 5 و 10.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 187)",
             "problem": "هل العدد 6 من عوامل العدد 84؟ فسّر إجابتك.",
@@ -32132,7 +32132,7 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "مجموع أرقامه 8 + 4 = 12 ويظهر عند العد بالقفز بمقدار 3."
+                "explanation": "مجموع أرقامه ⁦8 + 4 = 12⁩ ويظهر عند العد بالقفز بمقدار 3."
               },
               {
                 "item": "الناتج",
@@ -32151,7 +32151,7 @@ window.CURRICULUM_DATA_AR = {
                 "نعم، لأن العدد 99 زوجي"
               ],
               "correctIndex": 0,
-              "explanation": "9 + 9 = 18 وهو من مضاعفات 9، إذن 9 عامل للعدد 99."
+              "explanation": "⁦9 + 9 = 18⁩ وهو من مضاعفات 9، إذن 9 عامل للعدد 99."
             }
           ]
         },
@@ -32180,7 +32180,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u6-1-3",
-              "question": "العدد 48 هو عدد .....",
+              "question": "العدد 48 هو عدد ⁦.....⁩",
               "options": [
                 "أولي",
                 "متعدد العوامل",
@@ -32188,7 +32188,7 @@ window.CURRICULUM_DATA_AR = {
                 "ليس له عوامل"
               ],
               "correctIndex": 1,
-              "explanation": "48 له أكثر من عاملين (1، 2، 3، 4، 6، 8، ...)، إذن هو متعدد العوامل."
+              "explanation": "48 له أكثر من عاملين (1، 2، 3، 4، 6، 8، ⁦...)⁩، إذن هو متعدد العوامل."
             }
           ]
         }
@@ -32198,8 +32198,8 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u6-1-1",
-            "question": "عوامل العدد 12 هي .....",
-            "explanation": "1×12 و 2×6 و 3×4، إذن العوامل: 1، 2، 3، 4، 6، 12.",
+            "question": "عوامل العدد 12 هي ⁦.....⁩",
+            "explanation": "⁦1×12⁩ و ⁦2×6⁩ و ⁦3×4⁩، إذن العوامل: 1، 2، 3، 4، 6، 12.",
             "options": [
               "1, 2, 3, 4, 6, 12",
               "1, 2, 3, 6, 12",
@@ -32210,7 +32210,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-1-2",
-            "question": "عدد عوامل العدد 16 =",
+            "question": "عدد عوامل العدد ⁦16 =⁩",
             "explanation": "عوامل 16: 1، 2، 4، 8، 16 (العامل 4 يُكتب مرة واحدة).",
             "options": [
               "4",
@@ -32223,7 +32223,7 @@ window.CURRICULUM_DATA_AR = {
           {
             "id": "fp-u6-1-3",
             "question": "أي مما يلي من عوامل العدد 20؟",
-            "explanation": "4 × 5 = 20.",
+            "explanation": "⁦4 × 5 = 20.⁩",
             "options": [
               "3",
               "4",
@@ -32235,7 +32235,7 @@ window.CURRICULUM_DATA_AR = {
           {
             "id": "fp-u6-1-4",
             "question": "أي مما يلي من عوامل العدد 45؟",
-            "explanation": "9 × 5 = 45.",
+            "explanation": "⁦9 × 5 = 45.⁩",
             "options": [
               "2",
               "4",
@@ -32246,7 +32246,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-1-5",
-            "question": "العدد 6 من عوامل العدد .....",
+            "question": "العدد 6 من عوامل العدد ⁦.....⁩",
             "explanation": "84 زوجي ومجموع أرقامه 12 يظهر عند العد بالقفز بمقدار 3.",
             "options": [
               "25",
@@ -32270,7 +32270,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-1-7",
-            "question": "أصغر عدد أولي فردي هو .....",
+            "question": "أصغر عدد أولي فردي هو ⁦.....⁩",
             "explanation": "أصغر عدد أولي هو 2 وهو زوجي، وأصغر عدد أولي فردي هو 3.",
             "options": [
               "3",
@@ -32295,7 +32295,7 @@ window.CURRICULUM_DATA_AR = {
           {
             "id": "fp-u6-1-9",
             "question": "أي مما يلي زوج من أزواج عوامل العدد 12؟",
-            "explanation": "3 × 4 = 12.",
+            "explanation": "⁦3 × 4 = 12.⁩",
             "options": [
               "3 و 4",
               "2 و 5",
@@ -32306,7 +32306,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-1-10",
-            "question": "العدد الأولي الزوجي الوحيد هو .....",
+            "question": "العدد الأولي الزوجي الوحيد هو ⁦.....⁩",
             "explanation": "العدد 2 هو الأولي الزوجي الوحيد.",
             "options": [
               "1",
@@ -32328,9 +32328,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-1",
             "number": 1,
             "governorate": "البحيرة 2026",
-            "question": "الأعداد: 1، 2، 5، 10 هي عوامل العدد .....",
+            "question": "الأعداد: 1، 2، 5، 10 هي عوامل العدد ⁦.....⁩",
             "points": 1,
-            "explanation": "1 × 10 و 2 × 5 تعطي العدد 10، إذن العوامل هي عوامل العدد 10.",
+            "explanation": "⁦1 × 10⁩ و ⁦2 × 5⁩ تعطي العدد 10، إذن العوامل هي عوامل العدد 10.",
             "options": [
               "10",
               "13",
@@ -32343,9 +32343,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-2",
             "number": 2,
             "governorate": "القاهرة 2026",
-            "question": "العدد ..... من عوامل العدد 21",
+            "question": "العدد ⁦.....⁩ من عوامل العدد 21",
             "points": 1,
-            "explanation": "3 × 7 = 21.",
+            "explanation": "⁦3 × 7 = 21.⁩",
             "options": [
               "2",
               "3",
@@ -32358,7 +32358,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-3",
             "number": 3,
             "governorate": "الغربية 2026",
-            "question": "أصغر عدد أولي مُكوَّن من رقمين هو .....",
+            "question": "أصغر عدد أولي مُكوَّن من رقمين هو ⁦.....⁩",
             "points": 1,
             "explanation": "10 له عوامل كثيرة، و 11 أصغر عدد أولي من رقمين.",
             "options": [
@@ -32373,7 +32373,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-4",
             "number": 4,
             "governorate": "بني سويف 2026",
-            "question": "العدد 4 ليس من عوامل العدد .....",
+            "question": "العدد 4 ليس من عوامل العدد ⁦.....⁩",
             "points": 1,
             "explanation": "25 فردي ولا يقبل القسمة على 4، أما 8 و 12 و 16 فتقبل.",
             "options": [
@@ -32388,7 +32388,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-5",
             "number": 5,
             "governorate": "أسيوط 2025",
-            "question": "العدد 13 له ..... فقط",
+            "question": "العدد 13 له ⁦.....⁩ فقط",
             "points": 1,
             "explanation": "13 عدد أولي، عاملاه 1 و 13.",
             "options": [
@@ -32403,7 +32403,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-6",
             "number": 6,
             "governorate": "المنيا 2026",
-            "question": "العدد ..... متعدد العوامل",
+            "question": "العدد ⁦.....⁩ متعدد العوامل",
             "points": 1,
             "explanation": "12 له عوامل: 1، 2، 3، 4، 6، 12، أما 17 و 13 و 11 فأولية.",
             "options": [
@@ -32418,7 +32418,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-7",
             "number": 7,
             "governorate": "الدقهلية 2026",
-            "question": "كل مما يلي يمثل عددًا أوليًا ما عدا .....",
+            "question": "كل مما يلي يمثل عددًا أوليًا ما عدا ⁦.....⁩",
             "points": 1,
             "explanation": "24 له عوامل كثيرة، أما 19 و 17 و 13 فأولية.",
             "options": [
@@ -32433,7 +32433,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-8",
             "number": 8,
             "governorate": "الفيوم 2026",
-            "question": "العدد الأولي والزوجي الوحيد هو .....",
+            "question": "العدد الأولي والزوجي الوحيد هو ⁦.....⁩",
             "points": 1,
             "explanation": "العدد 2 هو الأولي الزوجي الوحيد.",
             "options": [
@@ -32448,7 +32448,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-1-9",
             "number": 9,
             "governorate": "الغربية 2026",
-            "question": "العدد الأولي المحصور بين العددين 12 و 16 هو .....",
+            "question": "العدد الأولي المحصور بين العددين 12 و 16 هو ⁦.....⁩",
             "points": 1,
             "explanation": "14 و 15 ليسا أوليين، و 17 خارج المدى، إذن 13.",
             "options": [
@@ -32465,7 +32465,7 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "الدقهلية 2026",
             "question": "أي مما يلي لا يُعتبر من أزواج عوامل العدد 12؟",
             "points": 1,
-            "explanation": "3 × 5 = 15 وليس 12.",
+            "explanation": "⁦3 × 5 = 15⁩ وليس 12.",
             "options": [
               "2، 6",
               "1، 12",
@@ -32477,7 +32477,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u6-l3",
       "number": "الدرس 3",
       "title": "العامل المشترك الأكبر (ع.م.أ)",
@@ -32509,7 +32509,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u6-3-1",
-              "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 6 و 8 هو .....",
+              "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 6 و 8 هو ⁦.....⁩",
               "options": [
                 "1",
                 "2",
@@ -32524,29 +32524,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u6-3-2",
           "title": "الجزء 2: ملاحظات مهمة على (ع.م.أ)",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">من الأمثلة السابقة نلاحظ ما يلي:</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>• العامل المشترك لجميع الأعداد هو <b>1</b>.</p><p>• (ع.م.أ) بين أي عددين أوليين هو 1، مثل العددين 19 و 23.</p><p>• إذا كان أحد العددين عاملًا للآخر فإن (ع.م.أ) هو العدد الأصغر، مثل 11 و 22: (ع.م.أ) = 11.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-violet-800\"><p>• 21 و 35: عوامل 21 هي 1، 3، 7، 21 وعوامل 35 هي 1، 5، 7، 35، إذن (ع.م.أ) = 7.</p><p>• 11 و 22: (ع.م.أ) = 11.</p><p>• 19 و 23: (ع.م.أ) = 1.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">من الأمثلة السابقة نلاحظ ما يلي:</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>• العامل المشترك لجميع الأعداد هو <b>1</b>.</p><p>• (ع.م.أ) بين أي عددين أوليين هو 1، مثل العددين 19 و 23.</p><p>• إذا كان أحد العددين عاملًا للآخر فإن (ع.م.أ) هو العدد الأصغر، مثل 11 و 22: (ع.م.أ⁦) = 11.⁩</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-violet-800\"><p>• 21 و 35: عوامل 21 هي 1، 3، 7، 21 وعوامل 35 هي 1، 5، 7، 35، إذن (ع.م.أ⁦) = 7.⁩</p><p>• 11 و 22: (ع.م.أ⁦) = 11.⁩</p><p>• 19 و 23: (ع.م.أ⁦) = 1.⁩</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 192)",
             "problem": "اكتب عوامل كل عدد، ثم حدد (ع.م.أ) لكل زوج: (21، 35) و (11، 22) و (19، 23).",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "21 و 35: العوامل المشتركة 1 و 7، إذن (ع.م.أ) = 7."
+                "explanation": "21 و 35: العوامل المشتركة 1 و 7، إذن (ع.م.أ⁦) = 7.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "11 و 22: العوامل المشتركة 1 و 11، إذن (ع.م.أ) = 11."
+                "explanation": "11 و 22: العوامل المشتركة 1 و 11، إذن (ع.م.أ⁦) = 11.⁩"
               },
               {
                 "item": "الناتج",
-                "explanation": "19 و 23: العامل المشترك 1 فقط، إذن (ع.م.أ) = 1."
+                "explanation": "19 و 23: العامل المشترك 1 فقط، إذن (ع.م.أ⁦) = 1.⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u6-3-2",
-              "question": "العامل المشترك الأكبر للعددين 3 و 9 هو .....",
+              "question": "العامل المشترك الأكبر للعددين 3 و 9 هو ⁦.....⁩",
               "options": [
                 "1",
                 "3",
@@ -32561,29 +32561,29 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u6-3-3",
           "title": "الجزء 3: تطبيقات حياتية على (ع.م.أ)",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم (ع.م.أ) لتقسيم أشياء إلى مجموعات متساوية بأكبر عدد ممكن.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مسألة</h4><div class=\"text-sm text-emerald-800\"><p>لدى تاجر 18 كجم من البرتقال و 27 كجم من التفاح، ويريد وضع كل نوع في أكياس لها نفس الكتلة.</p><p>(ع.م.أ) للعددين 18 و 27 هو 9، إذن أكبر عدد من الأكياس لكل نوع = 9 أكياس.</p><p>البرتقال في كل كيس: 18 ÷ 9 = 2 كجم.</p><p>التفاح في كل كيس: 27 ÷ 9 = 3 كجم.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم (ع.م.أ) لتقسيم أشياء إلى مجموعات متساوية بأكبر عدد ممكن.</p><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مسألة</h4><div class=\"text-sm text-emerald-800\"><p>لدى تاجر 18 كجم من البرتقال و 27 كجم من التفاح، ويريد وضع كل نوع في أكياس لها نفس الكتلة.</p><p>(ع.م.أ) للعددين 18 و 27 هو 9، إذن أكبر عدد من الأكياس لكل نوع ⁦= 9⁩ أكياس.</p><p>البرتقال في كل كيس: ⁦18 ÷ 9 = 2⁩ كجم.</p><p>التفاح في كل كيس: ⁦27 ÷ 9 = 3⁩ كجم.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 193)",
             "problem": "لدى تاجر 18 كجم من البرتقال و 27 كجم من التفاح، يريد تقسيمهما في أكياس لها نفس الكتلة. ما أكبر عدد من الأكياس؟ وما كتلة البرتقال والتفاح في كل كيس؟",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "(ع.م.أ) للعددين 18 و 27 هو 9، إذن أكبر عدد من الأكياس = 9."
+                "explanation": "(ع.م.أ) للعددين 18 و 27 هو 9، إذن أكبر عدد من الأكياس ⁦= 9.⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "البرتقال في كل كيس: 18 ÷ 9 = 2 كجم."
+                "explanation": "البرتقال في كل كيس: ⁦18 ÷ 9 = 2⁩ كجم."
               },
               {
                 "item": "الناتج",
-                "explanation": "التفاح في كل كيس: 27 ÷ 9 = 3 كجم."
+                "explanation": "التفاح في كل كيس: ⁦27 ÷ 9 = 3⁩ كجم."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u6-3-3",
-              "question": "لدى شيرين 25 كرة زرقاء و 15 كرة حمراء، وتريد وضعها في صناديق بحيث يحتوي كل صندوق على نفس العدد من الكرات. أكبر عدد من الصناديق يمكن أن تكونه هو .....",
+              "question": "لدى شيرين 25 كرة زرقاء و 15 كرة حمراء، وتريد وضعها في صناديق بحيث يحتوي كل صندوق على نفس العدد من الكرات. أكبر عدد من الصناديق يمكن أن تكونه هو ⁦.....⁩",
               "options": [
                 "3",
                 "5",
@@ -32591,7 +32591,7 @@ window.CURRICULUM_DATA_AR = {
                 "15"
               ],
               "correctIndex": 1,
-              "explanation": "(ع.م.أ) للعددين 25 و 15 هو 5، إذن أكبر عدد من الصناديق = 5."
+              "explanation": "(ع.م.أ) للعددين 25 و 15 هو 5، إذن أكبر عدد من الصناديق ⁦= 5.⁩"
             }
           ]
         }
@@ -32601,7 +32601,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u6-3-1",
-            "question": "من العوامل المشتركة للعددين 10 و 20 العدد .....",
+            "question": "من العوامل المشتركة للعددين 10 و 20 العدد ⁦.....⁩",
             "explanation": "5 عامل للعدد 10 وللعدد 20.",
             "options": [
               "3",
@@ -32613,8 +32613,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-2",
-            "question": "(ع.م.أ) للعددين 3 و 9 هو .....",
-            "explanation": "3 عامل للعدد 9، إذن (ع.م.أ) = 3.",
+            "question": "(ع.م.أ) للعددين 3 و 9 هو ⁦.....⁩",
+            "explanation": "3 عامل للعدد 9، إذن (ع.م.أ⁦) = 3.⁩",
             "options": [
               "1",
               "3",
@@ -32625,7 +32625,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-3",
-            "question": "العامل المشترك لجميع الأعداد هو .....",
+            "question": "العامل المشترك لجميع الأعداد هو ⁦.....⁩",
             "explanation": "العدد 1 عامل لجميع الأعداد.",
             "options": [
               "0",
@@ -32637,7 +32637,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-4",
-            "question": "(ع.م.أ) للعددين 6 و 8 هو .....",
+            "question": "(ع.م.أ) للعددين 6 و 8 هو ⁦.....⁩",
             "explanation": "العوامل المشتركة: 1 و 2، وأكبرها 2.",
             "options": [
               "1",
@@ -32649,8 +32649,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-5",
-            "question": "(ع.م.أ) للعددين 11 و 23 هو .....",
-            "explanation": "11 و 23 عددان أوليان، إذن (ع.م.أ) = 1.",
+            "question": "(ع.م.أ) للعددين 11 و 23 هو ⁦.....⁩",
+            "explanation": "11 و 23 عددان أوليان، إذن (ع.م.أ⁦) = 1.⁩",
             "options": [
               "11",
               "23",
@@ -32661,7 +32661,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-6",
-            "question": "(ع.م.أ) للعددين 24 و 40 هو .....",
+            "question": "(ع.م.أ) للعددين 24 و 40 هو ⁦.....⁩",
             "explanation": "العوامل المشتركة: 1، 2، 4، 8.",
             "options": [
               "4",
@@ -32673,8 +32673,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-7",
-            "question": "(ع.م.أ) للعددين 6 و 18 هو .....",
-            "explanation": "6 عامل للعدد 18، إذن (ع.م.أ) = 6.",
+            "question": "(ع.م.أ) للعددين 6 و 18 هو ⁦.....⁩",
+            "explanation": "6 عامل للعدد 18، إذن (ع.م.أ⁦) = 6.⁩",
             "options": [
               "6",
               "3",
@@ -32685,8 +32685,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-8",
-            "question": "(ع.م.أ) للعددين 20 و 40 هو .....",
-            "explanation": "20 عامل للعدد 40، إذن (ع.م.أ) = 20.",
+            "question": "(ع.م.أ) للعددين 20 و 40 هو ⁦.....⁩",
+            "explanation": "20 عامل للعدد 40، إذن (ع.م.أ⁦) = 20.⁩",
             "options": [
               "10",
               "20",
@@ -32697,7 +32697,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-9",
-            "question": "(ع.م.أ) للعددين 9 و 27 هو .....",
+            "question": "(ع.م.أ) للعددين 9 و 27 هو ⁦.....⁩",
             "explanation": "9 عامل للعدد 27.",
             "options": [
               "3",
@@ -32709,7 +32709,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-3-10",
-            "question": "(ع.م.أ) للعددين 7 و 49 هو .....",
+            "question": "(ع.م.أ) للعددين 7 و 49 هو ⁦.....⁩",
             "explanation": "7 عامل للعدد 49.",
             "options": [
               "1",
@@ -32731,7 +32731,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-1",
             "number": 1,
             "governorate": "الجيزة 2026",
-            "question": "العامل المشترك لجميع الأعداد هو .....",
+            "question": "العامل المشترك لجميع الأعداد هو ⁦.....⁩",
             "points": 1,
             "explanation": "العدد 1 عامل لجميع الأعداد.",
             "options": [
@@ -32746,9 +32746,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-2",
             "number": 2,
             "governorate": "القاهرة 2026",
-            "question": "العامل المشترك الأكبر للعددين 12 و 6 هو .....",
+            "question": "العامل المشترك الأكبر للعددين 12 و 6 هو ⁦.....⁩",
             "points": 1,
-            "explanation": "6 عامل للعدد 12، إذن (ع.م.أ) = 6.",
+            "explanation": "6 عامل للعدد 12، إذن (ع.م.أ⁦) = 6.⁩",
             "options": [
               "2",
               "3",
@@ -32761,7 +32761,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-3",
             "number": 3,
             "governorate": "الجيزة 2026",
-            "question": "(ع.م.أ) للعددين 15 و 25 هو .....",
+            "question": "(ع.م.أ) للعددين 15 و 25 هو ⁦.....⁩",
             "points": 1,
             "explanation": "عوامل 15: 1، 3، 5، 15 وعوامل 25: 1، 5، 25، إذن 5.",
             "options": [
@@ -32776,7 +32776,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-4",
             "number": 4,
             "governorate": "الغربية 2026",
-            "question": "العدد ..... عامل مشترك للعددين 18 و 24",
+            "question": "العدد ⁦.....⁩ عامل مشترك للعددين 18 و 24",
             "points": 1,
             "explanation": "6 عامل للعدد 18 وللعدد 24.",
             "options": [
@@ -32791,9 +32791,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-5",
             "number": 5,
             "governorate": "القليوبية 2025",
-            "question": "العامل المشترك الأكبر للعددين 50 و 70 هو .....",
+            "question": "العامل المشترك الأكبر للعددين 50 و 70 هو ⁦.....⁩",
             "points": 1,
-            "explanation": "10 × 5 = 50 و 10 × 7 = 70.",
+            "explanation": "⁦10 × 5 = 50⁩ و ⁦10 × 7 = 70.⁩",
             "options": [
               "2",
               "5",
@@ -32806,9 +32806,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-6",
             "number": 6,
             "governorate": "أسيوط 2026",
-            "question": "العدد ..... عامل مشترك للعددين 12 و 21",
+            "question": "العدد ⁦.....⁩ عامل مشترك للعددين 12 و 21",
             "points": 1,
-            "explanation": "3 × 4 = 12 و 3 × 7 = 21.",
+            "explanation": "⁦3 × 4 = 12⁩ و ⁦3 × 7 = 21.⁩",
             "options": [
               "2",
               "3",
@@ -32821,9 +32821,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-7",
             "number": 7,
             "governorate": "القليوبية 2026",
-            "question": "(ع.م.أ) للعددين 45 و 54 هو .....",
+            "question": "(ع.م.أ) للعددين 45 و 54 هو ⁦.....⁩",
             "points": 1,
-            "explanation": "9 × 5 = 45 و 9 × 6 = 54.",
+            "explanation": "⁦9 × 5 = 45⁩ و ⁦9 × 6 = 54.⁩",
             "options": [
               "3",
               "6",
@@ -32836,9 +32836,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-8",
             "number": 8,
             "governorate": "السويس 2026",
-            "question": "العامل المشترك الأكبر للعددين 21 و 14 هو .....",
+            "question": "العامل المشترك الأكبر للعددين 21 و 14 هو ⁦.....⁩",
             "points": 1,
-            "explanation": "7 × 3 = 21 و 7 × 2 = 14.",
+            "explanation": "⁦7 × 3 = 21⁩ و ⁦7 × 2 = 14.⁩",
             "options": [
               "1",
               "7",
@@ -32851,7 +32851,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-9",
             "number": 9,
             "governorate": "الغربية 2026",
-            "question": "(ع.م.أ) للعددين 18 و 30 هو .....",
+            "question": "(ع.م.أ) للعددين 18 و 30 هو ⁦.....⁩",
             "points": 1,
             "explanation": "العوامل المشتركة: 1، 2، 3، 6، وأكبرها 6.",
             "options": [
@@ -32866,7 +32866,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-3-10",
             "number": 10,
             "governorate": "القاهرة 2026",
-            "question": "(ع.م.أ) للعددين 15 و 20 هو .....",
+            "question": "(ع.م.أ) للعددين 15 و 20 هو ⁦.....⁩",
             "points": 1,
             "explanation": "عوامل 15: 1، 3، 5، 15 وعوامل 20: 1، 2، 4، 5، 10، 20، إذن 5.",
             "options": [
@@ -32880,7 +32880,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u6-l4-5",
       "number": "الدرسان 4 و 5",
       "title": "مضاعفات الأعداد والمضاعفات المشتركة",
@@ -32890,7 +32890,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u6-4-1",
           "title": "الجزء 1: ما هي مضاعفات العدد؟",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>مضاعف العدد</b> هو ناتج ضرب هذا العدد في أي عدد صحيح آخر مثل: 0، 1، 2، 3، ...</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">باستخدام حقائق الضرب</h4><div class=\"text-sm text-sky-800\"><p>نحصل على مضاعفات العدد 4 بضربه في 0، 1، 2، 3، 4، 5، ...</p><p>4 × 0 = 0، 4 × 1 = 4، 4 × 2 = 8، 4 × 3 = 12، 4 × 4 = 16، 4 × 5 = 20</p><p>مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">باستخدام العد بالقفز على خط الأعداد</h4><div class=\"text-sm text-emerald-800\"><p>نعدّ بالقفز بمقدار 4 على خط الأعداد بدءًا من الصفر: 0، 4، 8، 12، 16، 20، ...</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">انتبه</h4><div class=\"text-sm text-amber-800\"><p>الصفر هو مضاعف لجميع الأعداد، لذلك يجب مراعاته عند تحديد مضاعفات أي عدد بأي طريقة.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>مضاعف العدد</b> هو ناتج ضرب هذا العدد في أي عدد صحيح آخر مثل: 0، 1، 2، 3، ⁦...⁩</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">باستخدام حقائق الضرب</h4><div class=\"text-sm text-sky-800\"><p>نحصل على مضاعفات العدد 4 بضربه في 0، 1، 2، 3، 4، 5، ⁦...⁩</p><p>⁦4 × 0 = 0⁩، ⁦4 × 1 = 4⁩، ⁦4 × 2 = 8⁩، ⁦4 × 3 = 12⁩، ⁦4 × 4 = 16⁩، ⁦4 × 5 = 20⁩</p><p>مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ⁦...⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">باستخدام العد بالقفز على خط الأعداد</h4><div class=\"text-sm text-emerald-800\"><p>نعدّ بالقفز بمقدار 4 على خط الأعداد بدءًا من الصفر: 0، 4، 8، 12، 16، 20، ⁦...⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">انتبه</h4><div class=\"text-sm text-amber-800\"><p>الصفر هو مضاعف لجميع الأعداد، لذلك يجب مراعاته عند تحديد مضاعفات أي عدد بأي طريقة.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 198)",
             "problem": "أوجد مضاعفات العدد 4 باستخدام حقائق الضرب وخط الأعداد.",
@@ -32905,36 +32905,36 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الناتج",
-                "explanation": "مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ..."
+                "explanation": "مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ⁦...⁩"
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u6-4-1",
-              "question": "مضاعفات العدد 4 هي .....",
+              "question": "مضاعفات العدد 4 هي ⁦.....⁩",
               "options": [
-                "0, 4, 8, 12, 16, ...",
-                "4, 8, 12, 16, ...",
-                "0, 2, 4, 6, 8, ...",
-                "1, 4, 9, 16, ..."
+                "⁦0, 4, 8, 12, 16, ...⁩",
+                "⁦4, 8, 12, 16, ...⁩",
+                "⁦0, 2, 4, 6, 8, ...⁩",
+                "⁦1, 4, 9, 16, ...⁩"
               ],
               "correctIndex": 0,
-              "explanation": "نضرب 4 في 0 و 1 و 2 و 3 ...، فنحصل على 0، 4، 8، 12، 16."
+              "explanation": "نضرب 4 في 0 و 1 و 2 و ⁦3 ...⁩، فنحصل على 0، 4، 8، 12، 16."
             }
           ]
         },
         {
           "id": "part-u6-4-2",
           "title": "الجزء 2: مضاعفات العدد باستخدام مخطط المئة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا أيضًا إيجاد مضاعفات العدد بالعد بالقفز على مخطط المئة بدءًا من الواحد. وفيما يلي أمثلة على تحديد مضاعفات الأعداد.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">مخطط المئة</h4><div class=\"text-sm text-violet-800\"><p>نعدّ بالقفز بمقدار 4 بدءًا من الواحد على مخطط المئة، فنلون الأعداد: 4، 8، 12، 16، 20، ...</p><p>وبالتالي مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>• 3 مضاعفات للعدد 7: 7 × 0 = 0، 7 × 1 = 7، 7 × 2 = 14. إذن: 0، 7، 14 (توجد إجابات أخرى).</p><p>• مضاعفات العدد 5 الأقل من 25: 0، 5، 10، 15، 20.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا أيضًا إيجاد مضاعفات العدد بالعد بالقفز على مخطط المئة بدءًا من الواحد. وفيما يلي أمثلة على تحديد مضاعفات الأعداد.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">مخطط المئة</h4><div class=\"text-sm text-violet-800\"><p>نعدّ بالقفز بمقدار 4 بدءًا من الواحد على مخطط المئة، فنلون الأعداد: 4، 8، 12، 16، 20، ⁦...⁩</p><p>وبالتالي مضاعفات العدد 4 هي: 0، 4، 8، 12، 16، 20، ⁦...⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>• 3 مضاعفات للعدد 7: ⁦7 × 0 = 0⁩، ⁦7 × 1 = 7⁩، ⁦7 × 2 = 14.⁩ إذن: 0، 7، 14 (توجد إجابات أخرى).</p><p>• مضاعفات العدد 5 الأقل من 25: 0، 5، 10، 15، 20.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 199)",
             "problem": "أوجد: (أ) 3 مضاعفات للعدد 7. (ب) مضاعفات العدد 5 الأقل من 25.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "(أ) 7 × 0 = 0، 7 × 1 = 7، 7 × 2 = 14."
+                "explanation": "(أ⁦) 7 × 0 = 0⁩، ⁦7 × 1 = 7⁩، ⁦7 × 2 = 14.⁩"
               },
               {
                 "item": "الخطوة 2",
@@ -32942,14 +32942,14 @@ window.CURRICULUM_DATA_AR = {
               },
               {
                 "item": "الناتج",
-                "explanation": "(ب) 5 × 0 = 0، 5 × 1 = 5، 5 × 2 = 10، 5 × 3 = 15، 5 × 4 = 20، فمضاعفات 5 الأقل من 25 هي: 0، 5، 10، 15، 20."
+                "explanation": "(ب⁦) 5 × 0 = 0⁩، ⁦5 × 1 = 5⁩، ⁦5 × 2 = 10⁩، ⁦5 × 3 = 15⁩، ⁦5 × 4 = 20⁩، فمضاعفات 5 الأقل من 25 هي: 0، 5، 10، 15، 20."
               }
             ]
           },
           "immediateCheck": [
             {
               "id": "chk-u6-4-2",
-              "question": "العدد 35 من مضاعفات العدد .....",
+              "question": "العدد 35 من مضاعفات العدد ⁦.....⁩",
               "options": [
                 "2",
                 "3",
@@ -32957,25 +32957,25 @@ window.CURRICULUM_DATA_AR = {
                 "9"
               ],
               "correctIndex": 2,
-              "explanation": "5 × 7 = 35، إذن 35 من مضاعفات العدد 5."
+              "explanation": "⁦5 × 7 = 35⁩، إذن 35 من مضاعفات العدد 5."
             }
           ]
         },
         {
           "id": "part-u6-4-3",
           "title": "الجزء 3: المضاعفات المشتركة",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>المضاعفات المشتركة</b> هي المضاعفات الموجودة في العددين معًا.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: العددان 2 و 3</h4><div class=\"text-sm text-sky-800\"><p>مضاعفات العدد 2: 0، 2، 4، 6، 8، 10، 12، 14، 16، 18، ...</p><p>مضاعفات العدد 3: 0، 3، 6، 9، 12، 15، 18، 21، ...</p><p>المضاعفات المشتركة للعددين 2 و 3 هي: 0، 6، 12، 18، ...</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">العد بالقفز على خط الأعداد</h4><div class=\"text-sm text-emerald-800\"><p>نقفز بمقدار 2 ثم بمقدار 3، ونحدد الأعداد التي ظهرت معًا: 0، 6، 12، 18، ...</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">طريقة مختصرة</h4><div class=\"text-sm text-amber-800\"><p>لإيجاد أحد المضاعفات المشتركة لعددين نضرب العددين معًا. مثلًا 6 = 3 × 2، إذن العدد 6 مضاعف مشترك للعددين 2 و 3.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><b>المضاعفات المشتركة</b> هي المضاعفات الموجودة في العددين معًا.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: العددان 2 و 3</h4><div class=\"text-sm text-sky-800\"><p>مضاعفات العدد 2: 0، 2، 4، 6، 8، 10، 12، 14، 16، 18، ⁦...⁩</p><p>مضاعفات العدد 3: 0، 3، 6، 9، 12، 15، 18، 21، ⁦...⁩</p><p>المضاعفات المشتركة للعددين 2 و 3 هي: 0، 6، 12، 18، ⁦...⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">العد بالقفز على خط الأعداد</h4><div class=\"text-sm text-emerald-800\"><p>نقفز بمقدار 2 ثم بمقدار 3، ونحدد الأعداد التي ظهرت معًا: 0، 6، 12، 18، ⁦...⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">طريقة مختصرة</h4><div class=\"text-sm text-amber-800\"><p>لإيجاد أحد المضاعفات المشتركة لعددين نضرب العددين معًا. مثلًا ⁦6 = 3 × 2⁩، إذن العدد 6 مضاعف مشترك للعددين 2 و 3.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 199)",
             "problem": "اذكر مضاعفات كل من العددين 4 و 6 حتى تجد أول 3 مضاعفات مشتركة لهما.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "مضاعفات العدد 4: 0، 4، 8، 12، 16، 20، 24، ..."
+                "explanation": "مضاعفات العدد 4: 0، 4، 8، 12، 16، 20، 24، ⁦...⁩"
               },
               {
                 "item": "الخطوة 2",
-                "explanation": "مضاعفات العدد 6: 0، 6، 12، 18، 24، ..."
+                "explanation": "مضاعفات العدد 6: 0، 6، 12، 18، 24، ⁦...⁩"
               },
               {
                 "item": "الناتج",
@@ -32986,7 +32986,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u6-4-3",
-              "question": "أول مضاعفين مشتركين (بخلاف الصفر) للعددين 2 و 3 هما .....",
+              "question": "أول مضاعفين مشتركين (بخلاف الصفر) للعددين 2 و 3 هما ⁦.....⁩",
               "options": [
                 "6 و 12",
                 "4 و 6",
@@ -32994,7 +32994,7 @@ window.CURRICULUM_DATA_AR = {
                 "12 و 18"
               ],
               "correctIndex": 0,
-              "explanation": "المضاعفات المشتركة: 0، 6، 12، 18، ... فأول مضاعفين بخلاف الصفر هما 6 و 12."
+              "explanation": "المضاعفات المشتركة: 0، 6، 12، 18، ⁦...⁩ فأول مضاعفين بخلاف الصفر هما 6 و 12."
             }
           ]
         }
@@ -33004,8 +33004,8 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u6-4-1",
-            "question": "أول ثلاثة مضاعفات للعدد 4 بخلاف الصفر هي .....",
-            "explanation": "4 × 1 = 4، 4 × 2 = 8، 4 × 3 = 12.",
+            "question": "أول ثلاثة مضاعفات للعدد 4 بخلاف الصفر هي ⁦.....⁩",
+            "explanation": "⁦4 × 1 = 4⁩، ⁦4 × 2 = 8⁩، ⁦4 × 3 = 12.⁩",
             "options": [
               "4, 8, 12",
               "0, 4, 8",
@@ -33016,7 +33016,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-4-2",
-            "question": "مضاعفات العدد 5 الأقل من 25 هي .....",
+            "question": "مضاعفات العدد 5 الأقل من 25 هي ⁦.....⁩",
             "explanation": "نضرب 5 في 0 و 1 و 2 و 3 و 4.",
             "options": [
               "0, 5, 10, 15, 20",
@@ -33029,7 +33029,7 @@ window.CURRICULUM_DATA_AR = {
           {
             "id": "fp-u6-4-3",
             "question": "أي مما يلي من مضاعفات العدد 9؟",
-            "explanation": "9 × 4 = 36.",
+            "explanation": "⁦9 × 4 = 36.⁩",
             "options": [
               "28",
               "32",
@@ -33041,7 +33041,7 @@ window.CURRICULUM_DATA_AR = {
           {
             "id": "fp-u6-4-4",
             "question": "أي مما يلي ليس من مضاعفات العدد 6؟",
-            "explanation": "6 × 3 = 18 و 6 × 4 = 24 و 6 × 2 = 12، أما 20 فلا.",
+            "explanation": "⁦6 × 3 = 18⁩ و ⁦6 × 4 = 24⁩ و ⁦6 × 2 = 12⁩، أما 20 فلا.",
             "options": [
               "12",
               "20",
@@ -33052,8 +33052,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-4-5",
-            "question": "الصفر هو مضاعف للعدد .....",
-            "explanation": "الصفر = أي عدد × 0، إذن هو مضاعف لجميع الأعداد.",
+            "question": "الصفر هو مضاعف للعدد ⁦.....⁩",
+            "explanation": "الصفر ⁦=⁩ أي عدد ⁦× 0⁩، إذن هو مضاعف لجميع الأعداد.",
             "options": [
               "جميع الأعداد",
               "الأعداد الزوجية فقط",
@@ -33064,8 +33064,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-4-6",
-            "question": "أول مضاعف مشترك للعددين 2 و 3 (بخلاف الصفر) هو .....",
-            "explanation": "المضاعفات المشتركة: 6، 12، 18، ...",
+            "question": "أول مضاعف مشترك للعددين 2 و 3 (بخلاف الصفر) هو ⁦.....⁩",
+            "explanation": "المضاعفات المشتركة: 6، 12، 18، ⁦...⁩",
             "options": [
               "5",
               "6",
@@ -33076,8 +33076,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-4-7",
-            "question": "أول 3 مضاعفات مشتركة للعددين 4 و 6 هي .....",
-            "explanation": "مضاعفات 4: 0، 4، 8، 12، ... ومضاعفات 6: 0، 6، 12، ... فالمشتركة 0، 12، 24.",
+            "question": "أول 3 مضاعفات مشتركة للعددين 4 و 6 هي ⁦.....⁩",
+            "explanation": "مضاعفات 4: 0، 4، 8، 12، ⁦...⁩ ومضاعفات 6: 0، 6، 12، ⁦...⁩ فالمشتركة 0، 12، 24.",
             "options": [
               "0, 12, 24",
               "0, 4, 6",
@@ -33088,8 +33088,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-4-8",
-            "question": "العدد 6 مضاعف مشترك للعددين .....",
-            "explanation": "6 = 2 × 3.",
+            "question": "العدد 6 مضاعف مشترك للعددين ⁦.....⁩",
+            "explanation": "⁦6 = 2 × 3.⁩",
             "options": [
               "2 و 3",
               "4 و 5",
@@ -33100,8 +33100,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-4-9",
-            "question": "مضاعفات العدد 7 المحصورة بين 15 و 36 هي .....",
-            "explanation": "7 × 3 = 21 و 7 × 4 = 28 و 7 × 5 = 35.",
+            "question": "مضاعفات العدد 7 المحصورة بين 15 و 36 هي ⁦.....⁩",
+            "explanation": "⁦7 × 3 = 21⁩ و ⁦7 × 4 = 28⁩ و ⁦7 × 5 = 35.⁩",
             "options": [
               "14, 21, 28",
               "21, 28, 35, 42",
@@ -33112,8 +33112,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-4-10",
-            "question": "تقول مريم إن العدد 3 من مضاعفات 12. الصحيح هو .....",
-            "explanation": "12 = 3 × 4، إذن 12 من مضاعفات 3، لكن 3 ليس من مضاعفات 12.",
+            "question": "تقول مريم إن العدد 3 من مضاعفات 12. الصحيح هو ⁦.....⁩",
+            "explanation": "⁦12 = 3 × 4⁩، إذن 12 من مضاعفات 3، لكن 3 ليس من مضاعفات 12.",
             "options": [
               "العدد 12 من مضاعفات العدد 3",
               "العدد 3 من مضاعفات العدد 12",
@@ -33134,7 +33134,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-1",
             "number": 1,
             "governorate": "القاهرة 2026",
-            "question": "المضاعف المشترك لجميع الأعداد هو .....",
+            "question": "المضاعف المشترك لجميع الأعداد هو ⁦.....⁩",
             "points": 1,
             "explanation": "الصفر مضاعف لجميع الأعداد.",
             "options": [
@@ -33149,9 +33149,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-2",
             "number": 2,
             "governorate": "الجيزة 2026",
-            "question": "من مضاعفات العدد 7 العدد .....",
+            "question": "من مضاعفات العدد 7 العدد ⁦.....⁩",
             "points": 1,
-            "explanation": "7 × 2 = 14.",
+            "explanation": "⁦7 × 2 = 14.⁩",
             "options": [
               "14",
               "15",
@@ -33164,7 +33164,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-3",
             "number": 3,
             "governorate": "سوهاج 2026",
-            "question": "العدد 24 ليس مضاعفًا للعدد .....",
+            "question": "العدد 24 ليس مضاعفًا للعدد ⁦.....⁩",
             "points": 1,
             "explanation": "24 تقبل القسمة على 2 و 3 و 4 أما 5 فلا.",
             "options": [
@@ -33179,9 +33179,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-4",
             "number": 4,
             "governorate": "الغربية 2026",
-            "question": "العدد 36 من مضاعفات العدد .....",
+            "question": "العدد 36 من مضاعفات العدد ⁦.....⁩",
             "points": 1,
-            "explanation": "9 × 4 = 36.",
+            "explanation": "⁦9 × 4 = 36.⁩",
             "options": [
               "5",
               "7",
@@ -33194,9 +33194,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-5",
             "number": 5,
             "governorate": "القليوبية 2026",
-            "question": "المضاعف المشترك للعددين 7 و 3 هو .....",
+            "question": "المضاعف المشترك للعددين 7 و 3 هو ⁦.....⁩",
             "points": 1,
-            "explanation": "21 = 3 × 7.",
+            "explanation": "⁦21 = 3 × 7.⁩",
             "options": [
               "10",
               "12",
@@ -33209,9 +33209,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-6",
             "number": 6,
             "governorate": "الدقهلية 2026",
-            "question": "من مضاعفات العدد 11 العدد .....",
+            "question": "من مضاعفات العدد 11 العدد ⁦.....⁩",
             "points": 1,
-            "explanation": "11 × 5 = 55.",
+            "explanation": "⁦11 × 5 = 55.⁩",
             "options": [
               "20",
               "34",
@@ -33224,7 +33224,7 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-7",
             "number": 7,
             "governorate": "القليوبية 2026",
-            "question": "الأعداد: 2، 4، 6، 8 من مضاعفات العدد .....",
+            "question": "الأعداد: 2، 4، 6، 8 من مضاعفات العدد ⁦.....⁩",
             "points": 1,
             "explanation": "كل منها ناتج ضرب 2 في عدد صحيح.",
             "options": [
@@ -33256,7 +33256,7 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "الأقصر 2026",
             "question": "أي مما يلي مضاعف مشترك للعددين 5 و 10 معًا؟",
             "points": 1,
-            "explanation": "60 = 10 × 6 = 5 × 12.",
+            "explanation": "⁦60 = 10 × 6 = 5 × 12.⁩",
             "options": [
               "5",
               "15",
@@ -33269,9 +33269,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-4-10",
             "number": 10,
             "governorate": "ص 202",
-            "question": "العدد 56 مضاعف مشترك للعددين 8 و .....",
+            "question": "العدد 56 مضاعف مشترك للعددين 8 و ⁦.....⁩",
             "points": 1,
-            "explanation": "7 × 8 = 56.",
+            "explanation": "⁦7 × 8 = 56.⁩",
             "options": [
               "5",
               "6",
@@ -33283,7 +33283,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u6-l6",
       "number": "الدرس 6",
       "title": "العلاقات بين العوامل والمضاعفات",
@@ -33293,14 +33293,14 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "part-u6-6-1",
           "title": "الجزء 1: العلاقة بين العوامل والمضاعفات من حقائق الضرب",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا إيجاد علاقات مختلفة بين العوامل والمضاعفات من خلال حقائق الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: 2 × 4 = 8</h4><div class=\"text-sm text-sky-800\"><p>العددان 2 و 4 <b>عاملان</b>، والعدد 8 <b>مضاعف</b>.</p><p>• 2 و 4 من عوامل العدد 8.</p><p>• 8 مضاعف مشترك للعددين 2 و 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: 8 × 1 = 8</h4><div class=\"text-sm text-emerald-800\"><p>• 1 و 8 من عوامل العدد 8.</p><p>• 8 مضاعف مشترك للعددين 1 و 8.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نستنتج أن</h4><div class=\"text-sm text-amber-800\"><p>الأعداد 1، 2، 4، 8 هي عوامل العدد 8، والعدد 8 مضاعف مشترك للأعداد 1، 2، 4، 8.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا إيجاد علاقات مختلفة بين العوامل والمضاعفات من خلال حقائق الضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: ⁦2 × 4 = 8⁩</h4><div class=\"text-sm text-sky-800\"><p>العددان 2 و 4 <b>عاملان</b>، والعدد 8 <b>مضاعف</b>.</p><p>• 2 و 4 من عوامل العدد 8.</p><p>• 8 مضاعف مشترك للعددين 2 و 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: ⁦8 × 1 = 8⁩</h4><div class=\"text-sm text-emerald-800\"><p>• 1 و 8 من عوامل العدد 8.</p><p>• 8 مضاعف مشترك للعددين 1 و 8.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">نستنتج أن</h4><div class=\"text-sm text-amber-800\"><p>الأعداد 1، 2، 4، 8 هي عوامل العدد 8، والعدد 8 مضاعف مشترك للأعداد 1، 2، 4، 8.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 204)",
             "problem": "استنتج العلاقة بين الأعداد 2 و 4 و 8 من حقيقة الضرب.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "نكتب حقيقة الضرب: 2 × 4 = 8."
+                "explanation": "نكتب حقيقة الضرب: ⁦2 × 4 = 8.⁩"
               },
               {
                 "item": "الخطوة 2",
@@ -33315,7 +33315,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u6-6-1",
-              "question": "إذا كان 2 × 4 = 8 فإن العددين 2 و 4 ..... العدد 8",
+              "question": "إذا كان ⁦2 × 4 = 8⁩ فإن العددين 2 و ⁦4 .....⁩ العدد 8",
               "options": [
                 "من عوامل",
                 "من مضاعفات",
@@ -33337,7 +33337,7 @@ window.CURRICULUM_DATA_AR = {
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "5 × 6 = 30."
+                "explanation": "⁦5 × 6 = 30.⁩"
               },
               {
                 "item": "الخطوة 2",
@@ -33360,21 +33360,21 @@ window.CURRICULUM_DATA_AR = {
                 "7 تساوي 3 أضعاف العدد 21"
               ],
               "correctIndex": 0,
-              "explanation": "7 × 3 = 21، إذن 7 عامل للعدد 21 و 21 مضاعف للعدد 7."
+              "explanation": "⁦7 × 3 = 21⁩، إذن 7 عامل للعدد 21 و 21 مضاعف للعدد 7."
             }
           ]
         },
         {
           "id": "part-u6-6-3",
           "title": "الجزء 3: كتابة جمل تصف العلاقة بين الأعداد",
-          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستنتج علاقات تربط بين الأعداد المعطاة، ثم نكتب جملتين على الأقل تصف العلاقة بينها.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الأعداد 3 و 4 و 12</h4><div class=\"text-sm text-sky-800\"><p>3 × 4 = 12</p><p>• 3 و 4 من عوامل العدد 12.</p><p>• 12 مضاعف مشترك للعددين 3 و 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الأعداد 4 و 8 و 40</h4><div class=\"text-sm text-emerald-800\"><p>8 × 5 = 40 و 4 × 10 = 40</p><p>• 4 و 8 من عوامل العدد 40.</p><p>• 40 مضاعف مشترك للعددين 4 و 8.</p></div></div></div>",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستنتج علاقات تربط بين الأعداد المعطاة، ثم نكتب جملتين على الأقل تصف العلاقة بينها.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الأعداد 3 و 4 و 12</h4><div class=\"text-sm text-sky-800\"><p>⁦3 × 4 = 12⁩</p><p>• 3 و 4 من عوامل العدد 12.</p><p>• 12 مضاعف مشترك للعددين 3 و 4.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">الأعداد 4 و 8 و 40</h4><div class=\"text-sm text-emerald-800\"><p>⁦8 × 5 = 40⁩ و ⁦4 × 10 = 40⁩</p><p>• 4 و 8 من عوامل العدد 40.</p><p>• 40 مضاعف مشترك للعددين 4 و 8.</p></div></div></div>",
           "workedExample": {
             "title": "مثال محلول (سلاح التلميذ ص 204)",
             "problem": "استنتج علاقات تربط بين الأعداد 3 و 9 و 18.",
             "steps": [
               {
                 "item": "الخطوة 1",
-                "explanation": "18 = 2 × 9، و 18 = 3 × 6."
+                "explanation": "⁦18 = 2 × 9⁩، و ⁦18 = 3 × 6.⁩"
               },
               {
                 "item": "الخطوة 2",
@@ -33389,7 +33389,7 @@ window.CURRICULUM_DATA_AR = {
           "immediateCheck": [
             {
               "id": "chk-u6-6-3",
-              "question": "العدد 40 مضاعف مشترك للعددين 4 و .....",
+              "question": "العدد 40 مضاعف مشترك للعددين 4 و ⁦.....⁩",
               "options": [
                 "3",
                 "8",
@@ -33397,7 +33397,7 @@ window.CURRICULUM_DATA_AR = {
                 "9"
               ],
               "correctIndex": 1,
-              "explanation": "8 × 5 = 40 و 4 × 10 = 40، إذن 40 مضاعف للعددين 4 و 8."
+              "explanation": "⁦8 × 5 = 40⁩ و ⁦4 × 10 = 40⁩، إذن 40 مضاعف للعددين 4 و 8."
             }
           ]
         }
@@ -33407,7 +33407,7 @@ window.CURRICULUM_DATA_AR = {
         "questions": [
           {
             "id": "fp-u6-6-1",
-            "question": "إذا كان 3 × 4 = 12 فإن 3 و 4 من ..... العدد 12",
+            "question": "إذا كان ⁦3 × 4 = 12⁩ فإن 3 و 4 من ⁦.....⁩ العدد 12",
             "explanation": "العددان اللذان نضربهما للحصول على 12 هما عاملان.",
             "options": [
               "عوامل",
@@ -33419,8 +33419,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-6-2",
-            "question": "العدد 12 مضاعف مشترك للعددين .....",
-            "explanation": "3 × 4 = 12.",
+            "question": "العدد 12 مضاعف مشترك للعددين ⁦.....⁩",
+            "explanation": "⁦3 × 4 = 12.⁩",
             "options": [
               "3 و 4",
               "5 و 7",
@@ -33431,8 +33431,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-6-3",
-            "question": "في العلاقة بين العددين 5 و 30: العدد 5 ..... العدد 30",
-            "explanation": "5 × 6 = 30، والعامل هو العدد الأصغر.",
+            "question": "في العلاقة بين العددين 5 و 30: العدد ⁦5 .....⁩ العدد 30",
+            "explanation": "⁦5 × 6 = 30⁩، والعامل هو العدد الأصغر.",
             "options": [
               "عامل من عوامل",
               "مضاعف من مضاعفات",
@@ -33443,7 +33443,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-6-4",
-            "question": "العدد 10 مضاعف للأعداد .....",
+            "question": "العدد 10 مضاعف للأعداد ⁦.....⁩",
             "explanation": "عوامل العدد 10 هي 1، 2، 5، 10.",
             "options": [
               "1, 2, 5, 10",
@@ -33456,7 +33456,7 @@ window.CURRICULUM_DATA_AR = {
           {
             "id": "fp-u6-6-5",
             "question": "أي العبارات تصف العلاقة بين 7 و 21؟",
-            "explanation": "7 × 3 = 21.",
+            "explanation": "⁦7 × 3 = 21.⁩",
             "options": [
               "7 من عوامل العدد 21",
               "7 من مضاعفات العدد 21",
@@ -33467,8 +33467,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-6-6",
-            "question": "العدد 40 مضاعف مشترك للعددين 4 و .....",
-            "explanation": "8 × 5 = 40 و 4 × 10 = 40.",
+            "question": "العدد 40 مضاعف مشترك للعددين 4 و ⁦.....⁩",
+            "explanation": "⁦8 × 5 = 40⁩ و ⁦4 × 10 = 40.⁩",
             "options": [
               "3",
               "8",
@@ -33479,8 +33479,8 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-6-7",
-            "question": "عدد عوامله 1 و 2 و 5 و 10 هو .....",
-            "explanation": "1 × 10 و 2 × 5 تعطي 10.",
+            "question": "عدد عوامله 1 و 2 و 5 و 10 هو ⁦.....⁩",
+            "explanation": "⁦1 × 10⁩ و ⁦2 × 5⁩ تعطي 10.",
             "options": [
               "5",
               "20",
@@ -33491,20 +33491,20 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-6-8",
-            "question": "العدد 6 من مضاعفات العدد 3 لأن .....",
+            "question": "العدد 6 من مضاعفات العدد 3 لأن ⁦.....⁩",
             "explanation": "المضاعف هو ناتج ضرب العدد في عدد صحيح.",
             "options": [
-              "6 = 3 × 2",
-              "6 = 3 + 2",
-              "6 = 3 × 5",
-              "6 = 3 ÷ 2"
+              "⁦6 = 3 × 2⁩",
+              "⁦6 = 3 + 2⁩",
+              "⁦6 = 3 × 5⁩",
+              "⁦6 = 3 ÷ 2⁩"
             ],
             "correctIndex": 0
           },
           {
             "id": "fp-u6-6-9",
             "question": "أي عدد مما يلي عامل للعدد 18 ومضاعف للعدد 3 معًا؟",
-            "explanation": "9 × 2 = 18 و 3 × 3 = 9.",
+            "explanation": "⁦9 × 2 = 18⁩ و ⁦3 × 3 = 9.⁩",
             "options": [
               "4",
               "5",
@@ -33515,7 +33515,7 @@ window.CURRICULUM_DATA_AR = {
           },
           {
             "id": "fp-u6-6-10",
-            "question": "أصغر مضاعف مشترك (بخلاف الصفر) للأعداد 2 و 5 و 10 هو .....",
+            "question": "أصغر مضاعف مشترك (بخلاف الصفر) للأعداد 2 و 5 و 10 هو ⁦.....⁩",
             "explanation": "10 مضاعف للأعداد الثلاثة.",
             "options": [
               "2",
@@ -33537,9 +33537,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-6-1",
             "number": 1,
             "governorate": "القاهرة 2026",
-            "question": "العدد ..... من مضاعفات العدد 6",
+            "question": "العدد ⁦.....⁩ من مضاعفات العدد 6",
             "points": 1,
-            "explanation": "6 × 3 = 18.",
+            "explanation": "⁦6 × 3 = 18.⁩",
             "options": [
               "70",
               "21",
@@ -33552,9 +33552,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-6-2",
             "number": 2,
             "governorate": "سوهاج 2026",
-            "question": "المضاعف المشترك للعددين 3 و 10 هو .....",
+            "question": "المضاعف المشترك للعددين 3 و 10 هو ⁦.....⁩",
             "points": 1,
-            "explanation": "3 × 10 = 30.",
+            "explanation": "⁦3 × 10 = 30.⁩",
             "options": [
               "21",
               "27",
@@ -33569,7 +33569,7 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "قنا 2024",
             "question": "أي العبارات تحدد العلاقة بين 8 و 32؟",
             "points": 1,
-            "explanation": "8 × 4 = 32، إذن 32 من مضاعفات 8.",
+            "explanation": "⁦8 × 4 = 32⁩، إذن 32 من مضاعفات 8.",
             "options": [
               "32 أحد عوامل العدد 8",
               "8 من مضاعفات العدد 32",
@@ -33597,9 +33597,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-6-5",
             "number": 5,
             "governorate": "القاهرة 2026",
-            "question": "الأعداد 3 و 6 و 9 من مضاعفات العدد .....",
+            "question": "الأعداد 3 و 6 و 9 من مضاعفات العدد ⁦.....⁩",
             "points": 1,
-            "explanation": "3 × 1 = 3 و 3 × 2 = 6 و 3 × 3 = 9.",
+            "explanation": "⁦3 × 1 = 3⁩ و ⁦3 × 2 = 6⁩ و ⁦3 × 3 = 9.⁩",
             "options": [
               "2",
               "3",
@@ -33612,9 +33612,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-6-6",
             "number": 6,
             "governorate": "دمياط 2024",
-            "question": "العدد 15 مضاعف مشترك للعددين 5 و .....",
+            "question": "العدد 15 مضاعف مشترك للعددين 5 و ⁦.....⁩",
             "points": 1,
-            "explanation": "3 × 5 = 15.",
+            "explanation": "⁦3 × 5 = 15.⁩",
             "options": [
               "2",
               "3",
@@ -33627,9 +33627,9 @@ window.CURRICULUM_DATA_AR = {
             "id": "q-u6-6-7",
             "number": 7,
             "governorate": "القليوبية 2026",
-            "question": "العدد 81 من مضاعفات العدد .....",
+            "question": "العدد 81 من مضاعفات العدد ⁦.....⁩",
             "points": 1,
-            "explanation": "9 × 9 = 81.",
+            "explanation": "⁦9 × 9 = 81.⁩",
             "options": [
               "5",
               "6",
@@ -33659,7 +33659,7 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "ص 206",
             "question": "أي العبارات تحدد العلاقة بين العددين 6 و 24 بشكل صحيح؟",
             "points": 1,
-            "explanation": "6 × 4 = 24، إذن 6 عامل للعدد 24.",
+            "explanation": "⁦6 × 4 = 24⁩، إذن 6 عامل للعدد 24.",
             "options": [
               "6 عامل من عوامل العدد 24",
               "6 من مضاعفات العدد 24",
@@ -33674,7 +33674,7 @@ window.CURRICULUM_DATA_AR = {
             "governorate": "ص 206",
             "question": "أي العبارات تصف العلاقة بين الأعداد 2 و 4 و 8؟",
             "points": 1,
-            "explanation": "2 × 4 = 8، إذن 8 مضاعف مشترك للعددين 2 و 4.",
+            "explanation": "⁦2 × 4 = 8⁩، إذن 8 مضاعف مشترك للعددين 2 و 4.",
             "options": [
               "8 مضاعف مشترك للعددين 2 و 4",
               "4 مضاعف للعددين 2 و 8",
@@ -33686,7 +33686,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u7-l1-2",
       "number": "الدرسان 1 و 2",
       "title": "الضرب باستخدام نموذج المساحة وخاصية التوزيع",
@@ -34089,7 +34089,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u7-l3-4",
       "number": "الدرسان 3 و 4",
       "title": "خوارزمية الضرب بالتجزئة والخوارزمية المعيارية",
@@ -34500,7 +34500,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u7-l5",
       "number": "الدرس 5",
       "title": "ضرب عدد من رقمين في مضاعفات العدد 10",
@@ -34899,7 +34899,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u7-l6",
       "number": "الدرس 6",
       "title": "استكشاف باقي القسمة",
@@ -35298,7 +35298,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u7-l7",
       "number": "الدرس 7",
       "title": "الأنماط في عملية القسمة",
@@ -35701,7 +35701,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u7-l8-9",
       "number": "الدرسان 8 و 9",
       "title": "القسمة باستخدام نموذج المساحة والنواتج الجزئية",
@@ -36104,7 +36104,7 @@ window.CURRICULUM_DATA_AR = {
         ]
       }
     },
-{
+    {
       "id": "u7-l10-11",
       "number": "الدرسان 10 و 11",
       "title": "خوارزمية القسمة والتقدير والتحقق",
@@ -36583,7 +36583,7 @@ window.CURRICULUM_DATA_AR = {
         "part": "الجزء 1: تغيير القيم",
         "number": 5,
         "governorate": "امتحان محافظة الشرقية",
-        "question": "60 عشرة = _______",
+        "question": "60 عشرة ⁦= _______⁩",
         "options": [
           "6",
           "60",
@@ -36592,14 +36592,14 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 2,
         "points": 1,
-        "explanation": "60 عشرة = 60 × 10 = 600."
+        "explanation": "60 عشرة ⁦= 60 × 10 = 600.⁩"
       },
       {
         "id": "u1-ar-q6",
         "part": "الجزء 1: تغيير القيم",
         "number": 6,
         "governorate": "امتحان محافظة القليوبية",
-        "question": "30 مائة = _______ ألفاً",
+        "question": "30 مائة ⁦= _______⁩ ألفاً",
         "options": [
           "3",
           "30",
@@ -36608,7 +36608,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "30 مائة = 3,000 = 3 آلاف."
+        "explanation": "30 مائة ⁦= 3,000 = 3⁩ آلاف."
       },
       {
         "id": "u1-ar-q7",
@@ -36633,21 +36633,21 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "امتحان محافظة المنوفية",
         "question": "الصيغة الممتدة للعدد 4,025,100 هي:",
         "options": [
-          "4,000,000 + 20,000 + 5,000 + 100",
-          "4,000,000 + 200,000 + 5,000 + 100",
-          "4,000,000 + 2,000 + 500 + 100",
-          "400,000 + 20,000 + 5,000 + 100"
+          "⁦4,000,000 + 20,000 + 5,000 + 100⁩",
+          "⁦4,000,000 + 200,000 + 5,000 + 100⁩",
+          "⁦4,000,000 + 2,000 + 500 + 100⁩",
+          "⁦400,000 + 20,000 + 5,000 + 100⁩"
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "4,000,000 + 20,000 + 5,000 + 100."
+        "explanation": "⁦4,000,000 + 20,000 + 5,000 + 100.⁩"
       },
       {
         "id": "u1-ar-q9",
         "part": "الجزء 2: صيغ الأعداد وتكوينها",
         "number": 9,
         "governorate": "امتحان محافظة البحيرة",
-        "question": "(7 × 1,000,000) + (5 × 10,000) + (3 × 100) + (2 × 1) بالصيغة القياسية هو:",
+        "question": "⁦(7 × 1,000,000) + (5 × 10,000) + (3 × 100) + (2 × 1)⁩ بالصيغة القياسية هو:",
         "options": [
           "7,050,302",
           "7,500,302",
@@ -36656,14 +36656,14 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "7 ملايين و 50 ألفاً و 302 = 7,050,302."
+        "explanation": "7 ملايين و 50 ألفاً و ⁦302 = 7,050,302.⁩"
       },
       {
         "id": "u1-ar-q10",
         "part": "الجزء 2: صيغ الأعداد وتكوينها",
         "number": 10,
         "governorate": "امتحان محافظة كفر الشيخ",
-        "question": "العدد 7,000,000 + 400,000 + 60,000 + 5 بالصيغة القياسية هو:",
+        "question": "العدد ⁦7,000,000 + 400,000 + 60,000 + 5⁩ بالصيغة القياسية هو:",
         "options": [
           "7,460,005",
           "7,046,005",
@@ -36697,14 +36697,14 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "امتحان محافظة بورسعيد",
         "question": "تحليل العدد 42,000 إلى الصيغة التحليلية هو:",
         "options": [
-          "(4 × 10,000) + (2 × 1,000)",
-          "(4 × 1,000) + (2 × 100)",
-          "(4 × 100,000) + (2 × 10,000)",
-          "(4 × 10,000) + (2 × 100)"
+          "⁦(4 × 10,000) + (2 × 1,000)⁩",
+          "⁦(4 × 1,000) + (2 × 100)⁩",
+          "⁦(4 × 100,000) + (2 × 10,000)⁩",
+          "⁦(4 × 10,000) + (2 × 100)⁩"
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "(4 × 10,000) + (2 × 1,000)."
+        "explanation": "⁦(4 × 10,000) + (2 × 1,000).⁩"
       },
       {
         "id": "u1-ar-q13",
@@ -36715,7 +36715,7 @@ window.CURRICULUM_DATA_AR = {
         "options": [
           ">",
           "<",
-          "="
+          "⁦=⁩"
         ],
         "correctIndex": 1,
         "points": 1,
@@ -36730,7 +36730,7 @@ window.CURRICULUM_DATA_AR = {
         "options": [
           ">",
           "<",
-          "="
+          "⁦=⁩"
         ],
         "correctIndex": 0,
         "points": 1,
@@ -36741,11 +36741,11 @@ window.CURRICULUM_DATA_AR = {
         "part": "الجزء 3: مقارنة الأعداد الكبيرة",
         "number": 15,
         "governorate": "امتحان محافظة الفيوم",
-        "question": "قارن: 3 ملايين و 400 ألف [ ? ] 3,000,000 + 40,000",
+        "question": "قارن: 3 ملايين و 400 ألف [ ? ] ⁦3,000,000 + 40,000⁩",
         "options": [
           ">",
           "<",
-          "="
+          "⁦=⁩"
         ],
         "correctIndex": 0,
         "points": 1,
@@ -36760,7 +36760,7 @@ window.CURRICULUM_DATA_AR = {
         "options": [
           "5,420,100 < 5,420,099",
           "7,000,000 > 6,999,999",
-          "1,234,567 = 1,234,657",
+          "⁦1,234,567 = 1,234,657⁩",
           "89,999 > 100,000"
         ],
         "correctIndex": 1,
@@ -36772,11 +36772,11 @@ window.CURRICULUM_DATA_AR = {
         "part": "الجزء 3: مقارنة الأعداد الكبيرة",
         "number": 17,
         "governorate": "امتحان محافظة المنيا",
-        "question": "قارن: (5 × 100,000) + (3 × 1,000) [ ? ] 530,000",
+        "question": "قارن: ⁦(5 × 100,000) + (3 × 1,000)⁩ [ ? ] 530,000",
         "options": [
           ">",
           "<",
-          "="
+          "⁦=⁩"
         ],
         "correctIndex": 1,
         "points": 1,
@@ -36986,7 +36986,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "50 × 10 جنيهات = 500 جنيه."
+        "explanation": "⁦50 × 10⁩ جنيهات ⁦= 500⁩ جنيه."
       }
     ]
   },
@@ -37001,7 +37001,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u2t-1",
         "number": 1,
         "governorate": "دمياط 2026",
-        "question": "12,368 + 17,184 = ..... ",
+        "question": "⁦12,368 + 17,184 = .....⁩ ",
         "options": [
           "29,552",
           "29,452",
@@ -37010,13 +37010,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "12,368 + 17,184 = 29,552"
+        "explanation": "⁦12,368 + 17,184 = 29,552⁩"
       },
       {
         "id": "u2t-2",
         "number": 2,
         "governorate": "الأقصر 2026",
-        "question": "9,789 - 4,654 = ..... ",
+        "question": "⁦9,789 - 4,654 = .....⁩ ",
         "options": [
           "5,135",
           "5,235",
@@ -37025,13 +37025,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "9,789 - 4,654 = 5,135"
+        "explanation": "⁦9,789 - 4,654 = 5,135⁩"
       },
       {
         "id": "u2t-3",
         "number": 3,
         "governorate": "دمياط 2026",
-        "question": "في المعادلة م = 35,000 - 34,000، قيمة م = ..... ",
+        "question": "في المعادلة م ⁦= 35,000 - 34,000⁩، قيمة م ⁦= .....⁩ ",
         "options": [
           "1,000",
           "10,000",
@@ -37040,7 +37040,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "م = 35,000 - 34,000 = 1,000"
+        "explanation": "م ⁦= 35,000 - 34,000 = 1,000⁩"
       },
       {
         "id": "u2t-4",
@@ -37054,12 +37054,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "1,619 - 519 = 1,100 عامل"
+        "explanation": "⁦1,619 - 519 = 1,100⁩ عامل"
       },
       {
         "id": "u2t-5",
         "number": 5,
-        "question": "قدّر ناتج 25,355 + 36,183 بالتقريب لأقرب ألف:",
+        "question": "قدّر ناتج ⁦25,355 + 36,183⁩ بالتقريب لأقرب ألف:",
         "options": [
           "61,000",
           "62,000",
@@ -37082,12 +37082,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "5,850 - 4,250 - 500 = 1,100 جنيه"
+        "explanation": "⁦5,850 - 4,250 - 500 = 1,100⁩ جنيه"
       },
       {
         "id": "u2t-7",
         "number": 7,
-        "question": "54 + 46 = 46 + 54 تُسمّى خاصية ..... ",
+        "question": "⁦54 + 46 = 46 + 54⁩ تُسمّى خاصية ⁦.....⁩ ",
         "options": [
           "الإبدال",
           "الدمج",
@@ -37096,12 +37096,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "تبادل مكان العددين = الإبدال."
+        "explanation": "تبادل مكان العددين ⁦=⁩ الإبدال."
       },
       {
         "id": "u2t-8",
         "number": 8,
-        "question": "العنصر المحايد الجمعي + 78 = ..... ",
+        "question": "العنصر المحايد الجمعي ⁦+ 78 = .....⁩ ",
         "options": [
           "78",
           "0",
@@ -37110,12 +37110,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "0 + 78 = 78"
+        "explanation": "⁦0 + 78 = 78⁩"
       },
       {
         "id": "u2t-9",
         "number": 9,
-        "question": "في المعادلة س + 250 = 700، قيمة س = ..... ",
+        "question": "في المعادلة س ⁦+ 250 = 700⁩، قيمة س ⁦= .....⁩ ",
         "options": [
           "450",
           "950",
@@ -37124,12 +37124,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "س = 700 - 250 = 450"
+        "explanation": "س ⁦= 700 - 250 = 450⁩"
       },
       {
         "id": "u2t-10",
         "number": 10,
-        "question": "في المعادلة ص - 1,200 = 3,400، قيمة ص = ..... ",
+        "question": "في المعادلة ص ⁦- 1,200 = 3,400⁩، قيمة ص ⁦= .....⁩ ",
         "options": [
           "4,600",
           "2,200",
@@ -37138,12 +37138,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "ص = 3,400 + 1,200 = 4,600"
+        "explanation": "ص ⁦= 3,400 + 1,200 = 4,600⁩"
       },
       {
         "id": "u2t-11",
         "number": 11,
-        "question": "ناتج 7,000 - 3,456 = ..... ",
+        "question": "ناتج ⁦7,000 - 3,456 = .....⁩ ",
         "options": [
           "3,544",
           "3,654",
@@ -37152,7 +37152,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "7,000 - 3,456 = 3,544"
+        "explanation": "⁦7,000 - 3,456 = 3,544⁩"
       },
       {
         "id": "u2t-12",
@@ -37166,12 +37166,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "8,325 ≈ 8,300 و 4,710 ≈ 4,700 → 8,300 - 4,700 = 3,600"
+        "explanation": "8,325 ≈ 8,300 و 4,710 ≈ 4,700 → ⁦8,300 - 4,700 = 3,600⁩"
       },
       {
         "id": "u2t-13",
         "number": 13,
-        "question": "في مسألة طرح، المطروح منه يمثل في النموذج الشريطي ..... ",
+        "question": "في مسألة طرح، المطروح منه يمثل في النموذج الشريطي ⁦.....⁩ ",
         "options": [
           "الكل",
           "الجزء المعلوم",
@@ -37194,7 +37194,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "15,600 - 6,400 + 8,200 = 17,400 كجم"
+        "explanation": "⁦15,600 - 6,400 + 8,200 = 17,400⁩ كجم"
       },
       {
         "id": "u2t-15",
@@ -37223,7 +37223,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u3t-1",
         "number": 1,
         "governorate": "قنا 2026",
-        "question": "12 لترًا + 150 ملل = ..... ملل",
+        "question": "12 لترًا ⁦+ 150⁩ ملل ⁦= .....⁩ ملل",
         "options": [
           "11,150",
           "11,850",
@@ -37232,7 +37232,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 2,
         "points": 1,
-        "explanation": "12 لترًا = 12,000 ملل؛ 12,000 + 150 = 12,150 ملل."
+        "explanation": "12 لترًا ⁦= 12,000⁩ ملل؛ ⁦12,000 + 150 = 12,150⁩ ملل."
       },
       {
         "id": "u3t-2",
@@ -37247,13 +37247,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 3,
         "points": 1,
-        "explanation": "20,000 جم = 20 كجم، وهي أكبر من 18 كجم."
+        "explanation": "20,000 جم ⁦= 20⁩ كجم، وهي أكبر من 18 كجم."
       },
       {
         "id": "u3t-3",
         "number": 3,
         "governorate": "الجيزة 2026",
-        "question": "يوم، و4 ساعات = ..... ساعة",
+        "question": "يوم، و4 ساعات ⁦= .....⁩ ساعة",
         "options": [
           "24",
           "26",
@@ -37262,12 +37262,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 2,
         "points": 1,
-        "explanation": "يوم = 24 ساعة؛ 24 + 4 = 28 ساعة."
+        "explanation": "يوم ⁦= 24⁩ ساعة؛ ⁦24 + 4 = 28⁩ ساعة."
       },
       {
         "id": "u3t-4",
         "number": 4,
-        "question": "3 كم = ..... م",
+        "question": "3 كم ⁦= .....⁩ م",
         "options": [
           "30",
           "300",
@@ -37276,12 +37276,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 2,
         "points": 1,
-        "explanation": "3 × 1,000 = 3,000 م."
+        "explanation": "⁦3 × 1,000 = 3,000⁩ م."
       },
       {
         "id": "u3t-5",
         "number": 5,
-        "question": "4,200 ملل = ..... لترات، ..... ملل",
+        "question": "4,200 ملل ⁦= .....⁩ لترات، ⁦.....⁩ ملل",
         "options": [
           "4 لترات، 200 ملل",
           "42 لترًا",
@@ -37290,12 +37290,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "4,200 = 4,000 + 200 = 4 لترات و200 ملل."
+        "explanation": "⁦4,200 = 4,000 + 200 = 4⁩ لترات و200 ملل."
       },
       {
         "id": "u3t-6",
         "number": 6,
-        "question": "الوحدة المناسبة لقياس كتلة شيكارة أرز هي ..... ",
+        "question": "الوحدة المناسبة لقياس كتلة شيكارة أرز هي ⁦.....⁩ ",
         "options": [
           "الجرام",
           "الكيلوجرام",
@@ -37309,7 +37309,7 @@ window.CURRICULUM_DATA_AR = {
       {
         "id": "u3t-7",
         "number": 7,
-        "question": "16 م = ..... ديسم",
+        "question": "16 م ⁦= .....⁩ ديسم",
         "options": [
           "1.6",
           "160",
@@ -37318,13 +37318,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "16 × 10 = 160 ديسم."
+        "explanation": "⁦16 × 10 = 160⁩ ديسم."
       },
       {
         "id": "u3t-8",
         "number": 8,
         "governorate": "الفيوم 2026",
-        "question": "3 لترات و68 ملليلترًا = ..... ملل",
+        "question": "3 لترات و68 ملليلترًا ⁦= .....⁩ ملل",
         "options": [
           "3,707",
           "3,700",
@@ -37333,12 +37333,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 2,
         "points": 1,
-        "explanation": "3,000 + 68 = 3,068 ملل."
+        "explanation": "⁦3,000 + 68 = 3,068⁩ ملل."
       },
       {
         "id": "u3t-9",
         "number": 9,
-        "question": "ساعة ونصف = ..... دقيقة",
+        "question": "ساعة ونصف ⁦= .....⁩ دقيقة",
         "options": [
           "60",
           "75",
@@ -37347,12 +37347,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 2,
         "points": 1,
-        "explanation": "60 + 30 = 90 دقيقة."
+        "explanation": "⁦60 + 30 = 90⁩ دقيقة."
       },
       {
         "id": "u3t-10",
         "number": 10,
-        "question": "190 دقيقة = ..... ساعات، ..... دقائق",
+        "question": "190 دقيقة ⁦= .....⁩ ساعات، ⁦.....⁩ دقائق",
         "options": [
           "3 ساعات، 10 دقائق",
           "1 ساعة، 90 دقيقة",
@@ -37361,12 +37361,12 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "190 = 180 + 10 = 3 ساعات و10 دقائق."
+        "explanation": "⁦190 = 180 + 10 = 3⁩ ساعات و10 دقائق."
       },
       {
         "id": "u3t-11",
         "number": 11,
-        "question": "8:00 − 16 دقيقة = ..... ",
+        "question": "8:00 − 16 دقيقة ⁦= .....⁩ ",
         "options": [
           "7:44",
           "7:56",
@@ -37375,13 +37375,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "نستلف ساعة: 7:60 − 0:16 = 7:44."
+        "explanation": "نستلف ساعة: 7:60 − 0:⁦16 = 7⁩:44."
       },
       {
         "id": "u3t-12",
         "number": 12,
         "governorate": "أسيوط 2026",
-        "question": "كتلة بطيخة 11 كجم، وكتلة برتقالة 250 جم. الفرق بين الكتلتين بالجرام = ..... ",
+        "question": "كتلة بطيخة 11 كجم، وكتلة برتقالة 250 جم. الفرق بين الكتلتين بالجرام ⁦= .....⁩ ",
         "options": [
           "10,750 جم",
           "1,075 جم",
@@ -37390,7 +37390,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "11,000 − 250 = 10,750 جم."
+        "explanation": "11,000 − ⁦250 = 10,750⁩ جم."
       },
       {
         "id": "u3t-13",
@@ -37419,13 +37419,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "2 × 20 = 40 ساعة."
+        "explanation": "⁦2 × 20 = 40⁩ ساعة."
       },
       {
         "id": "u3t-15",
         "number": 15,
         "governorate": "البحيرة 2025",
-        "question": "اشترت إيمان عبوة عصير سعتها لتران، شربت منها 1,200 ملليلتر. كمية العصير المتبقية بالملليلترات = ..... ",
+        "question": "اشترت إيمان عبوة عصير سعتها لتران، شربت منها 1,200 ملليلتر. كمية العصير المتبقية بالملليلترات ⁦= .....⁩ ",
         "options": [
           "800 ملل",
           "1,200 ملل",
@@ -37434,7 +37434,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "لتران = 2,000 ملل؛ 2,000 − 1,200 = 800 ملل."
+        "explanation": "لتران ⁦= 2,000⁩ ملل؛ 2,000 − ⁦1,200 = 800⁩ ملل."
       }
     ]
   },
@@ -37449,7 +37449,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u4t-1",
         "number": 1,
         "governorate": "المنوفية 2026",
-        "question": "الوحدة المناسبة لقياس مساحة المنزل هي ..... ",
+        "question": "الوحدة المناسبة لقياس مساحة المنزل هي ⁦.....⁩ ",
         "options": [
           "سم",
           "كجم",
@@ -37464,7 +37464,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u4t-2",
         "number": 2,
         "governorate": "الإسكندرية 2026",
-        "question": "محيط المربع = طول الضلع × ..... ",
+        "question": "محيط المربع ⁦=⁩ طول الضلع ⁦× .....⁩ ",
         "options": [
           "2",
           "4",
@@ -37479,7 +37479,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u4t-3",
         "number": 3,
         "governorate": "الشرقية 2026",
-        "question": "مستطيل أبعاده 9 سم و8 سم، فإن مساحته = ..... سم²",
+        "question": "مستطيل أبعاده 9 سم و8 سم، فإن مساحته ⁦= .....⁩ سم²",
         "options": [
           "39",
           "72",
@@ -37488,13 +37488,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "9 × 8 = 72 سم²."
+        "explanation": "⁦9 × 8 = 72⁩ سم²."
       },
       {
         "id": "u4t-4",
         "number": 4,
         "governorate": "القليوبية 2026",
-        "question": "مستطيل محيطه 20 سم وعرضه 3 سم، فإن طوله = ..... سم",
+        "question": "مستطيل محيطه 20 سم وعرضه 3 سم، فإن طوله ⁦= .....⁩ سم",
         "options": [
           "2",
           "3",
@@ -37503,13 +37503,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 3,
         "points": 1,
-        "explanation": "نصف المحيط 10، والطول = 10 − 3 = 7 سم."
+        "explanation": "نصف المحيط 10، والطول ⁦= 10⁩ − ⁦3 = 7⁩ سم."
       },
       {
         "id": "u4t-5",
         "number": 5,
         "governorate": "الجيزة 2026",
-        "question": "مربع محيطه 44 سم، فإن طول ضلعه = ..... سم",
+        "question": "مربع محيطه 44 سم، فإن طول ضلعه ⁦= .....⁩ سم",
         "options": [
           "4",
           "11",
@@ -37518,28 +37518,28 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "44 ÷ 4 = 11 سم."
+        "explanation": "⁦44 ÷ 4 = 11⁩ سم."
       },
       {
         "id": "u4t-6",
         "number": 6,
         "governorate": "الدقهلية 2026",
-        "question": "مستطيل طوله (L) وعرضه (W)، فإن محيطه = ..... ",
+        "question": "مستطيل طوله (L) وعرضه (W)، فإن محيطه ⁦= .....⁩ ",
         "options": [
-          "L × W",
-          "L + W",
-          "(L + W) + 2",
-          "(L + W) × 2"
+          "⁦L × W⁩",
+          "⁦L + W⁩",
+          "⁦(L + W) + 2⁩",
+          "⁦(L + W) × 2⁩"
         ],
         "correctIndex": 3,
         "points": 1,
-        "explanation": "المحيط = (الطول + العرض) × 2."
+        "explanation": "المحيط ⁦= (⁩الطول ⁦+⁩ العرض⁦) × 2.⁩"
       },
       {
         "id": "u4t-7",
         "number": 7,
         "governorate": "المنوفية 2025",
-        "question": "شكل مركب من مربع ضلعه 6 سم ومربع ضلعه 5 سم، فإن مساحته = ..... سم²",
+        "question": "شكل مركب من مربع ضلعه 6 سم ومربع ضلعه 5 سم، فإن مساحته ⁦= .....⁩ سم²",
         "options": [
           "64",
           "61",
@@ -37548,13 +37548,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "36 + 25 = 61 سم²."
+        "explanation": "⁦36 + 25 = 61⁩ سم²."
       },
       {
         "id": "u4t-8",
         "number": 8,
         "governorate": "القاهرة 2026",
-        "question": "مربع طول ضلعه 4 سم، فإن مساحته = ..... سم²",
+        "question": "مربع طول ضلعه 4 سم، فإن مساحته ⁦= .....⁩ سم²",
         "options": [
           "12",
           "16",
@@ -37563,13 +37563,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "4 × 4 = 16 سم²."
+        "explanation": "⁦4 × 4 = 16⁩ سم²."
       },
       {
         "id": "u4t-9",
         "number": 9,
         "governorate": "المنوفية 2025",
-        "question": "شكل مركب على هيئة حرف L، طول ضلعه الأفقي الكلي 8 سم، وعرض الجزء الرأسي 2 سم. طول الضلع الأفقي المجهول المقابل له = ..... سم",
+        "question": "شكل مركب على هيئة حرف L، طول ضلعه الأفقي الكلي 8 سم، وعرض الجزء الرأسي 2 سم. طول الضلع الأفقي المجهول المقابل له ⁦= .....⁩ سم",
         "options": [
           "6",
           "7",
@@ -37578,13 +37578,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "8 − 2 = 6 سم (الطول الكلي ناقص عرض الجزء الرأسي)."
+        "explanation": "8 − ⁦2 = 6⁩ سم (الطول الكلي ناقص عرض الجزء الرأسي)."
       },
       {
         "id": "u4t-10",
         "number": 10,
         "governorate": "الإسماعيلية 2026",
-        "question": "شباك على شكل مربع طول ضلعه 40 سم. محيط الشباك = ..... سم",
+        "question": "شباك على شكل مربع طول ضلعه 40 سم. محيط الشباك ⁦= .....⁩ سم",
         "options": [
           "80",
           "120",
@@ -37593,13 +37593,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 2,
         "points": 1,
-        "explanation": "40 × 4 = 160 سم."
+        "explanation": "⁦40 × 4 = 160⁩ سم."
       },
       {
         "id": "u4t-11",
         "number": 11,
         "governorate": "الشرقية 2026",
-        "question": "مستطيل مساحته 30 سم² وطوله 10 سم، فإن عرضه = ..... سم",
+        "question": "مستطيل مساحته 30 سم² وطوله 10 سم، فإن عرضه ⁦= .....⁩ سم",
         "options": [
           "3",
           "20",
@@ -37608,13 +37608,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 0,
         "points": 1,
-        "explanation": "30 ÷ 10 = 3 سم."
+        "explanation": "⁦30 ÷ 10 = 3⁩ سم."
       },
       {
         "id": "u4t-12",
         "number": 12,
         "governorate": "الإسماعيلية 2026",
-        "question": "برواز على شكل مربع مساحته 3,600 سم². طول ضلع البرواز = ..... سم",
+        "question": "برواز على شكل مربع مساحته 3,600 سم². طول ضلع البرواز ⁦= .....⁩ سم",
         "options": [
           "6",
           "60",
@@ -37623,13 +37623,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "60 × 60 = 3,600، إذن الضلع 60 سم."
+        "explanation": "⁦60 × 60 = 3,600⁩، إذن الضلع 60 سم."
       },
       {
         "id": "u4t-13",
         "number": 13,
         "governorate": "سلاح التلميذ ص 150",
-        "question": "أيهما أكبر مساحة: مستطيل 7 سم × 3 سم، أم مربع طول ضلعه 5 سم؟",
+        "question": "أيهما أكبر مساحة: مستطيل 7 سم ⁦× 3⁩ سم، أم مربع طول ضلعه 5 سم؟",
         "options": [
           "المستطيل (21 سم²)",
           "المربع (25 سم²)",
@@ -37644,7 +37644,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u4t-14",
         "number": 14,
         "governorate": "سلاح التلميذ ص 150",
-        "question": "ورقة مستطيلة بعداها 5 سم و11 سم. محيطها = ..... سم",
+        "question": "ورقة مستطيلة بعداها 5 سم و11 سم. محيطها ⁦= .....⁩ سم",
         "options": [
           "16",
           "32",
@@ -37653,13 +37653,13 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "2 × (5 + 11) = 32 سم."
+        "explanation": "⁦2 × (5 + 11) = 32⁩ سم."
       },
       {
         "id": "u4t-15",
         "number": 15,
         "governorate": "سلاح التلميذ ص 150",
-        "question": "مستطيل بعداه 8 سم و6 سم. محيطه = ..... سم",
+        "question": "مستطيل بعداه 8 سم و6 سم. محيطه ⁦= .....⁩ سم",
         "options": [
           "14",
           "28",
@@ -37668,7 +37668,7 @@ window.CURRICULUM_DATA_AR = {
         ],
         "correctIndex": 1,
         "points": 1,
-        "explanation": "2 × (8 + 6) = 28 سم."
+        "explanation": "⁦2 × (8 + 6) = 28⁩ سم."
       }
     ]
   },
@@ -37683,9 +37683,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-1",
         "number": 1,
         "governorate": "القاهرة 2026",
-        "question": "العدد ..... هو أحد عوامل العدد 12",
+        "question": "العدد ⁦.....⁩ هو أحد عوامل العدد 12",
         "points": 1,
-        "explanation": "12 = 6 × 2.",
+        "explanation": "⁦12 = 6 × 2.⁩",
         "options": [
           "5",
           "6",
@@ -37698,7 +37698,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-2",
         "number": 2,
         "governorate": "المنوفية 2026",
-        "question": "المضاعف المشترك لجميع الأعداد هو .....",
+        "question": "المضاعف المشترك لجميع الأعداد هو ⁦.....⁩",
         "points": 1,
         "explanation": "الصفر مضاعف لكل الأعداد.",
         "options": [
@@ -37713,7 +37713,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-3",
         "number": 3,
         "governorate": "سوهاج 2026",
-        "question": "عدد أولي الفرق بين عامليه 10 هو .....",
+        "question": "عدد أولي الفرق بين عامليه 10 هو ⁦.....⁩",
         "points": 1,
         "explanation": "عاملا 11 هما 1 و 11 والفرق 10.",
         "options": [
@@ -37728,7 +37728,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-4",
         "number": 4,
         "governorate": "القاهرة 2026",
-        "question": "كل مما يلي يمثل عددًا أوليًا ما عدا .....",
+        "question": "كل مما يلي يمثل عددًا أوليًا ما عدا ⁦.....⁩",
         "points": 1,
         "explanation": "4 له العوامل 1 و 2 و 4.",
         "options": [
@@ -37743,9 +37743,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-5",
         "number": 5,
         "governorate": "سوهاج 2026",
-        "question": "العدد ..... هو مضاعف مشترك للعددين 7 و 9",
+        "question": "العدد ⁦.....⁩ هو مضاعف مشترك للعددين 7 و 9",
         "points": 1,
-        "explanation": "7 × 9 = 63.",
+        "explanation": "⁦7 × 9 = 63.⁩",
         "options": [
           "27",
           "42",
@@ -37758,7 +37758,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-6",
         "number": 6,
         "governorate": "القليوبية 2026",
-        "question": "العامل المشترك الأكبر للعددين 4 و 8 هو .....",
+        "question": "العامل المشترك الأكبر للعددين 4 و 8 هو ⁦.....⁩",
         "points": 1,
         "explanation": "عوامل 4: 1، 2، 4 وكلها عوامل لـ 8.",
         "options": [
@@ -37773,9 +37773,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-7",
         "number": 7,
         "governorate": "الجيزة 2026",
-        "question": "العدد ..... من مضاعفات العدد 4",
+        "question": "العدد ⁦.....⁩ من مضاعفات العدد 4",
         "points": 1,
-        "explanation": "4 × 10 = 40.",
+        "explanation": "⁦4 × 10 = 40.⁩",
         "options": [
           "40",
           "14",
@@ -37790,7 +37790,7 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "الغربية 2024",
         "question": "أي العبارات التالية تحدد العلاقة بين العددين 8 و 64؟",
         "points": 1,
-        "explanation": "8 × 8 = 64.",
+        "explanation": "⁦8 × 8 = 64.⁩",
         "options": [
           "8 من مضاعفات العدد 64",
           "8 عامل من عوامل العدد 64",
@@ -37805,7 +37805,7 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "الدقهلية 2026",
         "question": "أي مما يلي لا يُعتبر من أزواج عوامل العدد 45؟",
         "points": 1,
-        "explanation": "4 × 3 = 12 وليس 45.",
+        "explanation": "⁦4 × 3 = 12⁩ وليس 45.",
         "options": [
           "3 و 15",
           "5 و 9",
@@ -37818,7 +37818,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-10",
         "number": 10,
         "governorate": "دمياط 2026",
-        "question": "عدد عوامل العدد 24 يساوي .....",
+        "question": "عدد عوامل العدد 24 يساوي ⁦.....⁩",
         "points": 1,
         "explanation": "عوامل 24: 1، 2، 3، 4، 6، 8، 12، 24.",
         "options": [
@@ -37833,7 +37833,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-11",
         "number": 11,
         "governorate": "دمياط 2026",
-        "question": "العامل المشترك الأكبر للعددين 9 و 12 هو .....",
+        "question": "العامل المشترك الأكبر للعددين 9 و 12 هو ⁦.....⁩",
         "points": 1,
         "explanation": "عوامل 9: 1، 3، 9. عوامل 12: 1، 2، 3، 4، 6، 12.",
         "options": [
@@ -37865,7 +37865,7 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "الإسماعيلية 2026",
         "question": "مضاعفات العدد 4 المحصورة بين العددين 11 و 21 هي",
         "points": 1,
-        "explanation": "4 × 3 = 12 و 4 × 4 = 16 و 4 × 5 = 20.",
+        "explanation": "⁦4 × 3 = 12⁩ و ⁦4 × 4 = 16⁩ و ⁦4 × 5 = 20.⁩",
         "options": [
           "12 ، 14 ، 20",
           "16 ، 20 ، 24",
@@ -37880,7 +37880,7 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "الفيوم 2026",
         "question": "أول مضاعفين مشتركين (بخلاف الصفر) للعددين 2 و 3 هما",
         "points": 1,
-        "explanation": "مضاعفات 2 و 3 المشتركة: 6، 12، 18، ...",
+        "explanation": "مضاعفات 2 و 3 المشتركة: 6، 12، 18، ⁦...⁩",
         "options": [
           "6 ، 12",
           "2 ، 3",
@@ -37893,7 +37893,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u6t-15",
         "number": 15,
         "governorate": "كفر الشيخ 2026",
-        "question": "لدى محمد 8 وجبات طعام و 16 زجاجة عصير، ويريد وضعها في أكياس يحتوي كل كيس على نفس العدد من الوجبات والزجاجات. أكبر عدد من الأكياس = .....",
+        "question": "لدى محمد 8 وجبات طعام و 16 زجاجة عصير، ويريد وضعها في أكياس يحتوي كل كيس على نفس العدد من الوجبات والزجاجات. أكبر عدد من الأكياس ⁦= .....⁩",
         "points": 1,
         "explanation": "العامل المشترك الأكبر للعددين 8 و 16 هو 8.",
         "options": [
@@ -38181,7 +38181,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-1",
         "number": 1,
         "governorate": "البحيرة 2026",
-        "question": "0 × 654 = .....",
+        "question": "⁦0 × 654 = .....⁩",
         "points": 1,
         "explanation": "أي عدد مضروب في صفر يساوي صفرًا.",
         "options": [
@@ -38196,9 +38196,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-2",
         "number": 2,
         "governorate": "المنوفية 2026",
-        "question": "العدد 72 يساوي ..... أضعاف العدد 8",
+        "question": "العدد 72 يساوي ⁦.....⁩ أضعاف العدد 8",
         "points": 1,
-        "explanation": "72 ÷ 8 = 9.",
+        "explanation": "⁦72 ÷ 8 = 9.⁩",
         "options": [
           "6",
           "7",
@@ -38211,7 +38211,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-3",
         "number": 3,
         "governorate": "بني سويف 2026",
-        "question": "54 × 1,000 = .....",
+        "question": "⁦54 × 1,000 = .....⁩",
         "points": 1,
         "explanation": "نضع ثلاثة أصفار على يمين 54.",
         "options": [
@@ -38226,7 +38226,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-4",
         "number": 4,
         "governorate": "الشرقية 2026",
-        "question": "6 + 6 + 6 + 6 + 6 = ..... × 6",
+        "question": "⁦6 + 6 + 6 + 6 + 6 = ..... × 6⁩",
         "points": 1,
         "explanation": "جمعنا العدد 6 خمس مرات.",
         "options": [
@@ -38241,7 +38241,7 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-5",
         "number": 5,
         "governorate": "الدقهلية 2026",
-        "question": "8 × 5 = 5 × 8 تُسمّى خاصية .....",
+        "question": "⁦8 × 5 = 5 × 8⁩ تُسمّى خاصية ⁦.....⁩",
         "points": 1,
         "explanation": "تغيير ترتيب العددين هو خاصية الإبدال.",
         "options": [
@@ -38256,13 +38256,13 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-6",
         "number": 6,
         "governorate": "القاهرة 2026",
-        "question": "العنصر المحايد الضربي ..... العنصر المحايد الجمعي: العلامة المناسبة هي",
+        "question": "العنصر المحايد الضربي ⁦.....⁩ العنصر المحايد الجمعي: العلامة المناسبة هي",
         "points": 1,
         "explanation": "1 > 0.",
         "options": [
           ">",
           "<",
-          "=",
+          "⁦=⁩",
           "غير ذلك"
         ],
         "correctIndex": 0
@@ -38271,9 +38271,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-7",
         "number": 7,
         "governorate": "البحيرة 2026",
-        "question": "العدد الذي يساوي 3 أضعاف العدد 9 هو .....",
+        "question": "العدد الذي يساوي 3 أضعاف العدد 9 هو ⁦.....⁩",
         "points": 1,
-        "explanation": "3 × 9 = 27.",
+        "explanation": "⁦3 × 9 = 27.⁩",
         "options": [
           "27",
           "12",
@@ -38288,12 +38288,12 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "دمياط 2026",
         "question": "المعادلة التي تُعبّر عن عدد ما يساوي 6 أضعاف العدد 10 هي",
         "points": 1,
-        "explanation": "6 أضعاف العدد 10: a = 10 × 6.",
+        "explanation": "6 أضعاف العدد 10: ⁦a = 10 × 6.⁩",
         "options": [
-          "a = 10 + 6",
-          "a = 10 - 6",
-          "a = 10 ÷ 6",
-          "a = 10 × 6"
+          "⁦a = 10 + 6⁩",
+          "⁦a = 10 - 6⁩",
+          "⁦a = 10 ÷ 6⁩",
+          "⁦a = 10 × 6⁩"
         ],
         "correctIndex": 3
       },
@@ -38301,9 +38301,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-9",
         "number": 9,
         "governorate": "الدقهلية 2026",
-        "question": "قيمة d في المعادلة: d × 7 = 42 هي .....",
+        "question": "قيمة d في المعادلة: ⁦d × 7 = 42⁩ هي ⁦.....⁩",
         "points": 1,
-        "explanation": "d = 42 ÷ 7 = 6.",
+        "explanation": "⁦d = 42 ÷ 7 = 6.⁩",
         "options": [
           "5",
           "6",
@@ -38316,9 +38316,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-10",
         "number": 10,
         "governorate": "الجيزة 2026",
-        "question": "قيمة h في المعادلة: 45 = 9 × h هي .....",
+        "question": "قيمة h في المعادلة: ⁦45 = 9 × h⁩ هي ⁦.....⁩",
         "points": 1,
-        "explanation": "h = 45 ÷ 9 = 5.",
+        "explanation": "⁦h = 45 ÷ 9 = 5.⁩",
         "options": [
           "4",
           "6",
@@ -38333,12 +38333,12 @@ window.CURRICULUM_DATA_AR = {
         "governorate": "الدقهلية 2026",
         "question": "المعادلة التي تُعبّر عن (عدد ما يساوي 7 أضعاف العدد 5) هي",
         "points": 1,
-        "explanation": "a = 7 × 5.",
+        "explanation": "⁦a = 7 × 5.⁩",
         "options": [
-          "a = 7 × 5",
-          "a = 7 + 5",
-          "a = 7 - 5",
-          "a = 5 ÷ 7"
+          "⁦a = 7 × 5⁩",
+          "⁦a = 7 + 5⁩",
+          "⁦a = 7 - 5⁩",
+          "⁦a = 5 ÷ 7⁩"
         ],
         "correctIndex": 0
       },
@@ -38346,9 +38346,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-12",
         "number": 12,
         "governorate": "الإسماعيلية 2026",
-        "question": "باستخدام الإبدال والدمج: 50 × 19 × 2 = .....",
+        "question": "باستخدام الإبدال والدمج: ⁦50 × 19 × 2 = .....⁩",
         "points": 1,
-        "explanation": "19 × (50 × 2) = 19 × 100 = 1,900.",
+        "explanation": "⁦19 × (50 × 2) = 19 × 100 = 1,900.⁩",
         "options": [
           "190",
           "1,900",
@@ -38361,9 +38361,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-13",
         "number": 13,
         "governorate": "قنا 2026",
-        "question": "منارة ارتفاعها 30 مترًا، وهو 3 أضعاف ارتفاع منزل مجاور لها. ارتفاع المنزل = ..... متر",
+        "question": "منارة ارتفاعها 30 مترًا، وهو 3 أضعاف ارتفاع منزل مجاور لها. ارتفاع المنزل ⁦= .....⁩ متر",
         "points": 1,
-        "explanation": "3 × h = 30، إذن h = 10.",
+        "explanation": "⁦3 × h = 30⁩، إذن ⁦h = 10.⁩",
         "options": [
           "3",
           "27",
@@ -38376,9 +38376,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-14",
         "number": 14,
         "governorate": "الدقهلية 2026",
-        "question": "ثمن الكتاب الواحد 200 جنيه. ثمن 6 كتب من نفس النوع = ..... جنيه",
+        "question": "ثمن الكتاب الواحد 200 جنيه. ثمن 6 كتب من نفس النوع ⁦= .....⁩ جنيه",
         "points": 1,
-        "explanation": "6 × 200 = 1,200 جنيه.",
+        "explanation": "⁦6 × 200 = 1,200⁩ جنيه.",
         "options": [
           "1,200",
           "206",
@@ -38391,9 +38391,9 @@ window.CURRICULUM_DATA_AR = {
         "id": "u5t-15",
         "number": 15,
         "governorate": "البحيرة 2024",
-        "question": "اشترت مريم 3 كراتين من زجاجات المياه، تحتوي كل كرتونة على 3 صفوف، وكل صف على 4 زجاجات. عدد الزجاجات = ..... زجاجة",
+        "question": "اشترت مريم 3 كراتين من زجاجات المياه، تحتوي كل كرتونة على 3 صفوف، وكل صف على 4 زجاجات. عدد الزجاجات ⁦= .....⁩ زجاجة",
         "points": 1,
-        "explanation": "3 × 3 × 4 = 36 زجاجة.",
+        "explanation": "⁦3 × 3 × 4 = 36⁩ زجاجة.",
         "options": [
           "12",
           "24",
@@ -38471,7 +38471,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp1-5-ar",
           "number": 5,
-          "question": "10 أمثال العدد 45,000 = ___ [امتحان الدقهلية 2024]",
+          "question": "10 أمثال العدد ⁦45,000 = ___⁩ [امتحان الدقهلية 2024]",
           "options": [
             "450,000",
             "45,000",
@@ -38480,12 +38480,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "45,000 × 10 = 450,000."
+          "explanation": "⁦45,000 × 10 = 450,000.⁩"
         },
         {
           "id": "cp1-6-ar",
           "number": 6,
-          "question": "80 مائة = ___ [امتحان المنوفية 2024]",
+          "question": "80 مائة ⁦= ___⁩ [امتحان المنوفية 2024]",
           "options": [
             "8,000",
             "800",
@@ -38494,12 +38494,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "80 × 100 = 8,000."
+          "explanation": "⁦80 × 100 = 8,000.⁩"
         },
         {
           "id": "cp1-7-ar",
           "number": 7,
-          "question": "الصيغة القياسية للعدد: 5,000,000 + 40,000 + 700 + 3 هي: [امتحان الشرقية 2024]",
+          "question": "الصيغة القياسية للعدد: ⁦5,000,000 + 40,000 + 700 + 3⁩ هي: [امتحان الشرقية 2024]",
           "options": [
             "5,040,703",
             "5,400,703",
@@ -38527,7 +38527,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp1-9-ar",
           "number": 9,
-          "question": "الصيغة التحليلية (6 × 100,000) + (8 × 1,000) + (4 × 10) تساوي: [امتحان بورسعيد 2024]",
+          "question": "الصيغة التحليلية ⁦(6 × 100,000) + (8 × 1,000) + (4 × 10)⁩ تساوي: [امتحان بورسعيد 2024]",
           "options": [
             "608,040",
             "680,040",
@@ -38536,7 +38536,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "600,000 + 8,000 + 40 = 608,040."
+          "explanation": "⁦600,000 + 8,000 + 40 = 608,040.⁩"
         },
         {
           "id": "cp1-10-ar",
@@ -38569,7 +38569,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp1-12-ar",
           "number": 12,
-          "question": "3,500,000 = ___ ألفاً: [امتحان الفيوم 2024]",
+          "question": "⁦3,500,000 = ___⁩ ألفاً: [امتحان الفيوم 2024]",
           "options": [
             "3,500",
             "350",
@@ -38578,7 +38578,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "3,500,000 ÷ 1,000 = 3,500."
+          "explanation": "⁦3,500,000 ÷ 1,000 = 3,500.⁩"
         },
         {
           "id": "cp1-13-ar",
@@ -38592,7 +38592,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "40,000 ÷ 4,000 = 10 أضعاف."
+          "explanation": "⁦40,000 ÷ 4,000 = 10⁩ أضعاف."
         },
         {
           "id": "cp1-14-ar",
@@ -38638,7 +38638,7 @@ window.CURRICULUM_DATA_AR = {
           "options": [
             ">",
             "<",
-            "=",
+            "⁦=⁩",
             "≈"
           ],
           "correctIndex": 0,
@@ -38650,7 +38650,7 @@ window.CURRICULUM_DATA_AR = {
           "number": 2,
           "question": "قارن: 8 ملايين و 400 ألف ___ 8,400,000 [امتحان الجيزة 2024]",
           "options": [
-            "=",
+            "⁦=⁩",
             ">",
             "<",
             "≠"
@@ -38662,11 +38662,11 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp2-3-ar",
           "number": 3,
-          "question": "قارن: (9 × 10,000) + (5 × 100) ___ 95,000 [امتحان الإسكندرية 2024]",
+          "question": "قارن: ⁦(9 × 10,000) + (5 × 100) ___ 95,000⁩ [امتحان الإسكندرية 2024]",
           "options": [
             "<",
             ">",
-            "=",
+            "⁦=⁩",
             "لا شيء"
           ],
           "correctIndex": 0,
@@ -38727,7 +38727,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "7 رقم كريم، 4 + 1 = 5 آلاف: 5,000."
+          "explanation": "7 رقم كريم، ⁦4 + 1 = 5⁩ آلاف: 5,000."
         },
         {
           "id": "cp2-8-ar",
@@ -38797,7 +38797,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "5 كريم، فيزيد 99 عشرة بمقدار 1 فتصبح 100 عشرة = 10,000."
+          "explanation": "5 كريم، فيزيد 99 عشرة بمقدار 1 فتصبح 100 عشرة ⁦= 10,000.⁩"
         },
         {
           "id": "cp2-13-ar",
@@ -38816,11 +38816,11 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp2-14-ar",
           "number": 14,
-          "question": "قارن: 600,000 + 50,000 ___ 65,000 [امتحان أسيوط 2024]",
+          "question": "قارن: ⁦600,000 + 50,000 ___ 65,000⁩ [امتحان أسيوط 2024]",
           "options": [
             ">",
             "<",
-            "=",
+            "⁦=⁩",
             "≈"
           ],
           "correctIndex": 0,
@@ -38843,7 +38843,7 @@ window.CURRICULUM_DATA_AR = {
         }
       ]
     },
-{
+    {
       "id": "cp-u2-concept-1",
       "title": "تقييم المفهوم الأول (إستراتيجيات الجمع والطرح)",
       "subtitle": "الدروس 1 إلى 3: خواص الجمع، الجمع والطرح مع إعادة التسمية والتقدير",
@@ -38853,7 +38853,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp-u2-c1-1",
           "number": 1,
-          "question": "25 + 75 = 75 + 25 تُسمّى خاصية ..... ",
+          "question": "⁦25 + 75 = 75 + 25⁩ تُسمّى خاصية ⁦.....⁩ ",
           "options": [
             "الإبدال",
             "الدمج",
@@ -38862,12 +38862,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "تبادل مكان العددين = الإبدال."
+          "explanation": "تبادل مكان العددين ⁦=⁩ الإبدال."
         },
         {
           "id": "cp-u2-c1-2",
           "number": 2,
-          "question": "0 + 450 = 450 تُسمّى خاصية ..... ",
+          "question": "⁦0 + 450 = 450⁩ تُسمّى خاصية ⁦.....⁩ ",
           "options": [
             "الإبدال",
             "الدمج",
@@ -38876,12 +38876,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "جمع الصفر = العنصر المحايد الجمعي."
+          "explanation": "جمع الصفر ⁦=⁩ العنصر المحايد الجمعي."
         },
         {
           "id": "cp-u2-c1-3",
           "number": 3,
-          "question": "18 + (22 + 35) = (18 + 22) + 35 تُسمّى خاصية ..... ",
+          "question": "⁦18 + (22 + 35) = (18 + 22) + 35⁩ تُسمّى خاصية ⁦.....⁩ ",
           "options": [
             "الإبدال",
             "الدمج",
@@ -38890,12 +38890,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "تغيير مكان الأقواس = الدمج."
+          "explanation": "تغيير مكان الأقواس ⁦=⁩ الدمج."
         },
         {
           "id": "cp-u2-c1-4",
           "number": 4,
-          "question": "العدد الذي إذا أُضيف إلى أي عدد كان الناتج العدد نفسه هو ..... ",
+          "question": "العدد الذي إذا أُضيف إلى أي عدد كان الناتج العدد نفسه هو ⁦.....⁩ ",
           "options": [
             "1",
             "0",
@@ -38924,7 +38924,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u2-c1-6",
           "number": 6,
           "governorate": "القاهرة 2026",
-          "question": "3,456 + 2,175 = ..... ",
+          "question": "⁦3,456 + 2,175 = .....⁩ ",
           "options": [
             "5,631",
             "5,521",
@@ -38933,12 +38933,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "3,456 + 2,175 = 5,631"
+          "explanation": "⁦3,456 + 2,175 = 5,631⁩"
         },
         {
           "id": "cp-u2-c1-7",
           "number": 7,
-          "question": "48,253 + 6,947 = ..... ",
+          "question": "⁦48,253 + 6,947 = .....⁩ ",
           "options": [
             "55,200",
             "55,190",
@@ -38947,12 +38947,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "48,253 + 6,947 = 55,200"
+          "explanation": "⁦48,253 + 6,947 = 55,200⁩"
         },
         {
           "id": "cp-u2-c1-8",
           "number": 8,
-          "question": "قدّر ناتج 4,563 + 2,148 بالتقريب لأقرب ألف:",
+          "question": "قدّر ناتج ⁦4,563 + 2,148⁩ بالتقريب لأقرب ألف:",
           "options": [
             "6,000",
             "7,000",
@@ -38966,7 +38966,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp-u2-c1-9",
           "number": 9,
-          "question": "7,204 - 3,618 = ..... ",
+          "question": "⁦7,204 - 3,618 = .....⁩ ",
           "options": [
             "3,586",
             "3,596",
@@ -38975,12 +38975,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "7,204 - 3,618 = 3,586"
+          "explanation": "⁦7,204 - 3,618 = 3,586⁩"
         },
         {
           "id": "cp-u2-c1-10",
           "number": 10,
-          "question": "60,000 - 24,375 = ..... ",
+          "question": "⁦60,000 - 24,375 = .....⁩ ",
           "options": [
             "35,625",
             "36,625",
@@ -38989,7 +38989,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "60,000 - 24,375 = 35,625"
+          "explanation": "⁦60,000 - 24,375 = 35,625⁩"
         },
         {
           "id": "cp-u2-c1-11",
@@ -39009,7 +39009,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u2-c1-12",
           "number": 12,
           "governorate": "الجيزة 2026",
-          "question": "ناتج 36,815 + 10,525 = ..... ",
+          "question": "ناتج ⁦36,815 + 10,525 = .....⁩ ",
           "options": [
             "47,340",
             "47,240",
@@ -39018,12 +39018,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "36,815 + 10,525 = 47,340"
+          "explanation": "⁦36,815 + 10,525 = 47,340⁩"
         },
         {
           "id": "cp-u2-c1-13",
           "number": 13,
-          "question": "ناتج 6,069 - 3,182 = ..... ",
+          "question": "ناتج ⁦6,069 - 3,182 = .....⁩ ",
           "options": [
             "2,887",
             "2,977",
@@ -39032,12 +39032,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "6,069 - 3,182 = 2,887"
+          "explanation": "⁦6,069 - 3,182 = 2,887⁩"
         },
         {
           "id": "cp-u2-c1-14",
           "number": 14,
-          "question": "ناتج 886,009 - 153,672 = ..... ",
+          "question": "ناتج ⁦886,009 - 153,672 = .....⁩ ",
           "options": [
             "732,337",
             "733,337",
@@ -39046,12 +39046,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "886,009 - 153,672 = 732,337"
+          "explanation": "⁦886,009 - 153,672 = 732,337⁩"
         },
         {
           "id": "cp-u2-c1-15",
           "number": 15,
-          "question": "استخدم الخواص لإيجاد ناتج: 80 + 12 + 20",
+          "question": "استخدم الخواص لإيجاد ناتج: ⁦80 + 12 + 20⁩",
           "options": [
             "112",
             "102",
@@ -39060,11 +39060,11 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "= (80 + 20) + 12 = 100 + 12 = 112"
+          "explanation": "⁦= (80 + 20) + 12 = 100 + 12 = 112⁩"
         }
       ]
     },
-{
+    {
       "id": "cp-u2-concept-2",
       "title": "تقييم المفهوم الثاني (النماذج الشريطية والمسائل متعددة الخطوات)",
       "subtitle": "الدروس 4 و 5: النماذج الشريطية والمتغيرات، مسائل متعددة الخطوات",
@@ -39074,7 +39074,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp-u2-c2-1",
           "number": 1,
-          "question": "في مسائل الجمع، يكون ناتج الجمع هو ..... ",
+          "question": "في مسائل الجمع، يكون ناتج الجمع هو ⁦.....⁩ ",
           "options": [
             "الجزء",
             "الكل",
@@ -39088,7 +39088,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp-u2-c2-2",
           "number": 2,
-          "question": "في مسائل الطرح، يكون المطروح منه هو ..... ",
+          "question": "في مسائل الطرح، يكون المطروح منه هو ⁦.....⁩ ",
           "options": [
             "الجزء",
             "الكل",
@@ -39102,7 +39102,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp-u2-c2-3",
           "number": 3,
-          "question": "في المعادلة س + 400 = 900، قيمة س = ..... ",
+          "question": "في المعادلة س ⁦+ 400 = 900⁩، قيمة س ⁦= .....⁩ ",
           "options": [
             "500",
             "1,300",
@@ -39111,12 +39111,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "س = 900 - 400 = 500"
+          "explanation": "س ⁦= 900 - 400 = 500⁩"
         },
         {
           "id": "cp-u2-c2-4",
           "number": 4,
-          "question": "في المعادلة ص - 350 = 250، قيمة ص = ..... ",
+          "question": "في المعادلة ص ⁦- 350 = 250⁩، قيمة ص ⁦= .....⁩ ",
           "options": [
             "100",
             "600",
@@ -39125,12 +39125,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "ص = 250 + 350 = 600"
+          "explanation": "ص ⁦= 250 + 350 = 600⁩"
         },
         {
           "id": "cp-u2-c2-5",
           "number": 5,
-          "question": "في المعادلة 1,000 - م = 650، قيمة م = ..... ",
+          "question": "في المعادلة 1,000 - م ⁦= 650⁩، قيمة م ⁦= .....⁩ ",
           "options": [
             "350",
             "1,650",
@@ -39139,13 +39139,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "م = 1,000 - 650 = 350"
+          "explanation": "م ⁦= 1,000 - 650 = 350⁩"
         },
         {
           "id": "cp-u2-c2-6",
           "number": 6,
           "governorate": "الدقهلية 2026",
-          "question": "في المعادلة ع - 3,400 = 1,600، قيمة ع = ..... ",
+          "question": "في المعادلة ع ⁦- 3,400 = 1,600⁩، قيمة ع ⁦= .....⁩ ",
           "options": [
             "1,800",
             "4,000",
@@ -39154,7 +39154,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "ع = 3,400 + 1,600 = 5,000"
+          "explanation": "ع ⁦= 3,400 + 1,600 = 5,000⁩"
         },
         {
           "id": "cp-u2-c2-7",
@@ -39168,7 +39168,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "900 - 375 = 525 جنيهًا"
+          "explanation": "⁦900 - 375 = 525⁩ جنيهًا"
         },
         {
           "id": "cp-u2-c2-8",
@@ -39182,7 +39182,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "28 + 24 - 5 = 47 تلميذًا"
+          "explanation": "⁦28 + 24 - 5 = 47⁩ تلميذًا"
         },
         {
           "id": "cp-u2-c2-9",
@@ -39196,12 +39196,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "2,400 + 800 - 1,250 = 1,950 جنيهًا"
+          "explanation": "⁦2,400 + 800 - 1,250 = 1,950⁩ جنيهًا"
         },
         {
           "id": "cp-u2-c2-10",
           "number": 10,
-          "question": "في المعادلة ب + 2,519 = 5,736، قيمة ب = ..... ",
+          "question": "في المعادلة ب ⁦+ 2,519 = 5,736⁩، قيمة ب ⁦= .....⁩ ",
           "options": [
             "3,217",
             "8,255",
@@ -39210,7 +39210,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "ب = 5,736 - 2,519 = 3,217"
+          "explanation": "ب ⁦= 5,736 - 2,519 = 3,217⁩"
         },
         {
           "id": "cp-u2-c2-11",
@@ -39224,12 +39224,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "3,680 - 1,300 - 586 = 1,794 راكبًا"
+          "explanation": "⁦3,680 - 1,300 - 586 = 1,794⁩ راكبًا"
         },
         {
           "id": "cp-u2-c2-12",
           "number": 12,
-          "question": "كلمة «الفرق بين» في المسألة تدل غالبًا على عملية ..... ",
+          "question": "كلمة «الفرق بين» في المسألة تدل غالبًا على عملية ⁦.....⁩ ",
           "options": [
             "الجمع",
             "الطرح",
@@ -39252,12 +39252,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "8,921 - (1,500 + 2,350) = 5,071 كتابًا"
+          "explanation": "⁦8,921 - (1,500 + 2,350) = 5,071⁩ كتابًا"
         },
         {
           "id": "cp-u2-c2-14",
           "number": 14,
-          "question": "في المعادلة 950 - ل = 750، قيمة ل = ..... ",
+          "question": "في المعادلة 950 - ل ⁦= 750⁩، قيمة ل ⁦= .....⁩ ",
           "options": [
             "200",
             "1,700",
@@ -39266,7 +39266,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "ل = 950 - 750 = 200"
+          "explanation": "ل ⁦= 950 - 750 = 200⁩"
         },
         {
           "id": "cp-u2-c2-15",
@@ -39280,11 +39280,11 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "15,300 - 6,400 = 8,900 جنيه"
+          "explanation": "⁦15,300 - 6,400 = 8,900⁩ جنيه"
         }
       ]
     },
-{
+    {
       "id": "cp-u3-concept-1",
       "title": "تقييم المفهوم الأول (القياس المتري)",
       "subtitle": "الدروس 1 إلى 3: قياس الطول والكتلة والسعة",
@@ -39295,7 +39295,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u3-c1-1",
           "number": 1,
           "governorate": "القاهرة 2025",
-          "question": "2,500 م = ..... كم، و500 م",
+          "question": "2,500 م ⁦= .....⁩ كم، و500 م",
           "options": [
             "2,000",
             "200",
@@ -39304,13 +39304,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 3,
           "points": 1,
-          "explanation": "2,500 = 2,000 + 500 = 2 كم و500 م."
+          "explanation": "⁦2,500 = 2,000 + 500 = 2⁩ كم و500 م."
         },
         {
           "id": "cp-u3-c1-2",
           "number": 2,
           "governorate": "الدقهلية 2026",
-          "question": "7 لترات، و125 ملل = ..... ملل",
+          "question": "7 لترات، و125 ملل ⁦= .....⁩ ملل",
           "options": [
             "77,500",
             "7,250",
@@ -39319,13 +39319,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "7 لترات = 7,000 ملل؛ 7,000 + 125 = 7,125 ملل."
+          "explanation": "7 لترات ⁦= 7,000⁩ ملل؛ ⁦7,000 + 125 = 7,125⁩ ملل."
         },
         {
           "id": "cp-u3-c1-3",
           "number": 3,
           "governorate": "الجيزة 2026",
-          "question": "الوحدة المناسبة لقياس المسافة من القاهرة إلى الإسكندرية هي ..... ",
+          "question": "الوحدة المناسبة لقياس المسافة من القاهرة إلى الإسكندرية هي ⁦.....⁩ ",
           "options": [
             "الملليمتر",
             "السنتيمتر",
@@ -39340,7 +39340,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u3-c1-4",
           "number": 4,
           "governorate": "المنوفية 2026",
-          "question": "235 سم = ..... متر + 35 سم",
+          "question": "235 سم ⁦= .....⁩ متر ⁦+ 35⁩ سم",
           "options": [
             "20",
             "55",
@@ -39349,13 +39349,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 3,
           "points": 1,
-          "explanation": "235 سم = 200 سم + 35 سم = 2 م + 35 سم."
+          "explanation": "235 سم ⁦= 200⁩ سم ⁦+ 35⁩ سم ⁦= 2⁩ م ⁦+ 35⁩ سم."
         },
         {
           "id": "cp-u3-c1-5",
           "number": 5,
           "governorate": "الإسكندرية 2026",
-          "question": "من وحدات قياس الكتلة هي ..... ",
+          "question": "من وحدات قياس الكتلة هي ⁦.....⁩ ",
           "options": [
             "الطن",
             "المتر",
@@ -39370,7 +39370,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u3-c1-6",
           "number": 6,
           "governorate": "الدقهلية 2026",
-          "question": "5 كيلومترات و45 مترًا = ..... مترًا",
+          "question": "5 كيلومترات و45 مترًا ⁦= .....⁩ مترًا",
           "options": [
             "455",
             "545",
@@ -39379,7 +39379,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "5 كم = 5,000 م؛ 5,000 + 45 = 5,045 م."
+          "explanation": "5 كم ⁦= 5,000⁩ م؛ ⁦5,000 + 45 = 5,045⁩ م."
         },
         {
           "id": "cp-u3-c1-7",
@@ -39394,13 +39394,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "7 × 100 = 700 سم."
+          "explanation": "⁦7 × 100 = 700⁩ سم."
         },
         {
           "id": "cp-u3-c1-8",
           "number": 8,
           "governorate": "القاهرة 2026",
-          "question": "يوجد بخزان وقود للسيارة 5 لترات من الوقود. كمية الوقود بالملليلتر = ..... ",
+          "question": "يوجد بخزان وقود للسيارة 5 لترات من الوقود. كمية الوقود بالملليلتر ⁦= .....⁩ ",
           "options": [
             "500",
             "5,000",
@@ -39409,12 +39409,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "5 × 1,000 = 5,000 ملل."
+          "explanation": "⁦5 × 1,000 = 5,000⁩ ملل."
         },
         {
           "id": "cp-u3-c1-9",
           "number": 9,
-          "question": "1 م = ..... مم",
+          "question": "1 م ⁦= .....⁩ مم",
           "options": [
             "10",
             "100",
@@ -39423,12 +39423,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "المتر = 1,000 ملليمتر."
+          "explanation": "المتر ⁦= 1,000⁩ ملليمتر."
         },
         {
           "id": "cp-u3-c1-10",
           "number": 10,
-          "question": "4 م، 18 سم = ..... سم",
+          "question": "4 م، 18 سم ⁦= .....⁩ سم",
           "options": [
             "418",
             "4,018",
@@ -39437,12 +39437,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "4 م = 400 سم؛ 400 + 18 = 418 سم."
+          "explanation": "4 م ⁦= 400⁩ سم؛ ⁦400 + 18 = 418⁩ سم."
         },
         {
           "id": "cp-u3-c1-11",
           "number": 11,
-          "question": "25 طنًا = ..... كجم",
+          "question": "25 طنًا ⁦= .....⁩ كجم",
           "options": [
             "2,500",
             "25,000",
@@ -39451,12 +39451,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "25 × 1,000 = 25,000 كجم."
+          "explanation": "⁦25 × 1,000 = 25,000⁩ كجم."
         },
         {
           "id": "cp-u3-c1-12",
           "number": 12,
-          "question": "2,654 جم = ..... كجم، ..... جم",
+          "question": "2,654 جم ⁦= .....⁩ كجم، ⁦.....⁩ جم",
           "options": [
             "2 كجم، 654 جم",
             "26 كجم، 54 جم",
@@ -39465,25 +39465,25 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "2,654 = 2,000 + 654 = 2 كجم و654 جم."
+          "explanation": "⁦2,654 = 2,000 + 654 = 2⁩ كجم و654 جم."
         },
         {
           "id": "cp-u3-c1-13",
           "number": 13,
-          "question": "أكمل باستخدام (> أو < أو =): 840 ديسم ..... 84,000 سم",
+          "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: 840 ديسم ⁦..... 84,000⁩ سم",
           "options": [
             ">",
             "<",
-            "="
+            "⁦=⁩"
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "840 ديسم = 8,400 سم < 84,000 سم."
+          "explanation": "840 ديسم ⁦= 8,400⁩ سم < 84,000 سم."
         },
         {
           "id": "cp-u3-c1-14",
           "number": 14,
-          "question": "ربع لتر = ..... ملل",
+          "question": "ربع لتر ⁦= .....⁩ ملل",
           "options": [
             "500",
             "250",
@@ -39492,12 +39492,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "1,000 ÷ 4 = 250 ملل."
+          "explanation": "⁦1,000 ÷ 4 = 250⁩ ملل."
         },
         {
           "id": "cp-u3-c1-15",
           "number": 15,
-          "question": "6 لترات + 100 ملل = ..... ملل",
+          "question": "6 لترات ⁦+ 100⁩ ملل ⁦= .....⁩ ملل",
           "options": [
             "6,100",
             "6,001",
@@ -39506,11 +39506,11 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "6,000 + 100 = 6,100 ملل."
+          "explanation": "⁦6,000 + 100 = 6,100⁩ ملل."
         }
       ]
     },
-{
+    {
       "id": "cp-u3-concept-2",
       "title": "تقييم المفهوم الثاني (قياس الوقت وتطبيقات القياس)",
       "subtitle": "الدروس 4 إلى 7: وحدات الوقت، الوقت المنقضي، تطبيقات القياس",
@@ -39521,7 +39521,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u3-c2-1",
           "number": 1,
           "governorate": "القاهرة 2026",
-          "question": "تقضي نادية 6 ساعات في المدرسة؛ إذا أردنا حساب ذلك بالدقائق ..... ",
+          "question": "تقضي نادية 6 ساعات في المدرسة؛ إذا أردنا حساب ذلك بالدقائق ⁦.....⁩ ",
           "options": [
             "نجمع 6 مع 60",
             "نضرب 6 في 60",
@@ -39530,12 +39530,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "الساعة = 60 دقيقة؛ 6 × 60 = 360 دقيقة."
+          "explanation": "الساعة ⁦= 60⁩ دقيقة؛ ⁦6 × 60 = 360⁩ دقيقة."
         },
         {
           "id": "cp-u3-c2-2",
           "number": 2,
-          "question": "3 أسابيع = ..... يومًا",
+          "question": "3 أسابيع ⁦= .....⁩ يومًا",
           "options": [
             "10",
             "21",
@@ -39544,12 +39544,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "3 × 7 = 21 يومًا."
+          "explanation": "⁦3 × 7 = 21⁩ يومًا."
         },
         {
           "id": "cp-u3-c2-3",
           "number": 3,
-          "question": "5 ساعات = ..... دقيقة",
+          "question": "5 ساعات ⁦= .....⁩ دقيقة",
           "options": [
             "150",
             "200",
@@ -39558,12 +39558,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 3,
           "points": 1,
-          "explanation": "5 × 60 = 300 دقيقة."
+          "explanation": "⁦5 × 60 = 300⁩ دقيقة."
         },
         {
           "id": "cp-u3-c2-4",
           "number": 4,
-          "question": "أسبوعان، و6 أيام = ..... يومًا",
+          "question": "أسبوعان، و6 أيام ⁦= .....⁩ يومًا",
           "options": [
             "9",
             "20",
@@ -39572,12 +39572,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "أسبوعان = 14 يومًا؛ 14 + 6 = 20 يومًا."
+          "explanation": "أسبوعان ⁦= 14⁩ يومًا؛ ⁦14 + 6 = 20⁩ يومًا."
         },
         {
           "id": "cp-u3-c2-5",
           "number": 5,
-          "question": "5 دقائق، و10 ثوانٍ = ..... ثوانٍ",
+          "question": "5 دقائق، و10 ثوانٍ ⁦= .....⁩ ثوانٍ",
           "options": [
             "15",
             "50",
@@ -39586,26 +39586,26 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 3,
           "points": 1,
-          "explanation": "5 دقائق = 300 ثانية؛ 300 + 10 = 310 ثوانٍ."
+          "explanation": "5 دقائق ⁦= 300⁩ ثانية؛ ⁦300 + 10 = 310⁩ ثوانٍ."
         },
         {
           "id": "cp-u3-c2-6",
           "number": 6,
-          "question": "أكمل باستخدام (> أو < أو =): ساعتان و20 دقيقة ..... 140 دقيقة",
+          "question": "أكمل باستخدام (> أو < أو ⁦=)⁩: ساعتان و20 دقيقة ⁦..... 140⁩ دقيقة",
           "options": [
             ">",
             "<",
-            "=",
+            "⁦=⁩",
             "غير ذلك"
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "ساعتان = 120 دقيقة؛ 120 + 20 = 140 دقيقة."
+          "explanation": "ساعتان ⁦= 120⁩ دقيقة؛ ⁦120 + 20 = 140⁩ دقيقة."
         },
         {
           "id": "cp-u3-c2-7",
           "number": 7,
-          "question": "الوقت المنقضي من الساعة 3:20 صباحًا حتى الساعة 5:05 صباحًا = ..... ",
+          "question": "الوقت المنقضي من الساعة 3:20 صباحًا حتى الساعة 5:05 صباحًا ⁦= .....⁩ ",
           "options": [
             "1:35",
             "1:45",
@@ -39614,12 +39614,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "40 دقيقة إلى 4:00 ثم 65 دقيقة إلى 5:05؛ المجموع 105 دقيقة = 1:45."
+          "explanation": "40 دقيقة إلى 4:00 ثم 65 دقيقة إلى 5:05؛ المجموع 105 دقيقة ⁦= 1⁩:45."
         },
         {
           "id": "cp-u3-c2-8",
           "number": 8,
-          "question": "بدأ الشوط الأول من مباراة 8:45 مساءً وانتهى 9:33 مساءً. مدة الشوط = ..... دقيقة",
+          "question": "بدأ الشوط الأول من مباراة 8:45 مساءً وانتهى 9:33 مساءً. مدة الشوط ⁦= .....⁩ دقيقة",
           "options": [
             "42",
             "45",
@@ -39628,12 +39628,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "15 دقيقة إلى 9:00 ثم 33 دقيقة؛ 15 + 33 = 48 دقيقة."
+          "explanation": "15 دقيقة إلى 9:00 ثم 33 دقيقة؛ ⁦15 + 33 = 48⁩ دقيقة."
         },
         {
           "id": "cp-u3-c2-9",
           "number": 9,
-          "question": "6:17 + 2:45 = ..... ",
+          "question": "6:⁦17 + 2⁩:⁦45 = .....⁩ ",
           "options": [
             "8:52",
             "9:02",
@@ -39642,12 +39642,12 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "17 + 45 = 62 دقيقة = ساعة ودقيقتان؛ 6 + 2 + 1 = 9؛ الناتج 9:02."
+          "explanation": "⁦17 + 45 = 62⁩ دقيقة ⁦=⁩ ساعة ودقيقتان؛ ⁦6 + 2 + 1 = 9⁩؛ الناتج 9:02."
         },
         {
           "id": "cp-u3-c2-10",
           "number": 10,
-          "question": "3:07 − 42 دقيقة = ..... ",
+          "question": "3:07 − 42 دقيقة ⁦= .....⁩ ",
           "options": [
             "2:25",
             "2:35",
@@ -39656,13 +39656,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "نستلف ساعة: 2:67 − 0:42 = 2:25."
+          "explanation": "نستلف ساعة: 2:67 − 0:⁦42 = 2⁩:25."
         },
         {
           "id": "cp-u3-c2-11",
           "number": 11,
           "governorate": "القاهرة 2026",
-          "question": "بطل في رفع الأثقال يتدرب يوميًا برفع 200 كجم. إجمالي ما يرفعه بعد أسبوع = ..... كجم",
+          "question": "بطل في رفع الأثقال يتدرب يوميًا برفع 200 كجم. إجمالي ما يرفعه بعد أسبوع ⁦= .....⁩ كجم",
           "options": [
             "1,400",
             "200",
@@ -39671,13 +39671,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "200 × 7 = 1,400 كجم."
+          "explanation": "⁦200 × 7 = 1,400⁩ كجم."
         },
         {
           "id": "cp-u3-c2-12",
           "number": 12,
           "governorate": "الشرقية 2025",
-          "question": "تمشي دعاء كل يوم 800 متر لمدة 10 أيام. إجمالي ما مشته بالكيلومترات = ..... ",
+          "question": "تمشي دعاء كل يوم 800 متر لمدة 10 أيام. إجمالي ما مشته بالكيلومترات ⁦= .....⁩ ",
           "options": [
             "8 كم",
             "80 كم",
@@ -39686,7 +39686,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "800 × 10 = 8,000 م = 8 كم."
+          "explanation": "⁦800 × 10 = 8,000⁩ م ⁦= 8⁩ كم."
         },
         {
           "id": "cp-u3-c2-13",
@@ -39700,7 +39700,7 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "40,000 ملل = 40 لترًا؛ 100 − 40 = 60 لترًا."
+          "explanation": "40,000 ملل ⁦= 40⁩ لترًا؛ 100 − ⁦40 = 60⁩ لترًا."
         },
         {
           "id": "cp-u3-c2-14",
@@ -39720,7 +39720,7 @@ window.CURRICULUM_DATA_AR = {
         {
           "id": "cp-u3-c2-15",
           "number": 15,
-          "question": "بطيخة كتلتها 11 كجم وبرتقالة كتلتها 250 جم. الفرق بين الكتلتين بالجرام = ..... ",
+          "question": "بطيخة كتلتها 11 كجم وبرتقالة كتلتها 250 جم. الفرق بين الكتلتين بالجرام ⁦= .....⁩ ",
           "options": [
             "10,750 جم",
             "1,075 جم",
@@ -39729,11 +39729,11 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "11 كجم = 11,000 جم؛ 11,000 − 250 = 10,750 جم."
+          "explanation": "11 كجم ⁦= 11,000⁩ جم؛ 11,000 − ⁦250 = 10,750⁩ جم."
         }
       ]
     },
-{
+    {
       "id": "cp-u4-concept-1",
       "title": "تقييم المفهوم (المساحة والمحيط)",
       "subtitle": "الدروس 1 إلى 4: المحيط والمساحة والأبعاد المجهولة والأشكال المركبة",
@@ -39744,7 +39744,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u4-c1-1",
           "number": 1,
           "governorate": "القاهرة 2026",
-          "question": "مربع محيطه 36 سم، فإن طول ضلعه = ..... سم",
+          "question": "مربع محيطه 36 سم، فإن طول ضلعه ⁦= .....⁩ سم",
           "options": [
             "6",
             "7",
@@ -39753,28 +39753,28 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 3,
           "points": 1,
-          "explanation": "36 ÷ 4 = 9 سم."
+          "explanation": "⁦36 ÷ 4 = 9⁩ سم."
         },
         {
           "id": "cp-u4-c1-2",
           "number": 2,
           "governorate": "قنا 2026",
-          "question": "مستطيل طوله L وعرضه W، فإن محيطه = ..... ",
+          "question": "مستطيل طوله L وعرضه W، فإن محيطه ⁦= .....⁩ ",
           "options": [
-            "L + W",
-            "L × W",
-            "(L + W) × 2",
-            "(L × 2) + W"
+            "⁦L + W⁩",
+            "⁦L × W⁩",
+            "⁦(L + W) × 2⁩",
+            "⁦(L × 2) + W⁩"
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "المحيط = (L + W) × 2."
+          "explanation": "المحيط ⁦= (L + W) × 2.⁩"
         },
         {
           "id": "cp-u4-c1-3",
           "number": 3,
           "governorate": "القاهرة 2026",
-          "question": "مستطيل طوله 7 سم وعرضه 5 سم، فإن محيطه = ..... سم",
+          "question": "مستطيل طوله 7 سم وعرضه 5 سم، فإن محيطه ⁦= .....⁩ سم",
           "options": [
             "12",
             "24",
@@ -39783,13 +39783,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "2 × (7 + 5) = 24 سم."
+          "explanation": "⁦2 × (7 + 5) = 24⁩ سم."
         },
         {
           "id": "cp-u4-c1-4",
           "number": 4,
           "governorate": "المنوفية 2026",
-          "question": "مربع طول ضلعه 5 سم، فإن محيطه = ..... سم",
+          "question": "مربع طول ضلعه 5 سم، فإن محيطه ⁦= .....⁩ سم",
           "options": [
             "20",
             "28",
@@ -39798,13 +39798,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "5 × 4 = 20 سم."
+          "explanation": "⁦5 × 4 = 20⁩ سم."
         },
         {
           "id": "cp-u4-c1-5",
           "number": 5,
           "governorate": "القاهرة 2026",
-          "question": "مستطيل طوله 8 سم وعرضه 4 سم، فإن مساحته = ..... سم²",
+          "question": "مستطيل طوله 8 سم وعرضه 4 سم، فإن مساحته ⁦= .....⁩ سم²",
           "options": [
             "24",
             "28",
@@ -39813,13 +39813,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "8 × 4 = 32 سم²."
+          "explanation": "⁦8 × 4 = 32⁩ سم²."
         },
         {
           "id": "cp-u4-c1-6",
           "number": 6,
           "governorate": "الجيزة 2026",
-          "question": "مربع طول ضلعه 7 أمتار، فإن مساحته = ..... م²",
+          "question": "مربع طول ضلعه 7 أمتار، فإن مساحته ⁦= .....⁩ م²",
           "options": [
             "10",
             "14",
@@ -39828,13 +39828,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 3,
           "points": 1,
-          "explanation": "7 × 7 = 49 م²."
+          "explanation": "⁦7 × 7 = 49⁩ م²."
         },
         {
           "id": "cp-u4-c1-7",
           "number": 7,
           "governorate": "سوهاج 2026",
-          "question": "مربع طول ضلعه 8 سم، فإن مساحته = ..... سم²",
+          "question": "مربع طول ضلعه 8 سم، فإن مساحته ⁦= .....⁩ سم²",
           "options": [
             "16",
             "32",
@@ -39843,13 +39843,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "8 × 8 = 64 سم²."
+          "explanation": "⁦8 × 8 = 64⁩ سم²."
         },
         {
           "id": "cp-u4-c1-8",
           "number": 8,
           "governorate": "الإسماعيلية 2026",
-          "question": "مستطيل طوله 7 م وعرضه 5 م، فإن مساحته = ..... م²",
+          "question": "مستطيل طوله 7 م وعرضه 5 م، فإن مساحته ⁦= .....⁩ م²",
           "options": [
             "12",
             "24",
@@ -39858,13 +39858,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 3,
           "points": 1,
-          "explanation": "7 × 5 = 35 م²."
+          "explanation": "⁦7 × 5 = 35⁩ م²."
         },
         {
           "id": "cp-u4-c1-9",
           "number": 9,
           "governorate": "أسيوط 2026",
-          "question": "مستطيل مساحته 54 سم² وطوله 9 سم، فإن عرضه = ..... سم",
+          "question": "مستطيل مساحته 54 سم² وطوله 9 سم، فإن عرضه ⁦= .....⁩ سم",
           "options": [
             "8",
             "7",
@@ -39873,13 +39873,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "54 ÷ 9 = 6 سم."
+          "explanation": "⁦54 ÷ 9 = 6⁩ سم."
         },
         {
           "id": "cp-u4-c1-10",
           "number": 10,
           "governorate": "سوهاج 2026",
-          "question": "مربع مساحته 100 سم²، فإن طول ضلعه = ..... سم",
+          "question": "مربع مساحته 100 سم²، فإن طول ضلعه ⁦= .....⁩ سم",
           "options": [
             "8",
             "9",
@@ -39888,13 +39888,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 2,
           "points": 1,
-          "explanation": "10 × 10 = 100."
+          "explanation": "⁦10 × 10 = 100.⁩"
         },
         {
           "id": "cp-u4-c1-11",
           "number": 11,
           "governorate": "الإسكندرية 2025",
-          "question": "مستطيل محيطه 20 سم وعرضه 4 سم، فإن طوله = ..... سم",
+          "question": "مستطيل محيطه 20 سم وعرضه 4 سم، فإن طوله ⁦= .....⁩ سم",
           "options": [
             "5",
             "6",
@@ -39903,13 +39903,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 1,
           "points": 1,
-          "explanation": "10 − 4 = 6 سم."
+          "explanation": "10 − ⁦4 = 6⁩ سم."
         },
         {
           "id": "cp-u4-c1-12",
           "number": 12,
           "governorate": "قنا 2026",
-          "question": "مربع محيطه 12 سم، فإن مساحته = ..... سم²",
+          "question": "مربع محيطه 12 سم، فإن مساحته ⁦= .....⁩ سم²",
           "options": [
             "3",
             "9",
@@ -39924,7 +39924,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u4-c1-13",
           "number": 13,
           "governorate": "الفيوم 2026",
-          "question": "حديقة مربعة محيطها 16 م، فإن طول ضلعها = ..... م",
+          "question": "حديقة مربعة محيطها 16 م، فإن طول ضلعها ⁦= .....⁩ م",
           "options": [
             "4",
             "8",
@@ -39933,13 +39933,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "16 ÷ 4 = 4 م."
+          "explanation": "⁦16 ÷ 4 = 4⁩ م."
         },
         {
           "id": "cp-u4-c1-14",
           "number": 14,
           "governorate": "المنوفية 2026",
-          "question": "مستطيل مساحته 36 سم² وعرضه 4 سم، فإن طوله = ..... سم",
+          "question": "مستطيل مساحته 36 سم² وعرضه 4 سم، فإن طوله ⁦= .....⁩ سم",
           "options": [
             "9",
             "8",
@@ -39948,13 +39948,13 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "36 ÷ 4 = 9 سم."
+          "explanation": "⁦36 ÷ 4 = 9⁩ سم."
         },
         {
           "id": "cp-u4-c1-15",
           "number": 15,
           "governorate": "سلاح التلميذ ص 145",
-          "question": "شكل مركب من مستطيلين مساحتاهما 21 سم² و10 سم². مساحته = ..... سم²",
+          "question": "شكل مركب من مستطيلين مساحتاهما 21 سم² و10 سم². مساحته ⁦= .....⁩ سم²",
           "options": [
             "31",
             "11",
@@ -39963,11 +39963,11 @@ window.CURRICULUM_DATA_AR = {
           ],
           "correctIndex": 0,
           "points": 1,
-          "explanation": "21 + 10 = 31 سم²."
+          "explanation": "⁦21 + 10 = 31⁩ سم²."
         }
       ]
     },
-{
+    {
       "id": "cp-u5-concept-1",
       "title": "تقييم المفهوم الأول (الضرب للمقارنة)",
       "subtitle": "الدروس 1 إلى 3: الضرب كمقارنة وتكوين المعادلات وحلها",
@@ -39978,9 +39978,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-1",
           "number": 1,
           "governorate": "القليوبية 2026",
-          "question": "العدد 18 يساوي ..... أمثال العدد 2",
+          "question": "العدد 18 يساوي ⁦.....⁩ أمثال العدد 2",
           "points": 1,
-          "explanation": "18 ÷ 2 = 9.",
+          "explanation": "⁦18 ÷ 2 = 9.⁩",
           "options": [
             "5",
             "6",
@@ -39993,9 +39993,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-2",
           "number": 2,
           "governorate": "الغربية 2026",
-          "question": "8 + 8 + 8 + 8 = ..... × 8",
+          "question": "⁦8 + 8 + 8 + 8 = ..... × 8⁩",
           "points": 1,
-          "explanation": "جمعنا العدد 8 أربع مرات، إذن 4 × 8.",
+          "explanation": "جمعنا العدد 8 أربع مرات، إذن ⁦4 × 8.⁩",
           "options": [
             "4",
             "5",
@@ -40008,9 +40008,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-3",
           "number": 3,
           "governorate": "الشرقية 2026",
-          "question": "30 تساوي 6 أضعاف العدد .....",
+          "question": "30 تساوي 6 أضعاف العدد ⁦.....⁩",
           "points": 1,
-          "explanation": "30 ÷ 6 = 5.",
+          "explanation": "⁦30 ÷ 6 = 5.⁩",
           "options": [
             "30",
             "5",
@@ -40023,9 +40023,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-4",
           "number": 4,
           "governorate": "القاهرة 2026",
-          "question": "إذا كان: 24 = 4 × a فإن قيمة a = .....",
+          "question": "إذا كان: ⁦24 = 4 × a⁩ فإن قيمة ⁦a = .....⁩",
           "points": 1,
-          "explanation": "a = 24 ÷ 4 = 6.",
+          "explanation": "⁦a = 24 ÷ 4 = 6.⁩",
           "options": [
             "4",
             "5",
@@ -40040,12 +40040,12 @@ window.CURRICULUM_DATA_AR = {
           "governorate": "القاهرة 2026",
           "question": "المعادلة التي تُعبّر عن عدد ما يساوي 5 أمثال العدد 9 هي",
           "points": 1,
-          "explanation": "5 أمثال العدد 9 تعني 5 × 9، أي: a = 5 × 9.",
+          "explanation": "5 أمثال العدد 9 تعني ⁦5 × 9⁩، أي: ⁦a = 5 × 9.⁩",
           "options": [
-            "a = 9 + 9 + 9 + 9",
-            "a = 5 × 9",
-            "a × 5 = 9",
-            "a = 9 - 5"
+            "⁦a = 9 + 9 + 9 + 9⁩",
+            "⁦a = 5 × 9⁩",
+            "⁦a × 5 = 9⁩",
+            "⁦a = 9 - 5⁩"
           ],
           "correctIndex": 1
         },
@@ -40055,12 +40055,12 @@ window.CURRICULUM_DATA_AR = {
           "governorate": "الشرقية 2024",
           "question": "مسألة الضرب التي تُعبّر عن (4 أضعاف العدد 2 تساوي 8) هي",
           "points": 1,
-          "explanation": "4 أضعاف العدد 2 تعني 4 × 2 = 8.",
+          "explanation": "4 أضعاف العدد 2 تعني ⁦4 × 2 = 8.⁩",
           "options": [
-            "4 × 2 = 8",
-            "2 × 8 = 4",
-            "8 × 4 = 2",
-            "8 × 1 = 8"
+            "⁦4 × 2 = 8⁩",
+            "⁦2 × 8 = 4⁩",
+            "⁦8 × 4 = 2⁩",
+            "⁦8 × 1 = 8⁩"
           ],
           "correctIndex": 0
         },
@@ -40068,9 +40068,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-7",
           "number": 7,
           "governorate": "المنوفية 2025",
-          "question": "مخطط الشرائط (6 | 6 | 6) يُعبّر عن العدد ..... يساوي 3 أضعاف العدد 6",
+          "question": "مخطط الشرائط (6 | 6 | 6) يُعبّر عن العدد ⁦.....⁩ يساوي 3 أضعاف العدد 6",
           "points": 1,
-          "explanation": "3 × 6 = 18.",
+          "explanation": "⁦3 × 6 = 18.⁩",
           "options": [
             "36",
             "16",
@@ -40083,9 +40083,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-8",
           "number": 8,
           "governorate": "الإسكندرية 2026",
-          "question": "قيمة z في المعادلة: 9 × 11 = z هي .....",
+          "question": "قيمة z في المعادلة: ⁦9 × 11 = z⁩ هي ⁦.....⁩",
           "points": 1,
-          "explanation": "z = 9 × 11 = 99.",
+          "explanation": "⁦z = 9 × 11 = 99.⁩",
           "options": [
             "20",
             "99",
@@ -40098,9 +40098,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-9",
           "number": 9,
           "governorate": "القاهرة 2026",
-          "question": "قيمة c في المعادلة: 20 = 4 × c هي .....",
+          "question": "قيمة c في المعادلة: ⁦20 = 4 × c⁩ هي ⁦.....⁩",
           "points": 1,
-          "explanation": "c = 20 ÷ 4 = 5.",
+          "explanation": "⁦c = 20 ÷ 4 = 5.⁩",
           "options": [
             "5",
             "4",
@@ -40113,9 +40113,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-10",
           "number": 10,
           "governorate": "المنوفية 2026",
-          "question": "من مخطط الشرائط (3 | 3 | 3 | 3): 3 × 4 = .....",
+          "question": "من مخطط الشرائط (3 | 3 | 3 | 3): ⁦3 × 4 = .....⁩",
           "points": 1,
-          "explanation": "4 × 3 = 12.",
+          "explanation": "⁦4 × 3 = 12.⁩",
           "options": [
             "7",
             "34",
@@ -40130,12 +40130,12 @@ window.CURRICULUM_DATA_AR = {
           "governorate": "البحر الأحمر 2026",
           "question": "المعادلة التي تُعبّر عن الجملة (40 تساوي 4 أضعاف عدد ما) هي",
           "points": 1,
-          "explanation": "40 = 4 × a.",
+          "explanation": "⁦40 = 4 × a.⁩",
           "options": [
-            "a = 40 × 4",
-            "40 = 4 + a",
-            "40 = 4 × a",
-            "a = 4 - 40"
+            "⁦a = 40 × 4⁩",
+            "⁦40 = 4 + a⁩",
+            "⁦40 = 4 × a⁩",
+            "⁦a = 4 - 40⁩"
           ],
           "correctIndex": 2
         },
@@ -40143,9 +40143,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-12",
           "number": 12,
           "governorate": "الغربية 2026",
-          "question": "صندوق فيه 4 تفاحات حمراء، وعدد التفاحات الخضراء 7 أضعاف عدد الحمراء. عدد التفاحات الخضراء = ..... تفاحة",
+          "question": "صندوق فيه 4 تفاحات حمراء، وعدد التفاحات الخضراء 7 أضعاف عدد الحمراء. عدد التفاحات الخضراء ⁦= .....⁩ تفاحة",
           "points": 1,
-          "explanation": "g = 7 × 4 = 28.",
+          "explanation": "⁦g = 7 × 4 = 28.⁩",
           "options": [
             "11",
             "28",
@@ -40158,9 +40158,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-13",
           "number": 13,
           "governorate": "الدقهلية 2026",
-          "question": "إذا كان: d × 7 = 42 فإن قيمة d = .....",
+          "question": "إذا كان: ⁦d × 7 = 42⁩ فإن قيمة ⁦d = .....⁩",
           "points": 1,
-          "explanation": "d = 42 ÷ 7 = 6.",
+          "explanation": "⁦d = 42 ÷ 7 = 6.⁩",
           "options": [
             "5",
             "7",
@@ -40173,9 +40173,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-14",
           "number": 14,
           "governorate": "أسيوط 2026",
-          "question": "فندق من 30 طابقًا يساوي 5 أضعاف عدد طوابق المبنى المجاور. عدد طوابق المبنى المجاور = ..... طوابق",
+          "question": "فندق من 30 طابقًا يساوي 5 أضعاف عدد طوابق المبنى المجاور. عدد طوابق المبنى المجاور ⁦= .....⁩ طوابق",
           "points": 1,
-          "explanation": "30 = 5 × m، إذن m = 6.",
+          "explanation": "⁦30 = 5 × m⁩، إذن ⁦m = 6.⁩",
           "options": [
             "6",
             "5",
@@ -40188,9 +40188,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c1-15",
           "number": 15,
           "governorate": "سلاح التلميذ ص 166",
-          "question": "ادّخر مصطفى 42 جنيهًا وهي 6 أضعاف ما ادّخره الشهر السابق. المبلغ السابق = ..... جنيهات",
+          "question": "ادّخر مصطفى 42 جنيهًا وهي 6 أضعاف ما ادّخره الشهر السابق. المبلغ السابق ⁦= .....⁩ جنيهات",
           "points": 1,
-          "explanation": "6 × a = 42، إذن a = 7.",
+          "explanation": "⁦6 × a = 42⁩، إذن ⁦a = 7.⁩",
           "options": [
             "6",
             "7",
@@ -40201,7 +40201,7 @@ window.CURRICULUM_DATA_AR = {
         }
       ]
     },
-{
+    {
       "id": "cp-u5-concept-2",
       "title": "تقييم المفهوم الثاني (خواص الضرب)",
       "subtitle": "الدروس 4 إلى 7: الإبدال والمحايد والضرب في صفر والدمج وأنماط الضرب",
@@ -40212,7 +40212,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-1",
           "number": 1,
           "governorate": "المنوفية 2025",
-          "question": "0 = 0 × 75 تُمثّل خاصية .....",
+          "question": "⁦0 = 0 × 75⁩ تُمثّل خاصية ⁦.....⁩",
           "points": 1,
           "explanation": "أي عدد مضروب في صفر يساوي صفرًا.",
           "options": [
@@ -40227,9 +40227,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-2",
           "number": 2,
           "governorate": "الجيزة 2026",
-          "question": "العنصر المحايد الضربي مضافًا إليه 4 يساوي .....",
+          "question": "العنصر المحايد الضربي مضافًا إليه 4 يساوي ⁦.....⁩",
           "points": 1,
-          "explanation": "1 + 4 = 5.",
+          "explanation": "⁦1 + 4 = 5.⁩",
           "options": [
             "0",
             "1",
@@ -40242,9 +40242,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-3",
           "number": 3,
           "governorate": "بني سويف 2026",
-          "question": "6,300 = ..... × 63",
+          "question": "⁦6,300 = ..... × 63⁩",
           "points": 1,
-          "explanation": "63 × 100 = 6,300.",
+          "explanation": "⁦63 × 100 = 6,300.⁩",
           "options": [
             "1",
             "10",
@@ -40257,9 +40257,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-4",
           "number": 4,
           "governorate": "الفيوم 2026",
-          "question": "إذا كان: 9 × 31 = a × 31 فإن قيمة a = .....",
+          "question": "إذا كان: ⁦9 × 31 = a × 31⁩ فإن قيمة ⁦a = .....⁩",
           "points": 1,
-          "explanation": "بخاصية الإبدال: a = 9.",
+          "explanation": "بخاصية الإبدال: ⁦a = 9.⁩",
           "options": [
             "9",
             "40",
@@ -40272,9 +40272,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-5",
           "number": 5,
           "governorate": "البحيرة 2026",
-          "question": "3,400 = ..... عشرة",
+          "question": "⁦3,400 = .....⁩ عشرة",
           "points": 1,
-          "explanation": "3,400 = 340 × 10.",
+          "explanation": "⁦3,400 = 340 × 10.⁩",
           "options": [
             "34",
             "43",
@@ -40287,12 +40287,12 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-6",
           "number": 6,
           "governorate": "الدقهلية 2026",
-          "question": "3 × 20 ..... 30 × 2: العلامة المناسبة هي",
+          "question": "⁦3 × 20 ..... 30 × 2⁩: العلامة المناسبة هي",
           "points": 1,
-          "explanation": "3 × 20 = 60 و 30 × 2 = 60.",
+          "explanation": "⁦3 × 20 = 60⁩ و ⁦30 × 2 = 60.⁩",
           "options": [
             ">",
-            "=",
+            "⁦=⁩",
             "<",
             "غير ذلك"
           ],
@@ -40302,7 +40302,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-7",
           "number": 7,
           "governorate": "البحيرة 2026",
-          "question": "6 × (5 × 4) = 6 × 5 × 4: الخاصية المستخدمة تُسمّى",
+          "question": "⁦6 × (5 × 4) = 6 × 5 × 4⁩: الخاصية المستخدمة تُسمّى",
           "points": 1,
           "explanation": "تغيير مكان الأقواس هو خاصية الدمج.",
           "options": [
@@ -40317,9 +40317,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-8",
           "number": 8,
           "governorate": "الجيزة 2026",
-          "question": "باستخدام الإبدال والدمج: 5 × 6 × 4 = .....",
+          "question": "باستخدام الإبدال والدمج: ⁦5 × 6 × 4 = .....⁩",
           "points": 1,
-          "explanation": "5 × 6 = 30 ثم 30 × 4 = 120.",
+          "explanation": "⁦5 × 6 = 30⁩ ثم ⁦30 × 4 = 120.⁩",
           "options": [
             "120",
             "15",
@@ -40332,9 +40332,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-9",
           "number": 9,
           "governorate": "الشرقية 2026",
-          "question": "ثمن القلم الواحد 6 جنيهات. ثمن 100 قلم = ..... جنيه",
+          "question": "ثمن القلم الواحد 6 جنيهات. ثمن 100 قلم ⁦= .....⁩ جنيه",
           "points": 1,
-          "explanation": "6 × 100 = 600 جنيه.",
+          "explanation": "⁦6 × 100 = 600⁩ جنيه.",
           "options": [
             "60",
             "600",
@@ -40347,9 +40347,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-10",
           "number": 10,
           "governorate": "الفيوم 2026",
-          "question": "اشترك 4 أشخاص في معرض، وفاز كل منهم بمبلغ 200 جنيه. المبلغ الذي فازوا به جميعًا = ..... جنيه",
+          "question": "اشترك 4 أشخاص في معرض، وفاز كل منهم بمبلغ 200 جنيه. المبلغ الذي فازوا به جميعًا ⁦= .....⁩ جنيه",
           "points": 1,
-          "explanation": "4 × 200 = 800 جنيه.",
+          "explanation": "⁦4 × 200 = 800⁩ جنيه.",
           "options": [
             "204",
             "80",
@@ -40362,9 +40362,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-11",
           "number": 11,
           "governorate": "الغربية 2026",
-          "question": "أتوبيس يستوعب 60 راكبًا في الرحلة الواحدة. أقصى عدد من الركاب خلال 7 رحلات = ..... راكبًا",
+          "question": "أتوبيس يستوعب 60 راكبًا في الرحلة الواحدة. أقصى عدد من الركاب خلال 7 رحلات ⁦= .....⁩ راكبًا",
           "points": 1,
-          "explanation": "60 × 7 = 420 راكبًا.",
+          "explanation": "⁦60 × 7 = 420⁩ راكبًا.",
           "options": [
             "420",
             "67",
@@ -40377,9 +40377,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-12",
           "number": 12,
           "governorate": "سوهاج 2026",
-          "question": "120 = ..... × 30",
+          "question": "⁦120 = ..... × 30⁩",
           "points": 1,
-          "explanation": "4 × 30 = 120.",
+          "explanation": "⁦4 × 30 = 120.⁩",
           "options": [
             "3",
             "5",
@@ -40392,9 +40392,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-13",
           "number": 13,
           "governorate": "أسوان 2025",
-          "question": "(10 × 5) × 6 = .....",
+          "question": "⁦(10 × 5) × 6 = .....⁩",
           "points": 1,
-          "explanation": "50 × 6 = 300.",
+          "explanation": "⁦50 × 6 = 300.⁩",
           "options": [
             "240",
             "300",
@@ -40407,9 +40407,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-14",
           "number": 14,
           "governorate": "بني سويف 2026",
-          "question": "اشترت هبة 5 أمتار من القماش، ثمن المتر الواحد 30 جنيهًا. ما دفعته هبة = ..... جنيه",
+          "question": "اشترت هبة 5 أمتار من القماش، ثمن المتر الواحد 30 جنيهًا. ما دفعته هبة ⁦= .....⁩ جنيه",
           "points": 1,
-          "explanation": "5 × 30 = 150 جنيهًا.",
+          "explanation": "⁦5 × 30 = 150⁩ جنيهًا.",
           "options": [
             "35",
             "105",
@@ -40422,9 +40422,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u5-c2-15",
           "number": 15,
           "governorate": "القاهرة 2026",
-          "question": "سارت مريم 500 متر كل يوم لمدة 9 أيام. إجمالي المسافة = ..... متر",
+          "question": "سارت مريم 500 متر كل يوم لمدة 9 أيام. إجمالي المسافة ⁦= .....⁩ متر",
           "points": 1,
-          "explanation": "500 × 9 = 4,500 متر.",
+          "explanation": "⁦500 × 9 = 4,500⁩ متر.",
           "options": [
             "450",
             "4,500",
@@ -40435,7 +40435,7 @@ window.CURRICULUM_DATA_AR = {
         }
       ]
     },
-{
+    {
       "id": "cp-u6-concept-1",
       "title": "تقييم المفهوم الأول (فهم العوامل)",
       "subtitle": "الدروس 1 إلى 3: العوامل والأعداد الأولية والعامل المشترك الأكبر",
@@ -40446,9 +40446,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-1",
           "number": 1,
           "governorate": "الجيزة 2026",
-          "question": "من عوامل العدد 14 العدد .....",
+          "question": "من عوامل العدد 14 العدد ⁦.....⁩",
           "points": 1,
-          "explanation": "14 = 2 × 7.",
+          "explanation": "⁦14 = 2 × 7.⁩",
           "options": [
             "3",
             "5",
@@ -40461,7 +40461,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-2",
           "number": 2,
           "governorate": "البحيرة 2025",
-          "question": "العدد الأولي السابق مباشرة للعدد 13 هو .....",
+          "question": "العدد الأولي السابق مباشرة للعدد 13 هو ⁦.....⁩",
           "points": 1,
           "explanation": "12 و 10 و 8 ليست أولية، و 11 أولي.",
           "options": [
@@ -40476,7 +40476,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-3",
           "number": 3,
           "governorate": "الدقهلية 2026",
-          "question": "العامل المشترك الأكبر للعددين 30 و 24 هو .....",
+          "question": "العامل المشترك الأكبر للعددين 30 و 24 هو ⁦.....⁩",
           "points": 1,
           "explanation": "عوامل 24 المشتركة مع 30: 1، 2، 3، 6، وأكبرها 6.",
           "options": [
@@ -40491,7 +40491,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-4",
           "number": 4,
           "governorate": "القليوبية 2026",
-          "question": "عدد له عاملان فقط مجموعهما 8 هو .....",
+          "question": "عدد له عاملان فقط مجموعهما 8 هو ⁦.....⁩",
           "points": 1,
           "explanation": "عوامل 7 هي 1 و 7، ومجموعهما 8.",
           "options": [
@@ -40506,9 +40506,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-5",
           "number": 5,
           "governorate": "الشرقية 2025",
-          "question": "العددان 5 و 7 عاملان أوليان للعدد .....",
+          "question": "العددان 5 و 7 عاملان أوليان للعدد ⁦.....⁩",
           "points": 1,
-          "explanation": "5 × 7 = 35.",
+          "explanation": "⁦5 × 7 = 35.⁩",
           "options": [
             "21",
             "28",
@@ -40521,7 +40521,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-6",
           "number": 6,
           "governorate": "الأقصر 2026",
-          "question": "عدد عوامل العدد 10 يساوي .....",
+          "question": "عدد عوامل العدد 10 يساوي ⁦.....⁩",
           "points": 1,
           "explanation": "عوامل 10 هي 1، 2، 5، 10.",
           "options": [
@@ -40536,7 +40536,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-7",
           "number": 7,
           "governorate": "المنوفية 2026",
-          "question": "العدد المركب (متعدد العوامل) هو .....",
+          "question": "العدد المركب (متعدد العوامل) هو ⁦.....⁩",
           "points": 1,
           "explanation": "15 له عوامل 1، 3، 5، 15.",
           "options": [
@@ -40551,7 +40551,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-8",
           "number": 8,
           "governorate": "سوهاج 2026",
-          "question": "عدد عوامل العدد 25 يساوي .....",
+          "question": "عدد عوامل العدد 25 يساوي ⁦.....⁩",
           "points": 1,
           "explanation": "عوامل 25 هي 1، 5، 25.",
           "options": [
@@ -40568,7 +40568,7 @@ window.CURRICULUM_DATA_AR = {
           "governorate": "الدقهلية 2026",
           "question": "أي مما يلي ليس عاملًا للعدد 12؟",
           "points": 1,
-          "explanation": "12 ÷ 8 ليس عددًا صحيحًا.",
+          "explanation": "⁦12 ÷ 8⁩ ليس عددًا صحيحًا.",
           "options": [
             "2",
             "3",
@@ -40581,7 +40581,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-10",
           "number": 10,
           "governorate": "القليوبية 2026",
-          "question": "العامل المشترك الأكبر للعددين 24 و 36 هو .....",
+          "question": "العامل المشترك الأكبر للعددين 24 و 36 هو ⁦.....⁩",
           "points": 1,
           "explanation": "عوامل 24 و 36 المشتركة: 1، 2، 3، 4، 6، 12.",
           "options": [
@@ -40596,7 +40596,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-11",
           "number": 11,
           "governorate": "الإسماعيلية 2025",
-          "question": "العامل المشترك الأكبر للعددين 17 و 19 هو .....",
+          "question": "العامل المشترك الأكبر للعددين 17 و 19 هو ⁦.....⁩",
           "points": 1,
           "explanation": "17 و 19 أوليان، وعاملهما المشترك الوحيد 1.",
           "options": [
@@ -40611,7 +40611,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-12",
           "number": 12,
           "governorate": "الإسكندرية 2026",
-          "question": "العامل المشترك الأكبر للعددين 6 و 10 هو .....",
+          "question": "العامل المشترك الأكبر للعددين 6 و 10 هو ⁦.....⁩",
           "points": 1,
           "explanation": "عوامل 6: 1، 2، 3، 6. عوامل 10: 1، 2، 5، 10.",
           "options": [
@@ -40626,9 +40626,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-13",
           "number": 13,
           "governorate": "الشرقية 2024",
-          "question": "عدد زوجي بين 20 و 30 عوامله 1 و 2 و 7 و 14 و 28 هو .....",
+          "question": "عدد زوجي بين 20 و 30 عوامله 1 و 2 و 7 و 14 و 28 هو ⁦.....⁩",
           "points": 1,
-          "explanation": "28 = 2 × 14 = 4 × 7.",
+          "explanation": "⁦28 = 2 × 14 = 4 × 7.⁩",
           "options": [
             "21",
             "24",
@@ -40641,7 +40641,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-14",
           "number": 14,
           "governorate": "ص 197",
-          "question": "العامل المشترك الأكبر للعددين 12 و 18 هو .....",
+          "question": "العامل المشترك الأكبر للعددين 12 و 18 هو ⁦.....⁩",
           "points": 1,
           "explanation": "عوامل 12 و 18 المشتركة: 1، 2، 3، 6.",
           "options": [
@@ -40656,9 +40656,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c1-15",
           "number": 15,
           "governorate": "ص 197",
-          "question": "العدد الذي عوامله 1 و 3 و 5 و 15 هو .....",
+          "question": "العدد الذي عوامله 1 و 3 و 5 و 15 هو ⁦.....⁩",
           "points": 1,
-          "explanation": "3 × 5 = 15.",
+          "explanation": "⁦3 × 5 = 15.⁩",
           "options": [
             "3",
             "5",
@@ -40669,7 +40669,7 @@ window.CURRICULUM_DATA_AR = {
         }
       ]
     },
-{
+    {
       "id": "cp-u6-concept-2",
       "title": "تقييم المفهوم الثاني (فهم المضاعفات)",
       "subtitle": "الدروس 4 إلى 6: المضاعفات والمضاعفات المشتركة والعلاقات بين العوامل والمضاعفات",
@@ -40680,9 +40680,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-1",
           "number": 1,
           "governorate": "القليوبية 2026",
-          "question": "العدد 81 من مضاعفات العدد .....",
+          "question": "العدد 81 من مضاعفات العدد ⁦.....⁩",
           "points": 1,
-          "explanation": "9 × 9 = 81.",
+          "explanation": "⁦9 × 9 = 81.⁩",
           "options": [
             "5",
             "6",
@@ -40710,9 +40710,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-3",
           "number": 3,
           "governorate": "القاهرة 2026",
-          "question": "العدد ..... من مضاعفات العدد 6",
+          "question": "العدد ⁦.....⁩ من مضاعفات العدد 6",
           "points": 1,
-          "explanation": "6 × 3 = 18.",
+          "explanation": "⁦6 × 3 = 18.⁩",
           "options": [
             "70",
             "21",
@@ -40725,9 +40725,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-4",
           "number": 4,
           "governorate": "سوهاج 2026",
-          "question": "المضاعف المشترك للعددين 3 و 10 هو .....",
+          "question": "المضاعف المشترك للعددين 3 و 10 هو ⁦.....⁩",
           "points": 1,
-          "explanation": "3 × 10 = 30.",
+          "explanation": "⁦3 × 10 = 30.⁩",
           "options": [
             "21",
             "27",
@@ -40742,7 +40742,7 @@ window.CURRICULUM_DATA_AR = {
           "governorate": "قنا 2024",
           "question": "أي العبارات تحدد العلاقة بين 8 و 32؟",
           "points": 1,
-          "explanation": "8 × 4 = 32.",
+          "explanation": "⁦8 × 4 = 32.⁩",
           "options": [
             "32 أحد عوامل العدد 8",
             "8 من مضاعفات العدد 32",
@@ -40770,7 +40770,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-7",
           "number": 7,
           "governorate": "القاهرة 2026",
-          "question": "الأعداد 3 و 6 و 9 من مضاعفات العدد .....",
+          "question": "الأعداد 3 و 6 و 9 من مضاعفات العدد ⁦.....⁩",
           "points": 1,
           "explanation": "كل منها ناتج ضرب 3 في عدد صحيح.",
           "options": [
@@ -40785,9 +40785,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-8",
           "number": 8,
           "governorate": "دمياط 2024",
-          "question": "العدد 15 مضاعف مشترك للعددين 5 و .....",
+          "question": "العدد 15 مضاعف مشترك للعددين 5 و ⁦.....⁩",
           "points": 1,
-          "explanation": "3 × 5 = 15.",
+          "explanation": "⁦3 × 5 = 15.⁩",
           "options": [
             "3",
             "2",
@@ -40800,9 +40800,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-9",
           "number": 9,
           "governorate": "الجيزة 2026",
-          "question": "مضاعف مشترك للعددين 5 و 6 بخلاف الصفر هو .....",
+          "question": "مضاعف مشترك للعددين 5 و 6 بخلاف الصفر هو ⁦.....⁩",
           "points": 1,
-          "explanation": "5 × 6 = 30.",
+          "explanation": "⁦5 × 6 = 30.⁩",
           "options": [
             "11",
             "16",
@@ -40815,7 +40815,7 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-10",
           "number": 10,
           "governorate": "الدقهلية 2026",
-          "question": "أكبر مضاعف للعدد 7 أقل من 25 هو .....",
+          "question": "أكبر مضاعف للعدد 7 أقل من 25 هو ⁦.....⁩",
           "points": 1,
           "explanation": "مضاعفات 7: 7، 14، 21، 28. وأكبرها الأقل من 25 هو 21.",
           "options": [
@@ -40830,9 +40830,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-11",
           "number": 11,
           "governorate": "الجيزة 2026",
-          "question": "مضاعف مشترك للعددين 2 و 5 هو .....",
+          "question": "مضاعف مشترك للعددين 2 و 5 هو ⁦.....⁩",
           "points": 1,
-          "explanation": "2 × 5 = 10.",
+          "explanation": "⁦2 × 5 = 10.⁩",
           "options": [
             "10",
             "7",
@@ -40845,9 +40845,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-12",
           "number": 12,
           "governorate": "القاهرة 2024",
-          "question": "العدد الزوجي المضاعف المشترك للأعداد 2 و 3 و 4 والأقل من 15 هو .....",
+          "question": "العدد الزوجي المضاعف المشترك للأعداد 2 و 3 و 4 والأقل من 15 هو ⁦.....⁩",
           "points": 1,
-          "explanation": "12 = 2 × 6 = 3 × 4 = 4 × 3.",
+          "explanation": "⁦12 = 2 × 6 = 3 × 4 = 4 × 3.⁩",
           "options": [
             "6",
             "8",
@@ -40862,7 +40862,7 @@ window.CURRICULUM_DATA_AR = {
           "governorate": "ص 207",
           "question": "أي العبارات صحيحة للأعداد 6 و 12 و 24؟",
           "points": 1,
-          "explanation": "24 = 6 × 4 = 12 × 2.",
+          "explanation": "⁦24 = 6 × 4 = 12 × 2.⁩",
           "options": [
             "6 مضاعف للعدد 12",
             "24 مضاعف مشترك للعددين 6 و 12",
@@ -40875,9 +40875,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-14",
           "number": 14,
           "governorate": "ص 205",
-          "question": "العدد 81 ..... العدد 9",
+          "question": "العدد ⁦81 .....⁩ العدد 9",
           "points": 1,
-          "explanation": "9 × 9 = 81.",
+          "explanation": "⁦9 × 9 = 81.⁩",
           "options": [
             "عامل من عوامل",
             "أصغر من",
@@ -40890,9 +40890,9 @@ window.CURRICULUM_DATA_AR = {
           "id": "cp-u6-c2-15",
           "number": 15,
           "governorate": "ص 205",
-          "question": "العدد 8 ..... العدد 56",
+          "question": "العدد ⁦8 .....⁩ العدد 56",
           "points": 1,
-          "explanation": "8 × 7 = 56.",
+          "explanation": "⁦8 × 7 = 56.⁩",
           "options": [
             "عامل من عوامل",
             "مضاعف لـ",
@@ -40903,7 +40903,7 @@ window.CURRICULUM_DATA_AR = {
         }
       ]
     },
-{
+    {
       "id": "cp-u7-concept-1",
       "title": "تقييم المفهوم الأول (الضرب)",
       "subtitle": "الدروس 1 إلى 5: ضرب عدد في عدد من رقم أو رقمين",
@@ -41092,7 +41092,7 @@ window.CURRICULUM_DATA_AR = {
         }
       ]
     },
-{
+    {
       "id": "cp-u7-concept-2",
       "title": "تقييم المفهوم الثاني (القسمة)",
       "subtitle": "الدروس 6 إلى 11: القسمة على عدد من رقم واحد",
