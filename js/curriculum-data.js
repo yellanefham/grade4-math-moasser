@@ -3903,6 +3903,3131 @@ window.CURRICULUM_DATA_EN = {
           }
         ]
       }
+    },
+{
+      "id": "u3-l1",
+      "number": "Lesson 1",
+      "title": "Measuring Length",
+      "subtitle": "Units of length and converting between them",
+      "concept": "Unit 3 - Concept 1: Metric Measurement",
+      "parts": [
+        {
+          "id": "part-u3-1-1",
+          "title": "Part 1: Units of Length",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Length is measured using several units; we choose the one that suits the object being measured:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">1) Kilometer (km)</h4><p class=\"text-xs text-sky-800\">Measures very long lengths and distances, like the length of a road or a bridge.</p></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">2) Meter (m)</h4><p class=\"text-xs text-emerald-800\">Measures relatively long objects, like the height of a door or a tree.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">3) Decimeter (dm)</h4><p class=\"text-xs text-amber-800\">Measures medium-length objects, like the length of a window or an umbrella.</p></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">4) Centimeter (cm)</h4><p class=\"text-xs text-rose-800\">Measures short objects, like the length of a brush or a key.</p></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-3 shadow-sm md:col-span-2\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">5) Millimeter (mm)</h4><p class=\"text-xs text-violet-800\">Measures very short objects, like the length of a bee or the tip of a pen.</p></div></div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-3 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 Vocabulary Box:</p><p class=\"text-xs text-blue-800 mt-1\">kilometer, meter, decimeter, centimeter, millimeter.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 91)",
+            "problem": "Choose the suitable unit (km, m, cm, mm) to measure the length of each of the following:",
+            "steps": [
+              {
+                "item": "Length of a pencil",
+                "explanation": "Centimeter (cm) — a short object."
+              },
+              {
+                "item": "Length of an ant",
+                "explanation": "Millimeter (mm) — a very short object."
+              },
+              {
+                "item": "Length of a swimming pool",
+                "explanation": "Meter (m) — relatively long."
+              },
+              {
+                "item": "Length of a paper clip",
+                "explanation": "Millimeter (mm) — very small."
+              },
+              {
+                "item": "Distance between Cairo and Alexandria",
+                "explanation": "Kilometer (km) — a very long distance."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-1-1",
+              "question": "The suitable unit to measure the length of the school fence is ..... ",
+              "options": [
+                "meter",
+                "millimeter",
+                "kilometer",
+                "decimeter"
+              ],
+              "correctIndex": 0,
+              "explanation": "A school fence is relatively long, so it is measured in meters."
+            },
+            {
+              "id": "chk-u3-1-2",
+              "question": "The suitable unit to measure the length of a pen tip is ..... ",
+              "options": [
+                "meter",
+                "centimeter",
+                "millimeter",
+                "kilometer"
+              ],
+              "correctIndex": 2,
+              "explanation": "A pen tip is very short, so it is measured in millimeters."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-1-2",
+          "title": "Part 2: Converting Between Units of Length",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">The relationships between units of length:</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 km = 1,000 m &nbsp;•&nbsp; 1 m = 10 dm &nbsp;•&nbsp; 1 dm = 10 cm</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">1 cm = 10 mm &nbsp;•&nbsp; 1 m = 100 cm &nbsp;•&nbsp; 1 m = 1,000 mm</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">From larger to smaller ⬇️</p><p class=\"text-xs text-emerald-800\">We use <strong>multiplication</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">From smaller to larger ⬆️</p><p class=\"text-xs text-amber-800\">We use <strong>division</strong>.</p></div></div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-3 rounded-r-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ Common mistake:</p><p class=\"text-xs text-rose-800 mt-1\">When converting between metric units of length, do not use division instead of multiplication or the other way around.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example 2 (El Moasser p. 89)",
+            "problem": "Complete the following:",
+            "steps": [
+              {
+                "item": "3 km = ..... m",
+                "explanation": "3 km = 3,000 m; because: 3 × 1,000 = 3,000 (larger to smaller: multiply)."
+              },
+              {
+                "item": "16 m = ..... dm",
+                "explanation": "16 m = 160 dm; because: 16 × 10 = 160."
+              },
+              {
+                "item": "32 dm = ..... cm",
+                "explanation": "32 dm = 320 cm; because: 32 × 10 = 320."
+              },
+              {
+                "item": "25 m = ..... cm",
+                "explanation": "25 m = 2,500 cm; because: 25 × 100 = 2,500."
+              },
+              {
+                "item": "440 cm = ..... dm",
+                "explanation": "440 cm = 44 dm; because: 440 ÷ 10 = 44 (smaller to larger: divide)."
+              },
+              {
+                "item": "15,000 m = ..... km",
+                "explanation": "15,000 m = 15 km; because: 15,000 ÷ 1,000 = 15."
+              },
+              {
+                "item": "1,200 cm = ..... m",
+                "explanation": "1,200 cm = 12 m; because: 1,200 ÷ 100 = 12."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-1-3",
+              "question": "7 km = ..... m",
+              "options": [
+                "70",
+                "700",
+                "7,000",
+                "70,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 × 1,000 = 7,000 m."
+            },
+            {
+              "id": "chk-u3-1-4",
+              "question": "900 cm = ..... m",
+              "options": [
+                "9",
+                "90",
+                "900",
+                "9,000"
+              ],
+              "correctIndex": 0,
+              "explanation": "900 ÷ 100 = 9 m."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-1-3",
+          "title": "Part 3: Writing Length with Two Units, Comparing and Ordering",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A single length can be written using two units by splitting the measurement into two parts:</p><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">349 cm = 300 cm + 49 cm = 3 m 49 cm</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">2,815 m = 2,000 m + 815 m = 2 km 815 m</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">5 m 98 cm = 500 cm + 98 cm = 598 cm</p></div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Golden rule:</p><p class=\"text-xs text-blue-800 mt-1\">When comparing or ordering, convert all units to the same unit first.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 90)",
+            "problem": "Order the following lengths ascendingly: 5 meters, 5,000 cm, 5 kilometers, 5 cm",
+            "steps": [
+              {
+                "item": "Convert everything to the same unit (cm)",
+                "explanation": "5 meters = 500 cm, 5 kilometers = 500,000 cm; 5,000 cm and 5 cm stay as they are."
+              },
+              {
+                "item": "Compare",
+                "explanation": "5 cm < 500 cm (5 meters) < 5,000 cm < 500,000 cm (5 kilometers)."
+              },
+              {
+                "item": "Ascending order",
+                "explanation": "5 cm, 5 meters, 5,000 cm, 5 kilometers."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-1-5",
+              "question": "2 m, 6 cm = ..... cm",
+              "options": [
+                "26",
+                "206",
+                "260",
+                "2,006"
+              ],
+              "correctIndex": 1,
+              "explanation": "2 m = 200 cm; 200 + 6 = 206 cm."
+            },
+            {
+              "id": "chk-u3-1-6",
+              "question": "Complete using (> , < or =): 5 km ..... 4,000 m",
+              "options": [
+                ">",
+                "<",
+                "="
+              ],
+              "correctIndex": 0,
+              "explanation": "5 km = 5,000 m, and 5,000 > 4,000."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 1 (Measuring Length)",
+        "questions": [
+          {
+            "id": "fp-u3-1-1",
+            "question": "The unit for measuring very long lengths and distances is the ..... ",
+            "options": [
+              "meter",
+              "kilometer",
+              "centimeter",
+              "millimeter"
+            ],
+            "correctIndex": 1,
+            "explanation": "The kilometer measures very long distances like the length of a road."
+          },
+          {
+            "id": "fp-u3-1-2",
+            "question": "1 m = ..... cm",
+            "options": [
+              "10",
+              "100",
+              "1,000",
+              "60"
+            ],
+            "correctIndex": 1,
+            "explanation": "One meter equals 100 centimeters."
+          },
+          {
+            "id": "fp-u3-1-3",
+            "question": "4 km, 300 m = ..... m",
+            "options": [
+              "700",
+              "4,300",
+              "43,000",
+              "3,400"
+            ],
+            "correctIndex": 1,
+            "explanation": "4 km = 4,000 m; 4,000 + 300 = 4,300 m."
+          },
+          {
+            "id": "fp-u3-1-4",
+            "question": "7,056 m = ..... km, ..... m",
+            "options": [
+              "7 km, 56 m",
+              "70 km, 56 m",
+              "7 km, 560 m",
+              "705 km, 6 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,056 = 7,000 + 56 = 7 km and 56 m."
+          },
+          {
+            "id": "fp-u3-1-5",
+            "question": "When converting from a larger unit to a smaller unit we use ..... ",
+            "options": [
+              "division",
+              "multiplication",
+              "addition",
+              "subtraction"
+            ],
+            "correctIndex": 1,
+            "explanation": "From larger to smaller: multiply."
+          },
+          {
+            "id": "fp-u3-1-6",
+            "question": "98 cm = ..... mm",
+            "options": [
+              "9.8",
+              "980",
+              "9,800",
+              "908"
+            ],
+            "correctIndex": 1,
+            "explanation": "98 × 10 = 980 mm."
+          },
+          {
+            "id": "fp-u3-1-7",
+            "question": "17 m = ..... cm",
+            "options": [
+              "170",
+              "1,700",
+              "17,000",
+              "107"
+            ],
+            "correctIndex": 1,
+            "explanation": "17 × 100 = 1,700 cm."
+          },
+          {
+            "id": "fp-u3-1-8",
+            "question": "320 mm = ..... cm",
+            "options": [
+              "32",
+              "3,200",
+              "320",
+              "3.2"
+            ],
+            "correctIndex": 0,
+            "explanation": "From smaller to larger: divide; 320 ÷ 10 = 32 cm."
+          },
+          {
+            "id": "fp-u3-1-9",
+            "question": "A bird flew upward a distance of 412 cm. The distance in meters and centimeters together = ..... ",
+            "options": [
+              "41 m, 2 cm",
+              "4 m, 12 cm",
+              "4 m, 2 cm",
+              "40 m, 12 cm"
+            ],
+            "correctIndex": 1,
+            "explanation": "412 cm = 400 cm + 12 cm = 4 m and 12 cm."
+          },
+          {
+            "id": "fp-u3-1-10",
+            "question": "Nour needs a 20 cm wire and has 420 mm of wire. Is what she has enough?",
+            "options": [
+              "Not enough, she needs more wire",
+              "Exactly enough",
+              "Enough with 22 cm left over",
+              "Enough with 2 cm left over"
+            ],
+            "correctIndex": 2,
+            "explanation": "420 mm = 42 cm, and 42 > 20; enough with 42 - 20 = 22 cm left over."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 1 Quiz (Measuring Length)",
+        "description": "Questions from governorate exams — El Moasser p. 93.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-1-1",
+            "number": 1,
+            "governorate": "Dakahlia 2026",
+            "question": "7 km = ..... m",
+            "options": [
+              "700",
+              "7,000",
+              "70,000",
+              "700,000"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "7 × 1,000 = 7,000 m."
+          },
+          {
+            "id": "q-u3-1-2",
+            "number": 2,
+            "governorate": "Ismailia 2024",
+            "question": "To write 50 mm in centimeters we ..... ",
+            "options": [
+              "multiply by 10",
+              "divide by 10",
+              "add 10",
+              "subtract 10"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "From a smaller unit (mm) to a larger one (cm): divide by 10; 50 ÷ 10 = 5 cm."
+          },
+          {
+            "id": "q-u3-1-3",
+            "number": 3,
+            "governorate": "Red Sea 2026",
+            "question": "8 m, 46 cm = ..... cm",
+            "options": [
+              "846",
+              "684",
+              "648",
+              "486"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 m = 800 cm; 800 + 46 = 846 cm."
+          },
+          {
+            "id": "q-u3-1-4",
+            "number": 4,
+            "governorate": "Cairo 2026",
+            "question": "6 kilometers, 65 meters = ..... meters",
+            "options": [
+              "566",
+              "665",
+              "6,000",
+              "6,065"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "6 km = 6,000 m; 6,000 + 65 = 6,065 m."
+          },
+          {
+            "id": "q-u3-1-5",
+            "number": 5,
+            "governorate": "Alexandria 2026",
+            "question": "825 cm = ..... meters + 25 cm",
+            "options": [
+              "52",
+              "10",
+              "8",
+              "5"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "825 cm = 800 cm + 25 cm = 8 m + 25 cm."
+          },
+          {
+            "id": "q-u3-1-6",
+            "number": 6,
+            "governorate": "Fayoum 2026",
+            "question": "5,000 meters = ..... km",
+            "options": [
+              "50",
+              "500",
+              "5",
+              "5,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "5,000 ÷ 1,000 = 5 km."
+          },
+          {
+            "id": "q-u3-1-7",
+            "number": 7,
+            "governorate": "Luxor 2026",
+            "question": "130 cm = ..... dm",
+            "options": [
+              "13",
+              "130",
+              "150",
+              "300"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "130 ÷ 10 = 13 dm."
+          },
+          {
+            "id": "q-u3-1-8",
+            "number": 8,
+            "governorate": "Suez 2026",
+            "question": "How many centimeters are in 5 meters?",
+            "options": [
+              "50",
+              "500",
+              "5,000",
+              "55"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "5 × 100 = 500 cm."
+          },
+          {
+            "id": "q-u3-1-9",
+            "number": 9,
+            "governorate": "Assiut 2026",
+            "question": "A building is 15 meters and 80 cm tall. What is its height in centimeters?",
+            "options": [
+              "1,580 cm",
+              "15,080 cm",
+              "1,508 cm",
+              "158 cm"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "15 m = 1,500 cm; 1,500 + 80 = 1,580 cm."
+          },
+          {
+            "id": "q-u3-1-10",
+            "number": 10,
+            "governorate": "Qalyubia 2026",
+            "question": "Order ascendingly: 90 centimeters, 90 kilometers, 90 millimeters, 90 meters",
+            "options": [
+              "90 cm, 90 mm, 90 m, 90 km",
+              "90 mm, 90 cm, 90 m, 90 km",
+              "90 km, 90 m, 90 cm, 90 mm",
+              "90 mm, 90 m, 90 cm, 90 km"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "With the same number 90, units ascending: mm, then cm, then m, then km."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l2",
+      "number": "Lesson 2",
+      "title": "Measuring Mass",
+      "subtitle": "Units of mass and converting between them",
+      "concept": "Unit 3 - Concept 1: Metric Measurement",
+      "parts": [
+        {
+          "id": "part-u3-2-1",
+          "title": "Part 1: Units of Mass",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Mass is measured using several units:</p><div class=\"grid grid-cols-1 md:grid-cols-3 gap-3 my-3\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">1) Ton</h4><p class=\"text-xs text-sky-800\">Measures the mass of very heavy things, like an elephant, a ship, or a wheat harvest.</p></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">2) Kilogram (kg)</h4><p class=\"text-xs text-emerald-800\">Measures relatively heavy things, like a pupil's mass or a sack of rice.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">3) Gram (g)</h4><p class=\"text-xs text-amber-800\">Measures light things, like a gold ring or a pencil.</p></div></div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-3 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 Vocabulary Box:</p><p class=\"text-xs text-blue-800 mt-1\">mass, ton, kilogram, gram.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 96)",
+            "problem": "Write the suitable unit to measure the mass of each of the following:",
+            "steps": [
+              {
+                "item": "A cat",
+                "explanation": "Kilogram (kg)."
+              },
+              {
+                "item": "A basket of vegetables",
+                "explanation": "Kilogram (kg)."
+              },
+              {
+                "item": "A gold ring",
+                "explanation": "Gram (g)."
+              },
+              {
+                "item": "A whale",
+                "explanation": "Ton."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-2-1",
+              "question": "The suitable unit to measure the mass of an elephant is the ..... ",
+              "options": [
+                "gram",
+                "kilogram",
+                "ton",
+                "meter"
+              ],
+              "correctIndex": 2,
+              "explanation": "An elephant is very heavy, so it is measured in tons."
+            },
+            {
+              "id": "chk-u3-2-2",
+              "question": "The suitable unit to measure the mass of a gold ring is the ..... ",
+              "options": [
+                "ton",
+                "kilogram",
+                "gram",
+                "meter"
+              ],
+              "correctIndex": 2,
+              "explanation": "A ring is light, so it is measured in grams."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-2-2",
+          "title": "Part 2: Converting Between Units of Mass",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 ton = 1,000 kg &nbsp;•&nbsp; 1 kg = 1,000 g</p><p class=\"text-sky-800 text-xs mt-2\">(Extra fact: to convert from tons to grams, multiply by 1,000,000)</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">From larger to smaller ⬇️</p><p class=\"text-xs text-emerald-800\">Multiply by 1,000.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">From smaller to larger ⬆️</p><p class=\"text-xs text-amber-800\">Divide by 1,000.</p></div></div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-3 rounded-r-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ Common mistake:</p><p class=\"text-xs text-rose-800 mt-1\">When converting 7 kg and 20 g to grams only, do not merge the digits directly. Remember that 1 kilogram = 1,000 grams: 7 kg and 20 g = 7,020 g, not 720 g.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 95)",
+            "problem": "Complete the following:",
+            "steps": [
+              {
+                "item": "7 kg = ..... g",
+                "explanation": "7 kg = 7,000 g; because: 7 × 1,000 = 7,000."
+              },
+              {
+                "item": "14 tons = ..... kg",
+                "explanation": "14 tons = 14,000 kg; because: 14 × 1,000 = 14,000."
+              },
+              {
+                "item": "90,000 g = ..... kg",
+                "explanation": "90,000 g = 90 kg; because: 90,000 ÷ 1,000 = 90."
+              },
+              {
+                "item": "34,000 kg = ..... tons",
+                "explanation": "34,000 kg = 34 tons; because: 34,000 ÷ 1,000 = 34."
+              },
+              {
+                "item": "Half a kg = ..... g",
+                "explanation": "Half a kg = 500 g; because 1,000 ÷ 2 = 500."
+              },
+              {
+                "item": "Quarter of a ton = ..... kg",
+                "explanation": "Quarter of a ton = 250 kg; because 1,000 ÷ 4 = 250."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-2-3",
+              "question": "9 kg = ..... g",
+              "options": [
+                "90",
+                "900",
+                "9,000",
+                "90,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "9 × 1,000 = 9,000 g."
+            },
+            {
+              "id": "chk-u3-2-4",
+              "question": "12,000 g = ..... kg",
+              "options": [
+                "12",
+                "120",
+                "1,200",
+                "12,000"
+              ],
+              "correctIndex": 0,
+              "explanation": "12,000 ÷ 1,000 = 12 kg."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-2-3",
+          "title": "Part 3: Adding, Subtracting and Comparing Masses",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Golden rule:</p><p class=\"text-xs text-blue-800 mt-1\">When adding, subtracting, comparing or ordering, convert all units to the same unit first.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">12 kg + 150 g = 12,000 g + 150 g = 12,150 g</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">3 tons - 570 kg = 3,000 kg - 570 kg = 2,430 kg</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 96)",
+            "problem": "Iman bought 4 kilograms and 250 grams of strawberries. Rewrite this mass in grams.",
+            "steps": [
+              {
+                "item": "Convert kilograms to grams",
+                "explanation": "4 kg = 4 × 1,000 = 4,000 g."
+              },
+              {
+                "item": "Add",
+                "explanation": "4,000 + 250 = 4,250 g."
+              },
+              {
+                "item": "Answer",
+                "explanation": "4 kilograms and 250 grams = 4,250 g."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-2-5",
+              "question": "Nour has two cats: the first has a mass of 3 kg and the second 2,700 g. Which cat is heavier?",
+              "options": [
+                "The first",
+                "The second",
+                "They are equal"
+              ],
+              "correctIndex": 0,
+              "explanation": "3 kg = 3,000 g > 2,700 g, so the first cat is heavier."
+            },
+            {
+              "id": "chk-u3-2-6",
+              "question": "2 kg + 456 g = ..... ",
+              "options": [
+                "2,456 g",
+                "458 g",
+                "2,045 g",
+                "24,056 g"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 kg = 2,000 g; 2,000 + 456 = 2,456 g."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 2 (Measuring Mass)",
+        "questions": [
+          {
+            "id": "fp-u3-2-1",
+            "question": "1 ton = ..... kg",
+            "options": [
+              "100",
+              "1,000",
+              "10",
+              "10,000"
+            ],
+            "correctIndex": 1,
+            "explanation": "One ton equals 1,000 kilograms."
+          },
+          {
+            "id": "fp-u3-2-2",
+            "question": "2 tons = ..... kg",
+            "options": [
+              "2",
+              "20",
+              "200",
+              "2,000"
+            ],
+            "correctIndex": 3,
+            "explanation": "2 × 1,000 = 2,000 kg."
+          },
+          {
+            "id": "fp-u3-2-3",
+            "question": "3 kg, 300 g = ..... g",
+            "options": [
+              "303",
+              "330",
+              "3,300",
+              "300,300"
+            ],
+            "correctIndex": 2,
+            "explanation": "3 kg = 3,000 g; 3,000 + 300 = 3,300 g."
+          },
+          {
+            "id": "fp-u3-2-4",
+            "question": "8,000 g = 7 kg + ..... ",
+            "options": [
+              "1 g",
+              "1,000 g",
+              "10 kg",
+              "1,000 kg"
+            ],
+            "correctIndex": 1,
+            "explanation": "8,000 - 7,000 = 1,000 g."
+          },
+          {
+            "id": "fp-u3-2-5",
+            "question": "A family consumes 2,500 grams of sugar weekly. The mass in kilograms and grams = ..... ",
+            "options": [
+              "2 kg, 500 g",
+              "25 kg",
+              "2 kg, 50 g",
+              "250 kg"
+            ],
+            "correctIndex": 0,
+            "explanation": "2,500 = 2,000 + 500 = 2 kg and 500 g."
+          },
+          {
+            "id": "fp-u3-2-6",
+            "question": "Complete using (> , < or =): 4 kg ..... 4,000 g",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 2,
+            "explanation": "4 kg = 4 × 1,000 = 4,000 g."
+          },
+          {
+            "id": "fp-u3-2-7",
+            "question": "Complete using (> , < or =): 5 tons ..... 4,555 kg",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 0,
+            "explanation": "5 tons = 5,000 kg > 4,555 kg."
+          },
+          {
+            "id": "fp-u3-2-8",
+            "question": "If: 5,000 g = 2 kg + x, then the value of x in grams = ..... ",
+            "options": [
+              "3,000",
+              "2,000",
+              "5,000",
+              "300"
+            ],
+            "correctIndex": 0,
+            "explanation": "x = 5,000 - 2,000 = 3,000 g."
+          },
+          {
+            "id": "fp-u3-2-9",
+            "question": "A grocer sold an amount of butter with a mass of 15 kilograms and 50 grams. The mass in grams = ..... ",
+            "options": [
+              "15,050 g",
+              "1,550 g",
+              "15,500 g",
+              "150,050 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "15 kg = 15,000 g; 15,000 + 50 = 15,050 g."
+          },
+          {
+            "id": "fp-u3-2-10",
+            "question": "A cook needs 5,875 grams of rice and has 6 kg available. Is the available amount enough?",
+            "options": [
+              "Not enough",
+              "Exactly enough",
+              "Enough with 125 g left over",
+              "Enough with 1,000 g left over"
+            ],
+            "correctIndex": 2,
+            "explanation": "6 kg = 6,000 g, and 6,000 - 5,875 = 125 g left over."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 2 Quiz (Measuring Mass)",
+        "description": "Questions from governorate exams — El Moasser p. 99.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-2-1",
+            "number": 1,
+            "governorate": "Assiut 2026",
+            "question": "The suitable unit to measure the mass of a gold ring is the ..... ",
+            "options": [
+              "ton",
+              "kilogram",
+              "gram",
+              "meter"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "A ring is light, so it is measured in grams."
+          },
+          {
+            "id": "q-u3-2-2",
+            "number": 2,
+            "governorate": "Port Said 2026",
+            "question": "45 tons = ..... kg",
+            "options": [
+              "45,000",
+              "4,500",
+              "450",
+              "45"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "45 × 1,000 = 45,000 kg."
+          },
+          {
+            "id": "q-u3-2-3",
+            "number": 3,
+            "governorate": "Cairo 2026",
+            "question": "20 kg = ..... g",
+            "options": [
+              "200,000",
+              "20,000",
+              "2,000",
+              "200"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "20 × 1,000 = 20,000 g."
+          },
+          {
+            "id": "q-u3-2-4",
+            "number": 4,
+            "governorate": "Monufia 2026",
+            "question": "8,000 g = ..... kg",
+            "options": [
+              "8",
+              "80",
+              "800",
+              "1,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8,000 ÷ 1,000 = 8 kg."
+          },
+          {
+            "id": "q-u3-2-5",
+            "number": 5,
+            "governorate": "Qalyubia 2025",
+            "question": "Complete using (> , < or =): 3,500 g ..... 3 kg",
+            "options": [
+              "=",
+              ">",
+              "<",
+              "other"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "3 kg = 3,000 g, and 3,500 > 3,000."
+          },
+          {
+            "id": "q-u3-2-6",
+            "number": 6,
+            "governorate": "Port Said 2026",
+            "question": "3 kilograms - 1,500 grams = ..... grams",
+            "options": [
+              "1,500",
+              "2,500",
+              "3,000",
+              "4,500"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 kg = 3,000 g; 3,000 - 1,500 = 1,500 g."
+          },
+          {
+            "id": "q-u3-2-7",
+            "number": 7,
+            "governorate": "Cairo 2025",
+            "question": "If: 8,000 g = 5 kg + x, then the value of x = ..... ",
+            "options": [
+              "3 g",
+              "3,000 g",
+              "3 kg",
+              "13 kg"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "x = 8,000 - 5,000 = 3,000 g."
+          },
+          {
+            "id": "q-u3-2-8",
+            "number": 8,
+            "governorate": "Luxor 2026",
+            "question": "2 kilograms + 350 grams = ..... grams",
+            "options": [
+              "2,350",
+              "3,250",
+              "3,520",
+              "5,203"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 kg = 2,000 g; 2,000 + 350 = 2,350 g."
+          },
+          {
+            "id": "q-u3-2-9",
+            "number": 9,
+            "governorate": "Luxor 2026",
+            "question": "5 kg + 9 g = ..... g",
+            "options": [
+              "509",
+              "590",
+              "5,009",
+              "5,900"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "5 kg = 5,000 g; 5,000 + 9 = 5,009 g."
+          },
+          {
+            "id": "q-u3-2-10",
+            "number": 10,
+            "governorate": "Qalyubia 2025",
+            "question": "9 and a half kilograms = ..... g",
+            "options": [
+              "95",
+              "950",
+              "9,000",
+              "9,500"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "9 kg = 9,000 g and half a kg = 500 g; 9,000 + 500 = 9,500 g."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l3",
+      "number": "Lesson 3",
+      "title": "Units of Capacity",
+      "subtitle": "The liter and the milliliter and converting between them",
+      "concept": "Unit 3 - Concept 1: Metric Measurement",
+      "parts": [
+        {
+          "id": "part-u3-3-1",
+          "title": "Part 1: Capacity and Its Units",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">What is capacity?</h4><p class=\"text-sm text-sky-800\">It is the amount of liquid that a bottle, a cup, or a tube can hold.</p></div><p class=\"text-base text-gray-700 leading-relaxed\">Capacity is measured using several units:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">1) Liter (L)</h4><p class=\"text-xs text-emerald-800\">Measures the capacity of large containers, like a water bottle, a juice bottle, or a milk carton.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">2) Milliliter (mL)</h4><p class=\"text-xs text-amber-800\">Measures the capacity of small containers, like a medicine bottle, a coffee cup, or eye drops.</p></div></div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-3 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 Vocabulary Box:</p><p class=\"text-xs text-blue-800 mt-1\">capacity, liter, milliliter.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example 1 (El Moasser p. 100)",
+            "problem": "Complete the following: (1 liter = 1,000 mL)",
+            "steps": [
+              {
+                "item": "7 liters = ..... mL",
+                "explanation": "7 liters = 7,000 mL; because: 7 × 1,000 = 7,000."
+              },
+              {
+                "item": "25 liters = ..... mL",
+                "explanation": "25 liters = 25,000 mL; because: 25 × 1,000 = 25,000."
+              },
+              {
+                "item": "5,000 mL = ..... liters",
+                "explanation": "5,000 mL = 5 liters; because: 5,000 ÷ 1,000 = 5."
+              },
+              {
+                "item": "40,000 mL = ..... liters",
+                "explanation": "40,000 mL = 40 liters; because: 40,000 ÷ 1,000 = 40."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-3-1",
+              "question": "Capacity is the amount of ..... that a bottle or a cup can hold",
+              "options": [
+                "liquid",
+                "solid",
+                "gas",
+                "air"
+              ],
+              "correctIndex": 0,
+              "explanation": "Capacity is the amount of liquid that a bottle, cup, or tube can hold."
+            },
+            {
+              "id": "chk-u3-3-2",
+              "question": "The suitable unit to measure the capacity of eye drops is the ..... ",
+              "options": [
+                "liter",
+                "milliliter",
+                "kilogram",
+                "meter"
+              ],
+              "correctIndex": 1,
+              "explanation": "An eye-drop container is very small, so it is measured in milliliters."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-3-2",
+          "title": "Part 2: Converting Between Liters and Milliliters",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-base\" dir=\"ltr\">1 L = 1,000 mL</p><p class=\"text-xs text-sky-800 mt-1\">From liters to milliliters we multiply by 1,000; from milliliters to liters we divide by 1,000.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">9,425 mL = 9,000 mL + 425 mL = 9 L 425 mL</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">quarter of a liter = 250 mL &nbsp;•&nbsp; half a liter = 500 mL</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 102)",
+            "problem": "Complete the following:",
+            "steps": [
+              {
+                "item": "9,425 mL = ..... liters and ..... mL",
+                "explanation": "9,425 mL = 9,000 mL + 425 mL = 9 liters and 425 mL."
+              },
+              {
+                "item": "15 and a half liters = ..... mL",
+                "explanation": "15 liters = 15,000 mL and half a liter = 500 mL; 15,000 + 500 = 15,500 mL."
+              },
+              {
+                "item": "4 liters, 234 mL = ..... mL",
+                "explanation": "4 liters = 4,000 mL; 4,000 + 234 = 4,234 mL."
+              },
+              {
+                "item": "90,000 mL = ..... liters",
+                "explanation": "90,000 ÷ 1,000 = 90 liters."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-3-3",
+              "question": "8 liters = ..... mL",
+              "options": [
+                "80",
+                "800",
+                "8,000",
+                "80,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "8 × 1,000 = 8,000 mL."
+            },
+            {
+              "id": "chk-u3-3-4",
+              "question": "Quarter of a liter = ..... mL",
+              "options": [
+                "250",
+                "500",
+                "25",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "1,000 ÷ 4 = 250 mL."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-3-3",
+          "title": "Part 3: Adding and Subtracting Capacities and Solving Problems",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Golden rule:</p><p class=\"text-xs text-blue-800 mt-1\">Convert all units to the same unit when adding, subtracting, comparing or ordering.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">(3 L 140 mL) + 900 mL = 3 L + 1,040 mL = 4 L 40 mL</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">(6 L 100 mL) - 600 mL = 6,100 - 600 = 5,500 mL = 5 L 500 mL</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 103)",
+            "problem": "Lara drank 500 milliliters of orange juice at breakfast. If there were 3 liters of juice before breakfast, how much juice is left?",
+            "steps": [
+              {
+                "item": "Convert to the same unit",
+                "explanation": "3 liters = 3 × 1,000 = 3,000 mL."
+              },
+              {
+                "item": "Subtract",
+                "explanation": "3,000 - 500 = 2,500 mL."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The remaining juice = 2,500 mL = 2 liters and 500 mL."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-3-5",
+              "question": "A water barrel has a capacity of 35 liters. The amount of water in milliliters = ..... ",
+              "options": [
+                "3,500 mL",
+                "35,000 mL",
+                "350 mL",
+                "350,000 mL"
+              ],
+              "correctIndex": 1,
+              "explanation": "35 × 1,000 = 35,000 mL."
+            },
+            {
+              "id": "chk-u3-3-6",
+              "question": "A fuel tank holds 12 liters, and a machine consumes 2,000 mL per hour. Is the tank enough to run it for 5 hours?",
+              "options": [
+                "Not enough",
+                "Exactly enough",
+                "Enough with 2 liters left over",
+                "Enough with 10 liters left over"
+              ],
+              "correctIndex": 2,
+              "explanation": "Consumption: 5 × 2,000 = 10,000 mL = 10 liters; 12 - 10 = 2 liters left over, so it is enough."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 3 (Units of Capacity)",
+        "questions": [
+          {
+            "id": "fp-u3-3-1",
+            "question": "One of the units of capacity is the ..... ",
+            "options": [
+              "ton",
+              "meter",
+              "liter",
+              "minute"
+            ],
+            "correctIndex": 2,
+            "explanation": "The liter is a unit of capacity."
+          },
+          {
+            "id": "fp-u3-3-2",
+            "question": "1 liter = ..... mL",
+            "options": [
+              "10",
+              "100",
+              "1,000",
+              "60"
+            ],
+            "correctIndex": 2,
+            "explanation": "One liter equals 1,000 milliliters."
+          },
+          {
+            "id": "fp-u3-3-3",
+            "question": "7 liters + 620 mL = ..... mL",
+            "options": [
+              "7,020",
+              "7,062",
+              "7,620",
+              "76,000"
+            ],
+            "correctIndex": 2,
+            "explanation": "7 liters = 7,000 mL; 7,000 + 620 = 7,620 mL."
+          },
+          {
+            "id": "fp-u3-3-4",
+            "question": "9 liters - 3,000 mL = ..... mL",
+            "options": [
+              "6,000",
+              "600",
+              "160",
+              "60"
+            ],
+            "correctIndex": 0,
+            "explanation": "9 liters = 9,000 mL; 9,000 - 3,000 = 6,000 mL."
+          },
+          {
+            "id": "fp-u3-3-5",
+            "question": "Half a liter = ..... milliliters",
+            "options": [
+              "1,000",
+              "500",
+              "50",
+              "100"
+            ],
+            "correctIndex": 1,
+            "explanation": "1,000 ÷ 2 = 500 mL."
+          },
+          {
+            "id": "fp-u3-3-6",
+            "question": "10,230 mL = ..... liters, ..... mL",
+            "options": [
+              "10 liters, 230 mL",
+              "1 liter, 230 mL",
+              "102 liters, 30 mL",
+              "10 liters, 23 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "10,230 = 10,000 + 230 = 10 liters and 230 mL."
+          },
+          {
+            "id": "fp-u3-3-7",
+            "question": "3 liters + (2 liters, 500 mL) = ..... mL",
+            "options": [
+              "5,500",
+              "3,500",
+              "8,000",
+              "5,050"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,000 + 2,000 + 500 = 5,500 mL."
+          },
+          {
+            "id": "fp-u3-3-8",
+            "question": "(7 liters, 150 mL) - 780 mL = ..... mL",
+            "options": [
+              "6,370",
+              "6,930",
+              "7,370",
+              "370"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,150 - 780 = 6,370 mL."
+          },
+          {
+            "id": "fp-u3-3-9",
+            "question": "Order descendingly: 5,000 mL, 4 liters, 4,200 mL, 7 liters",
+            "options": [
+              "7 liters, 5,000 mL, 4,200 mL, 4 liters",
+              "7 liters, 4 liters, 5,000 mL, 4,200 mL",
+              "5,000 mL, 7 liters, 4,200 mL, 4 liters",
+              "4 liters, 4,200 mL, 5,000 mL, 7 liters"
+            ],
+            "correctIndex": 0,
+            "explanation": "In mL: 7,000 > 5,000 > 4,200 > 4,000 (4 liters)."
+          },
+          {
+            "id": "fp-u3-3-10",
+            "question": "A fish tank holds 5 liters and 245 milliliters of water, and it can hold 10 liters. The extra water needed to fill it = ..... ",
+            "options": [
+              "4,755 mL",
+              "5,245 mL",
+              "4,245 mL",
+              "5,755 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "10 liters = 10,000 mL; 10,000 - 5,245 = 4,755 mL."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 3 Quiz (Units of Capacity)",
+        "description": "Questions from governorate exams — El Moasser p. 104.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-3-1",
+            "number": 1,
+            "governorate": "Qalyubia 2026",
+            "question": "9 liters = ..... mL",
+            "options": [
+              "9,000",
+              "900",
+              "90",
+              "9"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "9 × 1,000 = 9,000 mL."
+          },
+          {
+            "id": "q-u3-3-2",
+            "number": 2,
+            "governorate": "Alexandria 2026",
+            "question": "One of the units of capacity is the ..... ",
+            "options": [
+              "ton",
+              "meter",
+              "liter",
+              "minute"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "The liter is a unit of capacity."
+          },
+          {
+            "id": "q-u3-3-3",
+            "number": 3,
+            "governorate": "Assiut 2026",
+            "question": "7 liters + 620 mL = ..... mL",
+            "options": [
+              "7,020",
+              "7,062",
+              "7,620",
+              "76,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "7,000 + 620 = 7,620 mL."
+          },
+          {
+            "id": "q-u3-3-4",
+            "number": 4,
+            "governorate": "Sohag 2026",
+            "question": "9 liters - 3,000 mL = ..... mL",
+            "options": [
+              "6,000",
+              "600",
+              "160",
+              "60"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "9,000 - 3,000 = 6,000 mL."
+          },
+          {
+            "id": "q-u3-3-5",
+            "number": 5,
+            "governorate": "Fayoum 2026",
+            "question": "3 liters and 68 milliliters = ..... mL",
+            "options": [
+              "3,707",
+              "3,700",
+              "3,068",
+              "3,007"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "3 liters = 3,000 mL; 3,000 + 68 = 3,068 mL."
+          },
+          {
+            "id": "q-u3-3-6",
+            "number": 6,
+            "governorate": "Cairo 2026",
+            "question": "An oil bottle has a capacity of 1 liter and 500 mL. Its capacity in milliliters = ..... mL",
+            "options": [
+              "150",
+              "1,150",
+              "1,500",
+              "15,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "1 liter = 1,000 mL; 1,000 + 500 = 1,500 mL."
+          },
+          {
+            "id": "q-u3-3-7",
+            "number": 7,
+            "governorate": "Port Said 2026",
+            "question": "Half a liter = ..... milliliters",
+            "options": [
+              "1,000",
+              "500",
+              "50",
+              "100"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "1,000 ÷ 2 = 500 mL."
+          },
+          {
+            "id": "q-u3-3-8",
+            "number": 8,
+            "governorate": "Beni Suef 2026",
+            "question": "A juice box has a capacity of 4 liters. Its capacity in milliliters = ..... mL",
+            "options": [
+              "250",
+              "1,000",
+              "2,500",
+              "4,000"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "4 × 1,000 = 4,000 mL."
+          },
+          {
+            "id": "q-u3-3-9",
+            "number": 9,
+            "governorate": "Fayoum 2026",
+            "question": "Waleed drinks 3 liters and 200 milliliters of water daily. How many milliliters does he drink per day?",
+            "options": [
+              "3,200",
+              "320",
+              "32,000",
+              "3,020"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 liters = 3,000 mL; 3,000 + 200 = 3,200 mL."
+          },
+          {
+            "id": "q-u3-3-10",
+            "number": 10,
+            "governorate": "Damietta 2026",
+            "question": "Order ascendingly: 7,000 mL, 8 liters, 3,000 mL, 6 liters",
+            "options": [
+              "3,000 mL, 6 liters, 7,000 mL, 8 liters",
+              "3,000 mL, 7,000 mL, 6 liters, 8 liters",
+              "8 liters, 7,000 mL, 6 liters, 3,000 mL",
+              "6 liters, 3,000 mL, 7,000 mL, 8 liters"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "In mL: 3,000 < 6,000 (6 liters) < 7,000 < 8,000 (8 liters)."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l4",
+      "number": "Lesson 4",
+      "title": "Units of Time",
+      "subtitle": "Reading the analog clock and the relationships between units of time",
+      "concept": "Unit 3 - Concept 2: Measuring Time",
+      "parts": [
+        {
+          "id": "part-u3-4-1",
+          "title": "Part 1: Reading the Analog Clock",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">The Short Hand</h4><p class=\"text-xs text-sky-800\">Points to the <strong>hours</strong>.</p></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">The Long Hand</h4><p class=\"text-xs text-emerald-800\">Points to the <strong>minutes</strong>.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><p class=\"text-sm font-bold text-amber-900 mb-1\">⏰ Important rule:</p><p class=\"text-xs text-amber-800\">The minute hand takes <strong>5 minutes</strong> to move between each two consecutive numbers, so we count by 5s starting from 12.</p></div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-3 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 Vocabulary Box:</p><p class=\"text-xs text-blue-800 mt-1\">analog clock, elapsed time, number line.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 106)",
+            "problem": "Read the time shown by the clock hands: the hour hand is between 4 and 5, and the minute hand points at 2.",
+            "steps": [
+              {
+                "item": "Find the hours",
+                "explanation": "The hour hand lies between 4 and 5, so we write the smaller number: 4."
+              },
+              {
+                "item": "Count the minutes",
+                "explanation": "Count by 5s starting from 12: the number 2 means 5 + 5 = 10 minutes."
+              },
+              {
+                "item": "Read the time",
+                "explanation": "It reads: ten minutes past four (4:10)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-4-1",
+              "question": "On an analog clock, the short hand points to the ..... ",
+              "options": [
+                "minutes",
+                "hours",
+                "seconds",
+                "days"
+              ],
+              "correctIndex": 1,
+              "explanation": "The short hand points to the hours."
+            },
+            {
+              "id": "chk-u3-4-2",
+              "question": "The minute hand takes ..... to move between each two consecutive numbers.",
+              "options": [
+                "1 minute",
+                "5 minutes",
+                "10 minutes",
+                "15 minutes"
+              ],
+              "correctIndex": 1,
+              "explanation": "There are 5 minutes between each two consecutive numbers."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-4-2",
+          "title": "Part 2: Units of Time and Their Relationships",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Time is measured using several units, including: the week, the day, the hour, the minute, and the second.</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 week = 7 days &nbsp;•&nbsp; 1 day = 24 hours</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">1 hour = 60 minutes &nbsp;•&nbsp; 1 minute = 60 seconds</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">From larger to smaller ⬇️</p><p class=\"text-xs text-emerald-800\">We use <strong>multiplication</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">From smaller to larger ⬆️</p><p class=\"text-xs text-amber-800\">We use <strong>division</strong>.</p></div></div><div class=\"bg-rose-50 border-l-4 border-rose-500 p-3 rounded-r-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ Watch out:</p><p class=\"text-xs text-rose-800 mt-1\">Half an hour = 30 minutes, a third of an hour = 20 minutes, a quarter of an hour = 15 minutes.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example 2 (El Moasser p. 107)",
+            "problem": "Complete the following:",
+            "steps": [
+              {
+                "item": "5 minutes = ..... seconds",
+                "explanation": "5 minutes = 300 seconds; because: 5 × 60 = 300."
+              },
+              {
+                "item": "3 days = ..... hours",
+                "explanation": "3 days = 72 hours; because: 3 × 24 = 24 + 24 + 24 = 72."
+              },
+              {
+                "item": "28 days = ..... weeks",
+                "explanation": "28 days = 4 weeks; because: 28 ÷ 7 = 4."
+              },
+              {
+                "item": "One hour and a third = ..... minutes",
+                "explanation": "One hour and a third = 80 minutes; because: 60 + 20 = 80."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-4-3",
+              "question": "3 hours = ..... minutes",
+              "options": [
+                "60",
+                "120",
+                "180",
+                "300"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 × 60 = 180 minutes."
+            },
+            {
+              "id": "chk-u3-4-4",
+              "question": "120 minutes = ..... hours",
+              "options": [
+                "2",
+                "12",
+                "60",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "120 ÷ 60 = 2 hours."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-4-3",
+          "title": "Part 3: Converting Compound Units",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Golden rule:</p><p class=\"text-xs text-blue-800 mt-1\">When adding or subtracting, convert all units to the same unit first. To convert from the larger unit to the smaller we multiply, and from the smaller to the larger we divide.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example 3 (El Moasser p. 107)",
+            "problem": "Complete the following:",
+            "steps": [
+              {
+                "item": "3 weeks, 5 days = ..... days",
+                "explanation": "3 weeks = 3 × 7 = 21 days; 21 + 5 = 26 days."
+              },
+              {
+                "item": "4 hours, 35 minutes = ..... minutes",
+                "explanation": "4 hours = 4 × 60 = 240 minutes; 240 + 35 = 275 minutes."
+              },
+              {
+                "item": "6 minutes, 20 seconds = ..... seconds",
+                "explanation": "6 minutes = 6 × 60 = 360 seconds; 360 + 20 = 380 seconds."
+              },
+              {
+                "item": "2 days, 5 hours = ..... hours",
+                "explanation": "2 days = 2 × 24 = 48 hours; 48 + 5 = 53 hours."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-4-5",
+              "question": "Two and a half hours = ..... minutes",
+              "options": [
+                "150",
+                "120",
+                "90",
+                "250"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 hours = 120 minutes, and half an hour = 30 minutes; 120 + 30 = 150 minutes."
+            },
+            {
+              "id": "chk-u3-4-6",
+              "question": "One week and 2 days = ..... days",
+              "options": [
+                "9",
+                "14",
+                "7",
+                "10"
+              ],
+              "correctIndex": 0,
+              "explanation": "One week = 7 days; 7 + 2 = 9 days."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 4 (Units of Time)",
+        "questions": [
+          {
+            "id": "fp-u3-4-1",
+            "question": "1 week = ..... days",
+            "options": [
+              "5",
+              "7",
+              "24",
+              "30"
+            ],
+            "correctIndex": 1,
+            "explanation": "A week has 7 days."
+          },
+          {
+            "id": "fp-u3-4-2",
+            "question": "1 minute = ..... seconds",
+            "options": [
+              "60",
+              "100",
+              "24",
+              "360"
+            ],
+            "correctIndex": 0,
+            "explanation": "A minute has 60 seconds."
+          },
+          {
+            "id": "fp-u3-4-3",
+            "question": "2 days = ..... hours",
+            "options": [
+              "24",
+              "48",
+              "36",
+              "72"
+            ],
+            "correctIndex": 1,
+            "explanation": "2 × 24 = 48 hours."
+          },
+          {
+            "id": "fp-u3-4-4",
+            "question": "6 hours = ..... minutes",
+            "options": [
+              "360",
+              "60",
+              "600",
+              "300"
+            ],
+            "correctIndex": 0,
+            "explanation": "6 × 60 = 360 minutes."
+          },
+          {
+            "id": "fp-u3-4-5",
+            "question": "7 minutes = ..... seconds",
+            "options": [
+              "420",
+              "70",
+              "700",
+              "360"
+            ],
+            "correctIndex": 0,
+            "explanation": "7 × 60 = 420 seconds."
+          },
+          {
+            "id": "fp-u3-4-6",
+            "question": "48 hours = ..... days",
+            "options": [
+              "2",
+              "4",
+              "24",
+              "48"
+            ],
+            "correctIndex": 0,
+            "explanation": "48 ÷ 24 = 2 days."
+          },
+          {
+            "id": "fp-u3-4-7",
+            "question": "180 seconds = ..... minutes",
+            "options": [
+              "3",
+              "60",
+              "30",
+              "18"
+            ],
+            "correctIndex": 0,
+            "explanation": "180 ÷ 60 = 3 minutes."
+          },
+          {
+            "id": "fp-u3-4-8",
+            "question": "1 day, 6 hours = ..... hours",
+            "options": [
+              "30",
+              "26",
+              "36",
+              "42"
+            ],
+            "correctIndex": 0,
+            "explanation": "1 day = 24 hours; 24 + 6 = 30 hours."
+          },
+          {
+            "id": "fp-u3-4-9",
+            "question": "Complete using (> , < or =): 100 minutes ..... 2 hours",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 1,
+            "explanation": "2 hours = 120 minutes, and 100 < 120."
+          },
+          {
+            "id": "fp-u3-4-10",
+            "question": "Complete using (> , < or =): 4 weeks, 2 days ..... 30 days",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 2,
+            "explanation": "4 weeks = 28 days; 28 + 2 = 30 days, so they are equal."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 4 Quiz (Units of Time)",
+        "description": "Questions from directorate exams — El Moasser pp. 113-119.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-4-1",
+            "number": 1,
+            "governorate": "Beni Suef 2026",
+            "question": "A day and a half = ..... hours",
+            "options": [
+              "24",
+              "30",
+              "36",
+              "48"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "1 day = 24 hours and half a day = 12 hours; 24 + 12 = 36 hours."
+          },
+          {
+            "id": "q-u3-4-2",
+            "number": 2,
+            "governorate": "Sohag 2026",
+            "question": "8 weeks and 4 days = ..... days",
+            "options": [
+              "48",
+              "56",
+              "60",
+              "65"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "8 weeks = 56 days; 56 + 4 = 60 days."
+          },
+          {
+            "id": "q-u3-4-3",
+            "number": 3,
+            "governorate": "Beni Suef 2026",
+            "question": "A minute and a third = ..... seconds",
+            "options": [
+              "30",
+              "45",
+              "60",
+              "80"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "1 minute = 60 seconds and a third of a minute = 20 seconds; 60 + 20 = 80 seconds."
+          },
+          {
+            "id": "q-u3-4-4",
+            "number": 4,
+            "governorate": "Dakahlia 2026",
+            "question": "How many minutes are there in 3 hours?",
+            "options": [
+              "60",
+              "120",
+              "180",
+              "700"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "3 × 60 = 180 minutes."
+          },
+          {
+            "id": "q-u3-4-5",
+            "number": 5,
+            "governorate": "Damietta 2026",
+            "question": "2 days and 2 hours = ..... hours",
+            "options": [
+              "24",
+              "48",
+              "50",
+              "60"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "2 days = 48 hours; 48 + 2 = 50 hours."
+          },
+          {
+            "id": "q-u3-4-6",
+            "number": 6,
+            "governorate": "Qalyubia 2026",
+            "question": "3 minutes and twenty seconds = ..... seconds",
+            "options": [
+              "20,000",
+              "2,000",
+              "200",
+              "20"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "3 minutes = 180 seconds; 180 + 20 = 200 seconds."
+          },
+          {
+            "id": "q-u3-4-7",
+            "number": 7,
+            "governorate": "Suez 2026",
+            "question": "An hour and a half = ..... minutes",
+            "options": [
+              "60",
+              "75",
+              "90",
+              "120"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "60 + 30 = 90 minutes."
+          },
+          {
+            "id": "q-u3-4-8",
+            "number": 8,
+            "governorate": "Monufia 2026",
+            "question": "2 weeks and 1 day = ..... days",
+            "options": [
+              "5",
+              "7",
+              "12",
+              "15"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "2 weeks = 14 days; 14 + 1 = 15 days."
+          },
+          {
+            "id": "q-u3-4-9",
+            "number": 9,
+            "governorate": "Giza 2026",
+            "question": "190 minutes = 3 hours and ..... minutes",
+            "options": [
+              "10",
+              "20",
+              "30",
+              "40"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 hours = 180 minutes; 190 - 180 = 10 minutes."
+          },
+          {
+            "id": "q-u3-4-10",
+            "number": 10,
+            "governorate": "Qalyubia 2026",
+            "question": "An hour and a quarter = ..... minutes",
+            "options": [
+              "30",
+              "60",
+              "75",
+              "90"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "1 hour = 60 minutes and a quarter of an hour = 15 minutes; 60 + 15 = 75 minutes."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l5",
+      "number": "Lesson 5",
+      "title": "Elapsed Time",
+      "subtitle": "Finding the duration using the number line and conversion strategies",
+      "concept": "Unit 3 - Concept 2: Measuring Time",
+      "parts": [
+        {
+          "id": "part-u3-5-1",
+          "title": "Part 1: What Is Elapsed Time?",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Elapsed Time</h4><p class=\"text-sm text-sky-800\">It is the length of time from the start of an activity to its end.</p></div><p class=\"text-base text-gray-700 leading-relaxed\">To find the elapsed time we use one of two strategies:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">1) The Number Line Strategy</p><p class=\"text-xs text-emerald-800\">Draw a number line, start with the first duration, then add the second duration in suitable jumps, and add up the jumps.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">2) The Conversion Strategy</p><p class=\"text-xs text-amber-800\">Add the minutes first; if the total is more than 60, convert every 60 minutes into a whole hour, then add the hours.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example 4 (El Moasser p. 108)",
+            "problem": "Reem studied Math for 1 hour and 30 minutes, and studied Science for 55 minutes. How long did Reem spend studying?",
+            "steps": [
+              {
+                "item": "The number line strategy",
+                "explanation": "Start at 1 hour and 30 minutes, then add 55 minutes in jumps: 30 minutes to reach exactly 2 hours, then 25 minutes. Total of the jumps: 55 minutes; so the duration = 2 hours and 25 minutes."
+              },
+              {
+                "item": "The conversion strategy",
+                "explanation": "Add the minutes: 30 + 55 = 85 minutes = 60 + 25 = 1 hour and 25 minutes, then add the resulting hour to the existing hour: 2 hours and 25 minutes."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The time Reem spent studying: 2 hours and 25 minutes."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-5-1",
+              "question": "Elapsed time is the length of time from the ..... of an activity to its ..... ",
+              "options": [
+                "start - end",
+                "end - start",
+                "middle - end",
+                "start - middle"
+              ],
+              "correctIndex": 0,
+              "explanation": "Elapsed time is the duration from the start of the activity to its end."
+            },
+            {
+              "id": "chk-u3-5-2",
+              "question": "Hager played in the garden for 1 hour and 8 minutes, then played video games for a quarter of an hour. Total playing time = ..... ",
+              "options": [
+                "1 hour and 23 minutes",
+                "1 hour and 15 minutes",
+                "1 hour and 30 minutes",
+                "45 minutes"
+              ],
+              "correctIndex": 0,
+              "explanation": "A quarter of an hour = 15 minutes; 8 + 15 = 23 minutes; the total is 1 hour and 23 minutes."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-5-2",
+          "title": "Part 2: Finding the Elapsed Time Between Two Times",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-rose-50 border-l-4 border-rose-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ Watch out when subtracting time:</p><p class=\"text-xs text-rose-800 mt-1\">We do not borrow 1 as 10 like in ordinary arithmetic; we borrow <strong>1 hour = 60 minutes</strong>.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-indigo-900 mb-2\">Important relationships:</p><p class=\"font-mono text-indigo-800 text-sm text-center\" dir=\"ltr\">Start = End − Elapsed time</p><p class=\"font-mono text-indigo-800 text-sm text-center mt-1\" dir=\"ltr\">End = Start + Elapsed time</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example 5 (El Moasser p. 109)",
+            "problem": "Nour started preparing food at 2:15 p.m. and finished at 3:07 p.m. How long did Nour spend preparing the food?",
+            "steps": [
+              {
+                "item": "The number line strategy",
+                "explanation": "Start from 2:15 and jump: +15 minutes to 2:30, then +30 minutes to 3:00, then +7 minutes to 3:07. Total of the jumps: 15 + 30 + 7 = 52 minutes."
+              },
+              {
+                "item": "The conversion strategy",
+                "explanation": "You cannot subtract 15 minutes from 7 minutes, so rename 3:07 as 2 hours and 67 minutes (we borrowed 1 hour = 60 minutes), then subtract: 2:67 − 2:15 = 0:52."
+              },
+              {
+                "item": "Answer",
+                "explanation": "The time Nour spent preparing the food: 52 minutes."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-5-3",
+              "question": "The elapsed time from 3:20 a.m. to 5:05 a.m. = ..... ",
+              "options": [
+                "1:35",
+                "1:45",
+                "2:00",
+                "2:05"
+              ],
+              "correctIndex": 1,
+              "explanation": "From 3:20 to 5:20 is 2 hours, but the end is 5:05, which is 15 minutes less: 2 hours − 15 minutes = 1:45. Or by jumps: 40 minutes to 4:00 then 65 minutes to 5:05; 40 + 65 = 105 minutes = 1:45."
+            },
+            {
+              "id": "chk-u3-5-4",
+              "question": "The first half of a match started at 8:45 p.m. and ended at 9:33 p.m. The half lasted = ..... minutes",
+              "options": [
+                "42",
+                "45",
+                "48",
+                "53"
+              ],
+              "correctIndex": 2,
+              "explanation": "From 8:45 to 9:00 is 15 minutes, then 33 minutes; 15 + 33 = 48 minutes."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-5-3",
+          "title": "Part 3: Adding and Subtracting Times",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">When adding times we add the minutes together and the hours together, and if the minutes exceed 60 we convert every 60 minutes into an hour. When subtracting, we borrow a whole hour (60 minutes) when needed.</p></div>",
+          "workedExample": {
+            "title": "Worked Example 6 (El Moasser p. 109)",
+            "problem": "Find the result of each of the following:",
+            "steps": [
+              {
+                "item": "3:12 + 7:20",
+                "explanation": "Minutes: 12 + 20 = 32, hours: 3 + 7 = 10; the result is 10:32."
+              },
+              {
+                "item": "3:25 + 45 minutes",
+                "explanation": "Minutes: 25 + 45 = 70 minutes = 1 hour and 10 minutes; the result is 4:10."
+              },
+              {
+                "item": "9:30 - 50 minutes",
+                "explanation": "You cannot subtract 50 from 30; borrow an hour: 8:90 − 0:50 = 8:40."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-5-5",
+              "question": "2:07 + 6:10 = ..... ",
+              "options": [
+                "8:17",
+                "8:07",
+                "9:17",
+                "7:77"
+              ],
+              "correctIndex": 0,
+              "explanation": "Minutes: 7 + 10 = 17, hours: 2 + 6 = 8; the result is 8:17."
+            },
+            {
+              "id": "chk-u3-5-6",
+              "question": "5:30 - 3:15 = ..... ",
+              "options": [
+                "2:45",
+                "2:15",
+                "3:15",
+                "8:45"
+              ],
+              "correctIndex": 1,
+              "explanation": "Minutes: 30 - 15 = 15, hours: 5 - 3 = 2; the result is 2:15."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 5 (Elapsed Time)",
+        "questions": [
+          {
+            "id": "fp-u3-5-1",
+            "question": "1:18 + 4:13 = ..... ",
+            "options": [
+              "5:31",
+              "5:21",
+              "6:31",
+              "4:31"
+            ],
+            "correctIndex": 0,
+            "explanation": "18 + 13 = 31 minutes, 1 + 4 = 5 hours."
+          },
+          {
+            "id": "fp-u3-5-2",
+            "question": "5:43 - 1:25 = ..... ",
+            "options": [
+              "4:18",
+              "4:22",
+              "6:18",
+              "3:18"
+            ],
+            "correctIndex": 0,
+            "explanation": "43 - 25 = 18 minutes, 5 - 1 = 4 hours."
+          },
+          {
+            "id": "fp-u3-5-3",
+            "question": "3:25 + 1:26 = ..... ",
+            "options": [
+              "4:51",
+              "4:41",
+              "5:51",
+              "4:11"
+            ],
+            "correctIndex": 0,
+            "explanation": "25 + 26 = 51 minutes, 3 + 1 = 4 hours."
+          },
+          {
+            "id": "fp-u3-5-4",
+            "question": "5:07 - 2:13 = ..... ",
+            "options": [
+              "3:06",
+              "2:54",
+              "2:06",
+              "3:54"
+            ],
+            "correctIndex": 1,
+            "explanation": "Borrow an hour: 4:67 − 2:13 = 2:54."
+          },
+          {
+            "id": "fp-u3-5-5",
+            "question": "8:00 - 16 minutes = ..... ",
+            "options": [
+              "7:44",
+              "7:56",
+              "8:16",
+              "6:44"
+            ],
+            "correctIndex": 0,
+            "explanation": "Borrow an hour: 7:60 − 0:16 = 7:44."
+          },
+          {
+            "id": "fp-u3-5-6",
+            "question": "A runner ran for 2 hours and 45 minutes. If he started running at 9:10 a.m., he finishes at ..... a.m.",
+            "options": [
+              "12:00",
+              "11:55",
+              "11:45",
+              "10:55"
+            ],
+            "correctIndex": 1,
+            "explanation": "End = Start + Elapsed: 9:10 + 2:45 = 11:55."
+          },
+          {
+            "id": "fp-u3-5-7",
+            "question": "Fady studied Math for 1 hour and 10 minutes and finished at 7:00 p.m. He started studying at ..... p.m.",
+            "options": [
+              "6:50",
+              "6:40",
+              "5:50",
+              "5:10"
+            ],
+            "correctIndex": 2,
+            "explanation": "Start = End − Elapsed: 7:00 − 1:10 = 5:50."
+          },
+          {
+            "id": "fp-u3-5-8",
+            "question": "Mariam read for 48 minutes in the morning, then continued reading in the evening for 1 hour and 30 minutes. The time she spent reading = ..... ",
+            "options": [
+              "2 hours and 18 minutes",
+              "1 hour and 18 minutes",
+              "2 hours and 30 minutes",
+              "1 hour and 78 minutes"
+            ],
+            "correctIndex": 0,
+            "explanation": "48 + 30 = 78 minutes = 1 hour and 18 minutes; + 1 hour = 2 hours and 18 minutes."
+          },
+          {
+            "id": "fp-u3-5-9",
+            "question": "Omar spent 10 minutes eating lunch. How many seconds did he spend?",
+            "options": [
+              "60",
+              "100",
+              "600",
+              "1,000"
+            ],
+            "correctIndex": 2,
+            "explanation": "10 × 60 = 600 seconds."
+          },
+          {
+            "id": "fp-u3-5-10",
+            "question": "A birthday party started at 6:12 p.m. and ended at 9:05 p.m. The party lasted = ..... ",
+            "options": [
+              "2:53",
+              "3:07",
+              "2:47",
+              "3:53"
+            ],
+            "correctIndex": 0,
+            "explanation": "From 6:12 to 9:05: borrow an hour → 8:65 − 6:12 = 2:53."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 5 Quiz (Elapsed Time)",
+        "description": "Questions from directorate exams — El Moasser pp. 113-119.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-5-1",
+            "number": 1,
+            "governorate": "Fayoum 2024",
+            "question": "3:12 + 2:27 = ..... ",
+            "options": [
+              "5:00",
+              "5:39",
+              "6:00",
+              "6:30"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "12 + 27 = 39 minutes, 3 + 2 = 5 hours."
+          },
+          {
+            "id": "q-u3-5-2",
+            "number": 2,
+            "governorate": "Qalyubia 2026",
+            "question": "The elapsed time from 7:30 a.m. to 10:45 a.m. is ..... ",
+            "options": [
+              "3:00",
+              "3:15",
+              "3:30",
+              "4:00"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "From 7:30 to 10:30 is three hours, then 15 minutes: 3:15."
+          },
+          {
+            "id": "q-u3-5-3",
+            "number": 3,
+            "governorate": "Cairo 2024",
+            "question": "A train left at 6:15 a.m. and arrived at the next station at 7:00 a.m. The time taken = ..... minutes",
+            "options": [
+              "30",
+              "40",
+              "45",
+              "50"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "From 6:15 to 7:00 is forty-five minutes."
+          },
+          {
+            "id": "q-u3-5-4",
+            "number": 4,
+            "governorate": "Sohag 2025",
+            "question": "8:45 - 45 minutes = ..... ",
+            "options": [
+              "7:40",
+              "8:00",
+              "8:20",
+              "8:55"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "8:45 − 0:45 = 8:00."
+          },
+          {
+            "id": "q-u3-5-5",
+            "number": 5,
+            "governorate": "Damietta 2026",
+            "question": "The worker ants left the colony at 7:30 a.m. and returned at 9:15 a.m. The time taken = ..... ",
+            "options": [
+              "1 hour and 45 minutes",
+              "2 hours and 15 minutes",
+              "1 hour and 15 minutes",
+              "2 hours and 45 minutes"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "From 7:30 to 9:15: 1 hour and 45 minutes."
+          },
+          {
+            "id": "q-u3-5-6",
+            "number": 6,
+            "governorate": "Damietta 2026",
+            "question": "Mariam started studying at 6:10 p.m. and finished at 11:45 p.m. How long did she spend studying?",
+            "options": [
+              "5 hours and 35 minutes",
+              "5 hours and 25 minutes",
+              "4 hours and 35 minutes",
+              "6 hours and 35 minutes"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "From 6:10 to 11:10 is five hours, then 35 minutes: 5:35."
+          },
+          {
+            "id": "q-u3-5-7",
+            "number": 7,
+            "governorate": "Qalyubia 2026",
+            "question": "How many hours are there in 300 minutes?",
+            "options": [
+              "3",
+              "5",
+              "6",
+              "30"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "300 ÷ 60 = 5 hours."
+          },
+          {
+            "id": "q-u3-5-8",
+            "number": 8,
+            "governorate": "Sharqia 2024",
+            "question": "Amira used the computer for 2 hours on Saturday, 4 hours on Sunday and 3 hours on Monday. The total in minutes = ..... ",
+            "options": [
+              "540",
+              "480",
+              "90",
+              "9"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "Total 9 hours; 9 × 60 = 540 minutes."
+          },
+          {
+            "id": "q-u3-5-9",
+            "number": 9,
+            "governorate": "Assiut 2026",
+            "question": "Reem read a story for 25 minutes in the morning and 48 minutes in the evening. The time she spent = ..... ",
+            "options": [
+              "73 minutes = 1 hour and 13 minutes",
+              "63 minutes = 1 hour and 3 minutes",
+              "1 hour and 23 minutes",
+              "83 minutes = 1 hour and 23 minutes"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "25 + 48 = 73 minutes = 60 + 13 = 1 hour and 13 minutes."
+          },
+          {
+            "id": "q-u3-5-10",
+            "number": 10,
+            "governorate": "Assiut 2025",
+            "question": "The worker ants left at 6:30 a.m. searching for food and returned at 7:42 a.m. The time taken = ..... ",
+            "options": [
+              "1 hour and 12 minutes",
+              "1 hour and 42 minutes",
+              "42 minutes",
+              "2 hours and 12 minutes"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "From 6:30 to 7:30 is one hour, then 12 minutes: 1 hour and 12 minutes."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l6",
+      "number": "Lesson 6",
+      "title": "Measurement Applications 1",
+      "subtitle": "Word problems on length, mass and capacity",
+      "concept": "Unit 3 - Concept 2: Measuring Time",
+      "parts": [
+        {
+          "id": "part-u3-6-1",
+          "title": "Part 1: Applications on Length",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Solution steps:</p><p class=\"text-xs text-blue-800 mt-1\">Convert the measurement units to the same unit first, then compare, add, subtract or divide as required. Remember: 1 kilometer = 1,000 m, and 1 meter = 100 cm.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Examples 1 & 2 (El Moasser p. 114)",
+            "problem": "An ant from colony (A) walked 2 kilometers in one day, and another ant from colony (B) walked 3,000 meters in one day. Which ant walked the longer distance? And what is the sum of the two distances in kilometers?",
+            "steps": [
+              {
+                "item": "Convert to the same unit",
+                "explanation": "The ant from colony (A) walked 2 kilometers = 2,000 meters."
+              },
+              {
+                "item": "Compare",
+                "explanation": "3,000 m > 2,000 m; so the ant that walked the longer distance is the ant from colony (B)."
+              },
+              {
+                "item": "Sum of the two distances",
+                "explanation": "2,000 + 3,000 = 5,000 m = 5 km."
+              },
+              {
+                "item": "Another example: Hany has a string 20 meters long and wants to divide it into 5 equal parts",
+                "explanation": "Length of each part in meters: 20 ÷ 5 = 4 m; in centimeters: 4 × 100 = 400 cm."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-6-1",
+              "question": "Ahmed has a piece of wood 12 meters long and wants to cut it into 3 equal lengths. The length of each piece = ..... ",
+              "options": [
+                "4 m = 400 cm",
+                "3 m = 300 cm",
+                "6 m = 600 cm",
+                "36 m = 3,600 cm"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 ÷ 3 = 4 m, and 4 × 100 = 400 cm."
+            },
+            {
+              "id": "chk-u3-6-2",
+              "question": "A bird flew 25,000 meters equally over five days. The distance per day = ..... ",
+              "options": [
+                "5,000 m = 5 km",
+                "2,500 m = 2.5 km",
+                "50,000 m = 50 km",
+                "500 m"
+              ],
+              "correctIndex": 0,
+              "explanation": "25,000 ÷ 5 = 5,000 m = 5 km."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-6-2",
+          "title": "Part 2: Applications on Mass",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Remember:</p><p class=\"text-xs text-blue-800 mt-1\">1 kilogram = 1,000 g, and 1 ton = 1,000 kg. Unify the units before calculating.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example 3 (El Moasser p. 114)",
+            "problem": "Reham bought tomatoes with a mass of 3 kilograms and 750 grams, and bought cucumbers whose mass is 1,175 grams less than the mass of the tomatoes. Calculate the total mass of the tomatoes and the cucumbers.",
+            "steps": [
+              {
+                "item": "Mass of the tomatoes in grams",
+                "explanation": "3 kilograms and 750 grams = 3,750 g."
+              },
+              {
+                "item": "Mass of the cucumbers",
+                "explanation": "3,750 − 1,175 = 2,575 g."
+              },
+              {
+                "item": "Answer",
+                "explanation": "Total mass of the tomatoes and cucumbers = 3,750 + 2,575 = 6,325 g."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-6-3",
+              "question": "Three masses of 950 g, 2 kg and 150 g. The sum of the three masses = ..... ",
+              "options": [
+                "3,100 g = 3 kg and 100 g",
+                "1,102 g",
+                "3,000 g",
+                "2 kg and 250 g"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 kg = 2,000 g; 950 + 2,000 + 150 = 3,100 g = 3 kg and 100 g."
+            },
+            {
+              "id": "chk-u3-6-4",
+              "question": "A cat has a mass of 5 kilograms and its mass increases by 500 grams every week. Its mass after six weeks = ..... ",
+              "options": [
+                "8 kg = 8,000 g",
+                "5 kg and 500 g",
+                "3 kg = 3,000 g",
+                "11 kg"
+              ],
+              "correctIndex": 0,
+              "explanation": "The increase: 6 × 500 = 3,000 g = 3 kg; 5 + 3 = 8 kg = 8,000 g."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-6-3",
+          "title": "Part 3: Applications on Capacity",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Remember:</p><p class=\"text-xs text-blue-800 mt-1\">1 liter = 1,000 mL. To find the amount missing to fill a container: total capacity − the amount already in it.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 115)",
+            "problem": "A vessel has a capacity of 5 liters and 150 mL, and 2,000 mL of juice was poured into it. What amount must be added to fill the vessel completely?",
+            "steps": [
+              {
+                "item": "Capacity of the vessel in milliliters",
+                "explanation": "5 liters and 150 mL = 5,150 mL."
+              },
+              {
+                "item": "The amount to be added",
+                "explanation": "5,150 − 2,000 = 3,150 mL."
+              },
+              {
+                "item": "Another example: a basin with a capacity of 100 liters had 40,000 mL of water poured into it",
+                "explanation": "40,000 mL = 40 liters; the amount needed to fill the basin = 100 − 40 = 60 liters."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-6-5",
+              "question": "A fish tank has a capacity of 90 liters, and 30,000 mL of water was poured into it. How many liters must be added to fill it completely?",
+              "options": [
+                "60 liters",
+                "30 liters",
+                "70 liters",
+                "120 liters"
+              ],
+              "correctIndex": 0,
+              "explanation": "30,000 mL = 30 liters; 90 − 30 = 60 liters."
+            },
+            {
+              "id": "chk-u3-6-6",
+              "question": "Mr. Emad bought 4 soda bottles, each with a capacity of 2 liters, and 2 liters and 829 mL were left at the end of the picnic. How many milliliters did the students drink?",
+              "options": [
+                "5,171 mL",
+                "8,000 mL",
+                "2,829 mL",
+                "6,000 mL"
+              ],
+              "correctIndex": 0,
+              "explanation": "Total: 4 × 2 = 8 liters = 8,000 mL; left: 2,829 mL; drunk: 8,000 − 2,829 = 5,171 mL."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 6 (Measurement Applications 1)",
+        "questions": [
+          {
+            "id": "fp-u3-6-1",
+            "question": "Two strips of cloth are 45 cm and 350 mm long. The difference between their lengths = ..... ",
+            "options": [
+              "10 cm",
+              "100 mm",
+              "395 cm",
+              "305 mm"
+            ],
+            "correctIndex": 0,
+            "explanation": "350 mm = 35 cm; 45 − 35 = 10 cm."
+          },
+          {
+            "id": "fp-u3-6-2",
+            "question": "Ahmed ran 2 km and 175 m on the first day, and 3 km and 450 m on the second day. The total distance = ..... ",
+            "options": [
+              "5 km and 625 m",
+              "5,525 m",
+              "6 km and 625 m",
+              "5 km and 525 m"
+            ],
+            "correctIndex": 0,
+            "explanation": "2,175 + 3,450 = 5,625 m = 5 km and 625 m."
+          },
+          {
+            "id": "fp-u3-6-3",
+            "question": "A 40-meter strip of cloth was divided into 5 equal pieces. The length of each piece in centimeters = ..... ",
+            "options": [
+              "800 cm",
+              "80 cm",
+              "8 cm",
+              "8,000 cm"
+            ],
+            "correctIndex": 0,
+            "explanation": "40 ÷ 5 = 8 m = 800 cm."
+          },
+          {
+            "id": "fp-u3-6-4",
+            "question": "The mass of one black ant colony is 3,493 grams. In kilograms and grams = ..... ",
+            "options": [
+              "3 kg and 493 g",
+              "34 kg and 93 g",
+              "3 kg and 49 g",
+              "349 kg and 3 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,493 = 3,000 + 493 = 3 kg and 493 g."
+          },
+          {
+            "id": "fp-u3-6-5",
+            "question": "A quantity of oranges with a mass of 18 kilograms was packed equally into bags of 2,000 grams each. The number of bags = ..... ",
+            "options": [
+              "9",
+              "18",
+              "36",
+              "90"
+            ],
+            "correctIndex": 0,
+            "explanation": "18 kg = 18,000 g; 18,000 ÷ 2,000 = 9 bags."
+          },
+          {
+            "id": "fp-u3-6-6",
+            "question": "A vessel with a capacity of 5 liters and 150 mL contains 2,000 mL. The amount needed to fill it = ..... ",
+            "options": [
+              "3,150 mL",
+              "3,000 mL",
+              "7,150 mL",
+              "5,150 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "5,150 − 2,000 = 3,150 mL."
+          },
+          {
+            "id": "fp-u3-6-7",
+            "question": "One container holds 6 liters and 850 mL of oil, and another holds 11 liters. The amount of oil in both containers in milliliters = ..... ",
+            "options": [
+              "17,850 mL",
+              "17,085 mL",
+              "6,850 mL",
+              "18,850 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "6,850 + 11,000 = 17,850 mL."
+          },
+          {
+            "id": "fp-u3-6-8",
+            "question": "A baker needs 3 liters of milk to make a cake and has 1,458 mL. How many more milliliters does she need?",
+            "options": [
+              "1,542 mL",
+              "1,652 mL",
+              "2,458 mL",
+              "1,000 mL"
+            ],
+            "correctIndex": 0,
+            "explanation": "3 liters = 3,000 mL; 3,000 − 1,458 = 1,542 mL."
+          },
+          {
+            "id": "fp-u3-6-9",
+            "question": "Zeina bought 8 kg of sugar, 10 kg of flour, 500 grams of cocoa, 225 grams of nuts and 275 grams of coconut. The total mass in kilograms = ..... ",
+            "options": [
+              "19 kg",
+              "18 kg and 500 g",
+              "20 kg",
+              "19 kg and 500 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "Grams: 500 + 225 + 275 = 1,000 g = 1 kg; 8 + 10 + 1 = 19 kg."
+          },
+          {
+            "id": "fp-u3-6-10",
+            "question": "An ant at the bottom of a 20-meter well climbs 4 meters each day and slips back 2 meters each night. The number of days needed to get out = ..... ",
+            "options": [
+              "9 days",
+              "10 days",
+              "8 days",
+              "5 days"
+            ],
+            "correctIndex": 0,
+            "explanation": "Net progress 2 m/day; after 8 days it reaches 16 m, and on day 9 it climbs 4 m to reach 20 m and get out."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 6 Quiz (Measurement Applications 1)",
+        "description": "Questions from directorate exams — El Moasser pp. 118-121.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-6-1",
+            "number": 1,
+            "governorate": "Cairo 2025",
+            "question": "Amr is 1 m and 55 cm tall, and Mohamed is 165 cm tall. Who is shorter and by how much?",
+            "options": [
+              "Amr is shorter by 10 cm",
+              "Mohamed is shorter by 10 cm",
+              "Amr is shorter by 100 cm",
+              "They are equal"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "Amr: 100 + 55 = 155 cm < 165 cm; the difference is 165 − 155 = 10 cm."
+          },
+          {
+            "id": "q-u3-6-2",
+            "number": 2,
+            "governorate": "Qalyubia 2020",
+            "question": "Khaled grew 8 cm in one year and is now 1 meter and 20 cm tall. His height a year ago = ..... ",
+            "options": [
+              "112 cm",
+              "128 cm",
+              "12 cm",
+              "1,120 cm"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "1 meter and 20 cm = 120 cm; 120 − 8 = 112 cm."
+          },
+          {
+            "id": "q-u3-6-3",
+            "number": 3,
+            "governorate": "Beheira 2024",
+            "question": "The ant line in the first colony is 30 centimeters long and in the second 500 millimeters. The length of both lines together in centimeters = ..... ",
+            "options": [
+              "80 cm",
+              "530 cm",
+              "35 cm",
+              "800 cm"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "500 mm = 50 cm; 30 + 50 = 80 cm."
+          },
+          {
+            "id": "q-u3-6-4",
+            "number": 4,
+            "governorate": "Dakahlia 2026",
+            "question": "Hossam bought 6 kilograms of oranges and 1,200 grams of strawberries. What he bought in grams = ..... ",
+            "options": [
+              "7,200 g",
+              "6,200 g",
+              "1,800 g",
+              "72,000 g"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "6 kg = 6,000 g; 6,000 + 1,200 = 7,200 g."
+          },
+          {
+            "id": "q-u3-6-5",
+            "number": 5,
+            "governorate": "Assiut 2026",
+            "question": "A fish tank has a capacity of 90 liters, and 30,000 mL of water was poured into it. How many liters must be added to fill it?",
+            "options": [
+              "60",
+              "30",
+              "70",
+              "120"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30,000 mL = 30 liters; 90 − 30 = 60 liters."
+          },
+          {
+            "id": "q-u3-6-6",
+            "number": 6,
+            "governorate": "Minya 2024",
+            "question": "A baker needs 3 liters of milk to make a cake and has 1,458 mL. How many more milliliters does he need?",
+            "options": [
+              "1,542",
+              "1,458",
+              "2,542",
+              "1,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3,000 − 1,458 = 1,542 mL."
+          },
+          {
+            "id": "q-u3-6-7",
+            "number": 7,
+            "governorate": "Luxor 2026",
+            "question": "Amira bought fruit with a mass of 6,500 grams and ate 3 kg of it. The mass of the remaining amount = ..... ",
+            "options": [
+              "3,500 g",
+              "6,200 g",
+              "3,000 g",
+              "9,500 g"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 kg = 3,000 g; 6,500 − 3,000 = 3,500 g."
+          },
+          {
+            "id": "q-u3-6-8",
+            "number": 8,
+            "governorate": "Fayoum 2026",
+            "question": "Emad walks a distance of 2 kilometers and 500 meters every day. The daily distance in meters = ..... ",
+            "options": [
+              "2,500 m",
+              "2,050 m",
+              "250 m",
+              "25,000 m"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 km = 2,000 m; 2,000 + 500 = 2,500 m."
+          },
+          {
+            "id": "q-u3-6-9",
+            "number": 9,
+            "governorate": "Suez 2025",
+            "question": "A 100-liter fish tank is to be emptied equally into 10 small tanks. The capacity of each small tank = ..... ",
+            "options": [
+              "10 liters",
+              "1 liter",
+              "100 liters",
+              "50 liters"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "100 ÷ 10 = 10 liters."
+          },
+          {
+            "id": "q-u3-6-10",
+            "number": 10,
+            "governorate": "Qalyubia 2026",
+            "question": "Arrange the following masses in descending order: 50 grams, 50 tons, 90 kilograms",
+            "options": [
+              "50 tons, 90 kg, 50 g",
+              "50 g, 90 kg, 50 tons",
+              "50 tons, 50 g, 90 kg",
+              "90 kg, 50 tons, 50 g"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "50 tons = 50,000 kg > 90 kg > 50 g (0.05 kg)."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l7",
+      "number": "Lesson 7",
+      "title": "Measurement Applications 2",
+      "subtitle": "Word problems on time and mixed problems",
+      "concept": "Unit 3 - Concept 2: Measuring Time",
+      "parts": [
+        {
+          "id": "part-u3-7-1",
+          "title": "Part 1: Applications on Time",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Remember:</p><p class=\"text-xs text-blue-800 mt-1\">1 hour = 60 minutes. Convert all durations to the same unit before adding, subtracting or comparing.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 115)",
+            "problem": "Amani practices swimming every day for half an hour. Calculate the number of minutes Amani spends swimming in 7 days.",
+            "steps": [
+              {
+                "item": "Half an hour in minutes",
+                "explanation": "Half an hour = 30 minutes."
+              },
+              {
+                "item": "Answer",
+                "explanation": "Number of minutes in 7 days = 7 × 30 = 210 minutes."
+              },
+              {
+                "item": "Another example: Yasmin sleeps 8 hours daily; if she slept 5 hours and a quarter one day, how many minutes are left to complete her usual sleeping hours?",
+                "explanation": "Daily sleep in minutes = 8 × 60 = 480 minutes; she slept 5 hours and a quarter = 300 + 15 = 315 minutes; remaining = 480 − 315 = 165 minutes."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-7-1",
+              "question": "Worker ants work an average of 12 hours daily. The number of hours they work in 3 days = ..... ",
+              "options": [
+                "36 hours",
+                "15 hours",
+                "24 hours",
+                "72 hours"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 × 3 = 36 hours."
+            },
+            {
+              "id": "chk-u3-7-2",
+              "question": "Hamza spends 40 hours working each week (5 working days). The number of hours per day = ..... ",
+              "options": [
+                "8 hours",
+                "5 hours",
+                "10 hours",
+                "35 hours"
+              ],
+              "correctIndex": 0,
+              "explanation": "40 ÷ 5 = 8 hours."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-7-2",
+          "title": "Part 2: Mixed Problems on Units",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">In mixed problems we read the problem carefully, identify the units involved, then unify them before calculating.</p></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 116)",
+            "problem": "Yasmin spent 42 days of the summer vacation in Alexandria, while Doaa spent 9 weeks. Who spent the shorter time? And what is the difference between the two durations?",
+            "steps": [
+              {
+                "item": "Unify the units",
+                "explanation": "9 weeks = 9 × 7 = 63 days."
+              },
+              {
+                "item": "Compare",
+                "explanation": "42 < 63; so Yasmin spent the shorter time."
+              },
+              {
+                "item": "The difference",
+                "explanation": "63 − 42 = 21 days."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-7-3",
+              "question": "A worker ant takes naps of up to 250 minutes a day, and a queen ant can sleep up to 9 hours a day. Which sleeps longer?",
+              "options": [
+                "The queen ant",
+                "The worker ant",
+                "They are equal"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 hours = 540 minutes > 250 minutes."
+            },
+            {
+              "id": "chk-u3-7-4",
+              "question": "Ayman jogs and drinks 500 mL of water 4 times a day. How many liters does he drink in a week?",
+              "options": [
+                "14 liters",
+                "2 liters",
+                "28 liters",
+                "7 liters"
+              ],
+              "correctIndex": 0,
+              "explanation": "Daily: 4 × 500 = 2,000 mL = 2 liters; weekly: 7 × 2 = 14 liters."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-7-3",
+          "title": "Part 3: Higher-Order Skills",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Higher-order problems need more than one step: convert the units, carry out the operations in order, then check that the answer makes sense.</p></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 112 - Higher-Order Skills)",
+            "problem": "Ganna has 5 hours to watch three films: the first film lasts 1 hour and 22 minutes, the second 2 hours and 12 minutes, and the third 1 hour and 57 minutes. Does she have enough time? And if she decides to watch only the two shortest films and starts at 5:30 p.m., when will she finish?",
+            "steps": [
+              {
+                "item": "Total duration of the three films",
+                "explanation": "Minutes: 22 + 12 + 57 = 91 minutes = 1 hour and 31 minutes; hours: 1 + 2 + 1 = 4; total 5 hours and 31 minutes > 5 hours; so she does not have enough time."
+              },
+              {
+                "item": "The two shortest films",
+                "explanation": "The first (1:22) and the third (1:57): total 2 hours and 79 minutes = 3 hours and 19 minutes."
+              },
+              {
+                "item": "Finishing time",
+                "explanation": "End = Start + Elapsed: 5:30 + 3:19 = 8:49 p.m."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-7-5",
+              "question": "Mohamed left home at 8:00 p.m. and returned at 10:20 p.m. The time he spent outside = ..... ",
+              "options": [
+                "2 hours and 20 minutes",
+                "2 hours",
+                "1 hour and 20 minutes",
+                "3 hours"
+              ],
+              "correctIndex": 0,
+              "explanation": "From 8:00 to 10:20 = 2 hours and 20 minutes."
+            },
+            {
+              "id": "chk-u3-7-6",
+              "question": "Nada visited the library for 4 hours and 45 minutes. The duration in minutes = ..... ",
+              "options": [
+                "285 minutes",
+                "245 minutes",
+                "490 minutes",
+                "180 minutes"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 × 60 = 240; 240 + 45 = 285 minutes."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 7 (Measurement Applications 2)",
+        "questions": [
+          {
+            "id": "fp-u3-7-1",
+            "question": "Nabil finished his project in 3 weeks, while his friend Salim finished the same project in 23 days. Who took less time?",
+            "options": [
+              "Nabil",
+              "Salim",
+              "They are equal"
+            ],
+            "correctIndex": 0,
+            "explanation": "3 weeks = 21 days < 23 days; Nabil took less time."
+          },
+          {
+            "id": "fp-u3-7-2",
+            "question": "Mahmoud started working on his farm at 8:06 a.m. and finished at 11:32 a.m. The duration = ..... ",
+            "options": [
+              "3 hours and 26 minutes",
+              "3 hours and 38 minutes",
+              "4 hours and 26 minutes",
+              "2 hours and 26 minutes"
+            ],
+            "correctIndex": 0,
+            "explanation": "From 8:06 to 11:06 is three hours, then 26 minutes."
+          },
+          {
+            "id": "fp-u3-7-3",
+            "question": "Worker ants take 240 naps a day, each nap lasting one minute. The number of hours they spend napping = ..... ",
+            "options": [
+              "4 hours",
+              "24 hours",
+              "2 hours",
+              "6 hours"
+            ],
+            "correctIndex": 0,
+            "explanation": "240 minutes ÷ 60 = 4 hours."
+          },
+          {
+            "id": "fp-u3-7-4",
+            "question": "8 kg + 8 g = ..... g",
+            "options": [
+              "8,008",
+              "8,080",
+              "8,800",
+              "8,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "8 kg = 8,000 g; 8,000 + 8 = 8,008 g."
+          },
+          {
+            "id": "fp-u3-7-5",
+            "question": "3 meters and 45 cm = ..... cm",
+            "options": [
+              "345",
+              "42",
+              "453",
+              "3,045"
+            ],
+            "correctIndex": 0,
+            "explanation": "3 m = 300 cm; 300 + 45 = 345 cm."
+          },
+          {
+            "id": "fp-u3-7-6",
+            "question": "7 liters, 150 mL − 780 mL = ..... mL",
+            "options": [
+              "6,370",
+              "6,000",
+              "5,370",
+              "370"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,150 − 780 = 6,370 mL."
+          },
+          {
+            "id": "fp-u3-7-7",
+            "question": "4,000 m = ..... km",
+            "options": [
+              "4",
+              "40",
+              "400",
+              "4,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "4,000 ÷ 1,000 = 4 km."
+          },
+          {
+            "id": "fp-u3-7-8",
+            "question": "Complete using (> , < or =): 3 liters ..... 3,000 mL",
+            "options": [
+              ">",
+              "<",
+              "=",
+              "other"
+            ],
+            "correctIndex": 2,
+            "explanation": "3 liters = 3 × 1,000 = 3,000 mL."
+          },
+          {
+            "id": "fp-u3-7-9",
+            "question": "One minute + 10 seconds = ..... seconds",
+            "options": [
+              "70",
+              "10",
+              "61",
+              "15"
+            ],
+            "correctIndex": 0,
+            "explanation": "1 minute = 60 seconds; 60 + 10 = 70 seconds."
+          },
+          {
+            "id": "fp-u3-7-10",
+            "question": "The mass of an ant colony is estimated at 14 kg and 89 g. Writing this mass in grams = ..... ",
+            "options": [
+              "14,089 g",
+              "14,890 g",
+              "14,809 g",
+              "1,489 g"
+            ],
+            "correctIndex": 0,
+            "explanation": "14 kg = 14,000 g; 14,000 + 89 = 14,089 g."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 7 Quiz (Measurement Applications 2)",
+        "description": "Questions from directorate exams — El Moasser pp. 118-121.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-7-1",
+            "number": 1,
+            "governorate": "Fayoum 2026",
+            "question": "Mohamed left home at 8:00 p.m. and returned at 10:20 p.m. The time he spent outside = ..... ",
+            "options": [
+              "2 hours and 20 minutes",
+              "1 hour and 20 minutes",
+              "2 hours",
+              "3 hours and 20 minutes"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "From 8:00 to 10:20 = 2 hours and 20 minutes."
+          },
+          {
+            "id": "q-u3-7-2",
+            "number": 2,
+            "governorate": "Cairo 2026",
+            "question": "Amani practices swimming and spends half an hour every day. The total minutes she spends in 4 days = ..... ",
+            "options": [
+              "120",
+              "60",
+              "200",
+              "30"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "4 × 30 = 120 minutes."
+          },
+          {
+            "id": "q-u3-7-3",
+            "number": 3,
+            "governorate": "Cairo 2026",
+            "question": "Worker ants work an average of 12 hours daily. The number of hours they work in 3 days = ..... ",
+            "options": [
+              "36",
+              "15",
+              "24",
+              "48"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "12 × 3 = 36 hours."
+          },
+          {
+            "id": "q-u3-7-4",
+            "number": 4,
+            "governorate": "Sohag 2026",
+            "question": "Reem studied Math for 1 hour and 30 minutes, and studied Arabic for 55 minutes. The time she spent = ..... ",
+            "options": [
+              "2 hours and 25 minutes",
+              "1 hour and 85 minutes",
+              "2 hours and 5 minutes",
+              "1 hour and 25 minutes"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30 + 55 = 85 minutes = 1 hour and 25 minutes; + 1 hour = 2 hours and 25 minutes."
+          },
+          {
+            "id": "q-u3-7-5",
+            "number": 5,
+            "governorate": "Giza 2026",
+            "question": "8 kg + 8 g = ..... g",
+            "options": [
+              "8,000",
+              "8,008",
+              "8,080",
+              "8,800"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "8,000 + 8 = 8,008 g."
+          },
+          {
+            "id": "q-u3-7-6",
+            "number": 6,
+            "governorate": "Damietta 2026",
+            "question": "3 meters and 45 cm = ..... cm",
+            "options": [
+              "42",
+              "104",
+              "345",
+              "453"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "300 + 45 = 345 cm."
+          },
+          {
+            "id": "q-u3-7-7",
+            "number": 7,
+            "governorate": "Fayoum 2024",
+            "question": "7 liters and 150 mL − 780 mL = ..... mL",
+            "options": [
+              "6,370",
+              "6,000",
+              "5,370",
+              "370"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "7,150 − 780 = 6,370 mL."
+          },
+          {
+            "id": "q-u3-7-8",
+            "number": 8,
+            "governorate": "Sohag 2026",
+            "question": "4,000 m = ..... km",
+            "options": [
+              "4",
+              "40",
+              "400",
+              "4,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "4,000 ÷ 1,000 = 4 km."
+          },
+          {
+            "id": "q-u3-7-9",
+            "number": 9,
+            "governorate": "Fayoum 2026",
+            "question": "One minute + 10 seconds = ..... seconds",
+            "options": [
+              "10",
+              "110",
+              "61",
+              "70"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "60 + 10 = 70 seconds."
+          },
+          {
+            "id": "q-u3-7-10",
+            "number": 10,
+            "governorate": "Cairo 2026",
+            "question": "The mass of an ant colony is estimated at 14 kg and 89 g. Writing this mass in grams = ..... g",
+            "options": [
+              "14,890",
+              "14,809",
+              "14,089",
+              "1,489"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "14,000 + 89 = 14,089 g."
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -4608,6 +7733,232 @@ window.CURRICULUM_DATA_EN = {
         "correctIndex": 0,
         "points": 1,
         "explanation": "None of the three addition properties apply to subtraction."
+      }
+    ]
+  },
+  "unit3Assessment": {
+    "id": "unit3Assessment",
+    "title": "Unit 3 Test (Measurement Concepts)",
+    "subtitle": "Comprehensive test on Unit 3 — from El Moasser tests pp. 118-124",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u3t-1",
+        "number": 1,
+        "governorate": "Qena 2026",
+        "question": "12 liters + 150 mL = ..... mL",
+        "options": [
+          "11,150",
+          "11,850",
+          "12,150",
+          "15,120"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "12 liters = 12,000 mL; 12,000 + 150 = 12,150 mL."
+      },
+      {
+        "id": "u3t-2",
+        "number": 2,
+        "governorate": "Fayoum 2024",
+        "question": "Which of the following masses is the greatest?",
+        "options": [
+          "900 g",
+          "16 kg",
+          "18 kg",
+          "20,000 g"
+        ],
+        "correctIndex": 3,
+        "points": 1,
+        "explanation": "20,000 g = 20 kg, which is greater than 18 kg."
+      },
+      {
+        "id": "u3t-3",
+        "number": 3,
+        "governorate": "Giza 2026",
+        "question": "1 day and 4 hours = ..... hours",
+        "options": [
+          "24",
+          "26",
+          "28",
+          "20"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "1 day = 24 hours; 24 + 4 = 28 hours."
+      },
+      {
+        "id": "u3t-4",
+        "number": 4,
+        "question": "3 km = ..... m",
+        "options": [
+          "30",
+          "300",
+          "3,000",
+          "30,000"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "3 × 1,000 = 3,000 m."
+      },
+      {
+        "id": "u3t-5",
+        "number": 5,
+        "question": "4,200 mL = ..... liters, ..... mL",
+        "options": [
+          "4 liters, 200 mL",
+          "42 liters",
+          "4 liters, 20 mL",
+          "400 liters, 2 mL"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "4,200 = 4,000 + 200 = 4 liters and 200 mL."
+      },
+      {
+        "id": "u3t-6",
+        "number": 6,
+        "question": "The suitable unit for measuring the mass of a sack of rice is the ..... ",
+        "options": [
+          "gram",
+          "kilogram",
+          "ton",
+          "liter"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "A sack of rice is relatively heavy; it is measured in kilograms."
+      },
+      {
+        "id": "u3t-7",
+        "number": 7,
+        "question": "16 m = ..... dm",
+        "options": [
+          "1.6",
+          "160",
+          "1,600",
+          "106"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "16 × 10 = 160 dm."
+      },
+      {
+        "id": "u3t-8",
+        "number": 8,
+        "governorate": "Fayoum 2026",
+        "question": "3 liters and 68 mL = ..... mL",
+        "options": [
+          "3,707",
+          "3,700",
+          "3,068",
+          "3,007"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "3,000 + 68 = 3,068 mL."
+      },
+      {
+        "id": "u3t-9",
+        "number": 9,
+        "question": "An hour and a half = ..... minutes",
+        "options": [
+          "60",
+          "75",
+          "90",
+          "120"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "60 + 30 = 90 minutes."
+      },
+      {
+        "id": "u3t-10",
+        "number": 10,
+        "question": "190 minutes = ..... hours, ..... minutes",
+        "options": [
+          "3 hours, 10 minutes",
+          "1 hour, 90 minutes",
+          "3 hours, 30 minutes",
+          "19 hours"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "190 = 180 + 10 = 3 hours and 10 minutes."
+      },
+      {
+        "id": "u3t-11",
+        "number": 11,
+        "question": "8:00 − 16 minutes = ..... ",
+        "options": [
+          "7:44",
+          "7:56",
+          "8:16",
+          "6:44"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "Borrow an hour: 7:60 − 0:16 = 7:44."
+      },
+      {
+        "id": "u3t-12",
+        "number": 12,
+        "governorate": "Assiut 2026",
+        "question": "The mass of a watermelon is 11 kg and the mass of an orange is 250 g. The difference between the two masses in grams = ..... ",
+        "options": [
+          "10,750 g",
+          "1,075 g",
+          "11,250 g",
+          "750 g"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "11,000 − 250 = 10,750 g."
+      },
+      {
+        "id": "u3t-13",
+        "number": 13,
+        "question": "Arrange in ascending order: 90 meters, 90 millimeters, 90 kilometers, 90 centimeters",
+        "options": [
+          "90 mm, 90 cm, 90 m, 90 km",
+          "90 cm, 90 mm, 90 m, 90 km",
+          "90 km, 90 m, 90 cm, 90 mm",
+          "90 mm, 90 m, 90 cm, 90 km"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "For the same number, the units in ascending order are: mm, cm, m, km."
+      },
+      {
+        "id": "u3t-14",
+        "number": 14,
+        "governorate": "Monufia 2026",
+        "question": "Ahmed studies 2 hours daily. How many hours does he study in 20 days?",
+        "options": [
+          "40",
+          "20",
+          "22",
+          "400"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "2 × 20 = 40 hours."
+      },
+      {
+        "id": "u3t-15",
+        "number": 15,
+        "governorate": "Beheira 2025",
+        "question": "Eman bought a 2-liter juice carton and drank 1,200 mL of it. The amount of juice left in milliliters = ..... ",
+        "options": [
+          "800 mL",
+          "1,200 mL",
+          "2,200 mL",
+          "80 mL"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "2 liters = 2,000 mL; 2,000 − 1,200 = 800 mL."
       }
     ]
   },
@@ -5488,6 +8839,455 @@ window.CURRICULUM_DATA_EN = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "15,300 - 6,400 = 8,900 pounds"
+        }
+      ]
+    },
+{
+      "id": "cp-u3-concept-1",
+      "title": "Concept 1 Checkpoint (Metric Measurement)",
+      "subtitle": "Lessons 1 to 3: Measuring Length, Mass and Capacity",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u3-c1-1",
+          "number": 1,
+          "governorate": "Cairo 2025",
+          "question": "2,500 m = ..... km and 500 m",
+          "options": [
+            "2,000",
+            "200",
+            "20",
+            "2"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "2,500 = 2,000 + 500 = 2 km and 500 m."
+        },
+        {
+          "id": "cp-u3-c1-2",
+          "number": 2,
+          "governorate": "Dakahlia 2026",
+          "question": "7 liters and 125 mL = ..... mL",
+          "options": [
+            "77,500",
+            "7,250",
+            "7,125",
+            "6,875"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "7 liters = 7,000 mL; 7,000 + 125 = 7,125 mL."
+        },
+        {
+          "id": "cp-u3-c1-3",
+          "number": 3,
+          "governorate": "Giza 2026",
+          "question": "The suitable unit for measuring the distance from Cairo to Alexandria is the ..... ",
+          "options": [
+            "millimeter",
+            "centimeter",
+            "meter",
+            "kilometer"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "Very long distances are measured in kilometers."
+        },
+        {
+          "id": "cp-u3-c1-4",
+          "number": 4,
+          "governorate": "Monufia 2026",
+          "question": "235 cm = ..... meters + 35 cm",
+          "options": [
+            "20",
+            "55",
+            "10",
+            "2"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "235 cm = 200 cm + 35 cm = 2 m + 35 cm."
+        },
+        {
+          "id": "cp-u3-c1-5",
+          "number": 5,
+          "governorate": "Alexandria 2026",
+          "question": "One of the units of mass is the ..... ",
+          "options": [
+            "ton",
+            "meter",
+            "liter",
+            "minute"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "The ton is a unit of mass."
+        },
+        {
+          "id": "cp-u3-c1-6",
+          "number": 6,
+          "governorate": "Dakahlia 2026",
+          "question": "5 kilometers and 45 meters = ..... meters",
+          "options": [
+            "455",
+            "545",
+            "5,045",
+            "5,450"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "5 km = 5,000 m; 5,000 + 45 = 5,045 m."
+        },
+        {
+          "id": "cp-u3-c1-7",
+          "number": 7,
+          "governorate": "Qalyubia 2026",
+          "question": "If an ant hill is 7 meters deep, how many centimeters deep is it?",
+          "options": [
+            "70",
+            "700",
+            "7,000",
+            "7"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "7 × 100 = 700 cm."
+        },
+        {
+          "id": "cp-u3-c1-8",
+          "number": 8,
+          "governorate": "Cairo 2026",
+          "question": "A car's fuel tank contains 5 liters of fuel. The amount of fuel in milliliters = ..... ",
+          "options": [
+            "500",
+            "5,000",
+            "50",
+            "50,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "5 × 1,000 = 5,000 mL."
+        },
+        {
+          "id": "cp-u3-c1-9",
+          "number": 9,
+          "question": "1 m = ..... mm",
+          "options": [
+            "10",
+            "100",
+            "1,000",
+            "10,000"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "1 meter = 1,000 millimeters."
+        },
+        {
+          "id": "cp-u3-c1-10",
+          "number": 10,
+          "question": "4 m, 18 cm = ..... cm",
+          "options": [
+            "418",
+            "4,018",
+            "58",
+            "4,180"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "4 m = 400 cm; 400 + 18 = 418 cm."
+        },
+        {
+          "id": "cp-u3-c1-11",
+          "number": 11,
+          "question": "25 tons = ..... kg",
+          "options": [
+            "2,500",
+            "25,000",
+            "250",
+            "250,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "25 × 1,000 = 25,000 kg."
+        },
+        {
+          "id": "cp-u3-c1-12",
+          "number": 12,
+          "question": "2,654 g = ..... kg, ..... g",
+          "options": [
+            "2 kg, 654 g",
+            "26 kg, 54 g",
+            "2 kg, 65 g",
+            "265 kg, 4 g"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "2,654 = 2,000 + 654 = 2 kg and 654 g."
+        },
+        {
+          "id": "cp-u3-c1-13",
+          "number": 13,
+          "question": "Complete using (> , < or =): 840 dm ..... 84,000 cm",
+          "options": [
+            ">",
+            "<",
+            "="
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "840 dm = 8,400 cm < 84,000 cm."
+        },
+        {
+          "id": "cp-u3-c1-14",
+          "number": 14,
+          "question": "A quarter of a liter = ..... mL",
+          "options": [
+            "500",
+            "250",
+            "25",
+            "4,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "1,000 ÷ 4 = 250 mL."
+        },
+        {
+          "id": "cp-u3-c1-15",
+          "number": 15,
+          "question": "6 liters + 100 mL = ..... mL",
+          "options": [
+            "6,100",
+            "6,001",
+            "610",
+            "7,000"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "6,000 + 100 = 6,100 mL."
+        }
+      ]
+    },
+{
+      "id": "cp-u3-concept-2",
+      "title": "Concept 2 Checkpoint (Measuring Time & Measurement Applications)",
+      "subtitle": "Lessons 4 to 7: Units of Time, Elapsed Time, Measurement Applications",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u3-c2-1",
+          "number": 1,
+          "governorate": "Cairo 2026",
+          "question": "Nadia spends 6 hours at school; to calculate this in minutes we ..... ",
+          "options": [
+            "add 6 to 60",
+            "multiply 6 by 60",
+            "add 6 to 24",
+            "multiply 6 by 24"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "1 hour = 60 minutes; 6 × 60 = 360 minutes."
+        },
+        {
+          "id": "cp-u3-c2-2",
+          "number": 2,
+          "question": "3 weeks = ..... days",
+          "options": [
+            "10",
+            "21",
+            "24",
+            "30"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "3 × 7 = 21 days."
+        },
+        {
+          "id": "cp-u3-c2-3",
+          "number": 3,
+          "question": "5 hours = ..... minutes",
+          "options": [
+            "150",
+            "200",
+            "250",
+            "300"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "5 × 60 = 300 minutes."
+        },
+        {
+          "id": "cp-u3-c2-4",
+          "number": 4,
+          "question": "2 weeks and 6 days = ..... days",
+          "options": [
+            "9",
+            "20",
+            "48",
+            "72"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "2 weeks = 14 days; 14 + 6 = 20 days."
+        },
+        {
+          "id": "cp-u3-c2-5",
+          "number": 5,
+          "question": "5 minutes and 10 seconds = ..... seconds",
+          "options": [
+            "15",
+            "50",
+            "130",
+            "310"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "5 minutes = 300 seconds; 300 + 10 = 310 seconds."
+        },
+        {
+          "id": "cp-u3-c2-6",
+          "number": 6,
+          "question": "Complete using (> , < or =): 2 hours and 20 minutes ..... 140 minutes",
+          "options": [
+            ">",
+            "<",
+            "=",
+            "other"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "2 hours = 120 minutes; 120 + 20 = 140 minutes."
+        },
+        {
+          "id": "cp-u3-c2-7",
+          "number": 7,
+          "question": "The elapsed time from 3:20 a.m. to 5:05 a.m. = ..... ",
+          "options": [
+            "1:35",
+            "1:45",
+            "2:00",
+            "2:05"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "40 minutes to 4:00 then 65 minutes to 5:05; total 105 minutes = 1:45."
+        },
+        {
+          "id": "cp-u3-c2-8",
+          "number": 8,
+          "question": "The first half of a match started at 8:45 p.m. and ended at 9:33 p.m. The half lasted = ..... minutes",
+          "options": [
+            "42",
+            "45",
+            "48",
+            "53"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "15 minutes to 9:00 then 33 minutes; 15 + 33 = 48 minutes."
+        },
+        {
+          "id": "cp-u3-c2-9",
+          "number": 9,
+          "question": "6:17 + 2:45 = ..... ",
+          "options": [
+            "8:52",
+            "9:02",
+            "8:62",
+            "9:52"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "17 + 45 = 62 minutes = 1 hour and 2 minutes; 6 + 2 + 1 = 9; the result is 9:02."
+        },
+        {
+          "id": "cp-u3-c2-10",
+          "number": 10,
+          "question": "3:07 − 42 minutes = ..... ",
+          "options": [
+            "2:25",
+            "2:35",
+            "3:25",
+            "2:49"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "Borrow an hour: 2:67 − 0:42 = 2:25."
+        },
+        {
+          "id": "cp-u3-c2-11",
+          "number": 11,
+          "governorate": "Cairo 2026",
+          "question": "A weightlifting champion trains daily by lifting 200 kg. The total he lifts after one week = ..... kg",
+          "options": [
+            "1,400",
+            "200",
+            "700",
+            "14,000"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "200 × 7 = 1,400 kg."
+        },
+        {
+          "id": "cp-u3-c2-12",
+          "number": 12,
+          "governorate": "Sharqia 2025",
+          "question": "Doaa walks 800 meters every day for 10 days. The total she walks in kilometers = ..... ",
+          "options": [
+            "8 km",
+            "80 km",
+            "800 km",
+            "4 km"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "800 × 10 = 8,000 m = 8 km."
+        },
+        {
+          "id": "cp-u3-c2-13",
+          "number": 13,
+          "question": "A basin with a capacity of 100 liters had 40,000 mL of water poured into it. How many liters must be added to fill it?",
+          "options": [
+            "60",
+            "40",
+            "6",
+            "140"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "40,000 mL = 40 liters; 100 − 40 = 60 liters."
+        },
+        {
+          "id": "cp-u3-c2-14",
+          "number": 14,
+          "governorate": "Qalyubia 2024",
+          "question": "Arrange in ascending order: 8,000 mL, 9 liters, 4,200 mL, 10 liters",
+          "options": [
+            "4,200 mL, 8,000 mL, 9 liters, 10 liters",
+            "4,200 mL, 9 liters, 8,000 mL, 10 liters",
+            "10 liters, 9 liters, 8,000 mL, 4,200 mL",
+            "8,000 mL, 4,200 mL, 9 liters, 10 liters"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "In mL: 4,200 < 8,000 < 9,000 (9 liters) < 10,000 (10 liters)."
+        },
+        {
+          "id": "cp-u3-c2-15",
+          "number": 15,
+          "question": "A watermelon has a mass of 11 kg and an orange has a mass of 250 g. The difference between the two masses in grams = ..... ",
+          "options": [
+            "10,750 g",
+            "1,075 g",
+            "11,250 g",
+            "10,250 g"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "11 kg = 11,000 g; 11,000 − 250 = 10,750 g."
         }
       ]
     }
@@ -9391,6 +13191,3131 @@ window.CURRICULUM_DATA_AR = {
           }
         ]
       }
+    },
+{
+      "id": "u3-l1",
+      "number": "الدرس 1",
+      "title": "قياس الطول",
+      "subtitle": "وحدات قياس الطول والتحويل بينها",
+      "concept": "الوحدة الثالثة - المفهوم الأول: القياس المتري",
+      "parts": [
+        {
+          "id": "part-u3-1-1",
+          "title": "الجزء 1: وحدات قياس الطول",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يُقاس الطول بعدة وحدات، نختار منها ما يناسب طول الشيء الذي نقيسه:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">1) الكيلومتر (كم)</h4><p class=\"text-xs text-sky-800\">وحدة قياس الأطوال والمسافات الطويلة جدًا، مثل: طول الطريق، وطول الجسر.</p></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">2) المتر (م)</h4><p class=\"text-xs text-emerald-800\">وحدة قياس أطوال الأشياء الطويلة نسبيًا، مثل: طول الباب، وارتفاع الشجرة.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">3) الديسيمتر (ديسم)</h4><p class=\"text-xs text-amber-800\">وحدة قياس أطوال الأشياء متوسطة الطول، مثل: طول النافذة، وطول الشمسية.</p></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">4) السنتيمتر (سم)</h4><p class=\"text-xs text-rose-800\">وحدة قياس أطوال الأشياء القصيرة، مثل: طول الفرشاة، وطول المفتاح.</p></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-3 shadow-sm md:col-span-2\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">5) الملليمتر (مم)</h4><p class=\"text-xs text-violet-800\">وحدة قياس أطوال الأشياء القصيرة جدًا، مثل: طول النحلة، وطول سن القلم.</p></div></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 صندوق المفردات:</p><p class=\"text-xs text-blue-800 mt-1\">الكيلومتر، المتر، الديسيمتر، السنتيمتر، الملليمتر.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 91)",
+            "problem": "حدّد الوحدة المناسبة (كم، م، سم، مم) لقياس طول كل مما يلي:",
+            "steps": [
+              {
+                "item": "طول قلم الرصاص",
+                "explanation": "السنتيمتر (سم) — شيء قصير."
+              },
+              {
+                "item": "طول النملة",
+                "explanation": "الملليمتر (مم) — شيء قصير جدًا."
+              },
+              {
+                "item": "طول حمام السباحة",
+                "explanation": "المتر (م) — طويل نسبيًا."
+              },
+              {
+                "item": "طول مشبك الورق",
+                "explanation": "الملليمتر (مم) — صغير جدًا."
+              },
+              {
+                "item": "طول المسافة بين القاهرة والإسكندرية",
+                "explanation": "الكيلومتر (كم) — مسافة طويلة جدًا."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-1-1",
+              "question": "الوحدة المناسبة لقياس طول سور المدرسة هي ..... ",
+              "options": [
+                "المتر",
+                "الملليمتر",
+                "الكيلومتر",
+                "الديسيمتر"
+              ],
+              "correctIndex": 0,
+              "explanation": "سور المدرسة طويل نسبيًا، فيُقاس بالمتر."
+            },
+            {
+              "id": "chk-u3-1-2",
+              "question": "الوحدة المناسبة لقياس طول سن القلم هي ..... ",
+              "options": [
+                "المتر",
+                "السنتيمتر",
+                "الملليمتر",
+                "الكيلومتر"
+              ],
+              "correctIndex": 2,
+              "explanation": "سن القلم شيء قصير جدًا، فيُقاس بالملليمتر."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-1-2",
+          "title": "الجزء 2: التحويل بين وحدات قياس الطول",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">العلاقات بين وحدات قياس الطول:</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 km = 1,000 m &nbsp;•&nbsp; 1 m = 10 dm &nbsp;•&nbsp; 1 dm = 10 cm</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">1 cm = 10 mm &nbsp;•&nbsp; 1 m = 100 cm &nbsp;•&nbsp; 1 m = 1,000 mm</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نستخدم عملية <strong>الضرب</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نستخدم عملية <strong>القسمة</strong>.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ خطأ شائع:</p><p class=\"text-xs text-rose-800 mt-1\">عند التحويل بين الوحدات المترية لقياس الطول لا نستخدم القسمة بدلًا من الضرب أو العكس.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 2 (سلاح التلميذ ص 89)",
+            "problem": "أكمل ما يلي:",
+            "steps": [
+              {
+                "item": "3 كم = ..... م",
+                "explanation": "3 كم = 3,000 م؛ لأن: 3 × 1,000 = 3,000 (من الأكبر للأصغر: ضرب)."
+              },
+              {
+                "item": "16 م = ..... ديسم",
+                "explanation": "16 م = 160 ديسم؛ لأن: 16 × 10 = 160."
+              },
+              {
+                "item": "32 ديسم = ..... سم",
+                "explanation": "32 ديسم = 320 سم؛ لأن: 32 × 10 = 320."
+              },
+              {
+                "item": "25 م = ..... سم",
+                "explanation": "25 م = 2,500 سم؛ لأن: 25 × 100 = 2,500."
+              },
+              {
+                "item": "440 سم = ..... ديسم",
+                "explanation": "440 سم = 44 ديسم؛ لأن: 440 ÷ 10 = 44 (من الأصغر للأكبر: قسمة)."
+              },
+              {
+                "item": "15,000 م = ..... كم",
+                "explanation": "15,000 م = 15 كم؛ لأن: 15,000 ÷ 1,000 = 15."
+              },
+              {
+                "item": "1,200 سم = ..... م",
+                "explanation": "1,200 سم = 12 م؛ لأن: 1,200 ÷ 100 = 12."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-1-3",
+              "question": "7 كم = ..... م",
+              "options": [
+                "70",
+                "700",
+                "7,000",
+                "70,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 × 1,000 = 7,000 م."
+            },
+            {
+              "id": "chk-u3-1-4",
+              "question": "900 سم = ..... م",
+              "options": [
+                "9",
+                "90",
+                "900",
+                "9,000"
+              ],
+              "correctIndex": 0,
+              "explanation": "900 ÷ 100 = 9 م."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-1-3",
+          "title": "الجزء 3: كتابة الطول بوحدتين والمقارنة والترتيب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكن كتابة الطول الواحد بوحدتين معًا بتفكيك القياس إلى جزأين:</p><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">349 cm = 300 cm + 49 cm = 3 m 49 cm</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">2,815 m = 2,000 m + 815 m = 2 km 815 m</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">5 m 98 cm = 500 cm + 98 cm = 598 cm</p></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">عند المقارنة أو الترتيب يجب تحويل جميع الوحدات إلى نفس الوحدة أولًا.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 90)",
+            "problem": "رتّب الأطوال التالية تصاعديًا: 5 أمتار، 5,000 سم، 5 كيلومترات، 5 سم",
+            "steps": [
+              {
+                "item": "نحوّل الجميع إلى نفس الوحدة (السم)",
+                "explanation": "5 أمتار = 500 سم، 5 كيلومترات = 500,000 سم، ويبقى 5,000 سم و5 سم كما هما."
+              },
+              {
+                "item": "نقارن",
+                "explanation": "5 سم < 500 سم (5 أمتار) < 5,000 سم < 500,000 سم (5 كيلومترات)."
+              },
+              {
+                "item": "الترتيب التصاعدي",
+                "explanation": "5 سم، 5 أمتار، 5,000 سم، 5 كيلومترات."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-1-5",
+              "question": "2 م، 6 سم = ..... سم",
+              "options": [
+                "26",
+                "206",
+                "260",
+                "2,006"
+              ],
+              "correctIndex": 1,
+              "explanation": "2 م = 200 سم، 200 + 6 = 206 سم."
+            },
+            {
+              "id": "chk-u3-1-6",
+              "question": "أكمل باستخدام (> أو < أو =): 5 كم ..... 4,000 م",
+              "options": [
+                ">",
+                "<",
+                "="
+              ],
+              "correctIndex": 0,
+              "explanation": "5 كم = 5,000 م، و 5,000 > 4,000."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 1 (قياس الطول)",
+        "questions": [
+          {
+            "id": "fp-u3-1-1",
+            "question": "وحدة قياس الأطوال والمسافات الطويلة جدًا هي ..... ",
+            "options": [
+              "المتر",
+              "الكيلومتر",
+              "السنتيمتر",
+              "الملليمتر"
+            ],
+            "correctIndex": 1,
+            "explanation": "الكيلومتر لقياس المسافات الطويلة جدًا مثل طول الطريق."
+          },
+          {
+            "id": "fp-u3-1-2",
+            "question": "1 م = ..... سم",
+            "options": [
+              "10",
+              "100",
+              "1,000",
+              "60"
+            ],
+            "correctIndex": 1,
+            "explanation": "المتر الواحد يساوي 100 سنتيمتر."
+          },
+          {
+            "id": "fp-u3-1-3",
+            "question": "4 كم، 300 م = ..... م",
+            "options": [
+              "700",
+              "4,300",
+              "43,000",
+              "3,400"
+            ],
+            "correctIndex": 1,
+            "explanation": "4 كم = 4,000 م، 4,000 + 300 = 4,300 م."
+          },
+          {
+            "id": "fp-u3-1-4",
+            "question": "7,056 م = ..... كم، ..... م",
+            "options": [
+              "7 كم، 56 م",
+              "70 كم، 56 م",
+              "7 كم، 560 م",
+              "705 كم، 6 م"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,056 = 7,000 + 56 = 7 كم و56 م."
+          },
+          {
+            "id": "fp-u3-1-5",
+            "question": "عند التحويل من وحدة أكبر إلى وحدة أصغر نستخدم عملية ..... ",
+            "options": [
+              "القسمة",
+              "الضرب",
+              "الجمع",
+              "الطرح"
+            ],
+            "correctIndex": 1,
+            "explanation": "من الأكبر إلى الأصغر: ضرب."
+          },
+          {
+            "id": "fp-u3-1-6",
+            "question": "98 سم = ..... مم",
+            "options": [
+              "9.8",
+              "980",
+              "9,800",
+              "908"
+            ],
+            "correctIndex": 1,
+            "explanation": "98 × 10 = 980 مم."
+          },
+          {
+            "id": "fp-u3-1-7",
+            "question": "17 م = ..... سم",
+            "options": [
+              "170",
+              "1,700",
+              "17,000",
+              "107"
+            ],
+            "correctIndex": 1,
+            "explanation": "17 × 100 = 1,700 سم."
+          },
+          {
+            "id": "fp-u3-1-8",
+            "question": "320 مم = ..... سم",
+            "options": [
+              "32",
+              "3,200",
+              "320",
+              "3.2"
+            ],
+            "correctIndex": 0,
+            "explanation": "من وحدة أصغر إلى أكبر: قسمة؛ 320 ÷ 10 = 32 سم."
+          },
+          {
+            "id": "fp-u3-1-9",
+            "question": "طار عصفور لأعلى مسافة 412 سم. المسافة بالأمتار والسنتيمترات معًا = ..... ",
+            "options": [
+              "41 م، 2 سم",
+              "4 م، 12 سم",
+              "4 م، 2 سم",
+              "40 م، 12 سم"
+            ],
+            "correctIndex": 1,
+            "explanation": "412 سم = 400 سم + 12 سم = 4 م و12 سم."
+          },
+          {
+            "id": "fp-u3-1-10",
+            "question": "يحتاج نور سلكًا طوله 20 سم، ومعه 420 مم من السلك. هل ما معه يكفي؟",
+            "options": [
+              "لا يكفي، يحتاج سلكًا إضافيًا",
+              "يكفي بالضبط",
+              "يكفي ويزيد 22 سم",
+              "يكفي ويزيد 2 سم"
+            ],
+            "correctIndex": 2,
+            "explanation": "420 مم = 42 سم، و42 > 20؛ يكفي ويزيد 42 - 20 = 22 سم."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 1 (قياس الطول)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 93.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-1-1",
+            "number": 1,
+            "governorate": "الدقهلية 2026",
+            "question": "7 كم = ..... م",
+            "options": [
+              "700",
+              "7,000",
+              "70,000",
+              "700,000"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "7 × 1,000 = 7,000 م."
+          },
+          {
+            "id": "q-u3-1-2",
+            "number": 2,
+            "governorate": "الإسماعيلية 2024",
+            "question": "لكتابة 50 مم بالسنتيمترات ..... ",
+            "options": [
+              "نضرب في 10",
+              "نقسم على 10",
+              "نجمع 10",
+              "نطرح 10"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "من وحدة أصغر (مم) إلى أكبر (سم): نقسم على 10؛ 50 ÷ 10 = 5 سم."
+          },
+          {
+            "id": "q-u3-1-3",
+            "number": 3,
+            "governorate": "البحر الأحمر 2026",
+            "question": "8 م، 46 سم = ..... سم",
+            "options": [
+              "846",
+              "684",
+              "648",
+              "486"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8 م = 800 سم، 800 + 46 = 846 سم."
+          },
+          {
+            "id": "q-u3-1-4",
+            "number": 4,
+            "governorate": "القاهرة 2026",
+            "question": "6 كيلومترات، 65 مترًا = ..... مترًا",
+            "options": [
+              "566",
+              "665",
+              "6,000",
+              "6,065"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "6 كم = 6,000 م، 6,000 + 65 = 6,065 م."
+          },
+          {
+            "id": "q-u3-1-5",
+            "number": 5,
+            "governorate": "الإسكندرية 2026",
+            "question": "825 سم = ..... أمتار + 25 سم",
+            "options": [
+              "52",
+              "10",
+              "8",
+              "5"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "825 سم = 800 سم + 25 سم = 8 م + 25 سم."
+          },
+          {
+            "id": "q-u3-1-6",
+            "number": 6,
+            "governorate": "الفيوم 2026",
+            "question": "5,000 متر = ..... كم",
+            "options": [
+              "50",
+              "500",
+              "5",
+              "5,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "5,000 ÷ 1,000 = 5 كم."
+          },
+          {
+            "id": "q-u3-1-7",
+            "number": 7,
+            "governorate": "الأقصر 2026",
+            "question": "130 سم = ..... ديسم",
+            "options": [
+              "13",
+              "130",
+              "150",
+              "300"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "130 ÷ 10 = 13 ديسم."
+          },
+          {
+            "id": "q-u3-1-8",
+            "number": 8,
+            "governorate": "السويس 2026",
+            "question": "كم سنتيمترًا في 5 أمتار؟",
+            "options": [
+              "50",
+              "500",
+              "5,000",
+              "55"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "5 × 100 = 500 سم."
+          },
+          {
+            "id": "q-u3-1-9",
+            "number": 9,
+            "governorate": "أسيوط 2026",
+            "question": "ارتفاع مبنى 15 مترًا و80 سم، فما ارتفاعه بالسنتيمترات؟",
+            "options": [
+              "1,580 سم",
+              "15,080 سم",
+              "1,508 سم",
+              "158 سم"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "15 م = 1,500 سم، 1,500 + 80 = 1,580 سم."
+          },
+          {
+            "id": "q-u3-1-10",
+            "number": 10,
+            "governorate": "القليوبية 2026",
+            "question": "رتّب تصاعديًا: 90 سنتيمترًا، 90 كيلومترًا، 90 ملليمترًا، 90 مترًا",
+            "options": [
+              "90 سم، 90 مم، 90 م، 90 كم",
+              "90 مم، 90 سم، 90 م، 90 كم",
+              "90 كم، 90 م، 90 سم، 90 مم",
+              "90 مم، 90 م، 90 سم، 90 كم"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "بنفس العدد 90، الوحدات تصاعديًا: مم ثم سم ثم م ثم كم."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l2",
+      "number": "الدرس 2",
+      "title": "قياس الكتلة",
+      "subtitle": "وحدات قياس الكتلة والتحويل بينها",
+      "concept": "الوحدة الثالثة - المفهوم الأول: القياس المتري",
+      "parts": [
+        {
+          "id": "part-u3-2-1",
+          "title": "الجزء 1: وحدات قياس الكتلة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">تُقاس الكتلة بعدة وحدات:</p><div class=\"grid grid-cols-1 md:grid-cols-3 gap-3 my-3\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">1) الطن</h4><p class=\"text-xs text-sky-800\">وحدة قياس كتل الأشياء الثقيلة جدًا، مثل: كتلة الفيل، والسفينة، ومحصول القمح.</p></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">2) الكيلوجرام (كجم)</h4><p class=\"text-xs text-emerald-800\">وحدة قياس كتل الأشياء الثقيلة نسبيًا، مثل: كتلة التلميذ، وشيكارة الأرز.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">3) الجرام (جم)</h4><p class=\"text-xs text-amber-800\">وحدة قياس كتل الأشياء الخفيفة، مثل: كتلة خاتم من الذهب، وقلم الرصاص.</p></div></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 صندوق المفردات:</p><p class=\"text-xs text-blue-800 mt-1\">الكتلة، الطن، الكيلوجرام، الجرام.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 96)",
+            "problem": "اكتب الوحدة المناسبة لقياس كتلة كل مما يلي:",
+            "steps": [
+              {
+                "item": "قط",
+                "explanation": "الكيلوجرام (كجم)."
+              },
+              {
+                "item": "سلة خضار",
+                "explanation": "الكيلوجرام (كجم)."
+              },
+              {
+                "item": "خاتم ذهب",
+                "explanation": "الجرام (جم)."
+              },
+              {
+                "item": "حوت",
+                "explanation": "الطن."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-2-1",
+              "question": "الوحدة المناسبة لقياس كتلة فيل هي ..... ",
+              "options": [
+                "الجرام",
+                "الكيلوجرام",
+                "الطن",
+                "المتر"
+              ],
+              "correctIndex": 2,
+              "explanation": "الفيل شيء ثقيل جدًا، فيُقاس بالطن."
+            },
+            {
+              "id": "chk-u3-2-2",
+              "question": "الوحدة المناسبة لقياس كتلة خاتم من الذهب هي ..... ",
+              "options": [
+                "الطن",
+                "الكيلوجرام",
+                "الجرام",
+                "المتر"
+              ],
+              "correctIndex": 2,
+              "explanation": "الخاتم شيء خفيف، فيُقاس بالجرام."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-2-2",
+          "title": "الجزء 2: التحويل بين وحدات قياس الكتلة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 ton = 1,000 kg &nbsp;•&nbsp; 1 kg = 1,000 g</p><p class=\"font-mono text-sky-800 text-xs mt-2\" dir=\"rtl\">(معلومة إضافية: عند التحويل من الطن إلى الجرام نضرب في 1,000,000)</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نضرب في 1,000.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نقسم على 1,000.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ خطأ شائع:</p><p class=\"text-xs text-rose-800 mt-1\">عند تحويل 7 كجم و20 جم إلى جرامات فقط لا تدمج الأرقام مباشرة. تذكّر أن الكيلوجرام = 1,000 جرام: 7 كجم و20 جم = 7,020 جم وليس 720 جم.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 95)",
+            "problem": "أكمل ما يلي:",
+            "steps": [
+              {
+                "item": "7 كجم = ..... جم",
+                "explanation": "7 كجم = 7,000 جم؛ لأن: 7 × 1,000 = 7,000."
+              },
+              {
+                "item": "14 طنًا = ..... كجم",
+                "explanation": "14 طنًا = 14,000 كجم؛ لأن: 14 × 1,000 = 14,000."
+              },
+              {
+                "item": "90,000 جم = ..... كجم",
+                "explanation": "90,000 جم = 90 كجم؛ لأن: 90,000 ÷ 1,000 = 90."
+              },
+              {
+                "item": "34,000 كجم = ..... طنًا",
+                "explanation": "34,000 كجم = 34 طنًا؛ لأن: 34,000 ÷ 1,000 = 34."
+              },
+              {
+                "item": "نصف كجم = ..... جم",
+                "explanation": "نصف كجم = 500 جم؛ لأن 1,000 ÷ 2 = 500."
+              },
+              {
+                "item": "ربع طن = ..... كجم",
+                "explanation": "ربع طن = 250 كجم؛ لأن 1,000 ÷ 4 = 250."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-2-3",
+              "question": "9 كجم = ..... جم",
+              "options": [
+                "90",
+                "900",
+                "9,000",
+                "90,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "9 × 1,000 = 9,000 جم."
+            },
+            {
+              "id": "chk-u3-2-4",
+              "question": "12,000 جم = ..... كجم",
+              "options": [
+                "12",
+                "120",
+                "1,200",
+                "12,000"
+              ],
+              "correctIndex": 0,
+              "explanation": "12,000 ÷ 1,000 = 12 كجم."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-2-3",
+          "title": "الجزء 3: جمع الكتل وطرحها ومقارنتها",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">عند إجراء عملية الجمع أو الطرح أو المقارنة أو الترتيب يجب تحويل جميع الوحدات إلى نفس الوحدة أولًا.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">12 kg + 150 g = 12,000 g + 150 g = 12,150 g</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">3 tons - 570 kg = 3,000 kg - 570 kg = 2,430 kg</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 96)",
+            "problem": "اشترت إيمان 4 كيلوجرامات و250 جرامًا من الفراولة. أعد كتابة هذه الكتلة بالجرامات.",
+            "steps": [
+              {
+                "item": "نحوّل الكيلوجرامات إلى جرامات",
+                "explanation": "4 كجم = 4 × 1,000 = 4,000 جم."
+              },
+              {
+                "item": "نجمع",
+                "explanation": "4,000 + 250 = 4,250 جم."
+              },
+              {
+                "item": "الإجابة",
+                "explanation": "4 كيلوجرامات و250 جرامًا = 4,250 جم."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-2-5",
+              "question": "تمتلك نور قطتين: كتلة الأولى 3 كجم وكتلة الثانية 2,700 جم. أي القطتين أثقل؟",
+              "options": [
+                "الأولى",
+                "الثانية",
+                "متساويتان"
+              ],
+              "correctIndex": 0,
+              "explanation": "3 كجم = 3,000 جم > 2,700 جم، فالقطة الأولى أثقل."
+            },
+            {
+              "id": "chk-u3-2-6",
+              "question": "2 كجم + 456 جم = ..... ",
+              "options": [
+                "2,456 جم",
+                "458 جم",
+                "2,045 جم",
+                "24,056 جم"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 كجم = 2,000 جم، 2,000 + 456 = 2,456 جم."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 2 (قياس الكتلة)",
+        "questions": [
+          {
+            "id": "fp-u3-2-1",
+            "question": "1 طن = ..... كجم",
+            "options": [
+              "100",
+              "1,000",
+              "10",
+              "10,000"
+            ],
+            "correctIndex": 1,
+            "explanation": "الطن يساوي 1,000 كيلوجرام."
+          },
+          {
+            "id": "fp-u3-2-2",
+            "question": "2 طن = ..... كجم",
+            "options": [
+              "2",
+              "20",
+              "200",
+              "2,000"
+            ],
+            "correctIndex": 3,
+            "explanation": "2 × 1,000 = 2,000 كجم."
+          },
+          {
+            "id": "fp-u3-2-3",
+            "question": "3 كجم، 300 جم = ..... جم",
+            "options": [
+              "303",
+              "330",
+              "3,300",
+              "300,300"
+            ],
+            "correctIndex": 2,
+            "explanation": "3 كجم = 3,000 جم، 3,000 + 300 = 3,300 جم."
+          },
+          {
+            "id": "fp-u3-2-4",
+            "question": "8,000 جم = 7 كجم + ..... ",
+            "options": [
+              "1 جم",
+              "1,000 جم",
+              "10 كجم",
+              "1,000 كجم"
+            ],
+            "correctIndex": 1,
+            "explanation": "8,000 - 7,000 = 1,000 جم."
+          },
+          {
+            "id": "fp-u3-2-5",
+            "question": "تستهلك أسرة 2,500 جرام من السكر أسبوعيًا. الكتلة بالكيلوجرامات والجرامات = ..... ",
+            "options": [
+              "2 كجم، 500 جم",
+              "25 كجم",
+              "2 كجم، 50 جم",
+              "250 كجم"
+            ],
+            "correctIndex": 0,
+            "explanation": "2,500 = 2,000 + 500 = 2 كجم و500 جم."
+          },
+          {
+            "id": "fp-u3-2-6",
+            "question": "أكمل باستخدام (> أو < أو =): 4 كجم ..... 4,000 جم",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 2,
+            "explanation": "4 كجم = 4 × 1,000 = 4,000 جم."
+          },
+          {
+            "id": "fp-u3-2-7",
+            "question": "أكمل باستخدام (> أو < أو =): 5 أطنان ..... 4,555 كجم",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 0,
+            "explanation": "5 أطنان = 5,000 كجم > 4,555 كجم."
+          },
+          {
+            "id": "fp-u3-2-8",
+            "question": "إذا كان: 5,000 جم = 2 كجم + س، فإن قيمة س بالجرام = ..... ",
+            "options": [
+              "3,000",
+              "2,000",
+              "5,000",
+              "300"
+            ],
+            "correctIndex": 0,
+            "explanation": "س = 5,000 - 2,000 = 3,000 جم."
+          },
+          {
+            "id": "fp-u3-2-9",
+            "question": "باع بقال كمية من الزبد كتلتها 15 كيلوجرامًا و50 جرامًا. الكتلة بالجرامات = ..... ",
+            "options": [
+              "15,050 جم",
+              "1,550 جم",
+              "15,500 جم",
+              "150,050 جم"
+            ],
+            "correctIndex": 0,
+            "explanation": "15 كجم = 15,000 جم، 15,000 + 50 = 15,050 جم."
+          },
+          {
+            "id": "fp-u3-2-10",
+            "question": "يحتاج طباخ إلى 5,875 جرامًا من الأرز، ومتوفر لديه 6 كجم. هل تكفي الكمية المتوفرة؟",
+            "options": [
+              "لا تكفي",
+              "تكفي بالضبط",
+              "تكفي ويزيد 125 جم",
+              "تكفي ويزيد 1,000 جم"
+            ],
+            "correctIndex": 2,
+            "explanation": "6 كجم = 6,000 جم، و6,000 - 5,875 = 125 جم زيادة."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 2 (قياس الكتلة)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 99.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-2-1",
+            "number": 1,
+            "governorate": "أسيوط 2026",
+            "question": "الوحدة المناسبة لقياس كتلة خاتم من الذهب هي ..... ",
+            "options": [
+              "الطن",
+              "الكيلوجرام",
+              "الجرام",
+              "المتر"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "الخاتم خفيف، فيُقاس بالجرام."
+          },
+          {
+            "id": "q-u3-2-2",
+            "number": 2,
+            "governorate": "بورسعيد 2026",
+            "question": "45 طنًا = ..... كجم",
+            "options": [
+              "45,000",
+              "4,500",
+              "450",
+              "45"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "45 × 1,000 = 45,000 كجم."
+          },
+          {
+            "id": "q-u3-2-3",
+            "number": 3,
+            "governorate": "القاهرة 2026",
+            "question": "20 كجم = ..... جم",
+            "options": [
+              "200,000",
+              "20,000",
+              "2,000",
+              "200"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "20 × 1,000 = 20,000 جم."
+          },
+          {
+            "id": "q-u3-2-4",
+            "number": 4,
+            "governorate": "المنوفية 2026",
+            "question": "8,000 جم = ..... كجم",
+            "options": [
+              "8",
+              "80",
+              "800",
+              "1,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8,000 ÷ 1,000 = 8 كجم."
+          },
+          {
+            "id": "q-u3-2-5",
+            "number": 5,
+            "governorate": "القليوبية 2025",
+            "question": "أكمل باستخدام (> أو < أو =): 3,500 جم ..... 3 كجم",
+            "options": [
+              "=",
+              ">",
+              "<",
+              "غير ذلك"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "3 كجم = 3,000 جم، و3,500 > 3,000."
+          },
+          {
+            "id": "q-u3-2-6",
+            "number": 6,
+            "governorate": "بورسعيد 2026",
+            "question": "3 كيلوجرام - 1,500 جرام = ..... جرام",
+            "options": [
+              "1,500",
+              "2,500",
+              "3,000",
+              "4,500"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 كجم = 3,000 جم، 3,000 - 1,500 = 1,500 جم."
+          },
+          {
+            "id": "q-u3-2-7",
+            "number": 7,
+            "governorate": "القاهرة 2025",
+            "question": "إذا كانت: 8,000 جم = 5 كجم + س، فإن قيمة س = ..... ",
+            "options": [
+              "3 جم",
+              "3,000 جم",
+              "3 كجم",
+              "13 كجم"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "س = 8,000 - 5,000 = 3,000 جم."
+          },
+          {
+            "id": "q-u3-2-8",
+            "number": 8,
+            "governorate": "الأقصر 2026",
+            "question": "2 كيلوجرام + 350 جرامًا = ..... جرامًا",
+            "options": [
+              "2,350",
+              "3,250",
+              "3,520",
+              "5,203"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 كجم = 2,000 جم، 2,000 + 350 = 2,350 جم."
+          },
+          {
+            "id": "q-u3-2-9",
+            "number": 9,
+            "governorate": "الأقصر 2026",
+            "question": "5 كجم + 9 جم = ..... جم",
+            "options": [
+              "509",
+              "590",
+              "5,009",
+              "5,900"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "5 كجم = 5,000 جم، 5,000 + 9 = 5,009 جم."
+          },
+          {
+            "id": "q-u3-2-10",
+            "number": 10,
+            "governorate": "القليوبية 2025",
+            "question": "9 كيلوجرامات ونصف = ..... جم",
+            "options": [
+              "95",
+              "950",
+              "9,000",
+              "9,500"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "9 كجم = 9,000 جم ونصف كجم = 500 جم؛ 9,000 + 500 = 9,500 جم."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l3",
+      "number": "الدرس 3",
+      "title": "وحدات قياس السعة",
+      "subtitle": "اللتر والملليلتر والتحويل بينهما",
+      "concept": "الوحدة الثالثة - المفهوم الأول: القياس المتري",
+      "parts": [
+        {
+          "id": "part-u3-3-1",
+          "title": "الجزء 1: السعة ووحدات قياسها",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">ما السعة؟</h4><p class=\"text-sm text-sky-800\">هي مقدار ما تحتويه زجاجة أو كوب أو أنبوبة من سائل.</p></div><p class=\"text-base text-gray-700 leading-relaxed\">تُقاس السعة بعدة وحدات، وهي:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">1) اللتر (ل)</h4><p class=\"text-xs text-emerald-800\">وحدة قياس سعة الأوعية الكبيرة، مثل: قارورة الماء، وزجاجة العصير، وعلبة الحليب.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">2) الملليلتر (ملل)</h4><p class=\"text-xs text-amber-800\">وحدة قياس سعة الأوعية الصغيرة، مثل: زجاجة الدواء، وفنجان القهوة، وقطرة العين.</p></div></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 صندوق المفردات:</p><p class=\"text-xs text-blue-800 mt-1\">السعة، اللتر، الملليلتر.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 1 (سلاح التلميذ ص 100)",
+            "problem": "أكمل ما يلي: (1 لتر = 1,000 ملل)",
+            "steps": [
+              {
+                "item": "7 لترات = ..... ملل",
+                "explanation": "7 لترات = 7,000 ملل؛ لأن: 7 × 1,000 = 7,000."
+              },
+              {
+                "item": "25 لترًا = ..... ملل",
+                "explanation": "25 لترًا = 25,000 ملل؛ لأن: 25 × 1,000 = 25,000."
+              },
+              {
+                "item": "5,000 ملل = ..... لترات",
+                "explanation": "5,000 ملل = 5 لترات؛ لأن: 5,000 ÷ 1,000 = 5."
+              },
+              {
+                "item": "40,000 ملل = ..... لترًا",
+                "explanation": "40,000 ملل = 40 لترًا؛ لأن: 40,000 ÷ 1,000 = 40."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-3-1",
+              "question": "السعة هي مقدار ما تحتويه الزجاجة أو الكوب من ..... ",
+              "options": [
+                "سائل",
+                "صلب",
+                "غاز",
+                "هواء"
+              ],
+              "correctIndex": 0,
+              "explanation": "السعة هي مقدار ما تحتويه زجاجة أو كوب أو أنبوبة من سائل."
+            },
+            {
+              "id": "chk-u3-3-2",
+              "question": "الوحدة المناسبة لقياس سعة قطرة العين هي ..... ",
+              "options": [
+                "اللتر",
+                "الملليلتر",
+                "الكيلوجرام",
+                "المتر"
+              ],
+              "correctIndex": 1,
+              "explanation": "قطرة العين وعاء صغير جدًا، فيُقاس بالملليلتر."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-3-2",
+          "title": "الجزء 2: التحويل بين اللتر والملليلتر",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-base\" dir=\"ltr\">1 L = 1,000 mL</p><p class=\"text-xs text-sky-800 mt-1\" dir=\"rtl\">من اللتر إلى الملليلتر نضرب في 1,000، ومن الملليلتر إلى اللتر نقسم على 1,000.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">9,425 mL = 9,000 mL + 425 mL = 9 L 425 mL</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">ربع لتر = 250 ملل &nbsp;•&nbsp; نصف لتر = 500 ملل</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 102)",
+            "problem": "أكمل ما يلي:",
+            "steps": [
+              {
+                "item": "9,425 ملل = ..... لترًا و ..... ملل",
+                "explanation": "9,425 ملل = 9,000 ملل + 425 ملل = 9 لترات و425 ملل."
+              },
+              {
+                "item": "15 لترًا ونصفًا = ..... ملل",
+                "explanation": "15 لترًا = 15,000 ملل ونصف لتر = 500 ملل؛ 15,000 + 500 = 15,500 ملل."
+              },
+              {
+                "item": "4 لترات، 234 ملل = ..... ملل",
+                "explanation": "4 لترات = 4,000 ملل، 4,000 + 234 = 4,234 ملل."
+              },
+              {
+                "item": "90,000 ملل = ..... لترًا",
+                "explanation": "90,000 ÷ 1,000 = 90 لترًا."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-3-3",
+              "question": "8 لترات = ..... ملل",
+              "options": [
+                "80",
+                "800",
+                "8,000",
+                "80,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "8 × 1,000 = 8,000 ملل."
+            },
+            {
+              "id": "chk-u3-3-4",
+              "question": "ربع لتر = ..... ملل",
+              "options": [
+                "250",
+                "500",
+                "25",
+                "4"
+              ],
+              "correctIndex": 0,
+              "explanation": "1,000 ÷ 4 = 250 ملل."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-3-3",
+          "title": "الجزء 3: جمع السعات وطرحها وحل المسائل",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">يجب تحويل جميع الوحدات إلى نفس الوحدة عند الجمع أو الطرح أو المقارنة أو الترتيب.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 text-center shadow-sm space-y-1\"><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">(3 L 140 mL) + 900 mL = 3 L + 1,040 mL = 4 L 40 mL</p><p class=\"font-mono font-bold text-indigo-900 text-sm\" dir=\"ltr\">(6 L 100 mL) - 600 mL = 6,100 - 600 = 5,500 mL = 5 L 500 mL</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 103)",
+            "problem": "شربت لارا 500 ملليلتر من عصير البرتقال في وجبة الإفطار. إذا كان هناك 3 لترات من العصير قبل الإفطار، فما مقدار العصير المتبقي؟",
+            "steps": [
+              {
+                "item": "نحوّل إلى نفس الوحدة",
+                "explanation": "3 لترات = 3 × 1,000 = 3,000 ملل."
+              },
+              {
+                "item": "نطرح",
+                "explanation": "3,000 - 500 = 2,500 ملل."
+              },
+              {
+                "item": "الإجابة",
+                "explanation": "مقدار العصير المتبقي = 2,500 ملل = 2 لتر و500 ملل."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-3-5",
+              "question": "برميل ماء سعته 35 لترًا. كمية الماء بالملليلترات = ..... ",
+              "options": [
+                "3,500 ملل",
+                "35,000 ملل",
+                "350 ملل",
+                "350,000 ملل"
+              ],
+              "correctIndex": 1,
+              "explanation": "35 × 1,000 = 35,000 ملل."
+            },
+            {
+              "id": "chk-u3-3-6",
+              "question": "خزان وقود سعته 12 لترًا، وآلة تستهلك 2,000 ملل في الساعة. هل يكفي الخزان لتشغيلها 5 ساعات؟",
+              "options": [
+                "لا يكفي",
+                "يكفي بالضبط",
+                "يكفي ويزيد 2 لتر",
+                "يكفي ويزيد 10 لترات"
+              ],
+              "correctIndex": 2,
+              "explanation": "الاستهلاك: 5 × 2,000 = 10,000 ملل = 10 لترات؛ 12 - 10 = 2 لتر زيادة، فيكفي."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 3 (وحدات قياس السعة)",
+        "questions": [
+          {
+            "id": "fp-u3-3-1",
+            "question": "من وحدات قياس السعة ..... ",
+            "options": [
+              "الطن",
+              "المتر",
+              "اللتر",
+              "الدقيقة"
+            ],
+            "correctIndex": 2,
+            "explanation": "اللتر وحدة قياس سعة."
+          },
+          {
+            "id": "fp-u3-3-2",
+            "question": "1 لتر = ..... ملل",
+            "options": [
+              "10",
+              "100",
+              "1,000",
+              "60"
+            ],
+            "correctIndex": 2,
+            "explanation": "اللتر الواحد يساوي 1,000 ملليلتر."
+          },
+          {
+            "id": "fp-u3-3-3",
+            "question": "7 لترات + 620 ملل = ..... ملل",
+            "options": [
+              "7,020",
+              "7,062",
+              "7,620",
+              "76,000"
+            ],
+            "correctIndex": 2,
+            "explanation": "7 لترات = 7,000 ملل، 7,000 + 620 = 7,620 ملل."
+          },
+          {
+            "id": "fp-u3-3-4",
+            "question": "9 لترات - 3,000 ملل = ..... ملل",
+            "options": [
+              "6,000",
+              "600",
+              "160",
+              "60"
+            ],
+            "correctIndex": 0,
+            "explanation": "9 لترات = 9,000 ملل، 9,000 - 3,000 = 6,000 ملل."
+          },
+          {
+            "id": "fp-u3-3-5",
+            "question": "نصف لتر = ..... ملليلتر",
+            "options": [
+              "1,000",
+              "500",
+              "50",
+              "100"
+            ],
+            "correctIndex": 1,
+            "explanation": "1,000 ÷ 2 = 500 ملل."
+          },
+          {
+            "id": "fp-u3-3-6",
+            "question": "10,230 ملل = ..... لترات، ..... ملل",
+            "options": [
+              "10 لترات، 230 ملل",
+              "1 لتر، 230 ملل",
+              "102 لترًا، 30 ملل",
+              "10 لترات، 23 ملل"
+            ],
+            "correctIndex": 0,
+            "explanation": "10,230 = 10,000 + 230 = 10 لترات و230 ملل."
+          },
+          {
+            "id": "fp-u3-3-7",
+            "question": "3 لترات + (لتران، 500 ملل) = ..... ملل",
+            "options": [
+              "5,500",
+              "3,500",
+              "8,000",
+              "5,050"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,000 + 2,000 + 500 = 5,500 ملل."
+          },
+          {
+            "id": "fp-u3-3-8",
+            "question": "(7 لترات، 150 ملل) - 780 ملل = ..... ملل",
+            "options": [
+              "6,370",
+              "6,930",
+              "7,370",
+              "370"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,150 - 780 = 6,370 ملل."
+          },
+          {
+            "id": "fp-u3-3-9",
+            "question": "رتّب تنازليًا: 5,000 ملل، 4 لترات، 4,200 ملل، 7 لترات",
+            "options": [
+              "7 لترات، 5,000 ملل، 4,200 ملل، 4 لترات",
+              "7 لترات، 4 لترات، 5,000 ملل، 4,200 ملل",
+              "5,000 ملل، 7 لترات، 4,200 ملل، 4 لترات",
+              "4 لترات، 4,200 ملل، 5,000 ملل، 7 لترات"
+            ],
+            "correctIndex": 0,
+            "explanation": "بالملل: 7,000 > 5,000 > 4,200 > 4,000 (4 لترات)."
+          },
+          {
+            "id": "fp-u3-3-10",
+            "question": "يحتوي حوض سمك على 5 لترات و245 ملليلترًا من الماء، ويمكن أن يحتوي على 10 لترات. مقدار الماء الإضافي اللازم لملئه = ..... ",
+            "options": [
+              "4,755 ملل",
+              "5,245 ملل",
+              "4,245 ملل",
+              "5,755 ملل"
+            ],
+            "correctIndex": 0,
+            "explanation": "10 لترات = 10,000 ملل؛ 10,000 - 5,245 = 4,755 ملل."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 3 (وحدات قياس السعة)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 104.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-3-1",
+            "number": 1,
+            "governorate": "القليوبية 2026",
+            "question": "9 لترات = ..... ملل",
+            "options": [
+              "9,000",
+              "900",
+              "90",
+              "9"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "9 × 1,000 = 9,000 ملل."
+          },
+          {
+            "id": "q-u3-3-2",
+            "number": 2,
+            "governorate": "الإسكندرية 2026",
+            "question": "من وحدات قياس السعة ..... ",
+            "options": [
+              "الطن",
+              "المتر",
+              "اللتر",
+              "الدقيقة"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "اللتر وحدة قياس السعة."
+          },
+          {
+            "id": "q-u3-3-3",
+            "number": 3,
+            "governorate": "أسيوط 2026",
+            "question": "7 لترات + 620 ملل = ..... ملل",
+            "options": [
+              "7,020",
+              "7,062",
+              "7,620",
+              "76,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "7,000 + 620 = 7,620 ملل."
+          },
+          {
+            "id": "q-u3-3-4",
+            "number": 4,
+            "governorate": "سوهاج 2026",
+            "question": "9 لترات - 3,000 ملل = ..... ملل",
+            "options": [
+              "6,000",
+              "600",
+              "160",
+              "60"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "9,000 - 3,000 = 6,000 ملل."
+          },
+          {
+            "id": "q-u3-3-5",
+            "number": 5,
+            "governorate": "الفيوم 2026",
+            "question": "3 لترات و68 ملليلترًا = ..... ملل",
+            "options": [
+              "3,707",
+              "3,700",
+              "3,068",
+              "3,007"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "3 لترات = 3,000 ملل، 3,000 + 68 = 3,068 ملل."
+          },
+          {
+            "id": "q-u3-3-6",
+            "number": 6,
+            "governorate": "القاهرة 2026",
+            "question": "علبة زيت سعتها 1 لتر و500 ملل، فإن سعتها بالملليلترات = ..... ملل",
+            "options": [
+              "150",
+              "1,150",
+              "1,500",
+              "15,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "1 لتر = 1,000 ملل، 1,000 + 500 = 1,500 ملل."
+          },
+          {
+            "id": "q-u3-3-7",
+            "number": 7,
+            "governorate": "بورسعيد 2026",
+            "question": "نصف لتر = ..... ملليلتر",
+            "options": [
+              "1,000",
+              "500",
+              "50",
+              "100"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "1,000 ÷ 2 = 500 ملل."
+          },
+          {
+            "id": "q-u3-3-8",
+            "number": 8,
+            "governorate": "بني سويف 2026",
+            "question": "علبة عصير سعتها 4 لترات، فإن سعتها بالملليلتر = ..... ملل",
+            "options": [
+              "250",
+              "1,000",
+              "2,500",
+              "4,000"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "4 × 1,000 = 4,000 ملل."
+          },
+          {
+            "id": "q-u3-3-9",
+            "number": 9,
+            "governorate": "الفيوم 2026",
+            "question": "يشرب وليد 3 لترات و200 ملليلتر من الماء يوميًا. كم ملليلترًا يشرب في اليوم؟",
+            "options": [
+              "3,200",
+              "320",
+              "32,000",
+              "3,020"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 لترات = 3,000 ملل، 3,000 + 200 = 3,200 ملل."
+          },
+          {
+            "id": "q-u3-3-10",
+            "number": 10,
+            "governorate": "دمياط 2026",
+            "question": "رتّب تصاعديًا: 7,000 ملل، 8 لترات، 3,000 ملل، 6 لترات",
+            "options": [
+              "3,000 ملل، 6 لترات، 7,000 ملل، 8 لترات",
+              "3,000 ملل، 7,000 ملل، 6 لترات، 8 لترات",
+              "8 لترات، 7,000 ملل، 6 لترات، 3,000 ملل",
+              "6 لترات، 3,000 ملل، 7,000 ملل، 8 لترات"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "بالملل: 3,000 < 6,000 (6 لترات) < 7,000 < 8,000 (8 لترات)."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l4",
+      "number": "الدرس 4",
+      "title": "وحدات قياس الوقت",
+      "subtitle": "قراءة الساعة ذات العقارب والعلاقة بين وحدات الوقت",
+      "concept": "الوحدة الثالثة - المفهوم الثاني: قياس الوقت",
+      "parts": [
+        {
+          "id": "part-u3-4-1",
+          "title": "الجزء 1: قراءة الساعة ذات العقارب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3 my-3\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">العقرب القصير</h4><p class=\"text-xs text-sky-800\">يشير إلى <strong>الساعات</strong>.</p></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">العقرب الطويل</h4><p class=\"text-xs text-emerald-800\">يشير إلى <strong>الدقائق</strong>.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3 shadow-sm\"><p class=\"text-sm font-bold text-amber-900 mb-1\">⏰ قاعدة مهمة:</p><p class=\"text-xs text-amber-800\">يستغرق عقرب الدقائق للحركة بين كل عددين متتاليين <strong>5 دقائق</strong>؛ لذلك نعد بالقفز بمقدار 5 بدايةً من العدد 12.</p></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">📖 صندوق المفردات:</p><p class=\"text-xs text-blue-800 mt-1\">الساعة ذات العقارب، الوقت المنقضي (المستغرق)، خط الأعداد.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 106)",
+            "problem": "اقرأ الوقت الذي تشير إليه عقارب الساعة: عقرب الساعات بين العددين 4 و5، وعقرب الدقائق عند العدد 2.",
+            "steps": [
+              {
+                "item": "نحدد الساعات",
+                "explanation": "يقع عقرب الساعات بين العددين 4 و5؛ لذا نكتب العدد الأصغر: 4."
+              },
+              {
+                "item": "نعد الدقائق",
+                "explanation": "نعد بالقفز بمقدار 5 بداية من العدد 12: العدد 2 يعني 5 + 5 = 10 دقائق."
+              },
+              {
+                "item": "نقرأ الوقت",
+                "explanation": "تُقرأ: الساعة الرابعة وعشر دقائق (4:10)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-4-1",
+              "question": "في الساعة ذات العقارب، يشير العقرب القصير إلى ..... ",
+              "options": [
+                "الدقائق",
+                "الساعات",
+                "الثواني",
+                "الأيام"
+              ],
+              "correctIndex": 1,
+              "explanation": "العقرب القصير يشير إلى الساعات."
+            },
+            {
+              "id": "chk-u3-4-2",
+              "question": "يستغرق عقرب الدقائق للحركة بين كل عددين متتاليين ..... ",
+              "options": [
+                "دقيقة واحدة",
+                "5 دقائق",
+                "10 دقائق",
+                "15 دقيقة"
+              ],
+              "correctIndex": 1,
+              "explanation": "بين كل عددين متتاليين 5 دقائق."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-4-2",
+          "title": "الجزء 2: وحدات قياس الوقت والعلاقة بينها",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يُقاس الوقت بعدة وحدات، منها: الأسبوع، واليوم، والساعة، والدقيقة، والثانية.</p><div class=\"bg-white border-2 border-sky-200 rounded-xl p-4 text-center shadow-sm\"><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base\" dir=\"ltr\">1 week = 7 days &nbsp;•&nbsp; 1 day = 24 hours</p><p class=\"font-mono font-bold text-sky-900 text-sm md:text-base mt-2\" dir=\"ltr\">1 hour = 60 minutes &nbsp;•&nbsp; 1 minute = 60 seconds</p></div><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">من الأكبر إلى الأصغر ⬇️</p><p class=\"text-xs text-emerald-800\">نستخدم عملية <strong>الضرب</strong>.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">من الأصغر إلى الأكبر ⬆️</p><p class=\"text-xs text-amber-800\">نستخدم عملية <strong>القسمة</strong>.</p></div></div><div class=\"bg-rose-50 border-r-4 border-rose-500 p-3 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ انتبه:</p><p class=\"text-xs text-rose-800 mt-1\">نصف الساعة = 30 دقيقة، ثلث الساعة = 20 دقيقة، ربع الساعة = 15 دقيقة.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 2 (سلاح التلميذ ص 107)",
+            "problem": "أكمل ما يلي:",
+            "steps": [
+              {
+                "item": "5 دقائق = ..... ثانية",
+                "explanation": "5 دقائق = 300 ثانية؛ لأن: 5 × 60 = 300."
+              },
+              {
+                "item": "3 أيام = ..... ساعة",
+                "explanation": "3 أيام = 72 ساعة؛ لأن: 3 × 24 = 24 + 24 + 24 = 72."
+              },
+              {
+                "item": "28 يومًا = ..... أسابيع",
+                "explanation": "28 يومًا = 4 أسابيع؛ لأن: 28 ÷ 7 = 4."
+              },
+              {
+                "item": "ساعة وثلث = ..... دقيقة",
+                "explanation": "ساعة وثلث = 80 دقيقة؛ لأن: 60 + 20 = 80."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-4-3",
+              "question": "3 ساعات = ..... دقيقة",
+              "options": [
+                "60",
+                "120",
+                "180",
+                "300"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 × 60 = 180 دقيقة."
+            },
+            {
+              "id": "chk-u3-4-4",
+              "question": "120 دقيقة = ..... ساعة",
+              "options": [
+                "2",
+                "12",
+                "60",
+                "1"
+              ],
+              "correctIndex": 0,
+              "explanation": "120 ÷ 60 = 2 ساعة."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-4-3",
+          "title": "الجزء 3: التحويل من الوحدات المركبة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 قاعدة ذهبية:</p><p class=\"text-xs text-blue-800 mt-1\">عند الجمع أو الطرح يجب تحويل جميع الوحدات إلى نفس الوحدة أولًا. عند التحويل من الوحدة الأكبر إلى الأصغر نستخدم الضرب، ومن الأصغر إلى الأكبر نستخدم القسمة.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 3 (سلاح التلميذ ص 107)",
+            "problem": "أكمل ما يلي:",
+            "steps": [
+              {
+                "item": "3 أسابيع، 5 أيام = ..... يومًا",
+                "explanation": "3 أسابيع = 3 × 7 = 21 يومًا؛ 21 + 5 = 26 يومًا."
+              },
+              {
+                "item": "4 ساعات، 35 دقيقة = ..... دقيقة",
+                "explanation": "4 ساعات = 4 × 60 = 240 دقيقة؛ 240 + 35 = 275 دقيقة."
+              },
+              {
+                "item": "6 دقائق، 20 ثانية = ..... ثانية",
+                "explanation": "6 دقائق = 6 × 60 = 360 ثانية؛ 360 + 20 = 380 ثانية."
+              },
+              {
+                "item": "يومان، 5 ساعات = ..... ساعة",
+                "explanation": "يومان = 2 × 24 = 48 ساعة؛ 48 + 5 = 53 ساعة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-4-5",
+              "question": "ساعتان ونصف = ..... دقيقة",
+              "options": [
+                "150",
+                "120",
+                "90",
+                "250"
+              ],
+              "correctIndex": 0,
+              "explanation": "ساعتان = 120 دقيقة، ونصف ساعة = 30 دقيقة؛ 120 + 30 = 150 دقيقة."
+            },
+            {
+              "id": "chk-u3-4-6",
+              "question": "أسبوع ويومان = ..... أيام",
+              "options": [
+                "9",
+                "14",
+                "7",
+                "10"
+              ],
+              "correctIndex": 0,
+              "explanation": "أسبوع = 7 أيام؛ 7 + 2 = 9 أيام."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 4 (وحدات قياس الوقت)",
+        "questions": [
+          {
+            "id": "fp-u3-4-1",
+            "question": "1 أسبوع = ..... أيام",
+            "options": [
+              "5",
+              "7",
+              "24",
+              "30"
+            ],
+            "correctIndex": 1,
+            "explanation": "الأسبوع 7 أيام."
+          },
+          {
+            "id": "fp-u3-4-2",
+            "question": "1 دقيقة = ..... ثانية",
+            "options": [
+              "60",
+              "100",
+              "24",
+              "360"
+            ],
+            "correctIndex": 0,
+            "explanation": "الدقيقة 60 ثانية."
+          },
+          {
+            "id": "fp-u3-4-3",
+            "question": "يومان = ..... ساعة",
+            "options": [
+              "24",
+              "48",
+              "36",
+              "72"
+            ],
+            "correctIndex": 1,
+            "explanation": "2 × 24 = 48 ساعة."
+          },
+          {
+            "id": "fp-u3-4-4",
+            "question": "6 ساعات = ..... دقيقة",
+            "options": [
+              "360",
+              "60",
+              "600",
+              "300"
+            ],
+            "correctIndex": 0,
+            "explanation": "6 × 60 = 360 دقيقة."
+          },
+          {
+            "id": "fp-u3-4-5",
+            "question": "7 دقائق = ..... ثانية",
+            "options": [
+              "420",
+              "70",
+              "700",
+              "360"
+            ],
+            "correctIndex": 0,
+            "explanation": "7 × 60 = 420 ثانية."
+          },
+          {
+            "id": "fp-u3-4-6",
+            "question": "48 ساعة = ..... يوم",
+            "options": [
+              "2",
+              "4",
+              "24",
+              "48"
+            ],
+            "correctIndex": 0,
+            "explanation": "48 ÷ 24 = 2 يوم."
+          },
+          {
+            "id": "fp-u3-4-7",
+            "question": "180 ثانية = ..... دقائق",
+            "options": [
+              "3",
+              "60",
+              "30",
+              "18"
+            ],
+            "correctIndex": 0,
+            "explanation": "180 ÷ 60 = 3 دقائق."
+          },
+          {
+            "id": "fp-u3-4-8",
+            "question": "يوم، 6 ساعات = ..... ساعة",
+            "options": [
+              "30",
+              "26",
+              "36",
+              "42"
+            ],
+            "correctIndex": 0,
+            "explanation": "يوم = 24 ساعة؛ 24 + 6 = 30 ساعة."
+          },
+          {
+            "id": "fp-u3-4-9",
+            "question": "أكمل باستخدام (> أو < أو =): 100 دقيقة ..... ساعتين",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 1,
+            "explanation": "ساعتان = 120 دقيقة، و100 < 120."
+          },
+          {
+            "id": "fp-u3-4-10",
+            "question": "أكمل باستخدام (> أو < أو =): 4 أسابيع، يومان ..... 30 يومًا",
+            "options": [
+              ">",
+              "<",
+              "="
+            ],
+            "correctIndex": 2,
+            "explanation": "4 أسابيع = 28 يومًا؛ 28 + 2 = 30 يومًا، فهما متساويان."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 4 (وحدات قياس الوقت)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 113-119.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-4-1",
+            "number": 1,
+            "governorate": "بني سويف 2026",
+            "question": "يوم ونصف = ..... ساعة",
+            "options": [
+              "24",
+              "30",
+              "36",
+              "48"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "يوم = 24 ساعة ونصف يوم = 12 ساعة؛ 24 + 12 = 36 ساعة."
+          },
+          {
+            "id": "q-u3-4-2",
+            "number": 2,
+            "governorate": "سوهاج 2026",
+            "question": "8 أسابيع و4 أيام = ..... يومًا",
+            "options": [
+              "48",
+              "56",
+              "60",
+              "65"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "8 أسابيع = 56 يومًا؛ 56 + 4 = 60 يومًا."
+          },
+          {
+            "id": "q-u3-4-3",
+            "number": 3,
+            "governorate": "بني سويف 2026",
+            "question": "دقيقة وثلث = ..... ثانية",
+            "options": [
+              "30",
+              "45",
+              "60",
+              "80"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "دقيقة = 60 ثانية وثلث دقيقة = 20 ثانية؛ 60 + 20 = 80 ثانية."
+          },
+          {
+            "id": "q-u3-4-4",
+            "number": 4,
+            "governorate": "الدقهلية 2026",
+            "question": "كم دقيقة في 3 ساعات؟",
+            "options": [
+              "60",
+              "120",
+              "180",
+              "700"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "3 × 60 = 180 دقيقة."
+          },
+          {
+            "id": "q-u3-4-5",
+            "number": 5,
+            "governorate": "دمياط 2026",
+            "question": "يومان، وساعتان = ..... ساعة",
+            "options": [
+              "24",
+              "48",
+              "50",
+              "60"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "يومان = 48 ساعة؛ 48 + 2 = 50 ساعة."
+          },
+          {
+            "id": "q-u3-4-6",
+            "number": 6,
+            "governorate": "القليوبية 2026",
+            "question": "3 دقائق، وعشرون ثانية = ..... ثانية",
+            "options": [
+              "20,000",
+              "2,000",
+              "200",
+              "20"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "3 دقائق = 180 ثانية؛ 180 + 20 = 200 ثانية."
+          },
+          {
+            "id": "q-u3-4-7",
+            "number": 7,
+            "governorate": "السويس 2026",
+            "question": "ساعة ونصف ساعة = ..... دقيقة",
+            "options": [
+              "60",
+              "75",
+              "90",
+              "120"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "60 + 30 = 90 دقيقة."
+          },
+          {
+            "id": "q-u3-4-8",
+            "number": 8,
+            "governorate": "المنوفية 2026",
+            "question": "أسبوعان ويوم = ..... يومًا",
+            "options": [
+              "5",
+              "7",
+              "12",
+              "15"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "أسبوعان = 14 يومًا؛ 14 + 1 = 15 يومًا."
+          },
+          {
+            "id": "q-u3-4-9",
+            "number": 9,
+            "governorate": "الجيزة 2026",
+            "question": "190 دقيقة = 3 ساعات، و ..... دقائق",
+            "options": [
+              "10",
+              "20",
+              "30",
+              "40"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 ساعات = 180 دقيقة؛ 190 - 180 = 10 دقائق."
+          },
+          {
+            "id": "q-u3-4-10",
+            "number": 10,
+            "governorate": "القليوبية 2026",
+            "question": "ساعة وربع = ..... دقيقة",
+            "options": [
+              "30",
+              "60",
+              "75",
+              "90"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "ساعة = 60 دقيقة وربع ساعة = 15 دقيقة؛ 60 + 15 = 75 دقيقة."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l5",
+      "number": "الدرس 5",
+      "title": "الوقت المنقضي",
+      "subtitle": "إيجاد المدة الزمنية بإستراتيجيتي خط الأعداد والتحويل",
+      "concept": "الوحدة الثالثة - المفهوم الثاني: قياس الوقت",
+      "parts": [
+        {
+          "id": "part-u3-5-1",
+          "title": "الجزء 1: ما الوقت المنقضي؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الوقت المنقضي (المستغرق)</h4><p class=\"text-sm text-sky-800\">هو المدة الزمنية التي تكون من بداية النشاط إلى نهايته.</p></div><p class=\"text-base text-gray-700 leading-relaxed\">لإيجاد الوقت المنقضي نستخدم إحدى إستراتيجيتين:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-emerald-900 mb-1\">1) إستراتيجية خط الأعداد</p><p class=\"text-xs text-emerald-800\">نرسم خط أعداد ونبدأ بالمدة الأولى ثم نضيف المدة الثانية على قفزات مناسبة، ونجمع القفزات.</p></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-3\"><p class=\"text-sm font-bold text-amber-900 mb-1\">2) إستراتيجية التحويل</p><p class=\"text-xs text-amber-800\">نجمع الدقائق أولًا، وإذا زاد المجموع عن 60 نحوّل كل 60 دقيقة إلى ساعة كاملة، ثم نضيف الساعات.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 4 (سلاح التلميذ ص 108)",
+            "problem": "ذاكرت ريم مادة الرياضيات لمدة ساعة و30 دقيقة، وذاكرت مادة العلوم لمدة 55 دقيقة. ما المدة التي استغرقتها ريم في المذاكرة؟",
+            "steps": [
+              {
+                "item": "إستراتيجية خط الأعداد",
+                "explanation": "نبدأ بساعة و30 دقيقة، ثم نضيف 55 دقيقة على قفزات: 30 دقيقة لتصل إلى ساعتين كاملتين، ثم 25 دقيقة. مجموع القفزات: 55 دقيقة؛ فالمدة = ساعتان و25 دقيقة."
+              },
+              {
+                "item": "إستراتيجية التحويل",
+                "explanation": "نجمع الدقائق: 30 + 55 = 85 دقيقة = 60 + 25 = ساعة و25 دقيقة، ثم نضيف الساعة الناتجة إلى الساعة الموجودة: ساعتان و25 دقيقة."
+              },
+              {
+                "item": "الإجابة",
+                "explanation": "المدة التي استغرقتها ريم في المذاكرة: ساعتان و25 دقيقة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-5-1",
+              "question": "الوقت المنقضي هو المدة الزمنية من ..... النشاط إلى ..... ",
+              "options": [
+                "بداية - نهاية",
+                "نهاية - بداية",
+                "منتصف - نهاية",
+                "بداية - منتصف"
+              ],
+              "correctIndex": 0,
+              "explanation": "الوقت المنقضي هو المدة من بداية النشاط إلى نهايته."
+            },
+            {
+              "id": "chk-u3-5-2",
+              "question": "لعبت هاجر في الحديقة ساعة و8 دقائق، ثم لعبت بألعاب الفيديو ربع ساعة. إجمالي مدة اللعب = ..... ",
+              "options": [
+                "ساعة و23 دقيقة",
+                "ساعة و15 دقيقة",
+                "ساعة و30 دقيقة",
+                "45 دقيقة"
+              ],
+              "correctIndex": 0,
+              "explanation": "ربع ساعة = 15 دقيقة؛ 8 + 15 = 23 دقيقة؛ الإجمالي ساعة و23 دقيقة."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-5-2",
+          "title": "الجزء 2: إيجاد الوقت المنقضي بين وقتين",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-r-4 border-rose-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-rose-900\">⚠️ انتبه عند طرح الوقت:</p><p class=\"text-xs text-rose-800 mt-1\">لا نستلف 1 بـ 10 كما في الحساب العادي؛ نستلف <strong>1 ساعة = 60 دقيقة</strong>.</p></div><div class=\"bg-white border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-indigo-900 mb-2\">العلاقات المهمة:</p><p class=\"font-mono text-indigo-800 text-sm text-center\" dir=\"rtl\">البداية = النهاية − الوقت المنقضي</p><p class=\"font-mono text-indigo-800 text-sm text-center mt-1\" dir=\"rtl\">النهاية = البداية + الوقت المنقضي</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 5 (سلاح التلميذ ص 109)",
+            "problem": "بدأت نور في إعداد الطعام الساعة 2:15 مساءً، وانتهت الساعة 3:07 مساءً. ما المدة التي استغرقتها نور في إعداد الطعام؟",
+            "steps": [
+              {
+                "item": "إستراتيجية خط الأعداد",
+                "explanation": "نبدأ من 2:15 ونقفز: +15 دقيقة إلى 2:30، ثم +30 دقيقة إلى 3:00، ثم +7 دقائق إلى 3:07. مجموع القفزات: 15 + 30 + 7 = 52 دقيقة."
+              },
+              {
+                "item": "إستراتيجية التحويل",
+                "explanation": "لا يمكن طرح 15 دقيقة من 7 دقائق؛ لذا نعيد تسمية 3:07 إلى ساعتين و67 دقيقة (استلفنا ساعة = 60 دقيقة)، ثم نطرح: 2:67 − 2:15 = 0:52."
+              },
+              {
+                "item": "الإجابة",
+                "explanation": "المدة التي استغرقتها نور في إعداد الطعام: 52 دقيقة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-5-3",
+              "question": "الوقت المنقضي من الساعة 3:20 صباحًا حتى الساعة 5:05 صباحًا = ..... ",
+              "options": [
+                "1:35",
+                "1:45",
+                "2:00",
+                "2:05"
+              ],
+              "correctIndex": 1,
+              "explanation": "من 3:20 إلى 5:20 ساعتان، لكن النهاية 5:05 أي أقل بـ 15 دقيقة: ساعتان − 15 دقيقة = 1:45. أو بالقفز: 40 دقيقة إلى 4:00 ثم 65 دقيقة إلى 5:05؛ 40 + 65 = 105 دقيقة = 1:45."
+            },
+            {
+              "id": "chk-u3-5-4",
+              "question": "بدأ الشوط الأول من مباراة الساعة 8:45 مساءً وانتهى 9:33 مساءً. مدة الشوط = ..... دقيقة",
+              "options": [
+                "42",
+                "45",
+                "48",
+                "53"
+              ],
+              "correctIndex": 2,
+              "explanation": "من 8:45 إلى 9:00 خمس عشرة دقيقة، ثم 33 دقيقة؛ 15 + 33 = 48 دقيقة."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-5-3",
+          "title": "الجزء 3: جمع الأزمنة وطرحها",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند جمع الأزمنة نجمع الدقائق معًا والساعات معًا، وإذا زادت الدقائق عن 60 حوّلنا كل 60 دقيقة إلى ساعة. وعند الطرح نستلف ساعة كاملة (60 دقيقة) عند الحاجة.</p></div>",
+          "workedExample": {
+            "title": "مثال محلول 6 (سلاح التلميذ ص 109)",
+            "problem": "أوجد ناتج ما يلي:",
+            "steps": [
+              {
+                "item": "3:12 + 7:20",
+                "explanation": "الدقائق: 12 + 20 = 32، الساعات: 3 + 7 = 10؛ الناتج 10:32."
+              },
+              {
+                "item": "3:25 + 45 دقيقة",
+                "explanation": "الدقائق: 25 + 45 = 70 دقيقة = ساعة و10 دقائق؛ الناتج 4:10."
+              },
+              {
+                "item": "9:30 - 50 دقيقة",
+                "explanation": "لا يمكن طرح 50 من 30؛ نستلف ساعة: 8:90 − 0:50 = 8:40."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-5-5",
+              "question": "2:07 + 6:10 = ..... ",
+              "options": [
+                "8:17",
+                "8:07",
+                "9:17",
+                "7:77"
+              ],
+              "correctIndex": 0,
+              "explanation": "الدقائق: 7 + 10 = 17، الساعات: 2 + 6 = 8؛ الناتج 8:17."
+            },
+            {
+              "id": "chk-u3-5-6",
+              "question": "5:30 - 3:15 = ..... ",
+              "options": [
+                "2:45",
+                "2:15",
+                "3:15",
+                "8:45"
+              ],
+              "correctIndex": 1,
+              "explanation": "الدقائق: 30 - 15 = 15، الساعات: 5 - 3 = 2؛ الناتج 2:15."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 5 (الوقت المنقضي)",
+        "questions": [
+          {
+            "id": "fp-u3-5-1",
+            "question": "1:18 + 4:13 = ..... ",
+            "options": [
+              "5:31",
+              "5:21",
+              "6:31",
+              "4:31"
+            ],
+            "correctIndex": 0,
+            "explanation": "18 + 13 = 31 دقيقة، 1 + 4 = 5 ساعات."
+          },
+          {
+            "id": "fp-u3-5-2",
+            "question": "5:43 - 1:25 = ..... ",
+            "options": [
+              "4:18",
+              "4:22",
+              "6:18",
+              "3:18"
+            ],
+            "correctIndex": 0,
+            "explanation": "43 - 25 = 18 دقيقة، 5 - 1 = 4 ساعات."
+          },
+          {
+            "id": "fp-u3-5-3",
+            "question": "3:25 + 1:26 = ..... ",
+            "options": [
+              "4:51",
+              "4:41",
+              "5:51",
+              "4:11"
+            ],
+            "correctIndex": 0,
+            "explanation": "25 + 26 = 51 دقيقة، 3 + 1 = 4 ساعات."
+          },
+          {
+            "id": "fp-u3-5-4",
+            "question": "5:07 - 2:13 = ..... ",
+            "options": [
+              "3:06",
+              "2:54",
+              "2:06",
+              "3:54"
+            ],
+            "correctIndex": 1,
+            "explanation": "نستلف ساعة: 4:67 − 2:13 = 2:54."
+          },
+          {
+            "id": "fp-u3-5-5",
+            "question": "8:00 - 16 دقيقة = ..... ",
+            "options": [
+              "7:44",
+              "7:56",
+              "8:16",
+              "6:44"
+            ],
+            "correctIndex": 0,
+            "explanation": "نستلف ساعة: 7:60 − 0:16 = 7:44."
+          },
+          {
+            "id": "fp-u3-5-6",
+            "question": "قام أحد المتسابقين بالجري لمدة ساعتين و45 دقيقة، فإذا بدأ الجري الساعة 9:10 صباحًا فإنه ينتهي الساعة ..... صباحًا",
+            "options": [
+              "12:00",
+              "11:55",
+              "11:45",
+              "10:55"
+            ],
+            "correctIndex": 1,
+            "explanation": "النهاية = البداية + المنقضي: 9:10 + 2:45 = 11:55."
+          },
+          {
+            "id": "fp-u3-5-7",
+            "question": "ذاكر فادي الرياضيات لمدة ساعة و10 دقائق وانتهى الساعة 7:00 مساءً. بدأ المذاكرة الساعة ..... مساءً",
+            "options": [
+              "6:50",
+              "6:40",
+              "5:50",
+              "5:10"
+            ],
+            "correctIndex": 2,
+            "explanation": "البداية = النهاية − المنقضي: 7:00 − 1:10 = 5:50."
+          },
+          {
+            "id": "fp-u3-5-8",
+            "question": "قرأت مريم 48 دقيقة في الصباح، ثم تابعت القراءة في المساء ساعة و30 دقيقة. المدة التي استغرقتها في القراءة = ..... ",
+            "options": [
+              "ساعتان و18 دقيقة",
+              "ساعة و18 دقيقة",
+              "ساعتان و30 دقيقة",
+              "ساعة و78 دقيقة"
+            ],
+            "correctIndex": 0,
+            "explanation": "48 + 30 = 78 دقيقة = ساعة و18 دقيقة؛ + ساعة = ساعتان و18 دقيقة."
+          },
+          {
+            "id": "fp-u3-5-9",
+            "question": "قضى عمر 10 دقائق في تناول الغداء. كم ثانية قضاها؟",
+            "options": [
+              "60",
+              "100",
+              "600",
+              "1,000"
+            ],
+            "correctIndex": 2,
+            "explanation": "10 × 60 = 600 ثانية."
+          },
+          {
+            "id": "fp-u3-5-10",
+            "question": "بدأت حفلة عيد ميلاد الساعة 6:12 مساءً وانتهت 9:05 مساءً. مدة الحفلة = ..... ",
+            "options": [
+              "2:53",
+              "3:07",
+              "2:47",
+              "3:53"
+            ],
+            "correctIndex": 0,
+            "explanation": "من 6:12 إلى 9:05: نستلف ساعة → 8:65 − 6:12 = 2:53."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 5 (الوقت المنقضي)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 113-119.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-5-1",
+            "number": 1,
+            "governorate": "الفيوم 2024",
+            "question": "3:12 + 2:27 = ..... ",
+            "options": [
+              "5:00",
+              "5:39",
+              "6:00",
+              "6:30"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "12 + 27 = 39 دقيقة، 3 + 2 = 5 ساعات."
+          },
+          {
+            "id": "q-u3-5-2",
+            "number": 2,
+            "governorate": "القليوبية 2026",
+            "question": "الوقت المنقضي من الساعة 7:30 صباحًا حتى الساعة 10:45 صباحًا هو ..... ",
+            "options": [
+              "3:00",
+              "3:15",
+              "3:30",
+              "4:00"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "من 7:30 إلى 10:30 ثلاث ساعات، ثم 15 دقيقة: 3:15."
+          },
+          {
+            "id": "q-u3-5-3",
+            "number": 3,
+            "governorate": "القاهرة 2024",
+            "question": "تحرك قطار الساعة 6:15 صباحًا ووصل إلى المحطة التالية الساعة 7:00 صباحًا. الزمن المستغرق = ..... دقيقة",
+            "options": [
+              "30",
+              "40",
+              "45",
+              "50"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "من 6:15 إلى 7:00 خمس وأربعون دقيقة."
+          },
+          {
+            "id": "q-u3-5-4",
+            "number": 4,
+            "governorate": "سوهاج 2025",
+            "question": "8:45 - 45 دقيقة = ..... ",
+            "options": [
+              "7:40",
+              "8:00",
+              "8:20",
+              "8:55"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "8:45 − 0:45 = 8:00."
+          },
+          {
+            "id": "q-u3-5-5",
+            "number": 5,
+            "governorate": "دمياط 2026",
+            "question": "غادرت عاملات النمل المستعمرة الساعة 7:30 صباحًا وعادت 9:15 صباحًا. المدة المستغرقة = ..... ",
+            "options": [
+              "ساعة و45 دقيقة",
+              "ساعتان و15 دقيقة",
+              "ساعة و15 دقيقة",
+              "ساعتان و45 دقيقة"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "من 7:30 إلى 9:15: ساعة و45 دقيقة."
+          },
+          {
+            "id": "q-u3-5-6",
+            "number": 6,
+            "governorate": "دمياط 2026",
+            "question": "بدأت مريم مذاكرتها 6:10 مساءً وانتهت 11:45 مساءً. كم من الوقت قضت في المذاكرة؟",
+            "options": [
+              "5 ساعات و35 دقيقة",
+              "5 ساعات و25 دقيقة",
+              "4 ساعات و35 دقيقة",
+              "6 ساعات و35 دقيقة"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "من 6:10 إلى 11:10 خمس ساعات، ثم 35 دقيقة: 5:35."
+          },
+          {
+            "id": "q-u3-5-7",
+            "number": 7,
+            "governorate": "القليوبية 2026",
+            "question": "كم عدد الساعات في 300 دقيقة؟",
+            "options": [
+              "3",
+              "5",
+              "6",
+              "30"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "300 ÷ 60 = 5 ساعات."
+          },
+          {
+            "id": "q-u3-5-8",
+            "number": 8,
+            "governorate": "الشرقية 2024",
+            "question": "استخدمت أميرة جهاز الكمبيوتر ساعتين يوم السبت و4 ساعات يوم الأحد و3 ساعات يوم الاثنين. مجموع الدقائق = ..... ",
+            "options": [
+              "540",
+              "480",
+              "90",
+              "9"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "المجموع 9 ساعات؛ 9 × 60 = 540 دقيقة."
+          },
+          {
+            "id": "q-u3-5-9",
+            "number": 9,
+            "governorate": "أسيوط 2026",
+            "question": "قرأت ريم قصة 25 دقيقة في الصباح و48 دقيقة في المساء. المدة التي استغرقتها = ..... ",
+            "options": [
+              "73 دقيقة = ساعة و13 دقيقة",
+              "63 دقيقة = ساعة و3 دقائق",
+              "ساعة و23 دقيقة",
+              "83 دقيقة = ساعة و23 دقيقة"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "25 + 48 = 73 دقيقة = 60 + 13 = ساعة و13 دقيقة."
+          },
+          {
+            "id": "q-u3-5-10",
+            "number": 10,
+            "governorate": "أسيوط 2025",
+            "question": "غادرت عاملات النمل الساعة 6:30 صباحًا بحثًا عن طعام وعادت 7:42 صباحًا. المدة المستغرقة = ..... ",
+            "options": [
+              "ساعة و12 دقيقة",
+              "ساعة و42 دقيقة",
+              "42 دقيقة",
+              "ساعتان و12 دقيقة"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "من 6:30 إلى 7:30 ساعة، ثم 12 دقيقة: ساعة و12 دقيقة."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l6",
+      "number": "الدرس 6",
+      "title": "تطبيقات القياس 1",
+      "subtitle": "مسائل تطبيقية على الطول والكتلة والسعة",
+      "concept": "الوحدة الثالثة - المفهوم الثاني: قياس الوقت",
+      "parts": [
+        {
+          "id": "part-u3-6-1",
+          "title": "الجزء 1: تطبيقات على الطول",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 خطوات الحل:</p><p class=\"text-xs text-blue-800 mt-1\">حوّل وحدات القياس إلى نفس الوحدة أولًا، ثم قارن أو اجمع أو اطرح أو اقسم حسب المطلوب. تذكّر: الكيلومتر = 1,000 م، والمتر = 100 سم.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 1 و2 (سلاح التلميذ ص 114)",
+            "problem": "سارت نملة من المستعمرة (أ) مسافة 2 كيلومتر في يوم واحد، وسارت نملة أخرى من المستعمرة (ب) مسافة 3,000 متر في يوم واحد. أي النملتين سارت مسافة أطول؟ وما مجموع المسافتين بالكيلومتر؟",
+            "steps": [
+              {
+                "item": "نحوّل لنفس الوحدة",
+                "explanation": "سارت نملة المستعمرة (أ) مسافة 2 كيلومتر = 2,000 متر."
+              },
+              {
+                "item": "نقارن",
+                "explanation": "3,000 م > 2,000 م؛ وبالتالي فإن النملة التي سارت مسافة أطول هي نملة المستعمرة (ب)."
+              },
+              {
+                "item": "مجموع المسافتين",
+                "explanation": "2,000 + 3,000 = 5,000 م = 5 كم."
+              },
+              {
+                "item": "مثال آخر: مع هاني خيط طوله 20 مترًا يريد تقسيمه إلى 5 أجزاء متساوية",
+                "explanation": "طول كل جزء بالمتر: 20 ÷ 5 = 4 م؛ وبالسنتيمتر: 4 × 100 = 400 سم."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-6-1",
+              "question": "أحمد لديه قطعة خشب طولها 12 مترًا، يريد تقطيعها إلى 3 أطوال متساوية. طول كل قطعة = ..... ",
+              "options": [
+                "4 م = 400 سم",
+                "3 م = 300 سم",
+                "6 م = 600 سم",
+                "36 م = 3,600 سم"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 ÷ 3 = 4 م، و4 × 100 = 400 سم."
+            },
+            {
+              "id": "chk-u3-6-2",
+              "question": "طار عصفور 25,000 متر بالتساوي خلال خمسة أيام. المسافة في اليوم الواحد = ..... ",
+              "options": [
+                "5,000 م = 5 كم",
+                "2,500 م = 2 كم ونصف",
+                "50,000 م = 50 كم",
+                "500 م"
+              ],
+              "correctIndex": 0,
+              "explanation": "25,000 ÷ 5 = 5,000 م = 5 كم."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-6-2",
+          "title": "الجزء 2: تطبيقات على الكتلة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">الكيلوجرام = 1,000 جم، والطن = 1,000 كجم. وحّد الوحدات قبل الحساب.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 3 (سلاح التلميذ ص 114)",
+            "problem": "اشترت ريهام طماطم كتلتها 3 كيلوجرامات و750 جرامًا، واشترت خيارًا كتلته أقل من كتلة الطماطم بمقدار 1,175 جرامًا. احسب كتلتي الطماطم والخيار معًا.",
+            "steps": [
+              {
+                "item": "كتلة الطماطم بالجرامات",
+                "explanation": "3 كيلوجرامات و750 جرامًا = 3,750 جم."
+              },
+              {
+                "item": "كتلة الخيار",
+                "explanation": "3,750 − 1,175 = 2,575 جم."
+              },
+              {
+                "item": "الإجابة",
+                "explanation": "كتلتا الطماطم والخيار معًا = 3,750 + 2,575 = 6,325 جم."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-6-3",
+              "question": "ثلاث كتل مقدارها 950 جم، 2 كجم، 150 جم. مجموع الكتل الثلاث = ..... ",
+              "options": [
+                "3,100 جم = 3 كجم و100 جم",
+                "1,102 جم",
+                "3,000 جم",
+                "2 كجم و250 جم"
+              ],
+              "correctIndex": 0,
+              "explanation": "2 كجم = 2,000 جم؛ 950 + 2,000 + 150 = 3,100 جم = 3 كجم و100 جم."
+            },
+            {
+              "id": "chk-u3-6-4",
+              "question": "قط كتلته 5 كيلوجرامات وتزداد كتلته 500 جرام كل أسبوع. كتلته بعد ستة أسابيع = ..... ",
+              "options": [
+                "8 كجم = 8,000 جم",
+                "5 كجم و500 جم",
+                "3 كجم = 3,000 جم",
+                "11 كجم"
+              ],
+              "correctIndex": 0,
+              "explanation": "الزيادة: 6 × 500 = 3,000 جم = 3 كجم؛ 5 + 3 = 8 كجم = 8,000 جم."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-6-3",
+          "title": "الجزء 3: تطبيقات على السعة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">اللتر = 1,000 ملل. عند حساب الكمية الناقصة لملء وعاء: السعة الكلية − الكمية الموجودة.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 115)",
+            "problem": "إناء سعته 5 لترات و150 ملل، سُكب بداخله 2,000 ملل من العصير. ما الكمية التي يجب إضافتها ليمتلئ الإناء بالكامل؟",
+            "steps": [
+              {
+                "item": "سعة الإناء بالملليلتر",
+                "explanation": "5 لترات و150 ملل = 5,150 ملل."
+              },
+              {
+                "item": "الكمية المطلوب إضافتها",
+                "explanation": "5,150 − 2,000 = 3,150 ملل."
+              },
+              {
+                "item": "مثال آخر: حوض سعته 100 لتر سُكب بداخله 40,000 ملليلتر من الماء",
+                "explanation": "40,000 ملل = 40 لترًا؛ الكمية اللازمة لملء الحوض = 100 − 40 = 60 لترًا."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-6-5",
+              "question": "حوض أسماك سعته 90 لترًا، سُكب بداخله 30,000 ملل من الماء. كم لترًا يجب استخدامه لامتلائه بالكامل؟",
+              "options": [
+                "60 لترًا",
+                "30 لترًا",
+                "70 لترًا",
+                "120 لترًا"
+              ],
+              "correctIndex": 0,
+              "explanation": "30,000 ملل = 30 لترًا؛ 90 − 30 = 60 لترًا."
+            },
+            {
+              "id": "chk-u3-6-6",
+              "question": "اشترى أستاذ عماد 4 زجاجات مياه غازية سعة كل واحدة 2 لتر، وتبقى لتران و829 ملليلترًا في نهاية النزهة. كم ملليلترًا شرب التلاميذ؟",
+              "options": [
+                "5,171 ملل",
+                "8,000 ملل",
+                "2,829 ملل",
+                "6,000 ملل"
+              ],
+              "correctIndex": 0,
+              "explanation": "الإجمالي: 4 × 2 = 8 لترات = 8,000 ملل؛ المتبقي 2,829 ملل؛ المشروب: 8,000 − 2,829 = 5,171 ملل."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 6 (تطبيقات القياس 1)",
+        "questions": [
+          {
+            "id": "fp-u3-6-1",
+            "question": "شريطان من القماش طولهما 45 سم و350 مم. الفرق بين طوليهما = ..... ",
+            "options": [
+              "10 سم",
+              "100 مم",
+              "395 سم",
+              "305 مم"
+            ],
+            "correctIndex": 0,
+            "explanation": "350 مم = 35 سم؛ 45 − 35 = 10 سم."
+          },
+          {
+            "id": "fp-u3-6-2",
+            "question": "جرى أحمد 2 كم و175 م في اليوم الأول، و3 كم و450 م في اليوم الثاني. إجمالي المسافة = ..... ",
+            "options": [
+              "5 كم و625 م",
+              "5,525 م",
+              "6 كم و625 م",
+              "5 كم و525 م"
+            ],
+            "correctIndex": 0,
+            "explanation": "2,175 + 3,450 = 5,625 م = 5 كم و625 م."
+          },
+          {
+            "id": "fp-u3-6-3",
+            "question": "شريط قماش طوله 40 مترًا قُسّم إلى 5 قطع متساوية. طول كل قطعة بالسنتيمتر = ..... ",
+            "options": [
+              "800 سم",
+              "80 سم",
+              "8 سم",
+              "8,000 سم"
+            ],
+            "correctIndex": 0,
+            "explanation": "40 ÷ 5 = 8 م = 800 سم."
+          },
+          {
+            "id": "fp-u3-6-4",
+            "question": "كتلة إحدى مستعمرات النمل الأسود 3,493 جرامًا. بالكيلوجرامات والجرامات = ..... ",
+            "options": [
+              "3 كجم و493 جم",
+              "34 كجم و93 جم",
+              "3 كجم و49 جم",
+              "349 كجم و3 جم"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,493 = 3,000 + 493 = 3 كجم و493 جم."
+          },
+          {
+            "id": "fp-u3-6-5",
+            "question": "كمية برتقال كتلتها 18 كيلوجرامًا وُضعت بالتساوي في أكياس، كل كيس 2,000 جرام. عدد الأكياس = ..... ",
+            "options": [
+              "9",
+              "18",
+              "36",
+              "90"
+            ],
+            "correctIndex": 0,
+            "explanation": "18 كجم = 18,000 جم؛ 18,000 ÷ 2,000 = 9 أكياس."
+          },
+          {
+            "id": "fp-u3-6-6",
+            "question": "إناء سعته 5 لترات و150 ملل به 2,000 ملل. الكمية اللازمة لامتلائه = ..... ",
+            "options": [
+              "3,150 ملل",
+              "3,000 ملل",
+              "7,150 ملل",
+              "5,150 ملل"
+            ],
+            "correctIndex": 0,
+            "explanation": "5,150 − 2,000 = 3,150 ملل."
+          },
+          {
+            "id": "fp-u3-6-7",
+            "question": "عبوة بها 6 لترات و850 ملل من الزيت، وأخرى بها 11 لترًا. مقدار الزيت في العبوتين بالملليلترات = ..... ",
+            "options": [
+              "17,850 ملل",
+              "17,085 ملل",
+              "6,850 ملل",
+              "18,850 ملل"
+            ],
+            "correctIndex": 0,
+            "explanation": "6,850 + 11,000 = 17,850 ملل."
+          },
+          {
+            "id": "fp-u3-6-8",
+            "question": "تحتاج صاحبة مخبز 3 لترات حليب لعمل كيكة، ولديها 1,458 ملليلترًا. كم ملليلترًا إضافيًا تحتاج؟",
+            "options": [
+              "1,542 ملل",
+              "1,652 ملل",
+              "2,458 ملل",
+              "1,000 ملل"
+            ],
+            "correctIndex": 0,
+            "explanation": "3 لترات = 3,000 ملل؛ 3,000 − 1,458 = 1,542 ملل."
+          },
+          {
+            "id": "fp-u3-6-9",
+            "question": "اشترت زينة 8 كجم سكر و10 كجم دقيق و500 جرام كاكاو و225 جرامًا مكسرات و275 جرامًا جوز هند. مجموع الكتلة بالكيلوجرام = ..... ",
+            "options": [
+              "19 كجم",
+              "18 كجم و500 جم",
+              "20 كجم",
+              "19 كجم و500 جم"
+            ],
+            "correctIndex": 0,
+            "explanation": "الجرامات: 500 + 225 + 275 = 1,000 جم = 1 كجم؛ 8 + 10 + 1 = 19 كجم."
+          },
+          {
+            "id": "fp-u3-6-10",
+            "question": "نملة في قاع بئر عمقه 20 مترًا، تتسلق كل يوم 4 أمتار وتنزلق كل ليلة مترين. عدد الأيام اللازمة للخروج = ..... ",
+            "options": [
+              "9 أيام",
+              "10 أيام",
+              "8 أيام",
+              "5 أيام"
+            ],
+            "correctIndex": 0,
+            "explanation": "صافي التقدم 2 م/يوم؛ بعد 8 أيام تصل إلى 16 م، وفي اليوم التاسع تتسلق 4 م فتصل إلى 20 م وتخرج."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 6 (تطبيقات القياس 1)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 118-121.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-6-1",
+            "number": 1,
+            "governorate": "القاهرة 2025",
+            "question": "طول عمرو 1 م و55 سم، وطول محمد 165 سم. أيهما أقصر وما الفرق؟",
+            "options": [
+              "عمرو أقصر بـ 10 سم",
+              "محمد أقصر بـ 10 سم",
+              "عمرو أقصر بـ 100 سم",
+              "متساويان"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "عمرو: 100 + 55 = 155 سم < 165 سم؛ الفرق 165 − 155 = 10 سم."
+          },
+          {
+            "id": "q-u3-6-2",
+            "number": 2,
+            "governorate": "القليوبية 2020",
+            "question": "ازداد طول خالد 8 سم في السنة الواحدة، وطوله الآن متر و20 سم. كان طوله قبل سنة = ..... ",
+            "options": [
+              "112 سم",
+              "128 سم",
+              "12 سم",
+              "1,120 سم"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "متر و20 سم = 120 سم؛ 120 − 8 = 112 سم."
+          },
+          {
+            "id": "q-u3-6-3",
+            "number": 3,
+            "governorate": "البحيرة 2024",
+            "question": "طول صف النمل في المستعمرة الأولى 30 سنتيمترًا وفي الثانية 500 ملليمتر. طول الصفين معًا بالسنتيمتر = ..... ",
+            "options": [
+              "80 سم",
+              "530 سم",
+              "35 سم",
+              "800 سم"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "500 مم = 50 سم؛ 30 + 50 = 80 سم."
+          },
+          {
+            "id": "q-u3-6-4",
+            "number": 4,
+            "governorate": "الدقهلية 2026",
+            "question": "اشترى حسام 6 كيلوجرامات برتقال و1,200 جرام فراولة. ما اشتراه بالجرام = ..... ",
+            "options": [
+              "7,200 جم",
+              "6,200 جم",
+              "1,800 جم",
+              "72,000 جم"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "6 كجم = 6,000 جم؛ 6,000 + 1,200 = 7,200 جم."
+          },
+          {
+            "id": "q-u3-6-5",
+            "number": 5,
+            "governorate": "أسيوط 2026",
+            "question": "حوض أسماك سعته 90 لترًا، سُكب بداخله 30,000 ملل من الماء. كم لترًا يجب إضافته لامتلائه؟",
+            "options": [
+              "60",
+              "30",
+              "70",
+              "120"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30,000 ملل = 30 لترًا؛ 90 − 30 = 60 لترًا."
+          },
+          {
+            "id": "q-u3-6-6",
+            "number": 6,
+            "governorate": "المنيا 2024",
+            "question": "يحتاج صاحب مخبز 3 لترات حليب لعمل كيكة، ولديه 1,458 ملليلترًا. كم ملليلترًا إضافيًا يحتاج؟",
+            "options": [
+              "1,542",
+              "1,458",
+              "2,542",
+              "1,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3,000 − 1,458 = 1,542 ملل."
+          },
+          {
+            "id": "q-u3-6-7",
+            "number": 7,
+            "governorate": "الأقصر 2026",
+            "question": "اشترت أميرة فاكهة كتلتها 6,500 جرام وأكلت منها 3 كجم. كتلة الكمية المتبقية = ..... ",
+            "options": [
+              "3,500 جم",
+              "6,200 جم",
+              "3,000 جم",
+              "9,500 جم"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "3 كجم = 3,000 جم؛ 6,500 − 3,000 = 3,500 جم."
+          },
+          {
+            "id": "q-u3-6-8",
+            "number": 8,
+            "governorate": "الفيوم 2026",
+            "question": "يمشي عماد مسافة 2 كيلومتر و500 متر كل يوم. المسافة يوميًا بالمتر = ..... ",
+            "options": [
+              "2,500 م",
+              "2,050 م",
+              "250 م",
+              "25,000 م"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2 كم = 2,000 م؛ 2,000 + 500 = 2,500 م."
+          },
+          {
+            "id": "q-u3-6-9",
+            "number": 9,
+            "governorate": "السويس 2025",
+            "question": "حوض سمك سعته 100 لتر يُراد تفريغه بالتساوي على 10 أحواض صغيرة. سعة كل حوض صغير = ..... ",
+            "options": [
+              "10 لترات",
+              "1 لتر",
+              "100 لتر",
+              "50 لترًا"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "100 ÷ 10 = 10 لترات."
+          },
+          {
+            "id": "q-u3-6-10",
+            "number": 10,
+            "governorate": "القليوبية 2026",
+            "question": "رتّب الكتل التالية تنازليًا: 50 جرامًا، 50 طنًا، 90 كيلوجرامًا",
+            "options": [
+              "50 طنًا، 90 كجم، 50 جم",
+              "50 جم، 90 كجم، 50 طنًا",
+              "50 طنًا، 50 جم، 90 كجم",
+              "90 كجم، 50 طنًا، 50 جم"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "50 طنًا = 50,000 كجم > 90 كجم > 50 جم (0.05 كجم)."
+          }
+        ]
+      }
+    },
+{
+      "id": "u3-l7",
+      "number": "الدرس 7",
+      "title": "تطبيقات القياس 2",
+      "subtitle": "مسائل تطبيقية على الوقت ومسائل متنوعة",
+      "concept": "الوحدة الثالثة - المفهوم الثاني: قياس الوقت",
+      "parts": [
+        {
+          "id": "part-u3-7-1",
+          "title": "الجزء 1: تطبيقات على الوقت",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">الساعة = 60 دقيقة. حوّل كل المدد إلى نفس الوحدة قبل الجمع أو الطرح أو المقارنة.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 115)",
+            "problem": "تمارس أماني رياضة السباحة يوميًا لمدة نصف ساعة. احسب عدد الدقائق التي تقضيها أماني في السباحة في 7 أيام.",
+            "steps": [
+              {
+                "item": "نصف ساعة بالدقائق",
+                "explanation": "نصف ساعة = 30 دقيقة."
+              },
+              {
+                "item": "الإجابة",
+                "explanation": "عدد الدقائق في 7 أيام = 7 × 30 = 210 دقائق."
+              },
+              {
+                "item": "مثال آخر: تنام ياسمين 8 ساعات يوميًا، فإذا نامت في أحد الأيام 5 ساعات وربعًا، فما عدد الدقائق المتبقية حتى تكمل عدد ساعات نومها؟",
+                "explanation": "عدد دقائق النوم يوميًا = 8 × 60 = 480 دقيقة؛ نامت 5 ساعات وربعًا = 300 + 15 = 315 دقيقة؛ المتبقي = 480 − 315 = 165 دقيقة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-7-1",
+              "question": "تعمل عاملات النمل في المتوسط 12 ساعة يوميًا. عدد الساعات التي تعملها خلال 3 أيام = ..... ",
+              "options": [
+                "36 ساعة",
+                "15 ساعة",
+                "24 ساعة",
+                "72 ساعة"
+              ],
+              "correctIndex": 0,
+              "explanation": "12 × 3 = 36 ساعة."
+            },
+            {
+              "id": "chk-u3-7-2",
+              "question": "يقضي حمزة 40 ساعة في العمل كل أسبوع (5 أيام عمل). عدد الساعات في اليوم الواحد = ..... ",
+              "options": [
+                "8 ساعات",
+                "5 ساعات",
+                "10 ساعات",
+                "35 ساعة"
+              ],
+              "correctIndex": 0,
+              "explanation": "40 ÷ 5 = 8 ساعات."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-7-2",
+          "title": "الجزء 2: مسائل متنوعة على الوحدات",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسائل المتنوعة نقرأ المسألة جيدًا، ونحدد الوحدات الموجودة، ثم نوحّدها قبل الحساب.</p></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 116)",
+            "problem": "قضت ياسمين 42 يومًا من الإجازة الصيفية في الإسكندرية، بينما قضت دعاء 9 أسابيع. من التي قضت مدة أقصر؟ وما فرق المدة بينهما؟",
+            "steps": [
+              {
+                "item": "نوحّد الوحدات",
+                "explanation": "9 أسابيع = 9 × 7 = 63 يومًا."
+              },
+              {
+                "item": "نقارن",
+                "explanation": "42 < 63؛ إذن ياسمين قضت مدة أقصر."
+              },
+              {
+                "item": "الفرق",
+                "explanation": "63 − 42 = 21 يومًا."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-7-3",
+              "question": "تأخذ النملة العاملة غفوات تصل إلى 250 دقيقة في اليوم، ويمكن أن تنام ملكة النمل حتى 9 ساعات في اليوم. أيهما تنام أطول؟",
+              "options": [
+                "ملكة النمل",
+                "النملة العاملة",
+                "متساويتان"
+              ],
+              "correctIndex": 0,
+              "explanation": "9 ساعات = 540 دقيقة > 250 دقيقة."
+            },
+            {
+              "id": "chk-u3-7-4",
+              "question": "يمارس أيمن الجري ويشرب 500 ملليلتر من الماء 4 مرات في اليوم. كم لترًا يشرب خلال أسبوع؟",
+              "options": [
+                "14 لترًا",
+                "2 لتر",
+                "28 لترًا",
+                "7 لترات"
+              ],
+              "correctIndex": 0,
+              "explanation": "يوميًا: 4 × 500 = 2,000 ملل = 2 لتر؛ أسبوعيًا: 7 × 2 = 14 لترًا."
+            }
+          ]
+        },
+        {
+          "id": "part-u3-7-3",
+          "title": "الجزء 3: مهارات عليا",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">مسائل المهارات العليا تحتاج أكثر من خطوة: حوّل الوحدات، نفّذ العمليات بالترتيب، ثم تحقق من منطقية الإجابة.</p></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 112 - مهارات عليا)",
+            "problem": "لدى جنى 5 ساعات لمشاهدة ثلاثة أفلام، مدة الفيلم الأول ساعة و22 دقيقة، والثاني ساعتان و12 دقيقة، والثالث ساعة و57 دقيقة. هل لديها الوقت الكافي؟ وإذا قررت مشاهدة أقصر فيلمين فقط وبدأت 5:30 مساءً، فمتى تنتهي؟",
+            "steps": [
+              {
+                "item": "مجموع مدد الأفلام الثلاثة",
+                "explanation": "الدقائق: 22 + 12 + 57 = 91 دقيقة = ساعة و31 دقيقة؛ الساعات: 1 + 2 + 1 = 4؛ الإجمالي 5 ساعات و31 دقيقة > 5 ساعات؛ فليس لديها الوقت الكافي."
+              },
+              {
+                "item": "أقصر فيلمين",
+                "explanation": "الأول (1:22) والثالث (1:57): المجموع 2 ساعة و79 دقيقة = 3 ساعات و19 دقيقة."
+              },
+              {
+                "item": "وقت الانتهاء",
+                "explanation": "النهاية = البداية + المنقضي: 5:30 + 3:19 = 8:49 مساءً."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u3-7-5",
+              "question": "غادر محمد المنزل الساعة 8:00 مساءً وعاد الساعة 10:20 مساءً. المدة التي قضاها خارج المنزل = ..... ",
+              "options": [
+                "ساعتان و20 دقيقة",
+                "ساعتان",
+                "ساعة و20 دقيقة",
+                "3 ساعات"
+              ],
+              "correctIndex": 0,
+              "explanation": "من 8:00 إلى 10:20 = ساعتان و20 دقيقة."
+            },
+            {
+              "id": "chk-u3-7-6",
+              "question": "زارت ندى المكتبة لمدة 4 ساعات و45 دقيقة. المدة بالدقائق = ..... ",
+              "options": [
+                "285 دقيقة",
+                "245 دقيقة",
+                "490 دقيقة",
+                "180 دقيقة"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 × 60 = 240؛ 240 + 45 = 285 دقيقة."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 7 (تطبيقات القياس 2)",
+        "questions": [
+          {
+            "id": "fp-u3-7-1",
+            "question": "أنهى نبيل مشروعه في 3 أسابيع، بينما أنهى صديقه سليم المشروع نفسه في 23 يومًا. أيهما استغرق وقتًا أقصر؟",
+            "options": [
+              "نبيل",
+              "سليم",
+              "تساويا"
+            ],
+            "correctIndex": 0,
+            "explanation": "3 أسابيع = 21 يومًا < 23 يومًا؛ نبيل أقصر."
+          },
+          {
+            "id": "fp-u3-7-2",
+            "question": "بدأ محمود العمل في مزرعته 8:06 صباحًا وانتهى 11:32 صباحًا. المدة = ..... ",
+            "options": [
+              "3 ساعات و26 دقيقة",
+              "3 ساعات و38 دقيقة",
+              "4 ساعات و26 دقيقة",
+              "2 ساعات و26 دقيقة"
+            ],
+            "correctIndex": 0,
+            "explanation": "من 8:06 إلى 11:06 ثلاث ساعات، ثم 26 دقيقة."
+          },
+          {
+            "id": "fp-u3-7-3",
+            "question": "تأخذ عاملات النمل 240 غفوة في اليوم، تستمر كل غفوة دقيقة واحدة. عدد الساعات التي تستغرقها في الغفوات = ..... ",
+            "options": [
+              "4 ساعات",
+              "24 ساعة",
+              "2 ساعة",
+              "6 ساعات"
+            ],
+            "correctIndex": 0,
+            "explanation": "240 دقيقة ÷ 60 = 4 ساعات."
+          },
+          {
+            "id": "fp-u3-7-4",
+            "question": "8 كجم + 8 جم = ..... جم",
+            "options": [
+              "8,008",
+              "8,080",
+              "8,800",
+              "8,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "8 كجم = 8,000 جم؛ 8,000 + 8 = 8,008 جم."
+          },
+          {
+            "id": "fp-u3-7-5",
+            "question": "3 أمتار و45 سم = ..... سم",
+            "options": [
+              "345",
+              "42",
+              "453",
+              "3,045"
+            ],
+            "correctIndex": 0,
+            "explanation": "3 م = 300 سم؛ 300 + 45 = 345 سم."
+          },
+          {
+            "id": "fp-u3-7-6",
+            "question": "7 لترات، 150 ملليلترًا − 780 ملليلترًا = ..... ملل",
+            "options": [
+              "6,370",
+              "6,000",
+              "5,370",
+              "370"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,150 − 780 = 6,370 ملل."
+          },
+          {
+            "id": "fp-u3-7-7",
+            "question": "4,000 م = ..... كم",
+            "options": [
+              "4",
+              "40",
+              "400",
+              "4,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "4,000 ÷ 1,000 = 4 كم."
+          },
+          {
+            "id": "fp-u3-7-8",
+            "question": "أكمل باستخدام (> أو < أو =): 3 لترات ..... 3,000 ملل",
+            "options": [
+              ">",
+              "<",
+              "=",
+              "غير ذلك"
+            ],
+            "correctIndex": 2,
+            "explanation": "3 لترات = 3 × 1,000 = 3,000 ملل."
+          },
+          {
+            "id": "fp-u3-7-9",
+            "question": "دقيقة واحدة + 10 ثوانٍ = ..... ثانية",
+            "options": [
+              "70",
+              "10",
+              "61",
+              "15"
+            ],
+            "correctIndex": 0,
+            "explanation": "دقيقة = 60 ثانية؛ 60 + 10 = 70 ثانية."
+          },
+          {
+            "id": "fp-u3-7-10",
+            "question": "تُقدّر كتلة مستعمرة نمل بـ 14 كجم و89 جم. كتابة هذه الكتلة بالجرامات = ..... ",
+            "options": [
+              "14,089 جم",
+              "14,890 جم",
+              "14,809 جم",
+              "1,489 جم"
+            ],
+            "correctIndex": 0,
+            "explanation": "14 كجم = 14,000 جم؛ 14,000 + 89 = 14,089 جم."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 7 (تطبيقات القياس 2)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 118-121.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u3-7-1",
+            "number": 1,
+            "governorate": "الفيوم 2026",
+            "question": "غادر محمد المنزل الساعة 8:00 مساءً، ثم عاد إليه الساعة 10:20 مساءً. المدة التي قضاها خارج المنزل = ..... ",
+            "options": [
+              "ساعتان و20 دقيقة",
+              "ساعة و20 دقيقة",
+              "ساعتان",
+              "3 ساعات و20 دقيقة"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "من 8:00 إلى 10:20 = ساعتان و20 دقيقة."
+          },
+          {
+            "id": "q-u3-7-2",
+            "number": 2,
+            "governorate": "القاهرة 2026",
+            "question": "تمارس أماني السباحة وتقضي نصف ساعة كل يوم. مجموع الدقائق التي تقضيها في 4 أيام = ..... ",
+            "options": [
+              "120",
+              "60",
+              "200",
+              "30"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "4 × 30 = 120 دقيقة."
+          },
+          {
+            "id": "q-u3-7-3",
+            "number": 3,
+            "governorate": "القاهرة 2026",
+            "question": "تعمل عاملات النمل في المتوسط 12 ساعة يوميًا. عدد الساعات التي تعملها خلال 3 أيام = ..... ",
+            "options": [
+              "36",
+              "15",
+              "24",
+              "48"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "12 × 3 = 36 ساعة."
+          },
+          {
+            "id": "q-u3-7-4",
+            "number": 4,
+            "governorate": "سوهاج 2026",
+            "question": "ذاكرت ريم الرياضيات ساعة و30 دقيقة، وذاكرت اللغة العربية 55 دقيقة. المدة التي استغرقتها = ..... ",
+            "options": [
+              "ساعتان و25 دقيقة",
+              "ساعة و85 دقيقة",
+              "ساعتان و5 دقائق",
+              "ساعة و25 دقيقة"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "30 + 55 = 85 دقيقة = ساعة و25 دقيقة؛ + ساعة = ساعتان و25 دقيقة."
+          },
+          {
+            "id": "q-u3-7-5",
+            "number": 5,
+            "governorate": "الجيزة 2026",
+            "question": "8 كجم + 8 جم = ..... جم",
+            "options": [
+              "8,000",
+              "8,008",
+              "8,080",
+              "8,800"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "8,000 + 8 = 8,008 جم."
+          },
+          {
+            "id": "q-u3-7-6",
+            "number": 6,
+            "governorate": "دمياط 2026",
+            "question": "3 أمتار و45 سم = ..... سم",
+            "options": [
+              "42",
+              "104",
+              "345",
+              "453"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "300 + 45 = 345 سم."
+          },
+          {
+            "id": "q-u3-7-7",
+            "number": 7,
+            "governorate": "الفيوم 2024",
+            "question": "7 لترات و150 ملليلترًا − 780 ملليلترًا = ..... ملل",
+            "options": [
+              "6,370",
+              "6,000",
+              "5,370",
+              "370"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "7,150 − 780 = 6,370 ملل."
+          },
+          {
+            "id": "q-u3-7-8",
+            "number": 8,
+            "governorate": "سوهاج 2026",
+            "question": "4,000 م = ..... كم",
+            "options": [
+              "4",
+              "40",
+              "400",
+              "4,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "4,000 ÷ 1,000 = 4 كم."
+          },
+          {
+            "id": "q-u3-7-9",
+            "number": 9,
+            "governorate": "الفيوم 2026",
+            "question": "دقيقة واحدة + 10 ثوانٍ = ..... ثانية",
+            "options": [
+              "10",
+              "110",
+              "61",
+              "70"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "60 + 10 = 70 ثانية."
+          },
+          {
+            "id": "q-u3-7-10",
+            "number": 10,
+            "governorate": "القاهرة 2026",
+            "question": "تُقدّر كتلة مستعمرة نمل بـ 14 كجم و89 جم. كتابة هذه الكتلة بالجرامات = ..... جم",
+            "options": [
+              "14,890",
+              "14,809",
+              "14,089",
+              "1,489"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "14,000 + 89 = 14,089 جم."
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -10094,6 +17019,232 @@ window.CURRICULUM_DATA_AR = {
         "correctIndex": 0,
         "points": 1,
         "explanation": "خواص الجمع الثلاث لا تنطبق على الطرح."
+      }
+    ]
+  },
+  "unit3Assessment": {
+    "id": "unit3Assessment",
+    "title": "اختبار الوحدة الثالثة (مفاهيم القياس)",
+    "subtitle": "اختبار شامل على الوحدة الثالثة — من اختبارات سلاح التلميذ ص 118-124",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u3t-1",
+        "number": 1,
+        "governorate": "قنا 2026",
+        "question": "12 لترًا + 150 ملل = ..... ملل",
+        "options": [
+          "11,150",
+          "11,850",
+          "12,150",
+          "15,120"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "12 لترًا = 12,000 ملل؛ 12,000 + 150 = 12,150 ملل."
+      },
+      {
+        "id": "u3t-2",
+        "number": 2,
+        "governorate": "الفيوم 2024",
+        "question": "أي الكتل التالية هي الأكبر؟",
+        "options": [
+          "900 جم",
+          "16 كجم",
+          "18 كجم",
+          "20,000 جم"
+        ],
+        "correctIndex": 3,
+        "points": 1,
+        "explanation": "20,000 جم = 20 كجم، وهي أكبر من 18 كجم."
+      },
+      {
+        "id": "u3t-3",
+        "number": 3,
+        "governorate": "الجيزة 2026",
+        "question": "يوم، و4 ساعات = ..... ساعة",
+        "options": [
+          "24",
+          "26",
+          "28",
+          "20"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "يوم = 24 ساعة؛ 24 + 4 = 28 ساعة."
+      },
+      {
+        "id": "u3t-4",
+        "number": 4,
+        "question": "3 كم = ..... م",
+        "options": [
+          "30",
+          "300",
+          "3,000",
+          "30,000"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "3 × 1,000 = 3,000 م."
+      },
+      {
+        "id": "u3t-5",
+        "number": 5,
+        "question": "4,200 ملل = ..... لترات، ..... ملل",
+        "options": [
+          "4 لترات، 200 ملل",
+          "42 لترًا",
+          "4 لترات، 20 ملل",
+          "400 لتر، 2 ملل"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "4,200 = 4,000 + 200 = 4 لترات و200 ملل."
+      },
+      {
+        "id": "u3t-6",
+        "number": 6,
+        "question": "الوحدة المناسبة لقياس كتلة شيكارة أرز هي ..... ",
+        "options": [
+          "الجرام",
+          "الكيلوجرام",
+          "الطن",
+          "اللتر"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "شيكارة الأرز ثقيلة نسبيًا، تُقاس بالكيلوجرام."
+      },
+      {
+        "id": "u3t-7",
+        "number": 7,
+        "question": "16 م = ..... ديسم",
+        "options": [
+          "1.6",
+          "160",
+          "1,600",
+          "106"
+        ],
+        "correctIndex": 1,
+        "points": 1,
+        "explanation": "16 × 10 = 160 ديسم."
+      },
+      {
+        "id": "u3t-8",
+        "number": 8,
+        "governorate": "الفيوم 2026",
+        "question": "3 لترات و68 ملليلترًا = ..... ملل",
+        "options": [
+          "3,707",
+          "3,700",
+          "3,068",
+          "3,007"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "3,000 + 68 = 3,068 ملل."
+      },
+      {
+        "id": "u3t-9",
+        "number": 9,
+        "question": "ساعة ونصف = ..... دقيقة",
+        "options": [
+          "60",
+          "75",
+          "90",
+          "120"
+        ],
+        "correctIndex": 2,
+        "points": 1,
+        "explanation": "60 + 30 = 90 دقيقة."
+      },
+      {
+        "id": "u3t-10",
+        "number": 10,
+        "question": "190 دقيقة = ..... ساعات، ..... دقائق",
+        "options": [
+          "3 ساعات، 10 دقائق",
+          "1 ساعة، 90 دقيقة",
+          "3 ساعات، 30 دقيقة",
+          "19 ساعة"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "190 = 180 + 10 = 3 ساعات و10 دقائق."
+      },
+      {
+        "id": "u3t-11",
+        "number": 11,
+        "question": "8:00 − 16 دقيقة = ..... ",
+        "options": [
+          "7:44",
+          "7:56",
+          "8:16",
+          "6:44"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "نستلف ساعة: 7:60 − 0:16 = 7:44."
+      },
+      {
+        "id": "u3t-12",
+        "number": 12,
+        "governorate": "أسيوط 2026",
+        "question": "كتلة بطيخة 11 كجم، وكتلة برتقالة 250 جم. الفرق بين الكتلتين بالجرام = ..... ",
+        "options": [
+          "10,750 جم",
+          "1,075 جم",
+          "11,250 جم",
+          "750 جم"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "11,000 − 250 = 10,750 جم."
+      },
+      {
+        "id": "u3t-13",
+        "number": 13,
+        "question": "رتّب تصاعديًا: 90 مترًا، 90 ملليمترًا، 90 كيلومترًا، 90 سنتيمترًا",
+        "options": [
+          "90 مم، 90 سم، 90 م، 90 كم",
+          "90 سم، 90 مم، 90 م، 90 كم",
+          "90 كم، 90 م، 90 سم، 90 مم",
+          "90 مم، 90 م، 90 سم، 90 كم"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "بنفس العدد، الوحدات تصاعديًا: مم، سم، م، كم."
+      },
+      {
+        "id": "u3t-14",
+        "number": 14,
+        "governorate": "المنوفية 2026",
+        "question": "يذاكر أحمد ساعتين يوميًا. كم ساعة يذاكرها في 20 يومًا؟",
+        "options": [
+          "40",
+          "20",
+          "22",
+          "400"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "2 × 20 = 40 ساعة."
+      },
+      {
+        "id": "u3t-15",
+        "number": 15,
+        "governorate": "البحيرة 2025",
+        "question": "اشترت إيمان عبوة عصير سعتها لتران، شربت منها 1,200 ملليلتر. كمية العصير المتبقية بالملليلترات = ..... ",
+        "options": [
+          "800 ملل",
+          "1,200 ملل",
+          "2,200 ملل",
+          "80 ملل"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "لتران = 2,000 ملل؛ 2,000 − 1,200 = 800 ملل."
       }
     ]
   },
@@ -10974,6 +18125,455 @@ window.CURRICULUM_DATA_AR = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "15,300 - 6,400 = 8,900 جنيه"
+        }
+      ]
+    },
+{
+      "id": "cp-u3-concept-1",
+      "title": "تقييم المفهوم الأول (القياس المتري)",
+      "subtitle": "الدروس 1 إلى 3: قياس الطول والكتلة والسعة",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u3-c1-1",
+          "number": 1,
+          "governorate": "القاهرة 2025",
+          "question": "2,500 م = ..... كم، و500 م",
+          "options": [
+            "2,000",
+            "200",
+            "20",
+            "2"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "2,500 = 2,000 + 500 = 2 كم و500 م."
+        },
+        {
+          "id": "cp-u3-c1-2",
+          "number": 2,
+          "governorate": "الدقهلية 2026",
+          "question": "7 لترات، و125 ملل = ..... ملل",
+          "options": [
+            "77,500",
+            "7,250",
+            "7,125",
+            "6,875"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "7 لترات = 7,000 ملل؛ 7,000 + 125 = 7,125 ملل."
+        },
+        {
+          "id": "cp-u3-c1-3",
+          "number": 3,
+          "governorate": "الجيزة 2026",
+          "question": "الوحدة المناسبة لقياس المسافة من القاهرة إلى الإسكندرية هي ..... ",
+          "options": [
+            "الملليمتر",
+            "السنتيمتر",
+            "المتر",
+            "الكيلومتر"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "المسافات الطويلة جدًا تُقاس بالكيلومتر."
+        },
+        {
+          "id": "cp-u3-c1-4",
+          "number": 4,
+          "governorate": "المنوفية 2026",
+          "question": "235 سم = ..... متر + 35 سم",
+          "options": [
+            "20",
+            "55",
+            "10",
+            "2"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "235 سم = 200 سم + 35 سم = 2 م + 35 سم."
+        },
+        {
+          "id": "cp-u3-c1-5",
+          "number": 5,
+          "governorate": "الإسكندرية 2026",
+          "question": "من وحدات قياس الكتلة هي ..... ",
+          "options": [
+            "الطن",
+            "المتر",
+            "اللتر",
+            "الدقيقة"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "الطن وحدة قياس كتلة."
+        },
+        {
+          "id": "cp-u3-c1-6",
+          "number": 6,
+          "governorate": "الدقهلية 2026",
+          "question": "5 كيلومترات و45 مترًا = ..... مترًا",
+          "options": [
+            "455",
+            "545",
+            "5,045",
+            "5,450"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "5 كم = 5,000 م؛ 5,000 + 45 = 5,045 م."
+        },
+        {
+          "id": "cp-u3-c1-7",
+          "number": 7,
+          "governorate": "القليوبية 2026",
+          "question": "إذا كان عمق تل النمل يبلغ 7 أمتار، فكم سنتيمترًا يبلغ عمقه؟",
+          "options": [
+            "70",
+            "700",
+            "7,000",
+            "7"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "7 × 100 = 700 سم."
+        },
+        {
+          "id": "cp-u3-c1-8",
+          "number": 8,
+          "governorate": "القاهرة 2026",
+          "question": "يوجد بخزان وقود للسيارة 5 لترات من الوقود. كمية الوقود بالملليلتر = ..... ",
+          "options": [
+            "500",
+            "5,000",
+            "50",
+            "50,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "5 × 1,000 = 5,000 ملل."
+        },
+        {
+          "id": "cp-u3-c1-9",
+          "number": 9,
+          "question": "1 م = ..... مم",
+          "options": [
+            "10",
+            "100",
+            "1,000",
+            "10,000"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "المتر = 1,000 ملليمتر."
+        },
+        {
+          "id": "cp-u3-c1-10",
+          "number": 10,
+          "question": "4 م، 18 سم = ..... سم",
+          "options": [
+            "418",
+            "4,018",
+            "58",
+            "4,180"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "4 م = 400 سم؛ 400 + 18 = 418 سم."
+        },
+        {
+          "id": "cp-u3-c1-11",
+          "number": 11,
+          "question": "25 طنًا = ..... كجم",
+          "options": [
+            "2,500",
+            "25,000",
+            "250",
+            "250,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "25 × 1,000 = 25,000 كجم."
+        },
+        {
+          "id": "cp-u3-c1-12",
+          "number": 12,
+          "question": "2,654 جم = ..... كجم، ..... جم",
+          "options": [
+            "2 كجم، 654 جم",
+            "26 كجم، 54 جم",
+            "2 كجم، 65 جم",
+            "265 كجم، 4 جم"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "2,654 = 2,000 + 654 = 2 كجم و654 جم."
+        },
+        {
+          "id": "cp-u3-c1-13",
+          "number": 13,
+          "question": "أكمل باستخدام (> أو < أو =): 840 ديسم ..... 84,000 سم",
+          "options": [
+            ">",
+            "<",
+            "="
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "840 ديسم = 8,400 سم < 84,000 سم."
+        },
+        {
+          "id": "cp-u3-c1-14",
+          "number": 14,
+          "question": "ربع لتر = ..... ملل",
+          "options": [
+            "500",
+            "250",
+            "25",
+            "4,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "1,000 ÷ 4 = 250 ملل."
+        },
+        {
+          "id": "cp-u3-c1-15",
+          "number": 15,
+          "question": "6 لترات + 100 ملل = ..... ملل",
+          "options": [
+            "6,100",
+            "6,001",
+            "610",
+            "7,000"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "6,000 + 100 = 6,100 ملل."
+        }
+      ]
+    },
+{
+      "id": "cp-u3-concept-2",
+      "title": "تقييم المفهوم الثاني (قياس الوقت وتطبيقات القياس)",
+      "subtitle": "الدروس 4 إلى 7: وحدات الوقت، الوقت المنقضي، تطبيقات القياس",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u3-c2-1",
+          "number": 1,
+          "governorate": "القاهرة 2026",
+          "question": "تقضي نادية 6 ساعات في المدرسة؛ إذا أردنا حساب ذلك بالدقائق ..... ",
+          "options": [
+            "نجمع 6 مع 60",
+            "نضرب 6 في 60",
+            "نجمع 6 مع 24",
+            "نضرب 6 في 24"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "الساعة = 60 دقيقة؛ 6 × 60 = 360 دقيقة."
+        },
+        {
+          "id": "cp-u3-c2-2",
+          "number": 2,
+          "question": "3 أسابيع = ..... يومًا",
+          "options": [
+            "10",
+            "21",
+            "24",
+            "30"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "3 × 7 = 21 يومًا."
+        },
+        {
+          "id": "cp-u3-c2-3",
+          "number": 3,
+          "question": "5 ساعات = ..... دقيقة",
+          "options": [
+            "150",
+            "200",
+            "250",
+            "300"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "5 × 60 = 300 دقيقة."
+        },
+        {
+          "id": "cp-u3-c2-4",
+          "number": 4,
+          "question": "أسبوعان، و6 أيام = ..... يومًا",
+          "options": [
+            "9",
+            "20",
+            "48",
+            "72"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "أسبوعان = 14 يومًا؛ 14 + 6 = 20 يومًا."
+        },
+        {
+          "id": "cp-u3-c2-5",
+          "number": 5,
+          "question": "5 دقائق، و10 ثوانٍ = ..... ثوانٍ",
+          "options": [
+            "15",
+            "50",
+            "130",
+            "310"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "5 دقائق = 300 ثانية؛ 300 + 10 = 310 ثوانٍ."
+        },
+        {
+          "id": "cp-u3-c2-6",
+          "number": 6,
+          "question": "أكمل باستخدام (> أو < أو =): ساعتان و20 دقيقة ..... 140 دقيقة",
+          "options": [
+            ">",
+            "<",
+            "=",
+            "غير ذلك"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "ساعتان = 120 دقيقة؛ 120 + 20 = 140 دقيقة."
+        },
+        {
+          "id": "cp-u3-c2-7",
+          "number": 7,
+          "question": "الوقت المنقضي من الساعة 3:20 صباحًا حتى الساعة 5:05 صباحًا = ..... ",
+          "options": [
+            "1:35",
+            "1:45",
+            "2:00",
+            "2:05"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "40 دقيقة إلى 4:00 ثم 65 دقيقة إلى 5:05؛ المجموع 105 دقيقة = 1:45."
+        },
+        {
+          "id": "cp-u3-c2-8",
+          "number": 8,
+          "question": "بدأ الشوط الأول من مباراة 8:45 مساءً وانتهى 9:33 مساءً. مدة الشوط = ..... دقيقة",
+          "options": [
+            "42",
+            "45",
+            "48",
+            "53"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "15 دقيقة إلى 9:00 ثم 33 دقيقة؛ 15 + 33 = 48 دقيقة."
+        },
+        {
+          "id": "cp-u3-c2-9",
+          "number": 9,
+          "question": "6:17 + 2:45 = ..... ",
+          "options": [
+            "8:52",
+            "9:02",
+            "8:62",
+            "9:52"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "17 + 45 = 62 دقيقة = ساعة ودقيقتان؛ 6 + 2 + 1 = 9؛ الناتج 9:02."
+        },
+        {
+          "id": "cp-u3-c2-10",
+          "number": 10,
+          "question": "3:07 − 42 دقيقة = ..... ",
+          "options": [
+            "2:25",
+            "2:35",
+            "3:25",
+            "2:49"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "نستلف ساعة: 2:67 − 0:42 = 2:25."
+        },
+        {
+          "id": "cp-u3-c2-11",
+          "number": 11,
+          "governorate": "القاهرة 2026",
+          "question": "بطل في رفع الأثقال يتدرب يوميًا برفع 200 كجم. إجمالي ما يرفعه بعد أسبوع = ..... كجم",
+          "options": [
+            "1,400",
+            "200",
+            "700",
+            "14,000"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "200 × 7 = 1,400 كجم."
+        },
+        {
+          "id": "cp-u3-c2-12",
+          "number": 12,
+          "governorate": "الشرقية 2025",
+          "question": "تمشي دعاء كل يوم 800 متر لمدة 10 أيام. إجمالي ما مشته بالكيلومترات = ..... ",
+          "options": [
+            "8 كم",
+            "80 كم",
+            "800 كم",
+            "4 كم"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "800 × 10 = 8,000 م = 8 كم."
+        },
+        {
+          "id": "cp-u3-c2-13",
+          "number": 13,
+          "question": "حوض سعته 100 لتر، سُكب بداخله 40,000 ملل من الماء. كم لترًا يجب إضافته ليمتلئ؟",
+          "options": [
+            "60",
+            "40",
+            "6",
+            "140"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "40,000 ملل = 40 لترًا؛ 100 − 40 = 60 لترًا."
+        },
+        {
+          "id": "cp-u3-c2-14",
+          "number": 14,
+          "governorate": "القليوبية 2024",
+          "question": "رتّب تصاعديًا: 8,000 ملليلتر، 9 لترات، 4,200 ملليلتر، 10 لترات",
+          "options": [
+            "4,200 ملل، 8,000 ملل، 9 لترات، 10 لترات",
+            "4,200 ملل، 9 لترات، 8,000 ملل، 10 لترات",
+            "10 لترات، 9 لترات، 8,000 ملل، 4,200 ملل",
+            "8,000 ملل، 4,200 ملل، 9 لترات، 10 لترات"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "بالملل: 4,200 < 8,000 < 9,000 (9 لترات) < 10,000 (10 لترات)."
+        },
+        {
+          "id": "cp-u3-c2-15",
+          "number": 15,
+          "question": "بطيخة كتلتها 11 كجم وبرتقالة كتلتها 250 جم. الفرق بين الكتلتين بالجرام = ..... ",
+          "options": [
+            "10,750 جم",
+            "1,075 جم",
+            "11,250 جم",
+            "10,250 جم"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "11 كجم = 11,000 جم؛ 11,000 − 250 = 10,750 جم."
         }
       ]
     }
