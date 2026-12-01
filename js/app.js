@@ -57,7 +57,7 @@ const I18N = {
     navLesson: 'Lesson & Examples',
     navPractice: 'Formative Practice',
     navQuiz: 'Graded Lesson Quiz',
-    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-3)</span>',
+    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-4)</span>',
     navTeacher: 'Teacher Portal',
     pvBannerBadge: 'Interactive Manipulator',
     pvBannerSub: 'Grade 4 Math Tool',
@@ -109,7 +109,7 @@ const I18N = {
     navLesson: 'الشرح والأمثلة المحلولة',
     navPractice: 'التمارين والتدريب المرحلي',
     navQuiz: 'اختبارات الدروس المعتمدة',
-    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى الثالثة)</span>',
+    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى الرابعة)</span>',
     navTeacher: 'بوابة المعلمة',
     pvBannerBadge: 'أداة تفاعلية تعليمية',
     pvBannerSub: 'رياضيات الصف الرابع',
@@ -1343,6 +1343,50 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
       accentBar: "bg-gradient-to-r from-indigo-500 to-violet-600",
       activeBorder: "border-indigo-500"
     },
+    "u4-l1": {
+      name: "rose",
+      icon: "🔲",
+      activeBg: "bg-gradient-to-br from-rose-50/90 via-white to-pink-50/70 border-rose-500 shadow-rose-100",
+      activeRing: "ring-2 ring-rose-500",
+      activeIconBg: "bg-gradient-to-br from-rose-600 to-pink-600 text-white shadow-md shadow-rose-200",
+      inactiveIconBg: "bg-rose-50 text-rose-600 group-hover:bg-rose-600 group-hover:text-white",
+      badgeClass: "bg-rose-100 text-rose-800 border-rose-200",
+      accentBar: "bg-gradient-to-r from-rose-500 to-pink-600",
+      activeBorder: "border-rose-500"
+    },
+    "u4-l2": {
+      name: "teal",
+      icon: "🟦",
+      activeBg: "bg-gradient-to-br from-teal-50/90 via-white to-cyan-50/70 border-teal-500 shadow-teal-100",
+      activeRing: "ring-2 ring-teal-500",
+      activeIconBg: "bg-gradient-to-br from-teal-600 to-cyan-600 text-white shadow-md shadow-teal-200",
+      inactiveIconBg: "bg-teal-50 text-teal-600 group-hover:bg-teal-600 group-hover:text-white",
+      badgeClass: "bg-teal-100 text-teal-800 border-teal-200",
+      accentBar: "bg-gradient-to-r from-teal-500 to-cyan-600",
+      activeBorder: "border-teal-500"
+    },
+    "u4-l3": {
+      name: "orange",
+      icon: "❓",
+      activeBg: "bg-gradient-to-br from-orange-50/90 via-white to-amber-50/70 border-orange-500 shadow-orange-100",
+      activeRing: "ring-2 ring-orange-500",
+      activeIconBg: "bg-gradient-to-br from-orange-600 to-amber-600 text-white shadow-md shadow-orange-200",
+      inactiveIconBg: "bg-orange-50 text-orange-600 group-hover:bg-orange-600 group-hover:text-white",
+      badgeClass: "bg-orange-100 text-orange-800 border-orange-200",
+      accentBar: "bg-gradient-to-r from-orange-500 to-amber-600",
+      activeBorder: "border-orange-500"
+    },
+    "u4-l4": {
+      name: "indigo",
+      icon: "🧩",
+      activeBg: "bg-gradient-to-br from-indigo-50/90 via-white to-violet-50/70 border-indigo-500 shadow-indigo-100",
+      activeRing: "ring-2 ring-indigo-500",
+      activeIconBg: "bg-gradient-to-br from-indigo-600 to-violet-600 text-white shadow-md shadow-indigo-200",
+      inactiveIconBg: "bg-indigo-50 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white",
+      badgeClass: "bg-indigo-100 text-indigo-800 border-indigo-200",
+      accentBar: "bg-gradient-to-r from-indigo-500 to-violet-600",
+      activeBorder: "border-indigo-500"
+    },
     // Science Curriculum Themes
     "sci-u1-m1": {
       name: "emerald",
@@ -1439,7 +1483,7 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
                   ? (isAr ? 'وحدات منهج العلوم: الأجهزة الحية والتكيف' : 'Science Modules: Living Systems & Adaptations')
                   : (state.currentSubject === 'english'
                     ? (isAr ? 'وحدات منهج كونكت بلس 4: المجتمع والتكنولوجيا والقواعد' : 'Connect Plus 4 Units: Community, Tech & Grammar')
-                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى الثالثة)' : 'Math Curriculum Lesson Modules (Units 1-3)'))}
+                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى الرابعة)' : 'Math Curriculum Lesson Modules (Units 1-4)'))}
               </h3>
               <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
                 ${lessons.length} ${isAr ? 'بطاقات تفاعلية' : 'Interactive Blocks'}
@@ -2147,7 +2191,8 @@ function renderAssessmentLanding() {
   const unitLabels = {
     unit1Assessment: state.lang === 'ar' ? 'تقييم الوحدة الأولى الشامل' : 'Unit 1 Comprehensive Assessment',
     unit2Assessment: state.lang === 'ar' ? 'تقييم الوحدة الثانية الشامل' : 'Unit 2 Comprehensive Assessment',
-    unit3Assessment: state.lang === 'ar' ? 'تقييم الوحدة الثالثة الشامل' : 'Unit 3 Comprehensive Assessment'
+    unit3Assessment: state.lang === 'ar' ? 'تقييم الوحدة الثالثة الشامل' : 'Unit 3 Comprehensive Assessment',
+    unit4Assessment: state.lang === 'ar' ? 'تقييم الوحدة الرابعة الشامل' : 'Unit 4 Comprehensive Assessment'
   };
   const assessments = Object.keys(unitLabels)
     .filter(key => curr[key] && curr[key].questions && curr[key].questions.length)
