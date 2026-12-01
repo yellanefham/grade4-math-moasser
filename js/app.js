@@ -57,7 +57,7 @@ const I18N = {
     navLesson: 'Lesson & Examples',
     navPractice: 'Formative Practice',
     navQuiz: 'Graded Lesson Quiz',
-    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-8)</span>',
+    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-9)</span>',
     navTeacher: 'Teacher Portal',
     pvBannerBadge: 'Interactive Manipulator',
     pvBannerSub: 'Grade 4 Math Tool',
@@ -109,7 +109,7 @@ const I18N = {
     navLesson: 'الشرح والأمثلة المحلولة',
     navPractice: 'التمارين والتدريب المرحلي',
     navQuiz: 'اختبارات الدروس المعتمدة',
-    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى الثامنة)</span>',
+    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى التاسعة)</span>',
     navTeacher: 'بوابة المعلمة',
     pvBannerBadge: 'أداة تفاعلية تعليمية',
     pvBannerSub: 'رياضيات الصف الرابع',
@@ -1607,6 +1607,17 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
       accentBar: "bg-gradient-to-r from-rose-500 to-rose-700",
       activeBorder: "border-rose-500"
     },
+    "u9-l1": {
+      name: "amber",
+      icon: "📘",
+      activeBg: "bg-gradient-to-br from-amber-50/90 via-white to-amber-100/70 border-amber-500 shadow-amber-100",
+      activeRing: "ring-2 ring-amber-500",
+      activeIconBg: "bg-gradient-to-br from-amber-500 to-amber-700 text-white shadow-md shadow-amber-200",
+      inactiveIconBg: "bg-amber-50 text-amber-600 group-hover:bg-amber-600 group-hover:text-white",
+      badgeClass: "bg-amber-100 text-amber-800 border-amber-200",
+      accentBar: "bg-gradient-to-r from-amber-500 to-amber-700",
+      activeBorder: "border-amber-500"
+    },
     // Science Curriculum Themes
     "sci-u1-m1": {
       name: "emerald",
@@ -1703,7 +1714,7 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
                   ? (isAr ? 'وحدات منهج العلوم: الأجهزة الحية والتكيف' : 'Science Modules: Living Systems & Adaptations')
                   : (state.currentSubject === 'english'
                     ? (isAr ? 'وحدات منهج كونكت بلس 4: المجتمع والتكنولوجيا والقواعد' : 'Connect Plus 4 Units: Community, Tech & Grammar')
-                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى الثامنة)' : 'Math Curriculum Lesson Modules (Units 1-8)'))}
+                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى التاسعة)' : 'Math Curriculum Lesson Modules (Units 1-9)'))}
               </h3>
               <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
                 ${lessons.length} ${isAr ? 'بطاقات تفاعلية' : 'Interactive Blocks'}
