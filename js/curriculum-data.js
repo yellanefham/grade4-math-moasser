@@ -22428,6 +22428,6369 @@ window.CURRICULUM_DATA_EN = {
           "correctIndex": 1
         }
       ]
+    },
+{
+      "id": "cp-u9-oct1",
+      "title": "October Test 1 (Units 1 to 3)",
+      "subtitle": "From the El Moasser monthly tests",
+      "timeLimitMinutes": 15,
+      "totalPoints": 8,
+      "questions": [
+        {
+          "id": "cp-u9-oct1-1",
+          "number": 1,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "64,532 rounded to the nearest thousand is .....",
+          "points": 1,
+          "explanation": "The hundreds digit is 5, so we round up: 65,000.",
+          "options": [
+            "64,000",
+            "64,500",
+            "64,530",
+            "65,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-oct1-2",
+          "number": 2,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "8 kilometers and 34 meters = ..... meters.",
+          "points": 1,
+          "explanation": "8 km = 8,000 m, and 8,000 + 34 = 8,034.",
+          "options": [
+            "834",
+            "8,034",
+            "348",
+            "8,340"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-oct1-3",
+          "number": 3,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "The standard form of (9 × 10,000) + (5 × 1,000) + (7 × 100) + (4 × 1) is .....",
+          "points": 1,
+          "explanation": "90,000 + 5,000 + 700 + 4 = 95,704.",
+          "options": [
+            "95,074",
+            "90,574",
+            "95,704",
+            "95,740"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct1-4",
+          "number": 4,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "Bar model: the whole is 6,280, one part is 3,100, and the other part is x. The value of x is .....",
+          "points": 1,
+          "explanation": "x = 6,280 - 3,100 = 3,180.",
+          "options": [
+            "3,180",
+            "9,380",
+            "3,280",
+            "3,080"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct1-5",
+          "number": 5,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "Eman bought a TV for 16,525 pounds and a fridge for 38,375 pounds. The total she paid = ..... pounds.",
+          "points": 1,
+          "explanation": "16,525 + 38,375 = 54,900 pounds.",
+          "options": [
+            "55,900",
+            "54,800",
+            "54,900",
+            "21,850"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct1-6",
+          "number": 6,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "Order from greatest to least: 84,473, eighty thousand, 80,000 + 4, 84,325",
+          "points": 1,
+          "explanation": "80,000 + 4 = 80,004 and eighty thousand = 80,000. Order: 84,473, 84,325, 80,004, 80,000.",
+          "options": [
+            "84,473 ، 84,325 ، 80,000 ، 80,004",
+            "84,473 ، 84,325 ، 80,004 ، 80,000",
+            "80,000 ، 80,004 ، 84,325 ، 84,473",
+            "84,325 ، 84,473 ، 80,004 ، 80,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-oct1-7",
+          "number": 7,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "The greatest number using the digits 8, 0, 6, 9, 1, 2 (each once) is .....",
+          "points": 1,
+          "explanation": "Arrange the digits from greatest to least: 9, 8, 6, 2, 1, 0 gives 986,210.",
+          "options": [
+            "986,210",
+            "986,201",
+            "012,689",
+            "986,120"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct1-8",
+          "number": 8,
+          "governorate": "October Test 1 (El Moasser p. 266)",
+          "question": "The smallest six-digit number using the digits 8, 0, 6, 9, 1, 2 (each once) is .....",
+          "points": 1,
+          "explanation": "Zero cannot come first, so we start with 1, then 0, then 2, 6, 8, 9: 102,689.",
+          "options": [
+            "012,689",
+            "102,698",
+            "120,689",
+            "102,689"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-oct2",
+      "title": "October Test 2 (Units 1 to 3)",
+      "subtitle": "From the El Moasser monthly tests",
+      "timeLimitMinutes": 15,
+      "totalPoints": 7,
+      "questions": [
+        {
+          "id": "cp-u9-oct2-1",
+          "number": 1,
+          "governorate": "October Test 2 (El Moasser p. 266)",
+          "question": "A unit for measuring mass is .....",
+          "points": 1,
+          "explanation": "The gram is a unit of mass.",
+          "options": [
+            "the gram",
+            "the liter",
+            "the kilometer",
+            "the meter"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct2-2",
+          "number": 2,
+          "governorate": "October Test 2 (El Moasser p. 266)",
+          "question": "The place value of the digit 1 in 9,125,037,928 is .....",
+          "points": 1,
+          "explanation": "The digit 1 is in the hundred millions place.",
+          "options": [
+            "hundred thousands",
+            "millions",
+            "hundred millions",
+            "billions"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct2-3",
+          "number": 3,
+          "governorate": "October Test 2 (El Moasser p. 266)",
+          "question": "12,363 + 17,186 = .....",
+          "points": 1,
+          "explanation": "12,363 + 17,186 = 29,549.",
+          "options": [
+            "29,449",
+            "29,549",
+            "28,549",
+            "30,549"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-oct2-4",
+          "number": 4,
+          "governorate": "October Test 2 (El Moasser p. 266)",
+          "question": "17,300 - 15,201 = .....",
+          "points": 1,
+          "explanation": "17,300 - 15,201 = 2,099.",
+          "options": [
+            "2,099",
+            "2,199",
+            "2,101",
+            "1,099"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct2-5",
+          "number": 5,
+          "governorate": "October Test 2 (El Moasser p. 266)",
+          "question": "A juice bottle holds 1 liter and 350 ml. 750 ml were drunk. The juice left = ..... ml.",
+          "points": 1,
+          "explanation": "1 liter = 1,000 ml, so the amount is 1,350 ml. 1,350 - 750 = 600 ml.",
+          "options": [
+            "400",
+            "1,100",
+            "700",
+            "600"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-oct2-6",
+          "number": 6,
+          "governorate": "October Test 2 (El Moasser p. 266)",
+          "question": "Using the commutative and associative properties, 26 + 8 + 14 = .....",
+          "points": 1,
+          "explanation": "26 + 8 + 14 = 26 + 14 + 8 (commutative) = (26 + 14) + 8 (associative) = 40 + 8 = 48.",
+          "options": [
+            "58",
+            "38",
+            "48",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct2-7",
+          "number": 7,
+          "governorate": "October Test 2 (El Moasser p. 266)",
+          "question": "Ahmed started studying at 8:30 a.m. and finished at 11:15 a.m. The time he studied = .....",
+          "points": 1,
+          "explanation": "From 8:30 to 11:15: 11:15 - 8:30 = 2:45, which is 2 hours and 45 minutes.",
+          "options": [
+            "2 hours and 15 minutes",
+            "2 hours and 45 minutes",
+            "3 hours and 45 minutes",
+            "2 hours and 55 minutes"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-nov1",
+      "title": "November Test 1 (Units 4 to 6)",
+      "subtitle": "From the El Moasser monthly tests",
+      "timeLimitMinutes": 15,
+      "totalPoints": 8,
+      "questions": [
+        {
+          "id": "cp-u9-nov1-1",
+          "number": 1,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "The multiplicative identity plus 3 equals .....",
+          "points": 1,
+          "explanation": "The multiplicative identity is 1, and 1 + 3 = 4.",
+          "options": [
+            "0",
+            "1",
+            "3",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov1-2",
+          "number": 2,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "A square has a side of 5 m, so its perimeter = ..... m.",
+          "points": 1,
+          "explanation": "Perimeter = 5 × 4 = 20 m.",
+          "options": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-nov1-3",
+          "number": 3,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "The factors of 8 are .....",
+          "points": 1,
+          "explanation": "8 = 1 × 8 = 2 × 4, so the factors are 1, 2, 4, 8.",
+          "options": [
+            "1 ، 2 ، 4 ، 8",
+            "2 ، 4 ، 8",
+            "1 ، 2 ، 4",
+            "1 ، 2 ، 4 ، 6 ، 8"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov1-4",
+          "number": 4,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "A square has a side of 7 dm. Its area = .....",
+          "points": 1,
+          "explanation": "Area = 7 × 7 = 49 dm².",
+          "options": [
+            "28 dm²",
+            "49 dm²",
+            "14 dm²",
+            "49 dm"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-nov1-5",
+          "number": 5,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "In the bar model there are 3 equal parts, each 4. So \"3 times 4\" = .....",
+          "points": 1,
+          "explanation": "3 × 4 = 12.",
+          "options": [
+            "7",
+            "4",
+            "12",
+            "16"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-nov1-6",
+          "number": 6,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "Using the commutative and associative properties, 2 × 9 × 5 = .....",
+          "points": 1,
+          "explanation": "2 × 9 × 5 = 9 × (2 × 5) = 9 × 10 = 90.",
+          "options": [
+            "90",
+            "19",
+            "100",
+            "80"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov1-7",
+          "number": 7,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "A rectangular plot is 9 m long and 6 m wide. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 2 × (9 + 6) = 30 m.",
+          "options": [
+            "54 m",
+            "15 m",
+            "24 m",
+            "30 m"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov1-8",
+          "number": 8,
+          "governorate": "November Test 1 (El Moasser p. 267)",
+          "question": "The same rectangular plot (9 m long, 6 m wide). Its area = .....",
+          "points": 1,
+          "explanation": "Area = 9 × 6 = 54 m².",
+          "options": [
+            "30 m²",
+            "54 m²",
+            "15 m²",
+            "54 m"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-nov2",
+      "title": "November Test 2 (Units 4 to 6)",
+      "subtitle": "From the El Moasser monthly tests",
+      "timeLimitMinutes": 15,
+      "totalPoints": 8,
+      "questions": [
+        {
+          "id": "cp-u9-nov2-1",
+          "number": 1,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "A square has an area of 36 cm², so its side is ..... cm.",
+          "points": 1,
+          "explanation": "6 × 6 = 36, so the side is 6 cm.",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov2-2",
+          "number": 2,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "The prime number whose two factors add up to 14 is .....",
+          "points": 1,
+          "explanation": "A prime has only 1 and itself as factors: 1 + 13 = 14.",
+          "options": [
+            "13",
+            "11",
+            "7",
+            "5"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov2-3",
+          "number": 3,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "The value of b in the equation b × 8 = 24 is .....",
+          "points": 1,
+          "explanation": "b = 24 ÷ 8 = 3.",
+          "options": [
+            "4",
+            "3",
+            "16",
+            "32"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-nov2-4",
+          "number": 4,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "A rectangle has an area of 80 cm² and a length of 20 cm. Its width = .....",
+          "points": 1,
+          "explanation": "Width = 80 ÷ 20 = 4 cm.",
+          "options": [
+            "100 cm",
+            "60 cm",
+            "4 cm",
+            "16 cm"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-nov2-5",
+          "number": 5,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "The greatest common factor (GCF) of 12 and 16 is .....",
+          "points": 1,
+          "explanation": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 16: 1, 2, 4, 8, 16. The greatest common one is 4.",
+          "options": [
+            "2",
+            "6",
+            "8",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov2-6",
+          "number": 6,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "Hoda bought 5 books at 30 pounds each. What she paid = .....",
+          "points": 1,
+          "explanation": "5 × 30 = 150 pounds.",
+          "options": [
+            "35 pounds",
+            "150 pounds",
+            "120 pounds",
+            "180 pounds"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-nov2-7",
+          "number": 7,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "The perimeter of the shape = ..... cm. (Sides: 7, 2, 4, 5, 3, 7)",
+          "points": 1,
+          "explanation": "7 + 2 + 4 + 5 + 3 + 7 = 28 cm.",
+          "options": [
+            "28 cm",
+            "29 cm",
+            "14 cm",
+            "21 cm"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov2-8",
+          "number": 8,
+          "governorate": "November Test 2 (El Moasser p. 267)",
+          "question": "The area of the shape = ..... (split it into two rectangles)",
+          "points": 1,
+          "explanation": "A 7 × 2 rectangle = 14 and a 3 × 5 rectangle = 15. Total 29 cm².",
+          "options": [
+            "28 cm²",
+            "35 cm²",
+            "29 cm²",
+            "21 cm²"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov01",
+      "title": "Cairo Governorate Test: East Nasr City",
+      "subtitle": "El Moasser exam, pp. 268 and 269",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov01-1",
+          "number": 1,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "The place value of the digit 5 in 34,851,723 is .....",
+          "points": 1,
+          "explanation": "From the left: 3 ten millions, 4 millions, 8 hundred thousands, 5 ten thousands.",
+          "options": [
+            "ten thousands",
+            "hundred thousands",
+            "ten millions",
+            "millions"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov01-2",
+          "number": 2,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "1 day and 5 hours = ..... hours.",
+          "points": 1,
+          "explanation": "A day is 24 hours, and 24 + 5 = 29.",
+          "options": [
+            "30",
+            "29",
+            "24",
+            "50"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-3",
+          "number": 3,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "66,749 ≈ ..... (to the nearest ten thousand).",
+          "points": 1,
+          "explanation": "The thousands digit is 6, so we round up: 70,000.",
+          "options": [
+            "66,700",
+            "67,000",
+            "70,000",
+            "60,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-4",
+          "number": 4,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "30 + 55 = ..... + 30",
+          "points": 1,
+          "explanation": "Commutative property: 30 + 55 = 55 + 30.",
+          "options": [
+            "85",
+            "30",
+            "15",
+            "55"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov01-5",
+          "number": 5,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "6 kilometers and 65 meters = ..... meters.",
+          "points": 1,
+          "explanation": "6 km = 6,000 m, and 6,000 + 65 = 6,065.",
+          "options": [
+            "6,000",
+            "6,065",
+            "665",
+            "566"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-6",
+          "number": 6,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "A square has a perimeter of 36 cm, so its side = ..... cm.",
+          "points": 1,
+          "explanation": "36 ÷ 4 = 9 cm.",
+          "options": [
+            "4",
+            "6",
+            "9",
+            "12"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-7",
+          "number": 7,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "3, 6, 9 are multiples of .....",
+          "points": 1,
+          "explanation": "3 × 1 = 3, 3 × 2 = 6, 3 × 3 = 9.",
+          "options": [
+            "2",
+            "5",
+            "3",
+            "7"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-8",
+          "number": 8,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "3 + 5 × 4 = .....",
+          "points": 1,
+          "explanation": "Multiply first: 5 × 4 = 20, then 3 + 20 = 23.",
+          "options": [
+            "23",
+            "32",
+            "34",
+            "19"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov01-9",
+          "number": 9,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "(100 × 6) + (90 × 6) + (5 × 6) = ..... × 6",
+          "points": 1,
+          "explanation": "Distributive property: (100 + 90 + 5) × 6 = 195 × 6.",
+          "options": [
+            "591",
+            "951",
+            "915",
+            "195"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov01-10",
+          "number": 10,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "The standard form of 160 + 133,000 + 4,000,000 is .....",
+          "points": 1,
+          "explanation": "4,000,000 + 133,000 + 160 = 4,133,160.",
+          "options": [
+            "4,133,016",
+            "4,133,160",
+            "4,331,160",
+            "4,013,160"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-11",
+          "number": 11,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "963 ÷ 3 = .....",
+          "points": 1,
+          "explanation": "963 ÷ 3 = 321.",
+          "options": [
+            "331",
+            "312",
+            "321",
+            "301"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-12",
+          "number": 12,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "The greatest common factor (GCF) of 9 and 6 is .....",
+          "points": 1,
+          "explanation": "Factors of 9: 1, 3, 9. Factors of 6: 1, 2, 3, 6. The greatest common one is 3.",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "6"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov01-13",
+          "number": 13,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "A rectangle is 8 cm long and 4 cm wide. Its area = .....",
+          "points": 1,
+          "explanation": "Area = 8 × 4 = 32 cm².",
+          "options": [
+            "24 cm²",
+            "12 cm²",
+            "32 cm",
+            "32 cm²"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov01-14",
+          "number": 14,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "3 × 158 = .....",
+          "points": 1,
+          "explanation": "3 × 158 = 3 × 100 + 3 × 50 + 3 × 8 = 300 + 150 + 24 = 474.",
+          "options": [
+            "464",
+            "474",
+            "374",
+            "484"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-15",
+          "number": 15,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "The first ant bridge has 164 ants and the second has 130 ants. The total number of ants on both bridges = .....",
+          "points": 1,
+          "explanation": "164 + 130 = 294 ants.",
+          "options": [
+            "284",
+            "34",
+            "294",
+            "394"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-16",
+          "number": 16,
+          "governorate": "Cairo (East Nasr City) 2026",
+          "question": "Bar model: the whole is 5,170 ml, one part is 5 liters, and the other part is ..... ml.",
+          "points": 1,
+          "explanation": "5 liters = 5,000 ml, and 5,170 - 5,000 = 170 ml.",
+          "options": [
+            "170",
+            "70",
+            "5,165",
+            "1,170"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov02",
+      "title": "Giza Governorate Test: El Agouza",
+      "subtitle": "El Moasser exam, pp. 269 and 270",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov02-1",
+          "number": 1,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "A common multiple of 4 and 6 is .....",
+          "points": 1,
+          "explanation": "24 = 4 × 6 and 24 = 6 × 4, so it is a multiple of both.",
+          "options": [
+            "16",
+            "24",
+            "8",
+            "30"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-2",
+          "number": 2,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "6 tons and 250 kg = ..... kg.",
+          "points": 1,
+          "explanation": "6 tons = 6,000 kg, and 6,000 + 250 = 6,250.",
+          "options": [
+            "6,025",
+            "6,520",
+            "6,250",
+            "5,620"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-3",
+          "number": 3,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "10 times 432 equals .....",
+          "points": 1,
+          "explanation": "432 × 10 = 4,320.",
+          "options": [
+            "432",
+            "43,200",
+            "3,240",
+            "4,320"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov02-4",
+          "number": 4,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "A rectangle has an area of 30 cm² and a width of 5 cm, so its length = ..... cm.",
+          "points": 1,
+          "explanation": "Length = 30 ÷ 5 = 6 cm.",
+          "options": [
+            "2",
+            "6",
+            "70",
+            "4"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-5",
+          "number": 5,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "5,642 rounded to the nearest thousand is .....",
+          "points": 1,
+          "explanation": "The hundreds digit is 6, so we round up: 6,000.",
+          "options": [
+            "5,000",
+            "5,640",
+            "6,000",
+            "5,600"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-6",
+          "number": 6,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "The value of the digit 3 in 361,257 is .....",
+          "points": 1,
+          "explanation": "The digit 3 is in the hundred thousands place: 300,000.",
+          "options": [
+            "300,000",
+            "30,000",
+            "3,000",
+            "300"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov02-7",
+          "number": 7,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "A square has a perimeter of 36 cm, so its side = ..... cm.",
+          "points": 1,
+          "explanation": "36 ÷ 4 = 9 cm.",
+          "options": [
+            "12",
+            "4",
+            "6",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov02-8",
+          "number": 8,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "The prime number whose two factors add up to 8 is .....",
+          "points": 1,
+          "explanation": "1 + 7 = 8, and 7 is prime.",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "9"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-9",
+          "number": 9,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "The multiplicative identity is .....",
+          "points": 1,
+          "explanation": "Any number × 1 = the number itself.",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov02-10",
+          "number": 10,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "Amin wants to share 320 books equally among 8 boxes. The number of books in each box = .....",
+          "points": 1,
+          "explanation": "320 ÷ 8 = 40 books.",
+          "options": [
+            "400",
+            "4",
+            "40",
+            "312"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-11",
+          "number": 11,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "The expanded form of 842,354 is .....",
+          "points": 1,
+          "explanation": "Each digit is written with its place value.",
+          "options": [
+            "800,000 + 40,000 + 200 + 300 + 50 + 4",
+            "80,000 + 4,000 + 200 + 30 + 5 + 4",
+            "800,000 + 4,000 + 2,000 + 300 + 50 + 4",
+            "800,000 + 40,000 + 2,000 + 300 + 50 + 4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov02-12",
+          "number": 12,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "54 ÷ 9 + 8 × 5 = .....",
+          "points": 1,
+          "explanation": "54 ÷ 9 + 8 × 5 = 6 + 40 = 46.",
+          "options": [
+            "70",
+            "46",
+            "94",
+            "13"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-13",
+          "number": 13,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "A room has a rectangular floor 5 meters long and 3 meters wide. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 2 × (5 + 3) = 16 m.",
+          "options": [
+            "15 m",
+            "8 m",
+            "16 m",
+            "16 m²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-14",
+          "number": 14,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "The numbers 254,221, 245,121, 254,122, 245,122 in ascending order (least to greatest) are .....",
+          "points": 1,
+          "explanation": "Start with the least: 245,121, then 245,122, then 254,122, then 254,221.",
+          "options": [
+            "245,121 ، 245,122 ، 254,122 ، 254,221",
+            "245,122 ، 245,121 ، 254,122 ، 254,221",
+            "254,221 ، 254,122 ، 245,122 ، 245,121",
+            "245,121 ، 245,122 ، 254,221 ، 254,122"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov02-15",
+          "number": 15,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "Bar model: the whole is c and the two parts are 4,320 and 3,640. The value of c = .....",
+          "points": 1,
+          "explanation": "c = 4,320 + 3,640 = 7,960.",
+          "options": [
+            "680",
+            "7,960",
+            "8,960",
+            "7,860"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-16",
+          "number": 16,
+          "governorate": "Giza (El Agouza) 2026",
+          "question": "The greatest common factor (GCF) of 6 and 12 is .....",
+          "points": 1,
+          "explanation": "Factors of 6: 1, 2, 3, 6. Factors of 12: 1, 2, 3, 4, 6, 12. The greatest common one is 6.",
+          "options": [
+            "2",
+            "3",
+            "12",
+            "6"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov03",
+      "title": "Qalyubia Governorate Test: Banha",
+      "subtitle": "El Moasser exam, pp. 271 and 272",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov03-1",
+          "number": 1,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "The place value of the digit 5 in 95,768,243 is .....",
+          "points": 1,
+          "explanation": "9 is in the ten millions place and 5 is in the millions place.",
+          "options": [
+            "millions",
+            "500,000",
+            "hundred thousands",
+            "5,000,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-2",
+          "number": 2,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "100 times the number (3 hundreds and 4) = .....",
+          "points": 1,
+          "explanation": "3 hundreds and 4 = 304, and 304 × 100 = 30,400.",
+          "options": [
+            "3,400",
+            "304",
+            "30,400",
+            "3,040"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-3",
+          "number": 3,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "The standard form of the number: two billion seven hundred sixty million four hundred thousand fifty is .....",
+          "points": 1,
+          "explanation": "2,000,000,000 + 760,000,000 + 400,000 + 50 = 2,760,400,050.",
+          "options": [
+            "2,760,450",
+            "2,760,400,050",
+            "2,670,450",
+            "2,670,400,050"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-4",
+          "number": 4,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "Bar model: the whole is 600, one part is 200, and the other part is m. The value of m = .....",
+          "points": 1,
+          "explanation": "m = 600 - 200 = 400.",
+          "options": [
+            "400",
+            "800",
+            "620",
+            "1,200"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-5",
+          "number": 5,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "The greatest common factor (GCF) of 9 and 27 is .....",
+          "points": 1,
+          "explanation": "9 divides 27 (27 = 9 × 3), so the GCF is 9.",
+          "options": [
+            "0",
+            "1",
+            "4",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov03-6",
+          "number": 6,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "34 × 20 = .....",
+          "points": 1,
+          "explanation": "34 × 2 = 68, then × 10 = 680.",
+          "options": [
+            "860",
+            "68",
+            "680",
+            "608"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-7",
+          "number": 7,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "20 km and 40 m = ..... m.",
+          "points": 1,
+          "explanation": "20 km = 20,000 m, and 20,000 + 40 = 20,040.",
+          "options": [
+            "20,040",
+            "2,040",
+            "600",
+            "800"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-8",
+          "number": 8,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "3 liters + 2,000 ml = ..... liters.",
+          "points": 1,
+          "explanation": "2,000 ml = 2 liters, and 3 + 2 = 5 liters.",
+          "options": [
+            "5,000",
+            "5",
+            "2,003",
+            "6,500"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-9",
+          "number": 9,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "A rectangle is 5 cm long and 4 cm wide, so its area = ..... cm².",
+          "points": 1,
+          "explanation": "Area = 5 × 4 = 20 cm².",
+          "options": [
+            "18",
+            "45",
+            "20",
+            "9"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-10",
+          "number": 10,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "A piggy bank has 2,500 pounds. Ayman took 750 pounds and Tarek took 720 pounds. What is left = .....",
+          "points": 1,
+          "explanation": "They took 750 + 720 = 1,470. What is left: 2,500 - 1,470 = 1,030.",
+          "options": [
+            "1,030 pounds",
+            "1,470 pounds",
+            "1,780 pounds",
+            "1,130 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-11",
+          "number": 11,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "Nada has 7 mangoes and Salma has 28. The equation for \"Salma has n times as many as Nada\" is .....",
+          "points": 1,
+          "explanation": "n × 7 = 28, so n = 4. Salma has 4 times as many as Nada.",
+          "options": [
+            "n + 7 = 28",
+            "n × 28 = 7",
+            "28 × 7 = n",
+            "n × 7 = 28"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov03-12",
+          "number": 12,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "Mohamed bought a notebook for 5 pounds. Yousef bought some notebooks of the same kind for 30 pounds. The number of notebooks Yousef bought = .....",
+          "points": 1,
+          "explanation": "30 ÷ 5 = 6 notebooks.",
+          "options": [
+            "25",
+            "6",
+            "35",
+            "150"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-13",
+          "number": 13,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "4 friends each buy 3 balloons a day. The number of balloons they buy in one week = .....",
+          "points": 1,
+          "explanation": "4 × 3 × 7 = 84 balloons.",
+          "options": [
+            "12",
+            "21",
+            "84",
+            "28"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-14",
+          "number": 14,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "Mohamed has 1,437 pounds and wants to share them equally among 3 friends. Each friend's share = .....",
+          "points": 1,
+          "explanation": "1,437 ÷ 3 = 479.",
+          "options": [
+            "479 pounds",
+            "469 pounds",
+            "1,434 pounds",
+            "429 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-15",
+          "number": 15,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "A square plot has a side of 5 meters. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 5 × 4 = 20 m.",
+          "options": [
+            "25 m",
+            "20 m",
+            "10 m",
+            "20 m²"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-16",
+          "number": 16,
+          "governorate": "Qalyubia (Banha) 2026",
+          "question": "A rectangle has a perimeter of 16 cm and a width of 3 cm. Its length = .....",
+          "points": 1,
+          "explanation": "Half the perimeter = 16 ÷ 2 = 8, and length = 8 - 3 = 5 cm.",
+          "options": [
+            "13 cm",
+            "8 cm",
+            "10 cm",
+            "5 cm"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov04",
+      "title": "Gharbia Governorate Test: West Tanta",
+      "subtitle": "El Moasser exam, pp. 272 and 273",
+      "timeLimitMinutes": 20,
+      "totalPoints": 17,
+      "questions": [
+        {
+          "id": "cp-u9-gov04-1",
+          "number": 1,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "3 meters and 250 cm ..... 3,200 cm (choose the correct one)",
+          "points": 1,
+          "explanation": "3 m and 250 cm = 300 + 250 = 550 cm, and 550 is less than 3,200.",
+          "options": [
+            "less than",
+            "greater than",
+            "equal to",
+            "none of these"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-2",
+          "number": 2,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "The equation for \"4 times a number equals 8\" is .....",
+          "points": 1,
+          "explanation": "4 times a number n is 4 × n, and it equals 8.",
+          "options": [
+            "n - 4 = 8",
+            "4 × n = 8",
+            "n × 8 = 4",
+            "8 × 4 = n"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov04-3",
+          "number": 3,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "Which of these is NOT a common multiple of 4 and 5?",
+          "points": 1,
+          "explanation": "35 is a multiple of 5 only, not of 4.",
+          "options": [
+            "0",
+            "20",
+            "35",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-4",
+          "number": 4,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "A juice box holds 1 liter and 500 ml, so its capacity in milliliters = ..... ml.",
+          "points": 1,
+          "explanation": "1 liter = 1,000 ml, and 1,000 + 500 = 1,500.",
+          "options": [
+            "150",
+            "1,000",
+            "500",
+            "1,500"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-5",
+          "number": 5,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "350 = ..... tens.",
+          "points": 1,
+          "explanation": "350 ÷ 10 = 35.",
+          "options": [
+            "35",
+            "530",
+            "5,300",
+            "53"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-6",
+          "number": 6,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "623 rounded to the nearest hundred is .....",
+          "points": 1,
+          "explanation": "The tens digit is 2, so we round down: 600.",
+          "options": [
+            "6,000",
+            "60",
+            "600",
+            "700"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-7",
+          "number": 7,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "(20 - 5) ÷ 3 + 3 = .....",
+          "points": 1,
+          "explanation": "(20 - 5) ÷ 3 + 3 = 15 ÷ 3 + 3 = 5 + 3 = 8.",
+          "options": [
+            "7",
+            "8",
+            "6",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov04-8",
+          "number": 8,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "The perimeter of a square with a side of 4 cm is ..... cm.",
+          "points": 1,
+          "explanation": "4 × 4 = 16 cm.",
+          "options": [
+            "20",
+            "8",
+            "10",
+            "16"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-9",
+          "number": 9,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "Bar model: the whole is 6,864, one part is 4,204, and the other part is b. The value of b = .....",
+          "points": 1,
+          "explanation": "b = 6,864 - 4,204 = 2,660.",
+          "options": [
+            "2,660",
+            "5,587",
+            "3,600",
+            "11,068"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-10",
+          "number": 10,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "A piggy bank has 11,500 pounds. Khaled took 6,450 pounds and his sister Hala took 3,355 pounds. What is left = .....",
+          "points": 1,
+          "explanation": "They took 6,450 + 3,355 = 9,805. What is left: 11,500 - 9,805 = 1,695.",
+          "options": [
+            "9,805 pounds",
+            "2,695 pounds",
+            "1,695 pounds",
+            "1,705 pounds"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-11",
+          "number": 11,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "A car travels 255 km in one day. The number of kilometers it travels in 4 days = .....",
+          "points": 1,
+          "explanation": "255 × 4 = 1,020.",
+          "options": [
+            "1,020 km",
+            "259 km",
+            "1,000 km",
+            "1,120 km"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-12",
+          "number": 12,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "The numbers 101,425, 101,325, 101,525, 101,225 in ascending order are .....",
+          "points": 1,
+          "explanation": "Order by the hundreds digit from least to greatest: 2, 3, 4, 5.",
+          "options": [
+            "101,525 ، 101,425 ، 101,325 ، 101,225",
+            "101,225 ، 101,425 ، 101,325 ، 101,525",
+            "101,325 ، 101,225 ، 101,425 ، 101,525",
+            "101,225 ، 101,325 ، 101,425 ، 101,525"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-13",
+          "number": 13,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "Using the area model (8 × 200, 8 × 10 and 8 × 2): 212 × 8 = .....",
+          "points": 1,
+          "explanation": "1,600 + 80 + 16 = 1,696.",
+          "options": [
+            "1,596",
+            "1,686",
+            "1,696",
+            "1,796"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-14",
+          "number": 14,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "There are 824 pencils to share equally among 8 classes. The number of pencils each class gets = .....",
+          "points": 1,
+          "explanation": "824 ÷ 8 = 103.",
+          "options": [
+            "113",
+            "103",
+            "130",
+            "102"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov04-15",
+          "number": 15,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "The time shown on the clock is .....",
+          "points": 1,
+          "explanation": "The hour hand is at 6 and the minute hand is at 3 (15 minutes): 6:15.",
+          "options": [
+            "6:15",
+            "3:30",
+            "6:03",
+            "3:06"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-16",
+          "number": 16,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "A rectangle is 5 cm long and 3 cm wide. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = (5 + 3) × 2 = 16 cm.",
+          "options": [
+            "15 cm",
+            "8 cm",
+            "16 cm²",
+            "16 cm"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-17",
+          "number": 17,
+          "governorate": "Gharbia (West Tanta) 2026",
+          "question": "The area of the same rectangle (5 cm × 3 cm) = .....",
+          "points": 1,
+          "explanation": "Area = 5 × 3 = 15 cm².",
+          "options": [
+            "16 cm²",
+            "15 cm²",
+            "8 cm²",
+            "15 cm"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov05",
+      "title": "Beheira Governorate Test: Shubrakhit",
+      "subtitle": "El Moasser exam, pp. 274 and 275",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov05-1",
+          "number": 1,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "The digit in the hundred millions place of 235,601,497 is .....",
+          "points": 1,
+          "explanation": "In 235,601,497 the digit 2 is in the hundred millions place.",
+          "options": [
+            "6",
+            "5",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov05-2",
+          "number": 2,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "4,586 rounded to the nearest thousand is .....",
+          "points": 1,
+          "explanation": "The hundreds digit is 5, so we round up: 5,000.",
+          "options": [
+            "4,590",
+            "5,000",
+            "500",
+            "50,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-3",
+          "number": 3,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "5,682 - 2,647 = .....",
+          "points": 1,
+          "explanation": "5,682 - 2,647 = 3,035.",
+          "options": [
+            "3,035",
+            "3,030",
+            "3,044",
+            "3,003"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-4",
+          "number": 4,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "9 m + 25 cm = ..... cm.",
+          "points": 1,
+          "explanation": "9 m = 900 cm, and 900 + 25 = 925.",
+          "options": [
+            "229",
+            "592",
+            "259",
+            "925"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov05-5",
+          "number": 5,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "A square has a perimeter of 20 cm, so its side = ..... cm.",
+          "points": 1,
+          "explanation": "20 ÷ 4 = 5 cm.",
+          "options": [
+            "4",
+            "5",
+            "10",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-6",
+          "number": 6,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "The number 88 minus the multiplicative identity = .....",
+          "points": 1,
+          "explanation": "The multiplicative identity is 1, and 88 - 1 = 87.",
+          "options": [
+            "89",
+            "99",
+            "87",
+            "100"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov05-7",
+          "number": 7,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "45 equals 5 times the number .....",
+          "points": 1,
+          "explanation": "45 ÷ 5 = 9.",
+          "options": [
+            "9",
+            "6",
+            "5",
+            "40"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-8",
+          "number": 8,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "The number whose factors are 1, 2, 4, 8 is .....",
+          "points": 1,
+          "explanation": "The greatest factor in the list is the number itself: 8.",
+          "options": [
+            "12",
+            "15",
+            "18",
+            "8"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov05-9",
+          "number": 9,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "The remainder of 38 ÷ 4 is .....",
+          "points": 1,
+          "explanation": "38 = 4 × 9 + 2, so the remainder is 2.",
+          "options": [
+            "5",
+            "2",
+            "6",
+            "7"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-10",
+          "number": 10,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "The expanded form of 40,195 is .....",
+          "points": 1,
+          "explanation": "40,195 = 40,000 + 100 + 90 + 5.",
+          "options": [
+            "4,000 + 100 + 90 + 5",
+            "40,000 + 1,000 + 90 + 5",
+            "40,000 + 100 + 90 + 5",
+            "40,000 + 100 + 9 + 5"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov05-11",
+          "number": 11,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "Amir bought a watch for 3,250 pounds and a TV for 5,650 pounds. He had 10,000 pounds. How much is left?",
+          "points": 1,
+          "explanation": "Total: 3,250 + 5,650 = 8,900. Left: 10,000 - 8,900 = 1,100.",
+          "options": [
+            "1,100 pounds",
+            "8,900 pounds",
+            "2,100 pounds",
+            "1,000 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-12",
+          "number": 12,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "Order from least to greatest: 8 liters, 8,205 ml, 5 liters, 7,200 ml. The correct order is .....",
+          "points": 1,
+          "explanation": "Change all to ml: 5,000, 7,200, 8,000, 8,205.",
+          "options": [
+            "5 liters, 7,200 ml, 8 liters, 8,205 ml",
+            "5 liters, 8 liters, 7,200 ml, 8,205 ml",
+            "8,205 ml, 8 liters, 7,200 ml, 5 liters",
+            "7,200 ml, 5 liters, 8,205 ml, 8 liters"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-13",
+          "number": 13,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "A rug is a rectangle 6 meters long and 4 meters wide. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 2 × (6 + 4) = 20 m.",
+          "options": [
+            "24 m",
+            "10 m",
+            "20 m²",
+            "20 m"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov05-14",
+          "number": 14,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "Mohamed saves 85 pounds a month. What he saves in 5 months = .....",
+          "points": 1,
+          "explanation": "85 × 5 = 425.",
+          "options": [
+            "90 pounds",
+            "425 pounds",
+            "400 pounds",
+            "475 pounds"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-15",
+          "number": 15,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "(25 - 5) ÷ 4 + 2 = .....",
+          "points": 1,
+          "explanation": "(25 - 5) ÷ 4 + 2 = 20 ÷ 4 + 2 = 5 + 2 = 7.",
+          "options": [
+            "7",
+            "3",
+            "9",
+            "12"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-16",
+          "number": 16,
+          "governorate": "Beheira (Shubrakhit) 2026",
+          "question": "Four common multiples of 2 and 4 are .....",
+          "points": 1,
+          "explanation": "Multiples of 4: 0, 4, 8, 12, and all of them are multiples of 2 too.",
+          "options": [
+            "0 ، 2 ، 4 ، 6",
+            "2 ، 4 ، 6 ، 8",
+            "0 ، 4 ، 8 ، 12",
+            "1 ، 4 ، 8 ، 12"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov06",
+      "title": "Alexandria Governorate Test: Montaza 2",
+      "subtitle": "El Moasser exam, pp. 275 and 276",
+      "timeLimitMinutes": 20,
+      "totalPoints": 17,
+      "questions": [
+        {
+          "id": "cp-u9-gov06-1",
+          "number": 1,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "The multiplicative identity is .....",
+          "points": 1,
+          "explanation": "Any number × 1 = the number itself.",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-2",
+          "number": 2,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "3 + 8 = 8 + 3 is called the ..... property.",
+          "points": 1,
+          "explanation": "Changing the order of the numbers does not change the sum: the commutative property.",
+          "options": [
+            "commutative",
+            "associative",
+            "distributive",
+            "additive identity"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-3",
+          "number": 3,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "A square with a side S has a perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 4 equal sides = S × 4.",
+          "options": [
+            "S × 2",
+            "S + S",
+            "S × 4",
+            "S × S"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-4",
+          "number": 4,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "Bar model: the whole is 15,000, one part is 7,300, and the other part is b. The value of b = .....",
+          "points": 1,
+          "explanation": "b = 15,000 - 7,300 = 7,700.",
+          "options": [
+            "22,300",
+            "7,800",
+            "8,700",
+            "7,700"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov06-5",
+          "number": 5,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "140 = ..... tens.",
+          "points": 1,
+          "explanation": "140 ÷ 10 = 14.",
+          "options": [
+            "14",
+            "140",
+            "1,400",
+            "70"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-6",
+          "number": 6,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "The remainder of 39 ÷ 6 is .....",
+          "points": 1,
+          "explanation": "39 = 6 × 6 + 3, so the remainder is 3.",
+          "options": [
+            "0",
+            "1",
+            "3",
+            "2"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-7",
+          "number": 7,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "The greatest common factor (GCF) of 14 and 21 is .....",
+          "points": 1,
+          "explanation": "Factors of 14: 1, 2, 7, 14. Factors of 21: 1, 3, 7, 21. The greatest common one is 7.",
+          "options": [
+            "21",
+            "7",
+            "42",
+            "63"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-8",
+          "number": 8,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "Which of these numbers is greater than 625,132?",
+          "points": 1,
+          "explanation": "635,132 is greater because its ten thousands digit 3 is greater than 2.",
+          "options": [
+            "589,876",
+            "625,039",
+            "635,132",
+            "98,798"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-9",
+          "number": 9,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "40,000 g = ..... kg.",
+          "points": 1,
+          "explanation": "40,000 ÷ 1,000 = 40 kg.",
+          "options": [
+            "40",
+            "4",
+            "400",
+            "4,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-10",
+          "number": 10,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "13 + 9 + 7 + 11 = ..... using the commutative and associative properties",
+          "points": 1,
+          "explanation": "11 + 9 + 7 + 13 = (11 + 9) + (7 + 13) = 20 + 20 = 40.",
+          "options": [
+            "30",
+            "40",
+            "50",
+            "49"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-11",
+          "number": 11,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "A fish tank holds 90 liters, and 30,000 milliliters of water were poured in. How many liters must be added to fill it?",
+          "points": 1,
+          "explanation": "30,000 ml = 30 liters, and 90 - 30 = 60 liters.",
+          "options": [
+            "30 liters",
+            "90 liters",
+            "60 liters",
+            "29,910 liters"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-12",
+          "number": 12,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "Omar saved 15 pounds, and his brother Yousef saved 3 times that amount. What Yousef saved = .....",
+          "points": 1,
+          "explanation": "15 × 3 = 45 pounds.",
+          "options": [
+            "45 pounds",
+            "18 pounds",
+            "5 pounds",
+            "60 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-13",
+          "number": 13,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "24 - 10 + 15 ÷ 3 = .....",
+          "points": 1,
+          "explanation": "Divide first: 15 ÷ 3 = 5. Then 24 - 10 + 5 = 14 + 5 = 19.",
+          "options": [
+            "9",
+            "12",
+            "35",
+            "19"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov06-14",
+          "number": 14,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "The time from 3:15 to 9:25 is .....",
+          "points": 1,
+          "explanation": "9:25 - 3:15 = 6:10, which is 6 hours and 10 minutes.",
+          "options": [
+            "6 hours and 10 minutes",
+            "5 hours and 50 minutes",
+            "6 hours and 40 minutes",
+            "12 hours and 40 minutes"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-15",
+          "number": 15,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "A rectangle is 8 cm long and 6 cm wide. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 2 × (8 + 6) = 28 cm.",
+          "options": [
+            "48 cm",
+            "14 cm",
+            "28 cm",
+            "28 cm²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-16",
+          "number": 16,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "The area of the same rectangle (8 cm × 6 cm) = .....",
+          "points": 1,
+          "explanation": "Area = 8 × 6 = 48 cm².",
+          "options": [
+            "28 cm²",
+            "48 cm²",
+            "14 cm²",
+            "48 cm"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-17",
+          "number": 17,
+          "governorate": "Alexandria (Montaza 2) 2026",
+          "question": "The number: one million six hundred thousand two hundred ninety-nine, in standard form, is .....",
+          "points": 1,
+          "explanation": "1,000,000 + 600,000 + 299 = 1,600,299.",
+          "options": [
+            "1,600,209",
+            "1,060,299",
+            "16,000,299",
+            "1,600,299"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov07",
+      "title": "Menoufia Governorate Test: Berket El-Sab",
+      "subtitle": "El Moasser exam, pp. 276 and 277",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov07-1",
+          "number": 1,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "A rectangle has a length L and a width W, so its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = (length + width) × 2.",
+          "options": [
+            "(L + W) × 2",
+            "(2 × L) + W",
+            "L - W",
+            "L × W"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-2",
+          "number": 2,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "(5 × 7) × 6 = 5 × (7 × 6) is called the ..... property.",
+          "points": 1,
+          "explanation": "Changing how the factors are grouped does not change the product: the associative property.",
+          "options": [
+            "associative",
+            "commutative",
+            "distributive",
+            "multiplicative identity"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-3",
+          "number": 3,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "If 40 = a × 5, then the value of a is .....",
+          "points": 1,
+          "explanation": "a = 40 ÷ 5 = 8.",
+          "options": [
+            "5",
+            "40",
+            "8",
+            "45"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-4",
+          "number": 4,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "450 grams and 4 kilograms = ..... grams.",
+          "points": 1,
+          "explanation": "4 kg = 4,000 g, and 4,000 + 450 = 4,450.",
+          "options": [
+            "1,450",
+            "4,450",
+            "3,550",
+            "4,405"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-5",
+          "number": 5,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "5,991 rounded to the nearest hundred is .....",
+          "points": 1,
+          "explanation": "The tens digit is 9, so we round up: 6,000.",
+          "options": [
+            "5,100",
+            "5,900",
+            "5,000",
+            "6,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov07-6",
+          "number": 6,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "The value of the digit 8 in 758,621,943 is .....",
+          "points": 1,
+          "explanation": "The digit 8 is in the millions place: 8,000,000.",
+          "options": [
+            "8,000,000",
+            "800,000",
+            "80,000,000",
+            "80,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-7",
+          "number": 7,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "Which of these is NOT a multiple of 5?",
+          "points": 1,
+          "explanation": "12 does not end in 0 or 5.",
+          "options": [
+            "55",
+            "12",
+            "30",
+            "15"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-8",
+          "number": 8,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "If 320 ÷ 4 = 80, then the dividend is .....",
+          "points": 1,
+          "explanation": "The dividend is the number being divided: 320.",
+          "options": [
+            "80",
+            "4",
+            "320",
+            "0"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-9",
+          "number": 9,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "2 hours and 35 minutes = ..... minutes.",
+          "points": 1,
+          "explanation": "2 hours = 120 minutes, and 120 + 35 = 155.",
+          "options": [
+            "155",
+            "120",
+            "150",
+            "180"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-10",
+          "number": 10,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "99 - 10 × 9 + 1 = .....",
+          "points": 1,
+          "explanation": "Multiply first: 99 - 90 + 1 = 9 + 1 = 10.",
+          "options": [
+            "9",
+            "100",
+            "802",
+            "10"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov07-11",
+          "number": 11,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "The numbers 25,682, 364,000, 26,450 in ascending order are .....",
+          "points": 1,
+          "explanation": "The least is 25,682, then 26,450, then 364,000.",
+          "options": [
+            "364,000 ، 26,450 ، 25,682",
+            "25,682 ، 26,450 ، 364,000",
+            "26,450 ، 25,682 ، 364,000",
+            "25,682 ، 364,000 ، 26,450"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-12",
+          "number": 12,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "The greatest common factor (GCF) of 9 and 12 is .....",
+          "points": 1,
+          "explanation": "Factors of 9: 1, 3, 9. Factors of 12: 1, 2, 3, 4, 6, 12. The greatest common one is 3.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "6"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-13",
+          "number": 13,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "Salma bought a shirt for 130 pounds and shoes for 190 pounds. What Salma paid = .....",
+          "points": 1,
+          "explanation": "130 + 190 = 320 pounds.",
+          "options": [
+            "320 pounds",
+            "60 pounds",
+            "310 pounds",
+            "420 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-14",
+          "number": 14,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "The perimeter of the shape = ..... cm.",
+          "points": 1,
+          "explanation": "The sides: 2 + 2 + 4 + 1 + 6 + 3 = 18 cm (the bottom side = 4 + 2 = 6).",
+          "options": [
+            "16 cm",
+            "18 cm",
+            "12 cm",
+            "20 cm"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-15",
+          "number": 15,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "Mohamed wants to share 320 books in a library equally among 8 boxes. The number of books in each box = .....",
+          "points": 1,
+          "explanation": "320 ÷ 8 = 40.",
+          "options": [
+            "400",
+            "4",
+            "40",
+            "312"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-16",
+          "number": 16,
+          "governorate": "Menoufia (Berket El-Sab) 2026",
+          "question": "Hend saves 45 pounds a month. What she saves in 5 months = .....",
+          "points": 1,
+          "explanation": "45 × 5 = 225.",
+          "options": [
+            "225 pounds",
+            "50 pounds",
+            "250 pounds",
+            "200 pounds"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov08",
+      "title": "Dakahlia Governorate Test: Mit Ghamr",
+      "subtitle": "El Moasser exam, pp. 278 and 279",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov08-1",
+          "number": 1,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "A square with a side of 7 cm has an area = ..... cm².",
+          "points": 1,
+          "explanation": "Area = 7 × 7 = 49 cm².",
+          "options": [
+            "49",
+            "14",
+            "28",
+            "21"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-2",
+          "number": 2,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "5 liters and 450 ml = ..... ml.",
+          "points": 1,
+          "explanation": "5 liters = 5,000 ml, and 5,000 + 450 = 5,450.",
+          "options": [
+            "5,250",
+            "5,450",
+            "5,050",
+            "55,500"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-3",
+          "number": 3,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "19 hundreds = ..... tens.",
+          "points": 1,
+          "explanation": "19 hundreds = 1,900 = 190 tens.",
+          "options": [
+            "19",
+            "1,090",
+            "190",
+            "1,900"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-4",
+          "number": 4,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "If 56 ÷ 7 = 8, then the dividend is .....",
+          "points": 1,
+          "explanation": "The dividend is the number being divided: 56.",
+          "options": [
+            "7",
+            "8",
+            "15",
+            "56"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov08-5",
+          "number": 5,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "In the equation 6,050 = p + 4,000, the value of p is .....",
+          "points": 1,
+          "explanation": "p = 6,050 - 4,000 = 2,050.",
+          "options": [
+            "2,050",
+            "1,050",
+            "8,050",
+            "650"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-6",
+          "number": 6,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "718,251 rounded to the nearest hundred thousand is .....",
+          "points": 1,
+          "explanation": "The ten thousands digit 1 is less than 5, so we round down: 700,000.",
+          "options": [
+            "720,000",
+            "700,000",
+            "800,000",
+            "718,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-7",
+          "number": 7,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "The standard form of the number: 35 million, 125 thousand and 430 is .....",
+          "points": 1,
+          "explanation": "35,000,000 + 125,000 + 430 = 35,125,430.",
+          "options": [
+            "43,012,535",
+            "35,125",
+            "35,125,430",
+            "125,430"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-8",
+          "number": 8,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "45 kg = ..... g.",
+          "points": 1,
+          "explanation": "45 × 1,000 = 45,000 g.",
+          "options": [
+            "45",
+            "450",
+            "4,500",
+            "45,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov08-9",
+          "number": 9,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "The number 18 equals 3 times the number .....",
+          "points": 1,
+          "explanation": "18 ÷ 3 = 6.",
+          "options": [
+            "6",
+            "54",
+            "31",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-10",
+          "number": 10,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "The greatest common factor (GCF) of 8 and 16 is .....",
+          "points": 1,
+          "explanation": "Factors of 8: 1, 2, 4, 8, all of them factors of 16. The greatest is 8.",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "16"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-11",
+          "number": 11,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "If one book costs 300 pounds, what is the price of 7 books of the same kind?",
+          "points": 1,
+          "explanation": "300 × 7 = 2,100 pounds.",
+          "options": [
+            "300 pounds",
+            "2,100 pounds",
+            "700 pounds",
+            "2,700 pounds"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-12",
+          "number": 12,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "Mohamed started work at 9:35 AM and finished at 10:45 AM. The time he spent working = .....",
+          "points": 1,
+          "explanation": "10:45 - 9:35 = 1:10, which is 1 hour and 10 minutes.",
+          "options": [
+            "1 hour and 10 minutes",
+            "1 hour and 5 minutes",
+            "2 hours and 10 minutes",
+            "50 minutes"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-13",
+          "number": 13,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "One group of ants has 3,652 ants, and another has 2,751 ants. The total number of ants = .....",
+          "points": 1,
+          "explanation": "3,652 + 2,751 = 6,403.",
+          "options": [
+            "6,303 ants",
+            "5,403 ants",
+            "6,413 ants",
+            "6,403 ants"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov08-14",
+          "number": 14,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "A rug is a rectangle 6 meters long and 3 meters wide. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 2 × (6 + 3) = 18 m.",
+          "options": [
+            "9 m",
+            "18 m",
+            "12 m",
+            "36 m"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-15",
+          "number": 15,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "Order from least to greatest: 305,115, 99,900, 305,298, 200,000, 145,315. The correct order is .....",
+          "points": 1,
+          "explanation": "The least is 99,900, then 145,315, then 200,000, then 305,115, then 305,298.",
+          "options": [
+            "99,900 ، 145,315 ، 305,115 ، 305,298 ، 200,000",
+            "145,315 ، 99,900 ، 200,000 ، 305,115 ، 305,298",
+            "99,900 ، 145,315 ، 200,000 ، 305,115 ، 305,298",
+            "305,298 ، 305,115 ، 200,000 ، 145,315 ، 99,900"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-16",
+          "number": 16,
+          "governorate": "Dakahlia (Mit Ghamr) 2026",
+          "question": "The multiples of 8 that are less than 25 are .....",
+          "points": 1,
+          "explanation": "0 × 8 = 0, 1 × 8 = 8, 2 × 8 = 16, 3 × 8 = 24.",
+          "options": [
+            "0 ، 8 ، 16 ، 24",
+            "8 ، 16 ، 24",
+            "0 ، 8 ، 16",
+            "8 ، 16 ، 24 ، 32"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov09",
+      "title": "Damietta Governorate Test: Kafr Saad",
+      "subtitle": "El Moasser exam, pp. 279 and 280",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov09-1",
+          "number": 1,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "The value of the digit 2 in the hundred thousands place is .....",
+          "points": 1,
+          "explanation": "Hundred thousands place: 2 × 100,000 = 200,000.",
+          "options": [
+            "20",
+            "200,000",
+            "200",
+            "20,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-2",
+          "number": 2,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "The best unit for measuring the length of the Nile River is the .....",
+          "points": 1,
+          "explanation": "Very long distances are measured in kilometers.",
+          "options": [
+            "kilometer",
+            "meter",
+            "centimeter",
+            "millimeter"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-3",
+          "number": 3,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "A square with a side S has an area = .....",
+          "points": 1,
+          "explanation": "Area of a square = side × itself = S × S.",
+          "options": [
+            "S × 4",
+            "S + S",
+            "S × S",
+            "S × 2"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-4",
+          "number": 4,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "The number ..... is a common multiple of 4 and 5.",
+          "points": 1,
+          "explanation": "20 = 4 × 5, a multiple of both.",
+          "options": [
+            "1",
+            "9",
+            "50",
+            "20"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov09-5",
+          "number": 5,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "8,000 grams = 7 kilograms + .....",
+          "points": 1,
+          "explanation": "7 kg = 7,000 g, and 8,000 - 7,000 = 1,000 g.",
+          "options": [
+            "1,000 grams",
+            "1,000 kilograms",
+            "10 kilograms",
+            "1 gram"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-6",
+          "number": 6,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "9 ÷ 3 + 2 = .....",
+          "points": 1,
+          "explanation": "Divide first: 9 ÷ 3 = 3, then 3 + 2 = 5.",
+          "options": [
+            "14",
+            "5",
+            "9",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-7",
+          "number": 7,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "40 × 40 = .....",
+          "points": 1,
+          "explanation": "4 × 4 = 16 with two zeros: 1,600.",
+          "options": [
+            "800",
+            "160",
+            "1,600",
+            "80"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-8",
+          "number": 8,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "5 times the number 9 equals .....",
+          "points": 1,
+          "explanation": "5 × 9 = 45.",
+          "options": [
+            "4",
+            "9",
+            "14",
+            "45"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov09-9",
+          "number": 9,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "The number 5,632 ≈ 5,630 to the nearest .....",
+          "points": 1,
+          "explanation": "The ones digit 2 is less than 5, so we round to the nearest ten: 5,630.",
+          "options": [
+            "10",
+            "100",
+            "1,000",
+            "10,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-10",
+          "number": 10,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "Using the rectangle area model: 57 × 6 = .....",
+          "points": 1,
+          "explanation": "50 × 6 = 300, 7 × 6 = 42, and 300 + 42 = 342.",
+          "options": [
+            "300",
+            "342",
+            "42",
+            "392"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-11",
+          "number": 11,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "The greatest common factor (GCF) of 9 and 12 is .....",
+          "points": 1,
+          "explanation": "Factors of 9: 1, 3, 9. Factors of 12: 1, 2, 3, 4, 6, 12. The greatest common one is 3.",
+          "options": [
+            "1",
+            "6",
+            "3",
+            "36"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-12",
+          "number": 12,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "Bar model: the whole is 8,456, one part is 2,400, and the other part is x. The value of x = .....",
+          "points": 1,
+          "explanation": "x = 8,456 - 2,400 = 6,056.",
+          "options": [
+            "8,456",
+            "2,400",
+            "10,856",
+            "6,056"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov09-13",
+          "number": 13,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "The worker ants left the colony at 7:30 AM and returned at 9:15 AM. The time they spent = .....",
+          "points": 1,
+          "explanation": "9:15 - 7:30 = 1:45, which is 1 hour and 45 minutes.",
+          "options": [
+            "45 minutes",
+            "1 hour and 45 minutes",
+            "2 hours and 45 minutes",
+            "1 hour and 15 minutes"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-14",
+          "number": 14,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "Order from least to greatest: 16,320, 13,306, 16,230, 12,360, 13,062, 12,630. The correct order is .....",
+          "points": 1,
+          "explanation": "Compare place by place from the left: 12,360, then 12,630, then 13,062, then 13,306, then 16,230, then 16,320.",
+          "options": [
+            "12,360 ، 12,630 ، 13,062 ، 13,306 ، 16,230 ، 16,320",
+            "12,630 ، 12,360 ، 13,062 ، 13,306 ، 16,230 ، 16,320",
+            "12,360 ، 12,630 ، 13,306 ، 13,062 ، 16,230 ، 16,320",
+            "16,320 ، 16,230 ، 13,306 ، 13,062 ، 12,630 ، 12,360"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-15",
+          "number": 15,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "A train has 798 passenger seats in 7 cars, each car with the same number of seats. The number of seats in each car = .....",
+          "points": 1,
+          "explanation": "798 ÷ 7 = 114.",
+          "options": [
+            "111",
+            "140",
+            "114",
+            "98"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-16",
+          "number": 16,
+          "governorate": "Damietta (Kafr Saad) 2026",
+          "question": "A rectangle has an area of 24 m² and a length of 8 m. The unknown side b and the perimeter are .....",
+          "points": 1,
+          "explanation": "b = 24 ÷ 8 = 3 m. Perimeter = (8 + 3) × 2 = 22 m.",
+          "options": [
+            "b = 4 m, and the perimeter is 24 m",
+            "b = 3 m, and the perimeter is 22 m",
+            "b = 3 m, and the perimeter is 11 m",
+            "b = 6 m, and the perimeter is 28 m"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov10",
+      "title": "Kafr El-Sheikh Governorate Test: West Kafr El-Sheikh",
+      "subtitle": "El Moasser exam, p. 281",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov10-1",
+          "number": 1,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "250 ÷ 5 = .....",
+          "points": 1,
+          "explanation": "250 ÷ 5 = 50.",
+          "options": [
+            "5",
+            "245",
+            "50",
+            "500"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-2",
+          "number": 2,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "If 400 = a + 128, then the value of a = .....",
+          "points": 1,
+          "explanation": "a = 400 - 128 = 272.",
+          "options": [
+            "226",
+            "225",
+            "277",
+            "272"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-3",
+          "number": 3,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "The numbers 4, 8 and 12 are all multiples of the number .....",
+          "points": 1,
+          "explanation": "4 = 4 × 1, 8 = 4 × 2, 12 = 4 × 3, so all of them are multiples of 4.",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-4",
+          "number": 4,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "(4 × 5) × 3 = 4 × (..... × 3). The missing number is .....",
+          "points": 1,
+          "explanation": "Associative property: the same factors grouped differently, so the missing number is 5.",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "20"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov10-5",
+          "number": 5,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "6 + 15 ÷ 3 + 2 = .....",
+          "points": 1,
+          "explanation": "Divide first: 15 ÷ 3 = 5, then 6 + 5 + 2 = 13.",
+          "options": [
+            "9",
+            "11",
+            "13",
+            "15"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-6",
+          "number": 6,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "50 × 50 = .....",
+          "points": 1,
+          "explanation": "5 × 5 = 25 with two zeros: 2,500.",
+          "options": [
+            "250",
+            "100",
+            "25",
+            "2,500"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-7",
+          "number": 7,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "A square has a perimeter of 12 cm, so its side = ..... cm.",
+          "points": 1,
+          "explanation": "12 ÷ 4 = 3 cm.",
+          "options": [
+            "3",
+            "7",
+            "10",
+            "11"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-8",
+          "number": 8,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "3 minutes and 20 seconds = ..... seconds.",
+          "points": 1,
+          "explanation": "3 minutes = 180 seconds, and 180 + 20 = 200.",
+          "options": [
+            "20",
+            "200",
+            "202",
+            "2,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov10-9",
+          "number": 9,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "The place value of the digit 8 in 8,147,369 is .....",
+          "points": 1,
+          "explanation": "The digit 8 is in the millions place.",
+          "options": [
+            "thousands",
+            "ten thousands",
+            "millions",
+            "ten millions"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-10",
+          "number": 10,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "Using the rectangle area model: 36 × 7 = .....",
+          "points": 1,
+          "explanation": "30 × 7 = 210, 6 × 7 = 42, and 210 + 42 = 252.",
+          "options": [
+            "210",
+            "42",
+            "245",
+            "252"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-11",
+          "number": 11,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "A rectangle is 9 cm long and 5 cm wide. Its perimeter and area are .....",
+          "points": 1,
+          "explanation": "Perimeter = (9 + 5) × 2 = 28 cm. Area = 9 × 5 = 45 cm².",
+          "options": [
+            "perimeter 28 cm, area 45 cm²",
+            "perimeter 45 cm, area 28 cm²",
+            "perimeter 14 cm, area 45 cm²",
+            "perimeter 28 cm, area 40 cm²"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-12",
+          "number": 12,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "Two pieces of cloth: the first is 45 meters long and the second is 3,500 cm. The difference between their lengths = .....",
+          "points": 1,
+          "explanation": "45 m = 4,500 cm, and 4,500 - 3,500 = 1,000 cm.",
+          "options": [
+            "3,455 cm",
+            "1,000 cm",
+            "100 cm",
+            "10 cm"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov10-13",
+          "number": 13,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "Using the addition properties: 67 + 25 + 33 = .....",
+          "points": 1,
+          "explanation": "67 + 33 = 100, then 100 + 25 = 125.",
+          "options": [
+            "115",
+            "135",
+            "125",
+            "100"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-14",
+          "number": 14,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "The greatest common factor (GCF) of 6 and 18 is .....",
+          "points": 1,
+          "explanation": "Factors of 6: 1, 2, 3, 6, all of them factors of 18. The greatest is 6.",
+          "options": [
+            "3",
+            "2",
+            "18",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-15",
+          "number": 15,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "Hoda sold 6 paintings at 275 pounds each. The price of all the paintings = .....",
+          "points": 1,
+          "explanation": "275 × 6 = 1,650 pounds.",
+          "options": [
+            "1,650 pounds",
+            "1,500 pounds",
+            "1,620 pounds",
+            "1,725 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-16",
+          "number": 16,
+          "governorate": "Kafr El-Sheikh (West) 2026",
+          "question": "The number 4,520,600 in word form is .....",
+          "points": 1,
+          "explanation": "4,520,600 = 4 million + 520 thousand + 600.",
+          "options": [
+            "four million five hundred twenty thousand six",
+            "four million five hundred twenty thousand six hundred",
+            "four million five hundred two thousand six hundred",
+            "forty million five hundred twenty thousand six hundred"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov11",
+      "title": "Sharqia Governorate Test: Qanayat",
+      "subtitle": "El Moasser exam, pp. 282 and 283",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov11-1",
+          "number": 1,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "One million is the smallest number made of ..... digits.",
+          "points": 1,
+          "explanation": "1,000,000 has 7 digits.",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "6"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-2",
+          "number": 2,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "The additive identity is .....",
+          "points": 1,
+          "explanation": "Any number + 0 = the number itself.",
+          "options": [
+            "1",
+            "10",
+            "1,000",
+            "0"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov11-3",
+          "number": 3,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "6 liters + 75 ml = ..... ml.",
+          "points": 1,
+          "explanation": "6 liters = 6,000 ml, and 6,000 + 75 = 6,075.",
+          "options": [
+            "6,075",
+            "675",
+            "6,750",
+            "6,705"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov11-4",
+          "number": 4,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "30 × 40 = .....",
+          "points": 1,
+          "explanation": "3 × 4 = 12 with two zeros: 1,200.",
+          "options": [
+            "120",
+            "1,200",
+            "34",
+            "12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-5",
+          "number": 5,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "11 - 2 × 3 = .....",
+          "points": 1,
+          "explanation": "Multiply first: 11 - 6 = 5.",
+          "options": [
+            "27",
+            "16",
+            "5",
+            "17"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-6",
+          "number": 6,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "The number 24 equals 3 times the number .....",
+          "points": 1,
+          "explanation": "24 ÷ 3 = 8.",
+          "options": [
+            "6",
+            "7",
+            "9",
+            "8"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov11-7",
+          "number": 7,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "A prime number whose two factors add up to 8 is .....",
+          "points": 1,
+          "explanation": "The factors of 7 are 1 and 7, and 1 + 7 = 8.",
+          "options": [
+            "5",
+            "7",
+            "11",
+            "15"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-8",
+          "number": 8,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "2 and a half days = ..... hours.",
+          "points": 1,
+          "explanation": "2 × 24 + 12 = 48 + 12 = 60 hours.",
+          "options": [
+            "18",
+            "36",
+            "60",
+            "50"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-9",
+          "number": 9,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "A rectangle is 6 cm long and 4 cm wide, so its area = .....",
+          "points": 1,
+          "explanation": "Area = 6 × 4 = 24 cm².",
+          "options": [
+            "24 cm²",
+            "10 cm²",
+            "20 cm²",
+            "48 cm²"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov11-10",
+          "number": 10,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "Bar model: the whole is 8,745, one part is 5,320, and the other part is d. The value of d = .....",
+          "points": 1,
+          "explanation": "d = 8,745 - 5,320 = 3,425.",
+          "options": [
+            "14,065",
+            "3,425",
+            "3,320",
+            "3,525"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-11",
+          "number": 11,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "The greatest common factor (GCF) of 9 and 15 is .....",
+          "points": 1,
+          "explanation": "Factors of 9: 1, 3, 9. Factors of 15: 1, 3, 5, 15. The greatest common one is 3.",
+          "options": [
+            "9",
+            "15",
+            "3",
+            "45"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-12",
+          "number": 12,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "A book fair has 360 books placed equally on 9 shelves. The number of books on each shelf = .....",
+          "points": 1,
+          "explanation": "360 ÷ 9 = 40 books.",
+          "options": [
+            "45",
+            "36",
+            "400",
+            "40"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov11-13",
+          "number": 13,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "The number 50,231 in expanded form is .....",
+          "points": 1,
+          "explanation": "50,231 = 50,000 + 200 + 30 + 1.",
+          "options": [
+            "50,000 + 200 + 30 + 1",
+            "50,000 + 2,000 + 30 + 1",
+            "5,000 + 200 + 30 + 1",
+            "50,000 + 200 + 300 + 1"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov11-14",
+          "number": 14,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "Using the commutative and associative properties: 2 × 9 × 5 = .....",
+          "points": 1,
+          "explanation": "(2 × 5) × 9 = 10 × 9 = 90.",
+          "options": [
+            "45",
+            "90",
+            "19",
+            "95"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-15",
+          "number": 15,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "A square piece of land has a side of 9 meters. Its area = .....",
+          "points": 1,
+          "explanation": "Area = 9 × 9 = 81 m².",
+          "options": [
+            "18 m²",
+            "36 m²",
+            "81 m²",
+            "729 m²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-16",
+          "number": 16,
+          "governorate": "Sharqia (Qanayat) 2026",
+          "question": "A box has a mass of 7 kg and 35 g. Its mass in grams = .....",
+          "points": 1,
+          "explanation": "7 kg = 7,000 g, and 7,000 + 35 = 7,035.",
+          "options": [
+            "735 g",
+            "7,350 g",
+            "70,035 g",
+            "7,035 g"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov12",
+      "title": "Ismailia Governorate Test",
+      "subtitle": "El Moasser exam, pp. 283 and 284",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov12-1",
+          "number": 1,
+          "governorate": "Ismailia 2026",
+          "question": "The place value of the digit 4 in 5,174,265 is .....",
+          "points": 1,
+          "explanation": "The digit 4 is in the thousands place.",
+          "options": [
+            "thousands",
+            "hundreds",
+            "ten thousands",
+            "ten millions"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-2",
+          "number": 2,
+          "governorate": "Ismailia 2026",
+          "question": "2 × 10 - 4 ÷ 4 = .....",
+          "points": 1,
+          "explanation": "Multiply and divide first: 20 - 1 = 19.",
+          "options": [
+            "4",
+            "19",
+            "8",
+            "16"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-3",
+          "number": 3,
+          "governorate": "Ismailia 2026",
+          "question": "654,000 = ..... hundreds.",
+          "points": 1,
+          "explanation": "654,000 ÷ 100 = 6,540.",
+          "options": [
+            "65,400",
+            "654",
+            "6,540",
+            "354"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-4",
+          "number": 4,
+          "governorate": "Ismailia 2026",
+          "question": "3,540 decimeters ..... 342 meters (choose the correct relation)",
+          "points": 1,
+          "explanation": "3,540 dm = 354 m, and 354 is greater than 342.",
+          "options": [
+            "less than",
+            "equal to",
+            "none of these",
+            "greater than"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov12-5",
+          "number": 5,
+          "governorate": "Ismailia 2026",
+          "question": "The estimated sum of 235 + 274 is .....",
+          "points": 1,
+          "explanation": "235 ≈ 200 and 274 ≈ 300, and 200 + 300 = 500.",
+          "options": [
+            "500",
+            "400",
+            "100",
+            "300"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-6",
+          "number": 6,
+          "governorate": "Ismailia 2026",
+          "question": "..... tons = 7,000 kilograms.",
+          "points": 1,
+          "explanation": "One ton = 1,000 kg, and 7,000 ÷ 1,000 = 7.",
+          "options": [
+            "14",
+            "7",
+            "700",
+            "70"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-7",
+          "number": 7,
+          "governorate": "Ismailia 2026",
+          "question": "Which of these numbers is a multiple of 6?",
+          "points": 1,
+          "explanation": "42 = 6 × 7.",
+          "options": [
+            "17",
+            "25",
+            "42",
+            "3"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-8",
+          "number": 8,
+          "governorate": "Ismailia 2026",
+          "question": "The number that gives 2,100 when multiplied by 10 is .....",
+          "points": 1,
+          "explanation": "2,100 ÷ 10 = 210.",
+          "options": [
+            "2,000",
+            "21",
+            "20",
+            "210"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov12-9",
+          "number": 9,
+          "governorate": "Ismailia 2026",
+          "question": "In the division 285 ÷ 7, the quotient is 40 and the remainder is .....",
+          "points": 1,
+          "explanation": "285 = 7 × 40 + 5, so the remainder is 5.",
+          "options": [
+            "5",
+            "4",
+            "3",
+            "2"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-10",
+          "number": 10,
+          "governorate": "Ismailia 2026",
+          "question": "The greatest common factor (GCF) of 8 and 26 is .....",
+          "points": 1,
+          "explanation": "Factors of 8: 1, 2, 4, 8. Factors of 26: 1, 2, 13, 26. The greatest common one is 2.",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "13"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-11",
+          "number": 11,
+          "governorate": "Ismailia 2026",
+          "question": "Zeina bought a 56-meter cloth and wants to cut it into 7 equal pieces. The length of each piece = .....",
+          "points": 1,
+          "explanation": "56 ÷ 7 = 8 meters.",
+          "options": [
+            "7 meters",
+            "9 meters",
+            "8 meters",
+            "49 meters"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-12",
+          "number": 12,
+          "governorate": "Ismailia 2026",
+          "question": "5 tons and 43 kg = ..... kg.",
+          "points": 1,
+          "explanation": "5 tons = 5,000 kg, and 5,000 + 43 = 5,043.",
+          "options": [
+            "543",
+            "5,430",
+            "48",
+            "5,043"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov12-13",
+          "number": 13,
+          "governorate": "Ismailia 2026",
+          "question": "Khaled bought 20 books at 40 pounds each. The total he paid = .....",
+          "points": 1,
+          "explanation": "20 × 40 = 800 pounds.",
+          "options": [
+            "800 pounds",
+            "80 pounds",
+            "8,000 pounds",
+            "60 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-14",
+          "number": 14,
+          "governorate": "Ismailia 2026",
+          "question": "The perimeter of a rectangle 7 cm long and 3 cm wide = .....",
+          "points": 1,
+          "explanation": "Perimeter = (7 + 3) × 2 = 20 cm.",
+          "options": [
+            "10 cm",
+            "20 cm",
+            "21 cm",
+            "40 cm"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-15",
+          "number": 15,
+          "governorate": "Ismailia 2026",
+          "question": "4 minutes and 34 seconds = ..... seconds.",
+          "points": 1,
+          "explanation": "4 × 60 = 240, and 240 + 34 = 274.",
+          "options": [
+            "240",
+            "38",
+            "274",
+            "434"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-16",
+          "number": 16,
+          "governorate": "Ismailia 2026",
+          "question": "If a × 3 = 36, then the value of a = .....",
+          "points": 1,
+          "explanation": "a = 36 ÷ 3 = 12.",
+          "options": [
+            "3",
+            "39",
+            "108",
+            "12"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov13",
+      "title": "Port Said Governorate Test: North",
+      "subtitle": "El Moasser exam, pp. 284 and 285",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov13-1",
+          "number": 1,
+          "governorate": "Port Said (North) 2026",
+          "question": "123 + 0 = 123 is called the ..... property.",
+          "points": 1,
+          "explanation": "Adding zero does not change the number: the additive identity.",
+          "options": [
+            "commutative",
+            "additive identity",
+            "distributive",
+            "associative"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-2",
+          "number": 2,
+          "governorate": "Port Said (North) 2026",
+          "question": "361,934 ≈ ..... (to the nearest ten thousand)",
+          "points": 1,
+          "explanation": "The thousands digit 1 is less than 5, so we round down: 360,000.",
+          "options": [
+            "362,000",
+            "400,000",
+            "360,000",
+            "370,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-3",
+          "number": 3,
+          "governorate": "Port Said (North) 2026",
+          "question": "A common multiple of 2 and 7 is .....",
+          "points": 1,
+          "explanation": "14 = 2 × 7, a multiple of both.",
+          "options": [
+            "14",
+            "2",
+            "9",
+            "1"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov13-4",
+          "number": 4,
+          "governorate": "Port Said (North) 2026",
+          "question": "7 kilograms - 3,500 grams = ..... grams.",
+          "points": 1,
+          "explanation": "7 kg = 7,000 g, and 7,000 - 3,500 = 3,500.",
+          "options": [
+            "2,500",
+            "3,500",
+            "4,000",
+            "4,500"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-5",
+          "number": 5,
+          "governorate": "Port Said (North) 2026",
+          "question": "A square has a perimeter of 12 cm, so its side = ..... cm.",
+          "points": 1,
+          "explanation": "12 ÷ 4 = 3 cm.",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "6"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-6",
+          "number": 6,
+          "governorate": "Port Said (North) 2026",
+          "question": "From the rectangle area model: the unknown number = .....",
+          "points": 1,
+          "explanation": "40 × 4 = 160 (and 7 × 4 = 28).",
+          "options": [
+            "16",
+            "280",
+            "28",
+            "160"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov13-7",
+          "number": 7,
+          "governorate": "Port Said (North) 2026",
+          "question": "35 equals ..... times the number 7.",
+          "points": 1,
+          "explanation": "35 ÷ 7 = 5.",
+          "options": [
+            "3",
+            "5",
+            "7",
+            "9"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-8",
+          "number": 8,
+          "governorate": "Port Said (North) 2026",
+          "question": "The place value of the digit 3 in 53,102,889 is .....",
+          "points": 1,
+          "explanation": "The digit 3 is in the millions place.",
+          "options": [
+            "thousands",
+            "ten thousands",
+            "millions",
+            "ten millions"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-9",
+          "number": 9,
+          "governorate": "Port Said (North) 2026",
+          "question": "A rectangle has sides of 40 cm and 30 cm, so its perimeter = ..... cm.",
+          "points": 1,
+          "explanation": "Perimeter = (40 + 30) × 2 = 140 cm.",
+          "options": [
+            "140",
+            "120",
+            "70",
+            "700"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov13-10",
+          "number": 10,
+          "governorate": "Port Said (North) 2026",
+          "question": "An oil bottle holds 7 liters. Its capacity in milliliters = .....",
+          "points": 1,
+          "explanation": "7 × 1,000 = 7,000 ml.",
+          "options": [
+            "700 ml",
+            "70 ml",
+            "70,000 ml",
+            "7,000 ml"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov13-11",
+          "number": 11,
+          "governorate": "Port Said (North) 2026",
+          "question": "Order from least to greatest: 2,713,678, 2,456,120, 2,763,678. The correct order is .....",
+          "points": 1,
+          "explanation": "The least is 2,456,120, then 2,713,678, then 2,763,678.",
+          "options": [
+            "2,713,678 ، 2,456,120 ، 2,763,678",
+            "2,456,120 ، 2,713,678 ، 2,763,678",
+            "2,763,678 ، 2,713,678 ، 2,456,120",
+            "2,456,120 ، 2,763,678 ، 2,713,678"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-12",
+          "number": 12,
+          "governorate": "Port Said (North) 2026",
+          "question": "The number: 3 million, 906 thousand and 128 in standard form is .....",
+          "points": 1,
+          "explanation": "3,000,000 + 906,000 + 128 = 3,906,128.",
+          "options": [
+            "3,960,128",
+            "3,096,128",
+            "3,906,128",
+            "39,060,128"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-13",
+          "number": 13,
+          "governorate": "Port Said (North) 2026",
+          "question": "Bar model: the whole is C, and the two parts are 9,000 and 3,125. The value of C = .....",
+          "points": 1,
+          "explanation": "C = 9,000 + 3,125 = 12,125.",
+          "options": [
+            "5,875",
+            "12,000",
+            "13,125",
+            "12,125"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov13-14",
+          "number": 14,
+          "governorate": "Port Said (North) 2026",
+          "question": "A hotel has 525 rooms distributed equally on 5 floors. The number of rooms on each floor = .....",
+          "points": 1,
+          "explanation": "525 ÷ 5 = 105 rooms.",
+          "options": [
+            "105",
+            "15",
+            "100",
+            "125"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov13-15",
+          "number": 15,
+          "governorate": "Port Said (North) 2026",
+          "question": "Which is greater: the area of a 7 cm by 2 cm rectangle, or the area of a square with a side of 4 cm?",
+          "points": 1,
+          "explanation": "Rectangle: 7 × 2 = 14 cm². Square: 4 × 4 = 16 cm². 16 is greater than 14.",
+          "options": [
+            "the rectangle area (14 cm²)",
+            "the square area (16 cm²)",
+            "they are equal",
+            "the rectangle area is double the square area"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-16",
+          "number": 16,
+          "governorate": "Port Said (North) 2026",
+          "question": "The greatest common factor (GCF) of 10 and 25 is .....",
+          "points": 1,
+          "explanation": "Factors of 10: 1, 2, 5, 10. Factors of 25: 1, 5, 25. The greatest common one is 5.",
+          "options": [
+            "10",
+            "25",
+            "5",
+            "2"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov14",
+      "title": "Suez Governorate Test",
+      "subtitle": "El Moasser exam, p. 286",
+      "timeLimitMinutes": 20,
+      "totalPoints": 17,
+      "questions": [
+        {
+          "id": "cp-u9-gov14-1",
+          "number": 1,
+          "governorate": "Suez 2026",
+          "question": "3 × (4 × 2) = (3 × 4) × 2 is called the ..... property.",
+          "points": 1,
+          "explanation": "Changing the grouping of the factors does not change the product: the associative property.",
+          "options": [
+            "associative",
+            "commutative",
+            "distributive",
+            "multiplicative identity"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-2",
+          "number": 2,
+          "governorate": "Suez 2026",
+          "question": "6 kg = ..... g.",
+          "points": 1,
+          "explanation": "6 × 1,000 = 6,000 g.",
+          "options": [
+            "6",
+            "6,000",
+            "60",
+            "600"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-3",
+          "number": 3,
+          "governorate": "Suez 2026",
+          "question": "945 = 900 + 40 + .....",
+          "points": 1,
+          "explanation": "945 - 940 = 5.",
+          "options": [
+            "50",
+            "500",
+            "5",
+            "5,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-4",
+          "number": 4,
+          "governorate": "Suez 2026",
+          "question": "If 4 × m = 20, then the value of m = .....",
+          "points": 1,
+          "explanation": "m = 20 ÷ 4 = 5.",
+          "options": [
+            "6",
+            "3",
+            "7",
+            "5"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov14-5",
+          "number": 5,
+          "governorate": "Suez 2026",
+          "question": "One and a quarter hours = ..... minutes.",
+          "points": 1,
+          "explanation": "60 + 15 = 75 minutes.",
+          "options": [
+            "75",
+            "60",
+            "120",
+            "90"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-6",
+          "number": 6,
+          "governorate": "Suez 2026",
+          "question": "6,342 rounded to the nearest ten is .....",
+          "points": 1,
+          "explanation": "The ones digit 2 is less than 5, so we round down: 6,340.",
+          "options": [
+            "6,350",
+            "6,340",
+            "6,300",
+            "6,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-7",
+          "number": 7,
+          "governorate": "Suez 2026",
+          "question": "A square with a side of 6 cm has a perimeter = ..... cm.",
+          "points": 1,
+          "explanation": "Perimeter = 6 × 4 = 24 cm.",
+          "options": [
+            "36",
+            "12",
+            "24",
+            "18"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-8",
+          "number": 8,
+          "governorate": "Suez 2026",
+          "question": "160 ÷ 4 = .....",
+          "points": 1,
+          "explanation": "16 ÷ 4 = 4, with a zero: 40.",
+          "options": [
+            "4",
+            "20",
+            "400",
+            "40"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov14-9",
+          "number": 9,
+          "governorate": "Suez 2026",
+          "question": "5 times the number 3 equals .....",
+          "points": 1,
+          "explanation": "5 × 3 = 15.",
+          "options": [
+            "15",
+            "10",
+            "9",
+            "6"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-10",
+          "number": 10,
+          "governorate": "Suez 2026",
+          "question": "From the digits 4, 3, 9, 5, 6: the greatest and the smallest numbers are .....",
+          "points": 1,
+          "explanation": "Greatest: descending order 96,543. Smallest: ascending order 34,569.",
+          "options": [
+            "96,543 ، 34,596",
+            "96,543 ، 34,569",
+            "96,534 ، 34,569",
+            "69,543 ، 34,569"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-11",
+          "number": 11,
+          "governorate": "Suez 2026",
+          "question": "A square garden has a side of 5 meters. Its area = .....",
+          "points": 1,
+          "explanation": "Area = 5 × 5 = 25 m².",
+          "options": [
+            "10 m²",
+            "20 m²",
+            "25 m²",
+            "125 m²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-12",
+          "number": 12,
+          "governorate": "Suez 2026",
+          "question": "5,561 + 7,634 = .....",
+          "points": 1,
+          "explanation": "5,561 + 7,634 = 13,195.",
+          "options": [
+            "12,195",
+            "13,095",
+            "13,205",
+            "13,195"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov14-13",
+          "number": 13,
+          "governorate": "Suez 2026",
+          "question": "3 × 5 - 4 = .....",
+          "points": 1,
+          "explanation": "Multiply first: 15 - 4 = 11.",
+          "options": [
+            "11",
+            "1",
+            "9",
+            "19"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-14",
+          "number": 14,
+          "governorate": "Suez 2026",
+          "question": "All the factors of 15 are .....",
+          "points": 1,
+          "explanation": "15 = 1 × 15 = 3 × 5, so the factors are 1, 3, 5, 15.",
+          "options": [
+            "1 ، 5 ، 15",
+            "1 ، 3 ، 5 ، 15",
+            "3 ، 5 ، 15",
+            "1 ، 3 ، 5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-15",
+          "number": 15,
+          "governorate": "Suez 2026",
+          "question": "The perimeter of a rectangle 6 cm long and 3 cm wide = .....",
+          "points": 1,
+          "explanation": "Perimeter = (6 + 3) × 2 = 18 cm.",
+          "options": [
+            "9 cm",
+            "36 cm",
+            "18 cm",
+            "18 cm²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-16",
+          "number": 16,
+          "governorate": "Suez 2026",
+          "question": "In the number 5,689,432, the place value of the digit 6 and its value are .....",
+          "points": 1,
+          "explanation": "The digit 6 is in the hundred thousands place: 600,000.",
+          "options": [
+            "hundred thousands, 600,000",
+            "ten thousands, 60,000",
+            "millions, 6,000,000",
+            "hundreds, 600"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-17",
+          "number": 17,
+          "governorate": "Suez 2026",
+          "question": "A school has 20 classes, each with 30 pupils. The number of pupils in the school = .....",
+          "points": 1,
+          "explanation": "20 × 30 = 600 pupils.",
+          "options": [
+            "60 pupils",
+            "600 pupils",
+            "6,000 pupils",
+            "50 pupils"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov15",
+      "title": "Combined (Merge) Test",
+      "subtitle": "El Moasser exam, pp. 287 and 288",
+      "timeLimitMinutes": 20,
+      "totalPoints": 20,
+      "questions": [
+        {
+          "id": "cp-u9-gov15-1",
+          "number": 1,
+          "governorate": "Combined Test 2026",
+          "question": "Which of the following is a prime number?",
+          "points": 1,
+          "explanation": "11 is prime: its only factors are 1 and 11.",
+          "options": [
+            "1",
+            "10",
+            "11",
+            "50"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-2",
+          "number": 2,
+          "governorate": "Combined Test 2026",
+          "question": "Nadia spends 6 hours at school. To find the time she spends in minutes, we .....",
+          "points": 1,
+          "explanation": "One hour = 60 minutes, so we multiply: 6 × 60.",
+          "options": [
+            "multiply 6 by 60",
+            "add 6 and 60",
+            "add 6 and 24",
+            "multiply 6 by 24"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-3",
+          "number": 3,
+          "governorate": "Combined Test 2026",
+          "question": "613 - 247 = .....",
+          "points": 1,
+          "explanation": "613 - 247 = 366.",
+          "options": [
+            "567",
+            "366",
+            "434",
+            "807"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-4",
+          "number": 4,
+          "governorate": "Combined Test 2026",
+          "question": "34,049 rounded to the nearest ten thousand is .....",
+          "points": 1,
+          "explanation": "The thousands digit 4 is less than 5, so we round down: 30,000.",
+          "options": [
+            "34,000",
+            "34,090",
+            "30,000",
+            "35,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-5",
+          "number": 5,
+          "governorate": "Combined Test 2026",
+          "question": "The greatest common factor (GCF) of 12 and 6 is .....",
+          "points": 1,
+          "explanation": "Factors of 6: 1, 2, 3, 6, all of them factors of 12. The greatest is 6.",
+          "options": [
+            "2",
+            "3",
+            "12",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-6",
+          "number": 6,
+          "governorate": "Combined Test 2026",
+          "question": "The value of the digit 2 in 5,234,694 is .....",
+          "points": 1,
+          "explanation": "The digit 2 is in the hundred thousands place: 200,000.",
+          "options": [
+            "200,000",
+            "20,000",
+            "2,000",
+            "2,000,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-7",
+          "number": 7,
+          "governorate": "Combined Test 2026",
+          "question": "The common factor of all numbers is .....",
+          "points": 1,
+          "explanation": "1 is a factor of every number.",
+          "options": [
+            "2",
+            "1",
+            "10",
+            "0"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-8",
+          "number": 8,
+          "governorate": "Combined Test 2026",
+          "question": "5 kilometers = ..... meters.",
+          "points": 1,
+          "explanation": "5 × 1,000 = 5,000 meters.",
+          "options": [
+            "500",
+            "50",
+            "5,000",
+            "50,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-9",
+          "number": 9,
+          "governorate": "Combined Test 2026",
+          "question": "A square has a perimeter of 36 cm, so its side = ..... cm.",
+          "points": 1,
+          "explanation": "36 ÷ 4 = 9 cm.",
+          "options": [
+            "6",
+            "18",
+            "72",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-10",
+          "number": 10,
+          "governorate": "Combined Test 2026",
+          "question": "35 × 5 = .....",
+          "points": 1,
+          "explanation": "35 × 5 = 175.",
+          "options": [
+            "175",
+            "150",
+            "170",
+            "225"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-11",
+          "number": 11,
+          "governorate": "Combined Test 2026",
+          "question": "The smallest number that can be formed from the digits 8, 1, 0, 2, 6 is .....",
+          "points": 1,
+          "explanation": "Start with the smallest non-zero digit (1), then ascending: 10,268.",
+          "options": [
+            "12,068",
+            "10,268",
+            "10,286",
+            "86,210"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-12",
+          "number": 12,
+          "governorate": "Combined Test 2026",
+          "question": "A common multiple of 3 and 2 is .....",
+          "points": 1,
+          "explanation": "6 = 3 × 2, a multiple of both.",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "9"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-13",
+          "number": 13,
+          "governorate": "Combined Test 2026",
+          "question": "An oil bottle holds 1 liter and 500 ml. Its capacity in milliliters = .....",
+          "points": 1,
+          "explanation": "1 liter = 1,000 ml, and 1,000 + 500 = 1,500.",
+          "options": [
+            "150",
+            "1,150",
+            "15,000",
+            "1,500"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-14",
+          "number": 14,
+          "governorate": "Combined Test 2026",
+          "question": "9 ÷ 3 × 4 = .....",
+          "points": 1,
+          "explanation": "From the left: 9 ÷ 3 = 3, then 3 × 4 = 12.",
+          "options": [
+            "12",
+            "3",
+            "9",
+            "20"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-15",
+          "number": 15,
+          "governorate": "Combined Test 2026",
+          "question": "A rectangle is 6 cm long and 5 cm wide, so its area = ..... cm².",
+          "points": 1,
+          "explanation": "Area = 6 × 5 = 30 cm².",
+          "options": [
+            "11",
+            "30",
+            "22",
+            "300"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-16",
+          "number": 16,
+          "governorate": "Combined Test 2026",
+          "question": "5 × ..... = 5 + 5 + 5 + 5",
+          "points": 1,
+          "explanation": "Four fives: 5 × 4.",
+          "options": [
+            "20",
+            "5",
+            "4",
+            "25"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-17",
+          "number": 17,
+          "governorate": "Combined Test 2026",
+          "question": "The additive identity is .....",
+          "points": 1,
+          "explanation": "Any number + 0 = the number itself.",
+          "options": [
+            "1",
+            "10",
+            "70,000",
+            "0"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-18",
+          "number": 18,
+          "governorate": "Combined Test 2026",
+          "question": "The smallest odd prime number is .....",
+          "points": 1,
+          "explanation": "2 is prime but even, and 1 is not prime, so the smallest odd prime is 3.",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "9"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-19",
+          "number": 19,
+          "governorate": "Combined Test 2026",
+          "question": "700 hundreds = .....",
+          "points": 1,
+          "explanation": "700 × 100 = 70,000.",
+          "options": [
+            "700",
+            "70,000",
+            "7,000",
+            "700,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-20",
+          "number": 20,
+          "governorate": "Combined Test 2026",
+          "question": "124 × 6 = .....",
+          "points": 1,
+          "explanation": "124 × 6 = 744.",
+          "options": [
+            "624",
+            "720",
+            "744",
+            "684"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov16",
+      "title": "Al-Azhar Test",
+      "subtitle": "El Moasser exam, p. 288",
+      "timeLimitMinutes": 20,
+      "totalPoints": 12,
+      "questions": [
+        {
+          "id": "cp-u9-gov16-1",
+          "number": 1,
+          "governorate": "Al-Azhar 2026",
+          "question": "The place value of the digit 4 in 34,502 is .....",
+          "points": 1,
+          "explanation": "The digit 4 is in the thousands place.",
+          "options": [
+            "thousands",
+            "ones",
+            "hundreds",
+            "millions"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov16-2",
+          "number": 2,
+          "governorate": "Al-Azhar 2026",
+          "question": "The prime number whose two factors add up to 12 is .....",
+          "points": 1,
+          "explanation": "The factors of 11 are 1 and 11, and 1 + 11 = 12.",
+          "options": [
+            "12",
+            "11",
+            "9",
+            "66"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov16-3",
+          "number": 3,
+          "governorate": "Al-Azhar 2026",
+          "question": "4 kilograms = ..... grams.",
+          "points": 1,
+          "explanation": "4 × 1,000 = 4,000 g.",
+          "options": [
+            "40",
+            "400",
+            "4,000",
+            "40,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov16-4",
+          "number": 4,
+          "governorate": "Al-Azhar 2026",
+          "question": "The multiplicative identity plus 5 equals .....",
+          "points": 1,
+          "explanation": "1 + 5 = 6.",
+          "options": [
+            "5",
+            "15",
+            "11",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov16-5",
+          "number": 5,
+          "governorate": "Al-Azhar 2026",
+          "question": "The greatest common factor (GCF) of 3 and 6 is .....",
+          "points": 1,
+          "explanation": "Factors of 3: 1, 3, both factors of 6. The greatest is 3.",
+          "options": [
+            "3",
+            "6",
+            "12",
+            "8"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov16-6",
+          "number": 6,
+          "governorate": "Al-Azhar 2026",
+          "question": "3 days and 5 hours = ..... hours.",
+          "points": 1,
+          "explanation": "3 × 24 = 72, and 72 + 5 = 77 hours.",
+          "options": [
+            "72",
+            "77",
+            "75",
+            "80"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov16-7",
+          "number": 7,
+          "governorate": "Al-Azhar 2026",
+          "question": "Bar model: the whole is 700, one part is 200, and the other part is x. The value of x = .....",
+          "points": 1,
+          "explanation": "x = 700 - 200 = 500.",
+          "options": [
+            "200",
+            "700",
+            "500",
+            "900"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov16-8",
+          "number": 8,
+          "governorate": "Al-Azhar 2026",
+          "question": "The next number in the pattern 1, 1, 2, 3, 5, 8 is .....",
+          "points": 1,
+          "explanation": "Each number is the sum of the two before it: 5 + 8 = 13.",
+          "options": [
+            "11",
+            "10",
+            "21",
+            "13"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov16-9",
+          "number": 9,
+          "governorate": "Al-Azhar 2026",
+          "question": "A rectangle has an area of 24 cm² and a length of 6 cm, so its perimeter = ..... cm.",
+          "points": 1,
+          "explanation": "Width = 24 ÷ 6 = 4 cm. Perimeter = (6 + 4) × 2 = 20 cm.",
+          "options": [
+            "20",
+            "10",
+            "24",
+            "28"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov16-10",
+          "number": 10,
+          "governorate": "Al-Azhar 2026",
+          "question": "27 equals ..... times the number 9.",
+          "points": 1,
+          "explanation": "27 ÷ 9 = 3.",
+          "options": [
+            "2",
+            "3",
+            "9",
+            "18"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov16-11",
+          "number": 11,
+          "governorate": "Al-Azhar 2026",
+          "question": "Ahmed ate 4 figs in the morning, and his older brother ate 3 times that number. The number of figs the two brothers ate together = .....",
+          "points": 1,
+          "explanation": "The older brother: 4 × 3 = 12. Together: 4 + 12 = 16.",
+          "options": [
+            "12 figs",
+            "7 figs",
+            "16 figs",
+            "64 figs"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov16-12",
+          "number": 12,
+          "governorate": "Al-Azhar 2026",
+          "question": "A rug is a square with a side of 5 meters. Its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 5 × 4 = 20 m.",
+          "options": [
+            "25 m",
+            "10 m",
+            "15 m",
+            "20 m"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod1",
+      "title": "Model Exam 1",
+      "subtitle": "El Moasser model exam, pp. 289 and 290",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod1-1",
+          "number": 1,
+          "governorate": "Model 1",
+          "question": "700 tens = ..... hundreds.",
+          "points": 1,
+          "explanation": "700 × 10 = 7,000 = 70 × 100.",
+          "options": [
+            "7",
+            "70",
+            "700",
+            "7,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod1-2",
+          "number": 2,
+          "governorate": "Model 1",
+          "question": "Estimating 135 + 174 by rounding to the nearest hundred gives .....",
+          "points": 1,
+          "explanation": "135 ≈ 100 and 174 ≈ 200, and 100 + 200 = 300.",
+          "options": [
+            "300",
+            "200",
+            "400",
+            "500"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-3",
+          "number": 3,
+          "governorate": "Model 1",
+          "question": "15 equals ..... times the number 5.",
+          "points": 1,
+          "explanation": "15 ÷ 5 = 3.",
+          "options": [
+            "1",
+            "5",
+            "3",
+            "15"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod1-4",
+          "number": 4,
+          "governorate": "Model 1",
+          "question": "A rectangle is 7 cm long and 3 cm wide, so its area = ..... cm².",
+          "points": 1,
+          "explanation": "Area = 7 × 3 = 21 cm².",
+          "options": [
+            "10",
+            "14",
+            "20",
+            "21"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod1-5",
+          "number": 5,
+          "governorate": "Model 1",
+          "question": "99 - 10 × 9 + 7 = .....",
+          "points": 1,
+          "explanation": "Multiply first: 10 × 9 = 90, then 99 - 90 + 7 = 16.",
+          "options": [
+            "16",
+            "2",
+            "808",
+            "872"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-6",
+          "number": 6,
+          "governorate": "Model 1",
+          "question": "Nagy wants to distribute 150 books equally on 5 shelves, so each shelf holds ..... books.",
+          "points": 1,
+          "explanation": "150 ÷ 5 = 30 books.",
+          "options": [
+            "750",
+            "30",
+            "300",
+            "155"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod1-7",
+          "number": 7,
+          "governorate": "Model 1",
+          "question": "A square rug has a side of 7 meters. Its perimeter and area are .....",
+          "points": 1,
+          "explanation": "Perimeter = 7 × 4 = 28 m. Area = 7 × 7 = 49 m².",
+          "options": [
+            "49 m, 28 m²",
+            "28 m, 28 m²",
+            "28 m, 49 m²",
+            "14 m, 49 m²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod1-8",
+          "number": 8,
+          "governorate": "Model 1",
+          "question": "An ant walks 25 meters every day. How many meters does it walk in 5 days?",
+          "points": 1,
+          "explanation": "25 × 5 = 125 meters.",
+          "options": [
+            "30 meters",
+            "100 meters",
+            "625 meters",
+            "125 meters"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod1-9",
+          "number": 9,
+          "governorate": "Model 1",
+          "question": "The number 6,708,907 in expanded form = .....",
+          "points": 1,
+          "explanation": "6 millions, 700 thousands, 8 thousands, 900 and 7.",
+          "options": [
+            "6,000,000 + 700,000 + 8,000 + 900 + 7",
+            "6,000,000 + 70,000 + 8,000 + 900 + 7",
+            "6,000,000 + 700,000 + 800 + 90 + 7",
+            "600,000 + 70,000 + 8,000 + 900 + 7"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-10",
+          "number": 10,
+          "governorate": "Model 1",
+          "question": "Five multiples of 4 are .....",
+          "points": 1,
+          "explanation": "Multiples of 4 include 0, 4, 8, 12, 16 (other answers exist).",
+          "options": [
+            "4 ، 8 ، 12 ، 16 ، 20",
+            "0 ، 4 ، 8 ، 12 ، 16",
+            "1 ، 2 ، 4 ، 8 ، 16",
+            "0 ، 4 ، 8 ، 10 ، 12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod1-11",
+          "number": 11,
+          "governorate": "Model 1",
+          "question": "All the factors of 18 are .....",
+          "points": 1,
+          "explanation": "18 = 1 × 18 = 2 × 9 = 3 × 6.",
+          "options": [
+            "1 ، 2 ، 3 ، 6 ، 18",
+            "2 ، 3 ، 6 ، 9 ، 18",
+            "1 ، 2 ، 3 ، 6 ، 9 ، 18",
+            "1 ، 3 ، 6 ، 9 ، 18"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod1-12",
+          "number": 12,
+          "governorate": "Model 1",
+          "question": "The smallest number formed from the digits 4, 7, 0, 8, 5, 9, 2, then rounded to the nearest thousand, is .....",
+          "points": 1,
+          "explanation": "Start with the smallest non-zero digit, then ascending: 2,045,789; the hundreds digit 7 ≥ 5, so round up: 2,046,000.",
+          "options": [
+            "2,045,789 ، 2,045,000",
+            "2,450,789 ، 2,045,000",
+            "2,045,789 ، 2,050,000",
+            "2,045,789 ، 2,046,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod1-13",
+          "number": 13,
+          "governorate": "Model 1",
+          "question": "A sweets shop sold 1,753 pieces in one day, 678 of them in the morning. The pieces sold during the rest of the day = .....",
+          "points": 1,
+          "explanation": "1,753 - 678 = 1,075 pieces.",
+          "options": [
+            "1,075",
+            "1,125",
+            "2,431",
+            "975"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-14",
+          "number": 14,
+          "governorate": "Model 1",
+          "question": "Using the rectangle area model: 9 × 142 = .....",
+          "points": 1,
+          "explanation": "900 + 360 + 18 = 1,278.",
+          "options": [
+            "1,168",
+            "1,278",
+            "1,260",
+            "1,388"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod2",
+      "title": "Model Exam 2",
+      "subtitle": "El Moasser model exam, pp. 290 and 291",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod2-1",
+          "number": 1,
+          "governorate": "Model 2",
+          "question": "The value of the digit 8 in 789,325,105 is .....",
+          "points": 1,
+          "explanation": "The digit 8 is in the ten millions place: 80,000,000.",
+          "options": [
+            "800",
+            "8,000",
+            "80,000,000",
+            "800,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-2",
+          "number": 2,
+          "governorate": "Model 2",
+          "question": "The number ..... is one of the factors of 18.",
+          "points": 1,
+          "explanation": "18 = 2 × 9, so 9 is a factor of 18.",
+          "options": [
+            "12",
+            "7",
+            "4",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod2-3",
+          "number": 3,
+          "governorate": "Model 2",
+          "question": "250 minutes = ..... hours and 10 minutes.",
+          "points": 1,
+          "explanation": "4 × 60 = 240, and 240 + 10 = 250.",
+          "options": [
+            "4",
+            "40",
+            "6",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod2-4",
+          "number": 4,
+          "governorate": "Model 2",
+          "question": "675,231 rounded to the nearest ten thousand is .....",
+          "points": 1,
+          "explanation": "The thousands digit is 5, so we round up: 680,000.",
+          "options": [
+            "670,000",
+            "680,000",
+            "675,000",
+            "700,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod2-5",
+          "number": 5,
+          "governorate": "Model 2",
+          "question": "If 6,000 + n = 14,000, then the value of n = .....",
+          "points": 1,
+          "explanation": "n = 14,000 - 6,000 = 8,000.",
+          "options": [
+            "12,000",
+            "20,000",
+            "8,000",
+            "80,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-6",
+          "number": 6,
+          "governorate": "Model 2",
+          "question": "If 328 ÷ 8 = 41, then the dividend is .....",
+          "points": 1,
+          "explanation": "The dividend is the number being divided: 328.",
+          "options": [
+            "8",
+            "41",
+            "12",
+            "328"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod2-7",
+          "number": 7,
+          "governorate": "Model 2",
+          "question": "Mohamed and Yasser shared a project; Mohamed paid 5,250 pounds and Yasser paid 4,750 pounds. The cost of the project = .....",
+          "points": 1,
+          "explanation": "5,250 + 4,750 = 10,000 pounds.",
+          "options": [
+            "10,000 pounds",
+            "500 pounds",
+            "9,900 pounds",
+            "10,500 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod2-8",
+          "number": 8,
+          "governorate": "Model 2",
+          "question": "The common factors of 16 and 24, and their GCF, are .....",
+          "points": 1,
+          "explanation": "Factors of 16: 1, 2, 4, 8, 16. Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24. Common: 1, 2, 4, 8; the greatest is 8.",
+          "options": [
+            "1 ، 2 ، 4 ؛ 4",
+            "1 ، 2 ، 4 ، 8 ؛ 8",
+            "2 ، 4 ، 8 ؛ 8",
+            "1 ، 2 ، 4 ، 8 ، 16 ؛ 16"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod2-9",
+          "number": 9,
+          "governorate": "Model 2",
+          "question": "A rectangle has an area of 30 cm² and a width of 5 cm, so its length and perimeter are .....",
+          "points": 1,
+          "explanation": "Length = 30 ÷ 5 = 6 cm. Perimeter = (6 + 5) × 2 = 22 cm.",
+          "options": [
+            "6 cm, 24 cm",
+            "25 cm, 60 cm",
+            "6 cm, 22 cm",
+            "6 cm, 11 cm"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-10",
+          "number": 10,
+          "governorate": "Model 2",
+          "question": "The equation for \"a number equals 10 times the number 5\", and its solution, are .....",
+          "points": 1,
+          "explanation": "\"Times\" means multiplication: m = 10 × 5 = 50.",
+          "options": [
+            "m = 10 + 5 ؛ m = 15",
+            "m = 5 × 5 ؛ m = 25",
+            "m = 10 × 10 ؛ m = 100",
+            "m = 10 × 5 ؛ m = 50"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod2-11",
+          "number": 11,
+          "governorate": "Model 2",
+          "question": "Shireen has 30 stickers; 6 got lost, and she shared the rest equally among 3 friends. How many stickers did each friend get?",
+          "points": 1,
+          "explanation": "30 - 6 = 24, and 24 ÷ 3 = 8 stickers.",
+          "options": [
+            "8",
+            "10",
+            "24",
+            "6"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod2-12",
+          "number": 12,
+          "governorate": "Model 2",
+          "question": "The quotient of 784 ÷ 7 = .....",
+          "points": 1,
+          "explanation": "700 ÷ 7 = 100 and 84 ÷ 7 = 12, so the result is 112.",
+          "options": [
+            "110",
+            "112",
+            "102",
+            "122"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod2-13",
+          "number": 13,
+          "governorate": "Model 2",
+          "question": "Four common multiples of 2 and 3 greater than zero are .....",
+          "points": 1,
+          "explanation": "The common multiples are multiples of 6 (other answers exist).",
+          "options": [
+            "2 ، 3 ، 6 ، 12",
+            "4 ، 6 ، 8 ، 10",
+            "6 ، 12 ، 18 ، 24",
+            "6 ، 12 ، 24 ، 36"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-14",
+          "number": 14,
+          "governorate": "Model 2",
+          "question": "Convert the units: 3,645 m = ..... ; 12 liters and 530 ml = .....",
+          "points": 1,
+          "explanation": "3,645 = 3,000 + 645: that is 3 km and 645 m. 12 × 1,000 + 530 = 12,530 ml.",
+          "options": [
+            "36 km and 45 m; 12,530 ml",
+            "3 km and 645 m; 1,253 ml",
+            "3 km and 465 m; 12,053 ml",
+            "3 km and 645 m; 12,530 ml"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod3",
+      "title": "Model Exam 3",
+      "subtitle": "El Moasser model exam, pp. 292 and 293",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod3-1",
+          "number": 1,
+          "governorate": "Model 3",
+          "question": "The place value of the digit 7 in 13,705,862 is .....",
+          "points": 1,
+          "explanation": "The digit 7 is in the hundred thousands place.",
+          "options": [
+            "hundred thousands",
+            "ten thousands",
+            "millions",
+            "ten millions"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-2",
+          "number": 2,
+          "governorate": "Model 3",
+          "question": "The missing value in the opposite area model (7 × 50 = ?, 7 × 2 = 14) equals .....",
+          "points": 1,
+          "explanation": "7 × 50 = 350.",
+          "options": [
+            "57",
+            "350",
+            "63",
+            "72"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod3-3",
+          "number": 3,
+          "governorate": "Model 3",
+          "question": "The number ..... is a common multiple of 4 and 8.",
+          "points": 1,
+          "explanation": "8 = 4 × 2 = 8 × 1, a multiple of both.",
+          "options": [
+            "13",
+            "30",
+            "8",
+            "31"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod3-4",
+          "number": 4,
+          "governorate": "Model 3",
+          "question": "A water tank holds 43 liters and 650 milliliters, so its capacity in milliliters = ..... ml.",
+          "points": 1,
+          "explanation": "43 × 1,000 + 650 = 43,650 ml.",
+          "options": [
+            "693",
+            "34,650",
+            "43,000,650",
+            "43,650"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod3-5",
+          "number": 5,
+          "governorate": "Model 3",
+          "question": "A number has exactly two factors, and their sum is 6. The number is .....",
+          "points": 1,
+          "explanation": "The factors of 5 are 1 and 5, and 1 + 5 = 6.",
+          "options": [
+            "5",
+            "2",
+            "3",
+            "7"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-6",
+          "number": 6,
+          "governorate": "Model 3",
+          "question": "A pupil started studying at 5:15 PM and finished at 6:10 PM, so he studied for ..... minutes.",
+          "points": 1,
+          "explanation": "From 5:15 to 6:00 is 45 minutes, and 10 more to 6:10: 55 minutes.",
+          "options": [
+            "45",
+            "55",
+            "65",
+            "95"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod3-7",
+          "number": 7,
+          "governorate": "Model 3",
+          "question": "The word form of the number 46,569 is .....",
+          "points": 1,
+          "explanation": "46,569 = forty-six thousand, five hundred and sixty-nine.",
+          "options": [
+            "sixty-four thousand, five hundred and sixty-nine",
+            "forty-six thousand, five thousand and sixty-nine",
+            "forty-six thousand, five hundred and sixty-nine",
+            "forty-six thousand, five hundred and sixty-six"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod3-8",
+          "number": 8,
+          "governorate": "Model 3",
+          "question": "A juice shop owner has 1,260 cups to use equally over 3 months. The cups used each month = .....",
+          "points": 1,
+          "explanation": "1,260 ÷ 3 = 420 cups.",
+          "options": [
+            "630",
+            "4,200",
+            "126",
+            "420"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod3-9",
+          "number": 9,
+          "governorate": "Model 3",
+          "question": "The descending order of: 561,782, one million, 9,528, one hundred thousand, 651,432 is .....",
+          "points": 1,
+          "explanation": "One million = 1,000,000 is greatest, then 651,432, then 561,782, then one hundred thousand = 100,000, then 9,528.",
+          "options": [
+            "مليون ، 651,432 ، 561,782 ، مائة ألف ، 9,528",
+            "مليون ، 561,782 ، 651,432 ، مائة ألف ، 9,528",
+            "مائة ألف ، 651,432 ، 561,782 ، مليون ، 9,528",
+            "مليون ، 651,432 ، 561,782 ، 9,528 ، مائة ألف"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-10",
+          "number": 10,
+          "governorate": "Model 3",
+          "question": "Hany has 18 cakes, which is 6 times the number his brother Sameh has. Sameh has ..... cakes.",
+          "points": 1,
+          "explanation": "18 ÷ 6 = 3 cakes.",
+          "options": [
+            "12",
+            "3",
+            "24",
+            "108"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod3-11",
+          "number": 11,
+          "governorate": "Model 3",
+          "question": "27 × 1 = ..... , 190 ÷ 10 = .....",
+          "points": 1,
+          "explanation": "27 × 1 = 27 (identity), and 190 ÷ 10 = 19.",
+          "options": [
+            "19 ، 27",
+            "27 ، 18",
+            "27 ، 19",
+            "26 ، 19"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod3-12",
+          "number": 12,
+          "governorate": "Model 3",
+          "question": "Using the commutative and associative properties: 2 × 9 × 5 = .....",
+          "points": 1,
+          "explanation": "2 × 9 × 5 = (2 × 5) × 9 = 10 × 9 = 90.",
+          "options": [
+            "45",
+            "99",
+            "900",
+            "90"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod3-13",
+          "number": 13,
+          "governorate": "Model 3",
+          "question": "In the bar model: the whole is 8,365 and one part is 4,608, so the value of x = .....",
+          "points": 1,
+          "explanation": "x = 8,365 - 4,608 = 3,757.",
+          "options": [
+            "3,757",
+            "3,667",
+            "12,973",
+            "3,747"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-14",
+          "number": 14,
+          "governorate": "Model 3",
+          "question": "Which has the greater area: a square with a side of 7 cm, or a rectangle 9 cm by 4 cm?",
+          "points": 1,
+          "explanation": "Square area = 7 × 7 = 49 cm², rectangle area = 9 × 4 = 36 cm². The square is greater.",
+          "options": [
+            "The rectangle (36 cm² is greater than 49 cm²)",
+            "The square (49 cm² is greater than 36 cm²)",
+            "They are equal",
+            "The rectangle, by 13 cm²"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod4",
+      "title": "Model Exam 4",
+      "subtitle": "El Moasser model exam, pp. 293 and 294",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod4-1",
+          "number": 1,
+          "governorate": "Model 4",
+          "question": "The digit in the ten thousands place of 7,240,503 is .....",
+          "points": 1,
+          "explanation": "7,240,503: the digit 4 is in the ten thousands place.",
+          "options": [
+            "0",
+            "4",
+            "2",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod4-2",
+          "number": 2,
+          "governorate": "Model 4",
+          "question": "25 + ..... = 25 × 1",
+          "points": 1,
+          "explanation": "25 × 1 = 25, and 25 + 0 = 25.",
+          "options": [
+            "1",
+            "2",
+            "0",
+            "3"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod4-3",
+          "number": 3,
+          "governorate": "Model 4",
+          "question": "To find the result of 32 + 16 - 18 × 2, you must perform ..... first.",
+          "points": 1,
+          "explanation": "Multiplication and division come before addition and subtraction.",
+          "options": [
+            "multiplication",
+            "division",
+            "addition",
+            "subtraction"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-4",
+          "number": 4,
+          "governorate": "Model 4",
+          "question": "5 weeks = ..... days.",
+          "points": 1,
+          "explanation": "5 × 7 = 35 days.",
+          "options": [
+            "12",
+            "25",
+            "30",
+            "35"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod4-5",
+          "number": 5,
+          "governorate": "Model 4",
+          "question": "The number 25,514 ≈ 26,000 is rounded to the nearest .....",
+          "points": 1,
+          "explanation": "26,000 is 25,514 rounded to the nearest thousand.",
+          "options": [
+            "1,000",
+            "10",
+            "100",
+            "10,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-6",
+          "number": 6,
+          "governorate": "Model 4",
+          "question": "A rectangle has length L and width W, so its perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = (length + width) × 2.",
+          "options": [
+            "L + W",
+            "(L + W) × 2",
+            "W × L",
+            "(L × W) + 2"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod4-7",
+          "number": 7,
+          "governorate": "Model 4",
+          "question": "The multiples of 4 between 17 and 41 are .....",
+          "points": 1,
+          "explanation": "The first multiple greater than 17 is 20, and the last below 41 is 40.",
+          "options": [
+            "16 ، 20 ، 24 ، 28 ، 32 ، 36 ، 40",
+            "20 ، 24 ، 28 ، 32 ، 36",
+            "20 ، 24 ، 28 ، 32 ، 36 ، 40",
+            "18 ، 24 ، 30 ، 36"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod4-8",
+          "number": 8,
+          "governorate": "Model 4",
+          "question": "8,049 + 6,199 = ..... , 20 × 47 = .....",
+          "points": 1,
+          "explanation": "8,049 + 6,199 = 14,248, and 20 × 47 = 940.",
+          "options": [
+            "14,248 ، 1,340",
+            "13,248 ، 940",
+            "14,248 ، 927",
+            "14,248 ، 940"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod4-9",
+          "number": 9,
+          "governorate": "Model 4",
+          "question": "The division sentence shown by the opposite model is .....",
+          "points": 1,
+          "explanation": "85 divided by 5 gives 17.",
+          "options": [
+            "85 ÷ 5 = 17",
+            "85 ÷ 17 = 5",
+            "17 × 5 = 85",
+            "85 - 5 = 80"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-10",
+          "number": 10,
+          "governorate": "Model 4",
+          "question": "Sherif has 4 oranges, and his older brother has 5 times as many. Together they have ..... oranges.",
+          "points": 1,
+          "explanation": "The older brother: 4 × 5 = 20. Together: 20 + 4 = 24.",
+          "options": [
+            "20",
+            "24",
+            "9",
+            "29"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod4-11",
+          "number": 11,
+          "governorate": "Model 4",
+          "question": "A rectangle has a perimeter of 24 cm and a length of 7 cm, so its width and area are .....",
+          "points": 1,
+          "explanation": "24 ÷ 2 = 12, and width = 12 - 7 = 5 cm. Area = 7 × 5 = 35 cm².",
+          "options": [
+            "7 cm, 84 cm²",
+            "5 cm, 60 cm²",
+            "5 cm, 35 cm²",
+            "12 cm, 84 cm²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod4-12",
+          "number": 12,
+          "governorate": "Model 4",
+          "question": "Using addition properties: 47 + 15 + 5 + 53 = .....",
+          "points": 1,
+          "explanation": "= (53 + 47) + (15 + 5) = 100 + 20 = 120.",
+          "options": [
+            "110",
+            "130",
+            "100",
+            "120"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod4-13",
+          "number": 13,
+          "governorate": "Model 4",
+          "question": "Following the order of operations: 77 ÷ (3 + 4) - 10 = .....",
+          "points": 1,
+          "explanation": "= 77 ÷ 7 - 10 = 11 - 10 = 1.",
+          "options": [
+            "1",
+            "11",
+            "67",
+            "0"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-14",
+          "number": 14,
+          "governorate": "Model 4",
+          "question": "The perimeter and area of the opposite figure are .....",
+          "points": 1,
+          "explanation": "Perimeter: 5 + 3 + 4 + 1 + 9 + 4 = 26 cm. Area: 5 × 4 + 4 × 1 = 24 cm².",
+          "options": [
+            "24 cm, 26 cm²",
+            "26 cm, 24 cm²",
+            "26 cm, 26 cm²",
+            "20 cm, 24 cm²"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod5",
+      "title": "Model Exam 5",
+      "subtitle": "El Moasser model exam, pp. 295 and 296",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod5-1",
+          "number": 1,
+          "governorate": "Model 5",
+          "question": "One million is the smallest number made of ..... digits.",
+          "points": 1,
+          "explanation": "1,000,000 has 7 digits.",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-2",
+          "number": 2,
+          "governorate": "Model 5",
+          "question": "The number 12 is NOT a multiple of .....",
+          "points": 1,
+          "explanation": "12 ÷ 5 is not a whole number.",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod5-3",
+          "number": 3,
+          "governorate": "Model 5",
+          "question": "The strip diagram (6, 6, 6, 6) shows that ..... equals 4 times 6.",
+          "points": 1,
+          "explanation": "4 × 6 = 24.",
+          "options": [
+            "24",
+            "36",
+            "18",
+            "16"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-4",
+          "number": 4,
+          "governorate": "Model 5",
+          "question": "If 28 = 7 × b, then the value of b = .....",
+          "points": 1,
+          "explanation": "b = 28 ÷ 7 = 4.",
+          "options": [
+            "21",
+            "35",
+            "196",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod5-5",
+          "number": 5,
+          "governorate": "Model 5",
+          "question": "Complete the comparison: seven hundred ..... 80,000 + 3,000 + 200",
+          "points": 1,
+          "explanation": "Seven hundred = 700, and the sum is 83,200; 700 is less than 83,200.",
+          "options": [
+            "less than",
+            "greater than",
+            "equal to",
+            "cannot be compared"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-6",
+          "number": 6,
+          "governorate": "Model 5",
+          "question": "The missing factor in the factor rainbow for 18 (1, 2, 3, ?, 9, 18) is .....",
+          "points": 1,
+          "explanation": "18 = 3 × 6, so the missing factor is 6.",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-7",
+          "number": 7,
+          "governorate": "Model 5",
+          "question": "There are 72 pupils in the playground to be divided into teams of 9 pupils each. The number of teams = .....",
+          "points": 1,
+          "explanation": "72 ÷ 9 = 8 teams.",
+          "options": [
+            "9",
+            "7",
+            "8",
+            "63"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod5-8",
+          "number": 8,
+          "governorate": "Model 5",
+          "question": "A factory produces 11,650 juice boxes daily (mango and orange together), of which 6,500 are orange. The number of mango boxes = .....",
+          "points": 1,
+          "explanation": "11,650 - 6,500 = 5,150 boxes.",
+          "options": [
+            "5,150",
+            "5,050",
+            "18,150",
+            "6,150"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-9",
+          "number": 9,
+          "governorate": "Model 5",
+          "question": "A rectangle has an area of 28 cm² and one side of 4 cm, so the unknown side L = ..... cm.",
+          "points": 1,
+          "explanation": "L = 28 ÷ 4 = 7 cm.",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "24"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-10",
+          "number": 10,
+          "governorate": "Model 5",
+          "question": "A box has a mass of 3 kilograms and 200 grams. What is its mass in grams?",
+          "points": 1,
+          "explanation": "3 × 1,000 + 200 = 3,200 grams.",
+          "options": [
+            "3,020 grams",
+            "320 grams",
+            "3,200 grams",
+            "32,000 grams"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod5-11",
+          "number": 11,
+          "governorate": "Model 5",
+          "question": "The greatest common factor (GCF) of 45 and 54 is .....",
+          "points": 1,
+          "explanation": "Factors of 45: 1, 3, 5, 9, 15, 45. Factors of 54: 1, 2, 3, 6, 9, 18, 27, 54. Common: 1, 3, 9; the greatest is 9.",
+          "options": [
+            "3",
+            "6",
+            "18",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod5-12",
+          "number": 12,
+          "governorate": "Model 5",
+          "question": "7 people entered a contest and each won 132 pounds. The total amount they won = .....",
+          "points": 1,
+          "explanation": "7 × 132 = 924 pounds.",
+          "options": [
+            "924 pounds",
+            "139 pounds",
+            "864 pounds",
+            "1,324 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-13",
+          "number": 13,
+          "governorate": "Model 5",
+          "question": "252 ÷ 7 = ..... , 3,459 - 1,129 = .....",
+          "points": 1,
+          "explanation": "252 ÷ 7 = 36, and 3,459 - 1,129 = 2,330.",
+          "options": [
+            "32 ، 2,330",
+            "36 ، 2,330",
+            "36 ، 2,230",
+            "42 ، 2,330"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-14",
+          "number": 14,
+          "governorate": "Model 5",
+          "question": "A square has a perimeter of 32 cm, so its side and area are .....",
+          "points": 1,
+          "explanation": "Side = 32 ÷ 4 = 8 cm. Area = 8 × 8 = 64 cm².",
+          "options": [
+            "8 cm, 32 cm²",
+            "16 cm, 64 cm²",
+            "8 cm, 64 cm²",
+            "4 cm, 16 cm²"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-rev1",
+      "title": "Exam-Eve Review (1)",
+      "subtitle": "El Moasser review, pp. 297 and 298",
+      "timeLimitMinutes": 20,
+      "totalPoints": 23,
+      "questions": [
+        {
+          "id": "cp-u9-rev1-1",
+          "number": 1,
+          "governorate": "Exam-Eve Review",
+          "question": "(1 × 100,000) + (2 × 10,000) + (6 × 100) + (3 × 1) = .....",
+          "points": 1,
+          "explanation": "100,000 + 20,000 + 600 + 3 = 120,603.",
+          "options": [
+            "1,263",
+            "12,603",
+            "120,603",
+            "120,063"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-2",
+          "number": 2,
+          "governorate": "Exam-Eve Review",
+          "question": "One billion is the smallest number made of ..... digits.",
+          "points": 1,
+          "explanation": "1,000,000,000 has 10 digits.",
+          "options": [
+            "10",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-3",
+          "number": 3,
+          "governorate": "Exam-Eve Review",
+          "question": "The additive identity plus the multiplicative identity = .....",
+          "points": 1,
+          "explanation": "0 + 1 = 1.",
+          "options": [
+            "0",
+            "1",
+            "10",
+            "100"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-4",
+          "number": 4,
+          "governorate": "Exam-Eve Review",
+          "question": "The digit that makes \"6,20_,351 is less than 6,201,351\" true is .....",
+          "points": 1,
+          "explanation": "6,200,351 is less than 6,201,351 because 0 is less than 1 in the hundreds place.",
+          "options": [
+            "1",
+            "2",
+            "0",
+            "3"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-5",
+          "number": 5,
+          "governorate": "Exam-Eve Review",
+          "question": "The suitable unit for measuring the length of a pen is .....",
+          "points": 1,
+          "explanation": "A pen's length is measured in centimeters.",
+          "options": [
+            "the kilometer",
+            "the centimeter",
+            "the meter",
+            "the millimeter"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-6",
+          "number": 6,
+          "governorate": "Exam-Eve Review",
+          "question": "3 meters and 40 cm = .....",
+          "points": 1,
+          "explanation": "3 × 100 + 40 = 340 cm.",
+          "options": [
+            "340 cm",
+            "340 m",
+            "304 m",
+            "304 cm"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-7",
+          "number": 7,
+          "governorate": "Exam-Eve Review",
+          "question": "30,000 g = ..... kg.",
+          "points": 1,
+          "explanation": "30,000 ÷ 1,000 = 30 kg.",
+          "options": [
+            "3",
+            "300",
+            "30",
+            "3,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-8",
+          "number": 8,
+          "governorate": "Exam-Eve Review",
+          "question": "A square with a side of 5 cm has a perimeter = .....",
+          "points": 1,
+          "explanation": "Perimeter = 5 × 4 = 20 cm.",
+          "options": [
+            "20 cm²",
+            "25 cm",
+            "25 cm²",
+            "20 cm"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-9",
+          "number": 9,
+          "governorate": "Exam-Eve Review",
+          "question": "A rectangle is 7 dm long and 3 dm wide, so its area = ..... dm².",
+          "points": 1,
+          "explanation": "Area = 7 × 3 = 21 dm².",
+          "options": [
+            "21",
+            "25",
+            "35",
+            "49"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-10",
+          "number": 10,
+          "governorate": "Exam-Eve Review",
+          "question": "Which of the following is a prime number?",
+          "points": 1,
+          "explanation": "The only factors of 17 are 1 and 17.",
+          "options": [
+            "8",
+            "17",
+            "10",
+            "12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-11",
+          "number": 11,
+          "governorate": "Exam-Eve Review",
+          "question": "Which of the following is NOT a common multiple of 4 and 5?",
+          "points": 1,
+          "explanation": "35 is a multiple of 5 but not of 4.",
+          "options": [
+            "0",
+            "20",
+            "35",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-12",
+          "number": 12,
+          "governorate": "Exam-Eve Review",
+          "question": "The missing value in the opposite area model (7 × 60 = 420, 7 × 2 = a) is .....",
+          "points": 1,
+          "explanation": "a = 7 × 2 = 14.",
+          "options": [
+            "7",
+            "10",
+            "21",
+            "14"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-13",
+          "number": 13,
+          "governorate": "Exam-Eve Review",
+          "question": "To find the result of 24 - 10 + 15 ÷ 3, you must perform ..... first.",
+          "points": 1,
+          "explanation": "Division comes before addition and subtraction.",
+          "options": [
+            "division",
+            "addition",
+            "subtraction",
+            "multiplication"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-14",
+          "number": 14,
+          "governorate": "Exam-Eve Review",
+          "question": "The place value of the digit 5 in 5,789,432 and its value are .....",
+          "points": 1,
+          "explanation": "The digit 5 is in the millions place: 5,000,000.",
+          "options": [
+            "hundred thousands, 500,000",
+            "millions, 5,000,000",
+            "millions, 500,000",
+            "ten millions, 50,000,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-15",
+          "number": 15,
+          "governorate": "Exam-Eve Review",
+          "question": "The greatest and smallest numbers formed from the digits 9, 7, 5, 4, 0, 3, and the difference between them, are .....",
+          "points": 1,
+          "explanation": "Greatest 975,430, smallest 304,579; difference: 975,430 - 304,579 = 670,851.",
+          "options": [
+            "975,430 ، 304,579 ، 670,959",
+            "975,430 ، 345,790 ، 629,640",
+            "975,430 ، 304,579 ، 670,851",
+            "975,430 ، 304,579 ، 679,851"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-16",
+          "number": 16,
+          "governorate": "Exam-Eve Review",
+          "question": "The standard form of: 5 millions, 100 thousands and 400 is .....",
+          "points": 1,
+          "explanation": "5,000,000 + 100,000 + 400 = 5,100,400.",
+          "options": [
+            "5,100,040",
+            "5,010,400",
+            "5,100,004",
+            "5,100,400"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-17",
+          "number": 17,
+          "governorate": "Exam-Eve Review",
+          "question": "The number 61,452 in expanded form = .....",
+          "points": 1,
+          "explanation": "61,452 = 60,000 + 1,000 + 400 + 50 + 2.",
+          "options": [
+            "60,000 + 1,000 + 400 + 50 + 2",
+            "60,000 + 1,000 + 400 + 52",
+            "6,000 + 1,000 + 400 + 50 + 2",
+            "60,000 + 1,400 + 50 + 2"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-18",
+          "number": 18,
+          "governorate": "Exam-Eve Review",
+          "question": "Decomposing 800,504 in expanded form is .....",
+          "points": 1,
+          "explanation": "800,504 = 800,000 + 500 + 4.",
+          "options": [
+            "800,000 + 5,000 + 4",
+            "800,000 + 500 + 4",
+            "800,000 + 500 + 40",
+            "80,000 + 500 + 4"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-19",
+          "number": 19,
+          "governorate": "Exam-Eve Review",
+          "question": "The descending order of: 63,251, 63,521, 36,485, 36,435 is .....",
+          "points": 1,
+          "explanation": "Compare from the ten thousands then the thousands: 63,521 is greater than 63,251.",
+          "options": [
+            "63,521 ، 63,251 ، 36,435 ، 36,485",
+            "63,251 ، 63,521 ، 36,485 ، 36,435",
+            "63,521 ، 63,251 ، 36,485 ، 36,435",
+            "36,435 ، 36,485 ، 63,251 ، 63,521"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-20",
+          "number": 20,
+          "governorate": "Exam-Eve Review",
+          "question": "The ascending order of: 6 billions, 8 millions and seven hundred, 356,546, 300 thousand is .....",
+          "points": 1,
+          "explanation": "300,000 < 356,546 < 8,000,700 < 6,000,000,000.",
+          "options": [
+            "6 مليارات ، 8 ملايين وسبعمائة ، 356,546 ، 300 ألف",
+            "300 ألف ، 8 ملايين وسبعمائة ، 356,546 ، 6 مليارات",
+            "356,546 ، 300 ألف ، 8 ملايين وسبعمائة ، 6 مليارات",
+            "300 ألف ، 356,546 ، 8 ملايين وسبعمائة ، 6 مليارات"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-21",
+          "number": 21,
+          "governorate": "Exam-Eve Review",
+          "question": "Rounding: 5,316 to the nearest hundred = ..... ; 25,815 to the nearest thousand = .....",
+          "points": 1,
+          "explanation": "5,316 ≈ 5,300 (1 is below 5); 25,815 ≈ 26,000 (8 is 5 or more).",
+          "options": [
+            "5,300 ، 26,000",
+            "5,400 ، 26,000",
+            "5,300 ، 25,000",
+            "5,400 ، 25,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-22",
+          "number": 22,
+          "governorate": "Exam-Eve Review",
+          "question": "Using the commutative and associative properties of multiplication: 5 × 8 × 2 = .....",
+          "points": 1,
+          "explanation": "5 × 8 × 2 = (5 × 2) × 8 = 10 × 8 = 80.",
+          "options": [
+            "40",
+            "80",
+            "100",
+            "85"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-23",
+          "number": 23,
+          "governorate": "Exam-Eve Review",
+          "question": "Using addition properties: 36 + 57 + 24 = ..... ; 60 + 18 + 40 + 22 = .....",
+          "points": 1,
+          "explanation": "(24 + 36) + 57 = 60 + 57 = 117; (22 + 18) + (40 + 60) = 40 + 100 = 140.",
+          "options": [
+            "117 ، 120",
+            "107 ، 140",
+            "117 ، 140",
+            "117 ، 142"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-rev2",
+      "title": "Exam-Eve Review (2)",
+      "subtitle": "El Moasser review, pp. 299 and 300",
+      "timeLimitMinutes": 20,
+      "totalPoints": 25,
+      "questions": [
+        {
+          "id": "cp-u9-rev2-1",
+          "number": 1,
+          "governorate": "Exam-Eve Review",
+          "question": "Walaa bought a vacuum cleaner for 8,000 pounds and a fan for 1,500 pounds, and she had 12,000 pounds. What remains with her = .....",
+          "points": 1,
+          "explanation": "8,000 + 1,500 = 9,500, and 12,000 - 9,500 = 2,500 pounds.",
+          "options": [
+            "2,500 pounds",
+            "9,500 pounds",
+            "3,500 pounds",
+            "10,500 pounds"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-2",
+          "number": 2,
+          "governorate": "Exam-Eve Review",
+          "question": "The unknowns in the bar models: y in 140 + y = 270, c in c + 2,100 = 5,100, b in 4,540 + 8,750 = b are .....",
+          "points": 1,
+          "explanation": "y = 270 - 140 = 130; c = 5,100 - 2,100 = 3,000; b = 4,540 + 8,750 = 13,290.",
+          "options": [
+            "130 ، 3,000 ، 12,290",
+            "130 ، 3,000 ، 13,290",
+            "140 ، 3,000 ، 13,290",
+            "130 ، 2,900 ، 13,290"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-3",
+          "number": 3,
+          "governorate": "Exam-Eve Review",
+          "question": "Mariam bought a 2-liter juice bottle and drank 1,200 ml. The remaining juice = ..... ml.",
+          "points": 1,
+          "explanation": "2 liters = 2,000 ml, and 2,000 - 1,200 = 800 ml.",
+          "options": [
+            "1,200",
+            "3,200",
+            "800",
+            "2,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-4",
+          "number": 4,
+          "governorate": "Exam-Eve Review",
+          "question": "3 days and 8 hours = ..... hours.",
+          "points": 1,
+          "explanation": "3 × 24 = 72, and 72 + 8 = 80 hours.",
+          "options": [
+            "72",
+            "78",
+            "84",
+            "80"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-5",
+          "number": 5,
+          "governorate": "Exam-Eve Review",
+          "question": "5 weeks = ..... days.",
+          "points": 1,
+          "explanation": "5 × 7 = 35 days.",
+          "options": [
+            "35",
+            "30",
+            "25",
+            "40"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-6",
+          "number": 6,
+          "governorate": "Exam-Eve Review",
+          "question": "Complete: 10 km and 25 m = ..... m ; 7,823 g = ..... kg and ..... g ; 4 liters and 100 ml = ..... ml",
+          "points": 1,
+          "explanation": "10 × 1,000 + 25 = 10,025; 7,823 = 7,000 + 823; 4 × 1,000 + 100 = 4,100.",
+          "options": [
+            "10,250 ؛ 7 ، 823 ؛ 4,100",
+            "10,025 ؛ 7 ، 823 ؛ 4,100",
+            "10,025 ؛ 78 ، 23 ؛ 4,100",
+            "10,025 ؛ 7 ، 823 ؛ 4,010"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-7",
+          "number": 7,
+          "governorate": "Exam-Eve Review",
+          "question": "Aya started studying at 2:20 PM and finished at 4:00 PM. The time she spent = .....",
+          "points": 1,
+          "explanation": "From 2:20 to 4:00: 1 hour and 40 minutes.",
+          "options": [
+            "2 hours and 20 minutes",
+            "1 hour and 20 minutes",
+            "1 hour and 40 minutes",
+            "2 hours"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-8",
+          "number": 8,
+          "governorate": "Exam-Eve Review",
+          "question": "Mohannad started exercising at 10:15 AM for 45 minutes. He finished at .....",
+          "points": 1,
+          "explanation": "10:15 + 45 minutes = 11:00.",
+          "options": [
+            "10:45",
+            "11:15",
+            "11:30",
+            "11:00"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-9",
+          "number": 9,
+          "governorate": "Exam-Eve Review",
+          "question": "The perimeter of a rectangle 12 cm long and 4 cm wide = ..... cm.",
+          "points": 1,
+          "explanation": "12 + 4 + 12 + 4 = 32 or (12 + 4) × 2 = 32 cm.",
+          "options": [
+            "32",
+            "16",
+            "48",
+            "24"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-10",
+          "number": 10,
+          "governorate": "Exam-Eve Review",
+          "question": "A square floor has a side of 5 meters. Its area = .....",
+          "points": 1,
+          "explanation": "Area = 5 × 5 = 25 m².",
+          "options": [
+            "20 m²",
+            "25 m²",
+            "10 m²",
+            "25 m"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-11",
+          "number": 11,
+          "governorate": "Exam-Eve Review",
+          "question": "A rectangle has length L = 5 cm and area A = 20 cm², so its width W and perimeter P are .....",
+          "points": 1,
+          "explanation": "W = 20 ÷ 5 = 4 cm. P = (5 + 4) × 2 = 18 cm.",
+          "options": [
+            "4 cm, 20 cm",
+            "15 cm, 38 cm",
+            "4 cm, 18 cm",
+            "4 cm, 9 cm"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-12",
+          "number": 12,
+          "governorate": "Exam-Eve Review",
+          "question": "The number 18 equals ..... times the number 2.",
+          "points": 1,
+          "explanation": "18 = 9 × 2.",
+          "options": [
+            "8",
+            "6",
+            "16",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-13",
+          "number": 13,
+          "governorate": "Exam-Eve Review",
+          "question": "In the equation 41,400 - r = 30,500, find the value of r.",
+          "points": 1,
+          "explanation": "r = 41,400 - 30,500 = 10,900.",
+          "options": [
+            "10,900",
+            "11,900",
+            "71,900",
+            "10,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-14",
+          "number": 14,
+          "governorate": "Exam-Eve Review",
+          "question": "The equation for \"a number equals 10 times the number 6\", and its solution, are .....",
+          "points": 1,
+          "explanation": "\"Times\" means multiplication: a = 10 × 6 = 60.",
+          "options": [
+            "a = 10 + 6 ؛ a = 16",
+            "a = 10 × 6 ؛ a = 60",
+            "a = 6 × 6 ؛ a = 36",
+            "a = 10 × 60 ؛ a = 600"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-15",
+          "number": 15,
+          "governorate": "Exam-Eve Review",
+          "question": "Ahmed saves 800 pounds every month. What he saves in 7 months = .....",
+          "points": 1,
+          "explanation": "800 × 7 = 5,600 pounds.",
+          "options": [
+            "4,800 pounds",
+            "5,000 pounds",
+            "5,600 pounds",
+            "56,000 pounds"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-16",
+          "number": 16,
+          "governorate": "Exam-Eve Review",
+          "question": "The factors of 15 are .....",
+          "points": 1,
+          "explanation": "15 = 1 × 15 = 3 × 5.",
+          "options": [
+            "1 ، 5 ، 15",
+            "3 ، 5 ، 15",
+            "1 ، 3 ، 5",
+            "1 ، 3 ، 5 ، 15"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-17",
+          "number": 17,
+          "governorate": "Exam-Eve Review",
+          "question": "Five multiples of 4 other than zero are .....",
+          "points": 1,
+          "explanation": "Multiples of 4: 4, 8, 12, 16, 20 (other answers exist).",
+          "options": [
+            "4 ، 8 ، 12 ، 16 ، 20",
+            "0 ، 4 ، 8 ، 12 ، 16",
+            "4 ، 8 ، 12 ، 14 ، 16",
+            "2 ، 4 ، 6 ، 8 ، 10"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-18",
+          "number": 18,
+          "governorate": "Exam-Eve Review",
+          "question": "The common factors of 12 and 24, and their GCF, are .....",
+          "points": 1,
+          "explanation": "All factors of 12 are factors of 24; common factors: 1, 2, 3, 4, 6, 12, the greatest is 12.",
+          "options": [
+            "1 ، 2 ، 3 ، 4 ، 6 ؛ 6",
+            "1 ، 2 ، 3 ، 4 ، 6 ، 12 ؛ 12",
+            "1 ، 2 ، 4 ، 12 ؛ 12",
+            "2 ، 4 ، 6 ، 12 ؛ 24"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-19",
+          "number": 19,
+          "governorate": "Exam-Eve Review",
+          "question": "4 people entered a contest and each won 523 pounds. The total they won = .....",
+          "points": 1,
+          "explanation": "4 × 523 = 2,092 pounds.",
+          "options": [
+            "2,282 pounds",
+            "1,692 pounds",
+            "2,092 pounds",
+            "527 pounds"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-20",
+          "number": 20,
+          "governorate": "Exam-Eve Review",
+          "question": "Using the rectangle area model: 9 × 36 = .....",
+          "points": 1,
+          "explanation": "9 × 30 = 270 and 9 × 6 = 54, and 270 + 54 = 324.",
+          "options": [
+            "314",
+            "279",
+            "2,106",
+            "324"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-21",
+          "number": 21,
+          "governorate": "Exam-Eve Review",
+          "question": "Using the rectangle area model: 5 × 407 = .....",
+          "points": 1,
+          "explanation": "5 × 400 = 2,000 and 5 × 7 = 35, and 2,000 + 35 = 2,035.",
+          "options": [
+            "2,035",
+            "2,350",
+            "2,045",
+            "20,035"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-22",
+          "number": 22,
+          "governorate": "Exam-Eve Review",
+          "question": "A truck holds 464 boxes to be distributed equally among 8 merchants. Each merchant gets ..... boxes.",
+          "points": 1,
+          "explanation": "464 ÷ 8 = 58 boxes.",
+          "options": [
+            "56",
+            "58",
+            "68",
+            "62"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-23",
+          "number": 23,
+          "governorate": "Exam-Eve Review",
+          "question": "Find the results: 40 × 40 = ..... ; 20 × 36 = ..... ; 1,721 × 4 = ..... ; 725 ÷ 8 = .....",
+          "points": 1,
+          "explanation": "40 × 40 = 1,600; 20 × 36 = 720; 1,721 × 4 = 6,884; 725 ÷ 8 = 90 remainder 5.",
+          "options": [
+            "1,600 ؛ 720 ؛ 6,484 ؛ 90 والباقي 5",
+            "1,600 ؛ 720 ؛ 6,884 ؛ 91",
+            "1,600 ؛ 720 ؛ 6,884 ؛ 90 والباقي 5",
+            "1,600 ؛ 700 ؛ 6,884 ؛ 90 والباقي 5"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-24",
+          "number": 24,
+          "governorate": "Exam-Eve Review",
+          "question": "Find the results: 23,640 - 19,635 = ..... ; 1,225 + 5,774 = ..... ; 12 - 72 ÷ 12 + 2 = ..... ; 21 ÷ (9 - 2) + 9 = .....",
+          "points": 1,
+          "explanation": "23,640 - 19,635 = 4,005; 1,225 + 5,774 = 6,999; 12 - 6 + 2 = 8; 3 + 9 = 12.",
+          "options": [
+            "4,005 ؛ 6,999 ؛ 3 ؛ 12",
+            "4,005 ؛ 6,999 ؛ 8 ؛ 30",
+            "4,095 ؛ 6,999 ؛ 8 ؛ 12",
+            "4,005 ؛ 6,999 ؛ 8 ؛ 12"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-25",
+          "number": 25,
+          "governorate": "Exam-Eve Review",
+          "question": "The perimeter and area of the opposite figure are .....",
+          "points": 1,
+          "explanation": "Perimeter: 12 + 2 + 7 + 4 + 4 + 1 + 2 + 4 = 36 cm. Area: 12 × 2 + 4 × 4 = 24 + 16 = 40 cm².",
+          "options": [
+            "36 cm, 40 cm²",
+            "36 cm, 36 cm²",
+            "40 cm, 36 cm²",
+            "28 cm, 40 cm²"
+          ],
+          "correctIndex": 0
+        }
+      ]
     }
   ]
 };
@@ -44850,6 +51213,6369 @@ window.CURRICULUM_DATA_AR = {
             "10"
           ],
           "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-oct1",
+      "title": "اختبار أكتوبر 1 (الوحدات 1 إلى 3)",
+      "subtitle": "من اختبارات سلاح التلميذ على الشهور",
+      "timeLimitMinutes": 15,
+      "totalPoints": 8,
+      "questions": [
+        {
+          "id": "cp-u9-oct1-1",
+          "number": 1,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "تقريب العدد 64,532 لأقرب ألف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم في خانة المئات 5، فنقرّب لأعلى: 65,000.",
+          "options": [
+            "64,000",
+            "64,500",
+            "64,530",
+            "65,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-oct1-2",
+          "number": 2,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "8 كيلومترات و34 مترًا ⁦= .....⁩ مترًا.",
+          "points": 1,
+          "explanation": "8 كم ⁦= 8,000⁩ م، و⁦8,000 + 34 = 8,034.⁩",
+          "options": [
+            "834",
+            "8,034",
+            "348",
+            "8,340"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-oct1-3",
+          "number": 3,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "الصيغة القياسية للعدد ⁦(9 × 10,000) + (5 × 1,000) + (7 × 100) + (4 × 1)⁩ هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦90,000 + 5,000 + 700 + 4 = 95,704.⁩",
+          "options": [
+            "95,074",
+            "90,574",
+            "95,704",
+            "95,740"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct1-4",
+          "number": 4,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "نموذج الشريط: الكل 6,280، وأحد الجزأين 3,100، والجزء الآخر x. قيمة ⁦x = .....⁩",
+          "points": 1,
+          "explanation": "⁦x = 6,280 - 3,100 = 3,180.⁩",
+          "options": [
+            "3,180",
+            "9,380",
+            "3,280",
+            "3,080"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct1-5",
+          "number": 5,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "اشترت إيمان تليفزيونًا بمبلغ 16,525 جنيهًا، وثلاجة بمبلغ 38,375 جنيهًا. إجمالي ما دفعته إيمان ⁦= .....⁩ جنيهًا.",
+          "points": 1,
+          "explanation": "⁦16,525 + 38,375 = 54,900⁩ جنيه.",
+          "options": [
+            "55,900",
+            "54,800",
+            "54,900",
+            "21,850"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct1-6",
+          "number": 6,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "رتّب الأعداد تنازليًا (من الأكبر إلى الأصغر): 84,473 ، ثمانون ألفًا ، ⁦80,000 + 4⁩ ، 84,325",
+          "points": 1,
+          "explanation": "⁦80,000 + 4 = 80,004⁩، وثمانون ألفًا ⁦= 80,000.⁩ الترتيب: 84,473 ، 84,325 ، 80,004 ، 80,000.",
+          "options": [
+            "84,473 ، 84,325 ، 80,000 ، 80,004",
+            "84,473 ، 84,325 ، 80,004 ، 80,000",
+            "80,000 ، 80,004 ، 84,325 ، 84,473",
+            "84,325 ، 84,473 ، 80,004 ، 80,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-oct1-7",
+          "number": 7,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "أكبر عدد يمكن تكوينه باستخدام الأرقام 8 ، 0 ، 6 ، 9 ، 1 ، 2 (كل رقم مرة واحدة) هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "نرتب الأرقام تنازليًا: 9 ، 8 ، 6 ، 2 ، 1 ، 0 فنحصل على 986,210.",
+          "options": [
+            "986,210",
+            "986,201",
+            "012,689",
+            "986,120"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct1-8",
+          "number": 8,
+          "governorate": "اختبار أكتوبر 1 (ص 266)",
+          "question": "أصغر عدد من ستة أرقام يمكن تكوينه بالأرقام 8 ، 0 ، 6 ، 9 ، 1 ، 2 (كل رقم مرة واحدة) هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "الصفر لا يكون في أول العدد، فنبدأ بـ1 ثم 0 ثم 2 ، 6 ، 8 ، 9: 102,689.",
+          "options": [
+            "012,689",
+            "102,698",
+            "120,689",
+            "102,689"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-oct2",
+      "title": "اختبار أكتوبر 2 (الوحدات 1 إلى 3)",
+      "subtitle": "من اختبارات سلاح التلميذ على الشهور",
+      "timeLimitMinutes": 15,
+      "totalPoints": 7,
+      "questions": [
+        {
+          "id": "cp-u9-oct2-1",
+          "number": 1,
+          "governorate": "اختبار أكتوبر 2 (ص 266)",
+          "question": "من وحدات قياس الكتلة ⁦.....⁩",
+          "points": 1,
+          "explanation": "الجرام وحدة قياس الكتلة.",
+          "options": [
+            "الجرام",
+            "اللتر",
+            "الكيلومتر",
+            "المتر"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct2-2",
+          "number": 2,
+          "governorate": "اختبار أكتوبر 2 (ص 266)",
+          "question": "القيمة المكانية للرقم 1 في العدد 9,125,037,928 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 1 في خانة مئات الملايين.",
+          "options": [
+            "مئات الألوف",
+            "آحاد الملايين",
+            "مئات الملايين",
+            "آحاد المليارات"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct2-3",
+          "number": 3,
+          "governorate": "اختبار أكتوبر 2 (ص 266)",
+          "question": "⁦12,363 + 17,186 = .....⁩",
+          "points": 1,
+          "explanation": "⁦12,363 + 17,186 = 29,549.⁩",
+          "options": [
+            "29,449",
+            "29,549",
+            "28,549",
+            "30,549"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-oct2-4",
+          "number": 4,
+          "governorate": "اختبار أكتوبر 2 (ص 266)",
+          "question": "⁦17,300 - 15,201 = .....⁩",
+          "points": 1,
+          "explanation": "⁦17,300 - 15,201 = 2,099.⁩",
+          "options": [
+            "2,099",
+            "2,199",
+            "2,101",
+            "1,099"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-oct2-5",
+          "number": 5,
+          "governorate": "اختبار أكتوبر 2 (ص 266)",
+          "question": "عبوة عصير بها 1 لتر و350 ملل، شُرب منها 750 ملل. كمية العصير المتبقية ⁦= .....⁩ ملل.",
+          "points": 1,
+          "explanation": "1 لتر ⁦= 1,000⁩ ملل، فالكمية 1,350 ملل⁦. 1,350 - 750 = 600⁩ ملل.",
+          "options": [
+            "400",
+            "1,100",
+            "700",
+            "600"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-oct2-6",
+          "number": 6,
+          "governorate": "اختبار أكتوبر 2 (ص 266)",
+          "question": "ناتج ⁦26 + 8 + 14⁩ باستخدام خاصيتي الإبدال والدمج هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦26 + 8 + 14 = 26 + 14 + 8 (⁩خاصية الإبدال⁦) = (26 + 14) + 8 (⁩خاصية الدمج⁦) = 40 + 8 = 48.⁩",
+          "options": [
+            "58",
+            "38",
+            "48",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-oct2-7",
+          "number": 7,
+          "governorate": "اختبار أكتوبر 2 (ص 266)",
+          "question": "بدأ أحمد المذاكرة الساعة 8:30 صباحًا، وانتهى الساعة 11:15 صباحًا. الوقت الذي قضاه في المذاكرة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "من 8:30 إلى 11:15: 11:15 - 8:⁦30 = 2⁩:45، أي ساعتان و45 دقيقة.",
+          "options": [
+            "ساعتان و15 دقيقة",
+            "ساعتان و45 دقيقة",
+            "3 ساعات و45 دقيقة",
+            "ساعتان و55 دقيقة"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-nov1",
+      "title": "اختبار نوفمبر 1 (الوحدات 4 إلى 6)",
+      "subtitle": "من اختبارات سلاح التلميذ على الشهور",
+      "timeLimitMinutes": 15,
+      "totalPoints": 8,
+      "questions": [
+        {
+          "id": "cp-u9-nov1-1",
+          "number": 1,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "العنصر المحايد الضربي مضافًا إليه 3 يساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "العنصر المحايد الضربي هو 1، و⁦1 + 3 = 4.⁩",
+          "options": [
+            "0",
+            "1",
+            "3",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov1-2",
+          "number": 2,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "مربع طول ضلعه 5 م، فإن محيطه ⁦= .....⁩ م.",
+          "points": 1,
+          "explanation": "المحيط ⁦= 5 × 4 = 20⁩ م.",
+          "options": [
+            "10",
+            "15",
+            "20",
+            "25"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-nov1-3",
+          "number": 3,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "عوامل العدد 8 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦8 = 1 × 8 = 2 × 4⁩، فالعوامل: 1 ، 2 ، 4 ، 8.",
+          "options": [
+            "1 ، 2 ، 4 ، 8",
+            "2 ، 4 ، 8",
+            "1 ، 2 ، 4",
+            "1 ، 2 ، 4 ، 6 ، 8"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov1-4",
+          "number": 4,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "مربع طول ضلعه 7 ديسم. مساحته ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 7 × 7 = 49⁩ ديسم².",
+          "options": [
+            "28 ديسم²",
+            "49 ديسم²",
+            "14 ديسم²",
+            "49 ديسم"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-nov1-5",
+          "number": 5,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "في نموذج الشريط: 3 أجزاء متساوية، وكل جزء 4. إذن \"3 أضعاف العدد 4\" ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦3 × 4 = 12.⁩",
+          "options": [
+            "7",
+            "4",
+            "12",
+            "16"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-nov1-6",
+          "number": 6,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "⁦2 × 9 × 5 = .....⁩ باستخدام خاصيتي الإبدال والدمج",
+          "points": 1,
+          "explanation": "⁦2 × 9 × 5 = 9 × (2 × 5) = 9 × 10 = 90.⁩",
+          "options": [
+            "90",
+            "19",
+            "100",
+            "80"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov1-7",
+          "number": 7,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "قطعة أرض مستطيلة طولها 9 م وعرضها 6 م. محيطها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 2 × (9 + 6) = 30⁩ م.",
+          "options": [
+            "54 م",
+            "15 م",
+            "24 م",
+            "30 م"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov1-8",
+          "number": 8,
+          "governorate": "اختبار نوفمبر 1 (ص 267)",
+          "question": "قطعة الأرض المستطيلة نفسها (طولها 9 م وعرضها 6 م). مساحتها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 9 × 6 = 54⁩ م².",
+          "options": [
+            "30 م²",
+            "54 م²",
+            "15 م²",
+            "54 م"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-nov2",
+      "title": "اختبار نوفمبر 2 (الوحدات 4 إلى 6)",
+      "subtitle": "من اختبارات سلاح التلميذ على الشهور",
+      "timeLimitMinutes": 15,
+      "totalPoints": 8,
+      "questions": [
+        {
+          "id": "cp-u9-nov2-1",
+          "number": 1,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "مربع مساحته 36 سم²، فإن طول ضلعه يساوي ⁦.....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦6 × 6 = 36⁩، فالضلع 6 سم.",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov2-2",
+          "number": 2,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "العدد الأولي الذي مجموع عامليه 14 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "العدد الأولي عامله 1 والعدد نفسه: ⁦1 + 13 = 14.⁩",
+          "options": [
+            "13",
+            "11",
+            "7",
+            "5"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov2-3",
+          "number": 3,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "قيمة b في المعادلة: ⁦b × 8 = 24⁩ هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦b = 24 ÷ 8 = 3.⁩",
+          "options": [
+            "4",
+            "3",
+            "16",
+            "32"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-nov2-4",
+          "number": 4,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "مستطيل مساحته 80 سم²، وطوله 20 سم. عرضه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "العرض ⁦= 80 ÷ 20 = 4⁩ سم.",
+          "options": [
+            "100 سم",
+            "60 سم",
+            "4 سم",
+            "16 سم"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-nov2-5",
+          "number": 5,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 12 ، 16 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 12: 1 ، 2 ، 3 ، 4 ، 6 ، 12. عوامل 16: 1 ، 2 ، 4 ، 8 ، 16. الأكبر المشترك 4.",
+          "options": [
+            "2",
+            "6",
+            "8",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-nov2-6",
+          "number": 6,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "اشترت هدى 5 كتب، سعر الكتاب الواحد 30 جنيهًا. ما دفعته هدى ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦5 × 30 = 150⁩ جنيهًا.",
+          "options": [
+            "35 جنيهًا",
+            "150 جنيهًا",
+            "120 جنيهًا",
+            "180 جنيهًا"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-nov2-7",
+          "number": 7,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "محيط الشكل المقابل ⁦= .....⁩ سم. (الأضلاع: 7 ، 2 ، 4 ، 5 ، 3 ، 7)",
+          "points": 1,
+          "explanation": "⁦7 + 2 + 4 + 5 + 3 + 7 = 28⁩ سم.",
+          "options": [
+            "28 سم",
+            "29 سم",
+            "14 سم",
+            "21 سم"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-nov2-8",
+          "number": 8,
+          "governorate": "اختبار نوفمبر 2 (ص 267)",
+          "question": "مساحة الشكل المقابل ⁦= ..... (⁩قسّمه إلى مستطيلين)",
+          "points": 1,
+          "explanation": "مستطيل ⁦7 × 2 = 14⁩، ومستطيل ⁦3 × 5 = 15.⁩ المجموع 29 سم².",
+          "options": [
+            "28 سم²",
+            "35 سم²",
+            "29 سم²",
+            "21 سم²"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov01",
+      "title": "اختبار محافظة القاهرة: شرق مدينة نصر",
+      "subtitle": "اختبار من سلاح التلميذ، ص 268 و269",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov01-1",
+          "number": 1,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "القيمة المكانية للرقم 5 في العدد 34,851,723 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الأرقام من اليسار: 3 عشرات الملايين، 4 آحاد الملايين، 8 مئات الألوف، 5 عشرات الألوف.",
+          "options": [
+            "عشرات الألوف",
+            "مئات الألوف",
+            "عشرات الملايين",
+            "آحاد الملايين"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov01-2",
+          "number": 2,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "يوم و5 ساعات ⁦= .....⁩ ساعة.",
+          "points": 1,
+          "explanation": "اليوم 24 ساعة، و⁦24 + 5 = 29.⁩",
+          "options": [
+            "30",
+            "29",
+            "24",
+            "50"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-3",
+          "number": 3,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "66,749 ≈ ⁦..... (⁩لأقرب عشرات الألوف).",
+          "points": 1,
+          "explanation": "رقم الآلاف 6 فنقرّب لأعلى: 70,000.",
+          "options": [
+            "66,700",
+            "67,000",
+            "70,000",
+            "60,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-4",
+          "number": 4,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "⁦30 + 55 = ..... + 30⁩",
+          "points": 1,
+          "explanation": "خاصية الإبدال: ⁦30 + 55 = 55 + 30.⁩",
+          "options": [
+            "85",
+            "30",
+            "15",
+            "55"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov01-5",
+          "number": 5,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "6 كيلومترات و65 مترًا ⁦= .....⁩ مترًا.",
+          "points": 1,
+          "explanation": "6 كم ⁦= 6,000⁩ م، و⁦6,000 + 65 = 6,065.⁩",
+          "options": [
+            "6,000",
+            "6,065",
+            "665",
+            "566"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-6",
+          "number": 6,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "مربع محيطه 36 سم، فإن طول ضلعه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦36 ÷ 4 = 9⁩ سم.",
+          "options": [
+            "4",
+            "6",
+            "9",
+            "12"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-7",
+          "number": 7,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "3 ، 6 ، 9 من مضاعفات العدد ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦3 × 1 = 3⁩، ⁦3 × 2 = 6⁩، ⁦3 × 3 = 9.⁩",
+          "options": [
+            "2",
+            "5",
+            "3",
+            "7"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-8",
+          "number": 8,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "⁦3 + 5 × 4 = .....⁩",
+          "points": 1,
+          "explanation": "الضرب أولًا: ⁦5 × 4 = 20⁩، ثم ⁦3 + 20 = 23.⁩",
+          "options": [
+            "23",
+            "32",
+            "34",
+            "19"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov01-9",
+          "number": 9,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "⁦(100 × 6) + (90 × 6) + (5 × 6) = ..... × 6⁩",
+          "points": 1,
+          "explanation": "خاصية التوزيع: ⁦(100 + 90 + 5) × 6 = 195 × 6.⁩",
+          "options": [
+            "591",
+            "951",
+            "915",
+            "195"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov01-10",
+          "number": 10,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "الصيغة القياسية للعدد ⁦160 + 133,000 + 4,000,000⁩ هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦4,000,000 + 133,000 + 160 = 4,133,160.⁩",
+          "options": [
+            "4,133,016",
+            "4,133,160",
+            "4,331,160",
+            "4,013,160"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-11",
+          "number": 11,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "⁦963 ÷ 3 = .....⁩",
+          "points": 1,
+          "explanation": "⁦963 ÷ 3 = 321.⁩",
+          "options": [
+            "331",
+            "312",
+            "321",
+            "301"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-12",
+          "number": 12,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 9 ، 6 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 9: 1 ، 3 ، 9. عوامل 6: 1 ، 2 ، 3 ، 6. الأكبر المشترك 3.",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "6"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov01-13",
+          "number": 13,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "مستطيل طوله 8 سم، وعرضه 4 سم. مساحته ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 8 × 4 = 32⁩ سم².",
+          "options": [
+            "24 سم²",
+            "12 سم²",
+            "32 سم",
+            "32 سم²"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov01-14",
+          "number": 14,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "⁦3 × 158 = .....⁩",
+          "points": 1,
+          "explanation": "⁦3 × 158 = 3 × 100 + 3 × 50 + 3 × 8 = 300 + 150 + 24 = 474.⁩",
+          "options": [
+            "464",
+            "474",
+            "374",
+            "484"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov01-15",
+          "number": 15,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "يتكون الجسر الأول للنمل من 164 نملة، والجسر الثاني من 130 نملة. إجمالي النمل في الجسرين ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦164 + 130 = 294⁩ نملة.",
+          "options": [
+            "284",
+            "34",
+            "294",
+            "394"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov01-16",
+          "number": 16,
+          "governorate": "القاهرة (شرق مدينة نصر) 2026",
+          "question": "نموذج الشريط: الكل 5,170 ملل، وأحد الجزأين 5 لترات، والجزء الآخر ⁦.....⁩ ملل.",
+          "points": 1,
+          "explanation": "5 لترات ⁦= 5,000⁩ ملل، و⁦5,170 - 5,000 = 170⁩ ملل.",
+          "options": [
+            "170",
+            "70",
+            "5,165",
+            "1,170"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov02",
+      "title": "اختبار محافظة الجيزة: العجوزة",
+      "subtitle": "اختبار من سلاح التلميذ، ص 269 و270",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov02-1",
+          "number": 1,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "من المضاعفات المشتركة للعددين 4 ، 6 معًا هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦24 = 4 × 6 = 6 × 4⁩، فهو من مضاعفات العددين.",
+          "options": [
+            "16",
+            "24",
+            "8",
+            "30"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-2",
+          "number": 2,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "6 أطنان و250 كجم ⁦= .....⁩ كجم.",
+          "points": 1,
+          "explanation": "6 أطنان ⁦= 6,000⁩ كجم، و⁦6,000 + 250 = 6,250.⁩",
+          "options": [
+            "6,025",
+            "6,520",
+            "6,250",
+            "5,620"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-3",
+          "number": 3,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "10 أضعاف العدد 432 يساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦432 × 10 = 4,320.⁩",
+          "options": [
+            "432",
+            "43,200",
+            "3,240",
+            "4,320"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov02-4",
+          "number": 4,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "مستطيل مساحته 30 سم²، وعرضه 5 سم، فإن طوله ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "الطول ⁦= 30 ÷ 5 = 6⁩ سم.",
+          "options": [
+            "2",
+            "6",
+            "70",
+            "4"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-5",
+          "number": 5,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "تقريب العدد 5,642 لأقرب ألف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم المئات 6، فنقرّب لأعلى: 6,000.",
+          "options": [
+            "5,000",
+            "5,640",
+            "6,000",
+            "5,600"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-6",
+          "number": 6,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "قيمة الرقم 3 في العدد 361,257 تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 3 في خانة مئات الألوف: 300,000.",
+          "options": [
+            "300,000",
+            "30,000",
+            "3,000",
+            "300"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov02-7",
+          "number": 7,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "مربع محيطه 36 سم، فإن طول ضلعه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦36 ÷ 4 = 9⁩ سم.",
+          "options": [
+            "12",
+            "4",
+            "6",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov02-8",
+          "number": 8,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "العدد الأولي الذي مجموع عامليه 8 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦1 + 7 = 8⁩، و7 عدد أولي.",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "9"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-9",
+          "number": 9,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "العنصر المحايد الضربي هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "أي عدد ⁦× 1 =⁩ العدد نفسه.",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov02-10",
+          "number": 10,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "أراد أمين مكتبة توزيع 320 كتابًا على 8 صناديق بالتساوي. عدد الكتب في كل صندوق ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦320 ÷ 8 = 40⁩ كتابًا.",
+          "options": [
+            "400",
+            "4",
+            "40",
+            "312"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-11",
+          "number": 11,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "الصيغة الممتدة للعدد 842,354 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "كل رقم مضروب في قيمته المكانية.",
+          "options": [
+            "⁦800,000 + 40,000 + 200 + 300 + 50 + 4⁩",
+            "⁦80,000 + 4,000 + 200 + 30 + 5 + 4⁩",
+            "⁦800,000 + 4,000 + 2,000 + 300 + 50 + 4⁩",
+            "⁦800,000 + 40,000 + 2,000 + 300 + 50 + 4⁩"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov02-12",
+          "number": 12,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "⁦54 ÷ 9 + 8 × 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦54 ÷ 9 + 8 × 5 = 6 + 40 = 46.⁩",
+          "options": [
+            "70",
+            "46",
+            "94",
+            "13"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-13",
+          "number": 13,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "حجرة أرضيتها مستطيلة الشكل طولها 5 أمتار وعرضها 3 أمتار. محيطها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 2 × (5 + 3) = 16⁩ م.",
+          "options": [
+            "15 م",
+            "8 م",
+            "16 م",
+            "16 م²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov02-14",
+          "number": 14,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "الأعداد 254,221 ، 245,121 ، 254,122 ، 245,122 مرتبة تصاعديًا (من الأصغر إلى الأكبر) هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "نبدأ بالأصغر 245,121 ثم 245,122 ثم 254,122 ثم 254,221.",
+          "options": [
+            "245,121 ، 245,122 ، 254,122 ، 254,221",
+            "245,122 ، 245,121 ، 254,122 ، 254,221",
+            "254,221 ، 254,122 ، 245,122 ، 245,121",
+            "245,121 ، 245,122 ، 254,221 ، 254,122"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov02-15",
+          "number": 15,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "نموذج الشريط: الكل c، والجزءان 4,320 و3,640. قيمة ⁦c = .....⁩",
+          "points": 1,
+          "explanation": "⁦c = 4,320 + 3,640 = 7,960.⁩",
+          "options": [
+            "680",
+            "7,960",
+            "8,960",
+            "7,860"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov02-16",
+          "number": 16,
+          "governorate": "الجيزة (العجوزة) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 6 ، 12 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 6: 1 ، 2 ، 3 ، 6. عوامل 12: 1 ، 2 ، 3 ، 4 ، 6 ، 12. الأكبر المشترك 6.",
+          "options": [
+            "2",
+            "3",
+            "12",
+            "6"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov03",
+      "title": "اختبار محافظة القليوبية: بنها",
+      "subtitle": "اختبار من سلاح التلميذ، ص 271 و272",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov03-1",
+          "number": 1,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "القيمة المكانية للرقم 5 في العدد 95,768,243 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "9 عشرات الملايين، 5 آحاد الملايين.",
+          "options": [
+            "آحاد الملايين",
+            "500,000",
+            "مئات الألوف",
+            "5,000,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-2",
+          "number": 2,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "100 ضعف العدد (3 مئات و⁦4) = .....⁩",
+          "points": 1,
+          "explanation": "3 مئات و⁦4 = 304⁩، و⁦304 × 100 = 30,400.⁩",
+          "options": [
+            "3,400",
+            "304",
+            "30,400",
+            "3,040"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-3",
+          "number": 3,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "الصيغة القياسية للعدد: ملياران وسبعمائة وستون مليونًا وأربعمائة ألف وخمسون هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦2,000,000,000 + 760,000,000 + 400,000 + 50 = 2,760,400,050.⁩",
+          "options": [
+            "2,760,450",
+            "2,760,400,050",
+            "2,670,450",
+            "2,670,400,050"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-4",
+          "number": 4,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "نموذج الشريط: الكل 600، وأحد الجزأين 200، والجزء الآخر m. قيمة ⁦m = .....⁩",
+          "points": 1,
+          "explanation": "⁦m = 600 - 200 = 400.⁩",
+          "options": [
+            "400",
+            "800",
+            "620",
+            "1,200"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-5",
+          "number": 5,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 9 ، 27 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "9 يقسم ⁦27 (27 = 9 × 3)⁩، فالأكبر المشترك 9.",
+          "options": [
+            "0",
+            "1",
+            "4",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov03-6",
+          "number": 6,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "⁦34 × 20 = .....⁩",
+          "points": 1,
+          "explanation": "⁦34 × 2 = 68⁩، ثم ⁦× 10 = 680.⁩",
+          "options": [
+            "860",
+            "68",
+            "680",
+            "608"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-7",
+          "number": 7,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "20 كم و40 م ⁦= .....⁩ م.",
+          "points": 1,
+          "explanation": "20 كم ⁦= 20,000⁩ م، و⁦20,000 + 40 = 20,040.⁩",
+          "options": [
+            "20,040",
+            "2,040",
+            "600",
+            "800"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-8",
+          "number": 8,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "3 لترات ⁦+ 2,000⁩ ملل ⁦= .....⁩ لترات.",
+          "points": 1,
+          "explanation": "2,000 ملل ⁦= 2⁩ لتر، و⁦3 + 2 = 5⁩ لترات.",
+          "options": [
+            "5,000",
+            "5",
+            "2,003",
+            "6,500"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-9",
+          "number": 9,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "مستطيل طوله 5 سم، وعرضه 4 سم، فإن مساحته ⁦= .....⁩ سم².",
+          "points": 1,
+          "explanation": "المساحة ⁦= 5 × 4 = 20⁩ سم².",
+          "options": [
+            "18",
+            "45",
+            "20",
+            "9"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-10",
+          "number": 10,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "حصالة بها 2,500 جنيه. أخذ منها أيمن 750 جنيهًا، وأخذ منها طارق 720 جنيهًا. ما تبقى في الحصالة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "ما أخذاه: ⁦750 + 720 = 1,470.⁩ المتبقي: ⁦2,500 - 1,470 = 1,030.⁩",
+          "options": [
+            "1,030 جنيهًا",
+            "1,470 جنيهًا",
+            "1,780 جنيهًا",
+            "1,130 جنيهًا"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-11",
+          "number": 11,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "مع ندى 7 حبات مانجو، ومع سلمى 28 حبة. المعادلة التي تعبر عن: عدد حبات سلمى يساوي n مرة عدد حبات ندى هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦n × 7 = 28⁩ فتكون ⁦n = 4.⁩ مع سلمى 4 أمثال ما مع ندى.",
+          "options": [
+            "⁦n + 7 = 28⁩",
+            "⁦n × 28 = 7⁩",
+            "⁦28 × 7 = n⁩",
+            "⁦n × 7 = 28⁩"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov03-12",
+          "number": 12,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "اشترى محمد كراسة ثمنها 5 جنيهات، واشترى يوسف مجموعة كراسات من نفس النوع بمبلغ 30 جنيهًا. عدد الكراسات التي اشتراها يوسف ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦30 ÷ 5 = 6⁩ كراسات.",
+          "options": [
+            "25",
+            "6",
+            "35",
+            "150"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-13",
+          "number": 13,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "4 أصدقاء يشتري كل منهم 3 بالونات في اليوم الواحد. عدد البالونات التي يشترونها في الأسبوع الواحد ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦4 × 3 × 7 = 84⁩ بالونًا.",
+          "options": [
+            "12",
+            "21",
+            "84",
+            "28"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov03-14",
+          "number": 14,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "مع محمد 1,437 جنيهًا، ويريد تقسيمها بالتساوي على 3 من أصدقائه. نصيب كل صديق ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦1,437 ÷ 3 = 479.⁩",
+          "options": [
+            "479 جنيهًا",
+            "469 جنيهًا",
+            "1,434 جنيهًا",
+            "429 جنيهًا"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov03-15",
+          "number": 15,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "قطعة أرض مربعة طول ضلعها 5 أمتار. محيطها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 5 × 4 = 20⁩ م.",
+          "options": [
+            "25 م",
+            "20 م",
+            "10 م",
+            "20 م²"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov03-16",
+          "number": 16,
+          "governorate": "القليوبية (بنها) 2026",
+          "question": "مستطيل محيطه 16 سم، وعرضه 3 سم. طوله ⁦= .....⁩",
+          "points": 1,
+          "explanation": "نصف المحيط ⁦= 16 ÷ 2 = 8⁩، والطول ⁦= 8 - 3 = 5⁩ سم.",
+          "options": [
+            "13 سم",
+            "8 سم",
+            "10 سم",
+            "5 سم"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov04",
+      "title": "اختبار محافظة الغربية: غرب طنطا",
+      "subtitle": "اختبار من سلاح التلميذ، ص 272 و273",
+      "timeLimitMinutes": 20,
+      "totalPoints": 17,
+      "questions": [
+        {
+          "id": "cp-u9-gov04-1",
+          "number": 1,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "3 أمتار و250 سم ⁦..... 3,200⁩ سم (اختر الصحيح)",
+          "points": 1,
+          "explanation": "3 أمتار و250 سم ⁦= 300 + 250 = 550⁩ سم، و550 أصغر من 3,200.",
+          "options": [
+            "أصغر من",
+            "أكبر من",
+            "يساوي",
+            "لا توجد إجابة صحيحة"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-2",
+          "number": 2,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "المعادلة التي تعبر عن: (4 أمثال ما يساوي 8) هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "4 أمثال العدد n هي ⁦4 × n⁩، وتساوي 8.",
+          "options": [
+            "⁦n - 4 = 8⁩",
+            "⁦4 × n = 8⁩",
+            "⁦n × 8 = 4⁩",
+            "⁦8 × 4 = n⁩"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov04-3",
+          "number": 3,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "أي مما يلي ليس مضاعفًا مشتركًا للعددين 4 ، 5؟",
+          "points": 1,
+          "explanation": "35 من مضاعفات 5 فقط، وليس من مضاعفات 4.",
+          "options": [
+            "0",
+            "20",
+            "35",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-4",
+          "number": 4,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "علبة عصير سعتها لتر و500 ملل، فإن سعتها بالملليلترات ⁦= .....⁩ ملل.",
+          "points": 1,
+          "explanation": "1 لتر ⁦= 1,000⁩ ملل، و⁦1,000 + 500 = 1,500.⁩",
+          "options": [
+            "150",
+            "1,000",
+            "500",
+            "1,500"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-5",
+          "number": 5,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "⁦350 = .....⁩ عشرة.",
+          "points": 1,
+          "explanation": "⁦350 ÷ 10 = 35.⁩",
+          "options": [
+            "35",
+            "530",
+            "5,300",
+            "53"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-6",
+          "number": 6,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "تقريب العدد 623 لأقرب مائة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم العشرات 2، فنقرّب لأسفل: 600.",
+          "options": [
+            "6,000",
+            "60",
+            "600",
+            "700"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-7",
+          "number": 7,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "⁦(20 - 5) ÷ 3 + 3 = .....⁩",
+          "points": 1,
+          "explanation": "⁦(20 - 5) ÷ 3 + 3 = 15 ÷ 3 + 3 = 5 + 3 = 8.⁩",
+          "options": [
+            "7",
+            "8",
+            "6",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov04-8",
+          "number": 8,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "محيط المربع الذي طول ضلعه 4 سم يساوي ⁦.....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦4 × 4 = 16⁩ سم.",
+          "options": [
+            "20",
+            "8",
+            "10",
+            "16"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-9",
+          "number": 9,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "نموذج الشريط: الكل 6,864، وأحد الجزأين 4,204، والجزء الآخر b. قيمة ⁦b = .....⁩",
+          "points": 1,
+          "explanation": "⁦b = 6,864 - 4,204 = 2,660.⁩",
+          "options": [
+            "2,660",
+            "5,587",
+            "3,600",
+            "11,068"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-10",
+          "number": 10,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "حصالة بها 11,500 جنيه. أخذ منها خالد 6,450 جنيهًا، وأخذت أخته هالة 3,355 جنيهًا. ما تبقى في الحصالة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "ما أخذاه: ⁦6,450 + 3,355 = 9,805.⁩ المتبقي: ⁦11,500 - 9,805 = 1,695.⁩",
+          "options": [
+            "9,805 جنيهات",
+            "2,695 جنيهًا",
+            "1,695 جنيهًا",
+            "1,705 جنيهات"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-11",
+          "number": 11,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "سارت سيارة 255 كم في اليوم الواحد. عدد الكيلومترات التي تسيرها خلال 4 أيام ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦255 × 4 = 1,020.⁩",
+          "options": [
+            "1,020 كم",
+            "259 كم",
+            "1,000 كم",
+            "1,120 كم"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-12",
+          "number": 12,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "الأعداد 101,425 ، 101,325 ، 101,525 ، 101,225 مرتبة تصاعديًا هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "نرتب من الأصغر إلى الأكبر حسب رقم المئات: 2 ثم 3 ثم 4 ثم 5.",
+          "options": [
+            "101,525 ، 101,425 ، 101,325 ، 101,225",
+            "101,225 ، 101,425 ، 101,325 ، 101,525",
+            "101,325 ، 101,225 ، 101,425 ، 101,525",
+            "101,225 ، 101,325 ، 101,425 ، 101,525"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-13",
+          "number": 13,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "باستخدام نموذج مساحة المستطيل ⁦(8 × 200⁩ و⁦8 × 10⁩ و⁦8 × 2)⁩: ⁦212 × 8 = .....⁩",
+          "points": 1,
+          "explanation": "⁦1,600 + 80 + 16 = 1,696.⁩",
+          "options": [
+            "1,596",
+            "1,686",
+            "1,696",
+            "1,796"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov04-14",
+          "number": 14,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "يوجد 824 قلمًا من أقلام الرصاص، ويجب تقسيمها بالتساوي على 8 فصول. عدد الأقلام التي يحصل عليها كل فصل ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦824 ÷ 8 = 103.⁩",
+          "options": [
+            "113",
+            "103",
+            "130",
+            "102"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov04-15",
+          "number": 15,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "الوقت الذي تشير إليه عقارب الساعة المقابلة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عقرب الساعة عند 6 وعقرب الدقائق عند 3 (15 دقيقة): 6:15.",
+          "options": [
+            "6:15",
+            "3:30",
+            "6:03",
+            "3:06"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov04-16",
+          "number": 16,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "مستطيل طوله 5 سم وعرضه 3 سم. محيطه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= (5 + 3) × 2 = 16⁩ سم.",
+          "options": [
+            "15 سم",
+            "8 سم",
+            "16 سم²",
+            "16 سم"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov04-17",
+          "number": 17,
+          "governorate": "الغربية (غرب طنطا) 2026",
+          "question": "مساحة المستطيل نفسه (5 سم ⁦× 3⁩ سم⁦) = .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 5 × 3 = 15⁩ سم².",
+          "options": [
+            "16 سم²",
+            "15 سم²",
+            "8 سم²",
+            "15 سم"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov05",
+      "title": "اختبار محافظة البحيرة: شبراخيت",
+      "subtitle": "اختبار من سلاح التلميذ، ص 274 و275",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov05-1",
+          "number": 1,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "الرقم الموجود في خانة مئات الملايين في العدد 235,601,497 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "235,601,497: الرقم 2 في خانة مئات الملايين.",
+          "options": [
+            "6",
+            "5",
+            "2",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov05-2",
+          "number": 2,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "تقريب العدد 4,586 لأقرب ألف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم المئات 5 فنقرّب لأعلى: 5,000.",
+          "options": [
+            "4,590",
+            "5,000",
+            "500",
+            "50,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-3",
+          "number": 3,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "⁦5,682 - 2,647 = .....⁩",
+          "points": 1,
+          "explanation": "⁦5,682 - 2,647 = 3,035.⁩",
+          "options": [
+            "3,035",
+            "3,030",
+            "3,044",
+            "3,003"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-4",
+          "number": 4,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "9 م ⁦+ 25⁩ سم ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "9 م ⁦= 900⁩ سم، و⁦900 + 25 = 925.⁩",
+          "options": [
+            "229",
+            "592",
+            "259",
+            "925"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov05-5",
+          "number": 5,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "مربع محيطه 20 سم، فإن طول ضلعه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦20 ÷ 4 = 5⁩ سم.",
+          "options": [
+            "4",
+            "5",
+            "10",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-6",
+          "number": 6,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "العدد 88 مطروحًا منه العنصر المحايد الضربي ⁦= .....⁩",
+          "points": 1,
+          "explanation": "العنصر المحايد الضربي 1، و⁦88 - 1 = 87.⁩",
+          "options": [
+            "89",
+            "99",
+            "87",
+            "100"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov05-7",
+          "number": 7,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "45 تساوي 5 أضعاف العدد ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦45 ÷ 5 = 9.⁩",
+          "options": [
+            "9",
+            "6",
+            "5",
+            "40"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-8",
+          "number": 8,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "العدد الذي عوامله 1 ، 2 ، 4 ، 8 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "أكبر عامل في القائمة هو العدد نفسه: 8.",
+          "options": [
+            "12",
+            "15",
+            "18",
+            "8"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov05-9",
+          "number": 9,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "باقي قسمة: ⁦38 ÷ 4⁩ هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦38 = 4 × 9 + 2⁩، فالباقي 2.",
+          "options": [
+            "5",
+            "2",
+            "6",
+            "7"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-10",
+          "number": 10,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "الصيغة الممتدة للعدد 40,195 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦40,195 = 40,000 + 100 + 90 + 5.⁩",
+          "options": [
+            "⁦4,000 + 100 + 90 + 5⁩",
+            "⁦40,000 + 1,000 + 90 + 5⁩",
+            "⁦40,000 + 100 + 90 + 5⁩",
+            "⁦40,000 + 100 + 9 + 5⁩"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov05-11",
+          "number": 11,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "اشترى أمير ساعة بمبلغ 3,250 جنيهًا، وتلفازًا بمبلغ 5,650 جنيهًا. إذا كان معه 10,000 جنيه، فكم يتبقى معه؟",
+          "points": 1,
+          "explanation": "الثمن: ⁦3,250 + 5,650 = 8,900.⁩ المتبقي: ⁦10,000 - 8,900 = 1,100.⁩",
+          "options": [
+            "1,100 جنيه",
+            "8,900 جنيه",
+            "2,100 جنيه",
+            "1,000 جنيه"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-12",
+          "number": 12,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "رتب تصاعديًا: 8 لترات ، 8,205 ملل ، 5 لترات ، 7,200 ملل. الترتيب الصحيح هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "نحوّل الكل إلى ملل: 5,000 ، 7,200 ، 8,000 ، 8,205.",
+          "options": [
+            "5 لترات ، 7,200 ملل ، 8 لترات ، 8,205 ملل",
+            "5 لترات ، 8 لترات ، 7,200 ملل ، 8,205 ملل",
+            "8,205 ملل ، 8 لترات ، 7,200 ملل ، 5 لترات",
+            "7,200 ملل ، 5 لترات ، 8,205 ملل ، 8 لترات"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-13",
+          "number": 13,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "سجادة مستطيلة طولها 6 أمتار وعرضها 4 أمتار. محيطها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 2 × (6 + 4) = 20⁩ م.",
+          "options": [
+            "24 م",
+            "10 م",
+            "20 م²",
+            "20 م"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov05-14",
+          "number": 14,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "يدّخر محمد 85 جنيهًا في الشهر. ما يدّخره في 5 أشهر ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦85 × 5 = 425.⁩",
+          "options": [
+            "90 جنيهًا",
+            "425 جنيهًا",
+            "400 جنيه",
+            "475 جنيهًا"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov05-15",
+          "number": 15,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "ناتج ⁦(25 - 5) ÷ 4 + 2 = .....⁩",
+          "points": 1,
+          "explanation": "⁦(25 - 5) ÷ 4 + 2 = 20 ÷ 4 + 2 = 5 + 2 = 7.⁩",
+          "options": [
+            "7",
+            "3",
+            "9",
+            "12"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov05-16",
+          "number": 16,
+          "governorate": "البحيرة (شبراخيت) 2026",
+          "question": "4 مضاعفات مشتركة للعددين 2 ، 4 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "مضاعفات 4: 0 ، 4 ، 8 ، 12 وكلها من مضاعفات 2 أيضًا.",
+          "options": [
+            "0 ، 2 ، 4 ، 6",
+            "2 ، 4 ، 6 ، 8",
+            "0 ، 4 ، 8 ، 12",
+            "1 ، 4 ، 8 ، 12"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov06",
+      "title": "اختبار محافظة الإسكندرية: المنتزه ثان",
+      "subtitle": "اختبار من سلاح التلميذ، ص 275 و276",
+      "timeLimitMinutes": 20,
+      "totalPoints": 17,
+      "questions": [
+        {
+          "id": "cp-u9-gov06-1",
+          "number": 1,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "العنصر المحايد الضربي هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "أي عدد ⁦× 1 =⁩ العدد نفسه.",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-2",
+          "number": 2,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "⁦3 + 8 = 8 + 3⁩ تُسمّى خاصية ⁦.....⁩",
+          "points": 1,
+          "explanation": "تغيير ترتيب العددين لا يغير ناتج الجمع: خاصية الإبدال.",
+          "options": [
+            "الإبدال",
+            "الدمج",
+            "التوزيع",
+            "العنصر المحايد الجمعي"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-3",
+          "number": 3,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "المربع الذي طول ضلعه S يكون محيطه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 4⁩ أضلاع متساوية ⁦= S × 4.⁩",
+          "options": [
+            "⁦S × 2⁩",
+            "⁦S + S⁩",
+            "⁦S × 4⁩",
+            "⁦S × S⁩"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-4",
+          "number": 4,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "نموذج الشريط: الكل 15,000، وأحد الجزأين 7,300، والجزء الآخر b. قيمة ⁦b = .....⁩",
+          "points": 1,
+          "explanation": "⁦b = 15,000 - 7,300 = 7,700.⁩",
+          "options": [
+            "22,300",
+            "7,800",
+            "8,700",
+            "7,700"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov06-5",
+          "number": 5,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "⁦140 = .....⁩ عشرة.",
+          "points": 1,
+          "explanation": "⁦140 ÷ 10 = 14.⁩",
+          "options": [
+            "14",
+            "140",
+            "1,400",
+            "70"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-6",
+          "number": 6,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "باقي قسمة: ⁦39 ÷ 6⁩ هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦39 = 6 × 6 + 3⁩، فالباقي 3.",
+          "options": [
+            "0",
+            "1",
+            "3",
+            "2"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-7",
+          "number": 7,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 14 ، 21 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 14: 1 ، 2 ، 7 ، 14. عوامل 21: 1 ، 3 ، 7 ، 21. الأكبر المشترك 7.",
+          "options": [
+            "21",
+            "7",
+            "42",
+            "63"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-8",
+          "number": 8,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "أي عدد مما يلي أكبر من 625,132؟",
+          "points": 1,
+          "explanation": "635,132 أكبر لأن رقم عشرات الألوف 3 أكبر من 2.",
+          "options": [
+            "589,876",
+            "625,039",
+            "635,132",
+            "98,798"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-9",
+          "number": 9,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "40,000 جم ⁦= .....⁩ كجم.",
+          "points": 1,
+          "explanation": "⁦40,000 ÷ 1,000 = 40⁩ كجم.",
+          "options": [
+            "40",
+            "4",
+            "400",
+            "4,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-10",
+          "number": 10,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "⁦13 + 9 + 7 + 11 = .....⁩ باستخدام خاصيتي الإبدال والدمج",
+          "points": 1,
+          "explanation": "⁦11 + 9 + 7 + 13 = (11 + 9) + (7 + 13) = 20 + 20 = 40.⁩",
+          "options": [
+            "30",
+            "40",
+            "50",
+            "49"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-11",
+          "number": 11,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "حوض أسماك سعته 90 لترًا، سُكب بداخله 30,000 ملليلتر من الماء. كم لترًا يجب إضافته لامتلاء الحوض بالكامل؟",
+          "points": 1,
+          "explanation": "30,000 ملل ⁦= 30⁩ لترًا، و⁦90 - 30 = 60⁩ لترًا.",
+          "options": [
+            "30 لترًا",
+            "90 لترًا",
+            "60 لترًا",
+            "29,910 لترًا"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-12",
+          "number": 12,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "ادّخر عمر 15 جنيهًا، وادّخر أخوه يوسف 3 أضعاف هذا المبلغ. ما ادّخره يوسف ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦15 × 3 = 45⁩ جنيهًا.",
+          "options": [
+            "45 جنيهًا",
+            "18 جنيهًا",
+            "5 جنيهات",
+            "60 جنيهًا"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-13",
+          "number": 13,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "⁦24 - 10 + 15 ÷ 3 = .....⁩",
+          "points": 1,
+          "explanation": "القسمة أولًا: ⁦15 ÷ 3 = 5.⁩ ثم ⁦24 - 10 + 5 = 14 + 5 = 19.⁩",
+          "options": [
+            "9",
+            "12",
+            "35",
+            "19"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov06-14",
+          "number": 14,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "الفرق بين الوقتين 3:15 و9:25 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "9:25 - 3:⁦15 = 6⁩:10، أي 6 ساعات و10 دقائق.",
+          "options": [
+            "6 ساعات و10 دقائق",
+            "5 ساعات و50 دقيقة",
+            "6 ساعات و40 دقيقة",
+            "12 ساعة و40 دقيقة"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov06-15",
+          "number": 15,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "مستطيل طوله 8 سم، وعرضه 6 سم. محيطه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 2 × (8 + 6) = 28⁩ سم.",
+          "options": [
+            "48 سم",
+            "14 سم",
+            "28 سم",
+            "28 سم²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov06-16",
+          "number": 16,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "مساحة المستطيل نفسه (8 سم ⁦× 6⁩ سم⁦) = .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 8 × 6 = 48⁩ سم².",
+          "options": [
+            "28 سم²",
+            "48 سم²",
+            "14 سم²",
+            "48 سم"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov06-17",
+          "number": 17,
+          "governorate": "الإسكندرية (المنتزه ثان) 2026",
+          "question": "العدد: مليونًا وستمائة ألف ومائتان وتسعة وتسعون بالصيغة القياسية هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦1,000,000 + 600,000 + 299 = 1,600,299.⁩",
+          "options": [
+            "1,600,209",
+            "1,060,299",
+            "16,000,299",
+            "1,600,299"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov07",
+      "title": "اختبار محافظة المنوفية: بركة السبع",
+      "subtitle": "اختبار من سلاح التلميذ، ص 276 و277",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov07-1",
+          "number": 1,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "مستطيل طوله L وعرضه W، فإن محيطه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= (⁩الطول ⁦+⁩ العرض⁦) × 2.⁩",
+          "options": [
+            "⁦(L + W) × 2⁩",
+            "⁦(2 × L) + W⁩",
+            "L - W",
+            "⁦L × W⁩"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-2",
+          "number": 2,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "⁦(5 × 7) × 6 = 5 × (7 × 6)⁩ تُسمّى خاصية ⁦.....⁩",
+          "points": 1,
+          "explanation": "تغيير تجميع العوامل لا يغير الناتج: خاصية الدمج.",
+          "options": [
+            "الدمج",
+            "الإبدال",
+            "التوزيع",
+            "العنصر المحايد الضربي"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-3",
+          "number": 3,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "إذا كان ⁦40 = a × 5⁩، فإن قيمة a تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦a = 40 ÷ 5 = 8.⁩",
+          "options": [
+            "5",
+            "40",
+            "8",
+            "45"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-4",
+          "number": 4,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "450 جرامًا و4 كيلوجرامات ⁦= .....⁩ جرامًا.",
+          "points": 1,
+          "explanation": "4 كجم ⁦= 4,000⁩ جم، و⁦4,000 + 450 = 4,450.⁩",
+          "options": [
+            "1,450",
+            "4,450",
+            "3,550",
+            "4,405"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-5",
+          "number": 5,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "تقريب العدد 5,991 لأقرب مائة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم العشرات 9، فنقرّب لأعلى: 6,000.",
+          "options": [
+            "5,100",
+            "5,900",
+            "5,000",
+            "6,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov07-6",
+          "number": 6,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "قيمة الرقم 8 في العدد 758,621,943 تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 8 في خانة آحاد الملايين: 8,000,000.",
+          "options": [
+            "8,000,000",
+            "800,000",
+            "80,000,000",
+            "80,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-7",
+          "number": 7,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "أي مما يلي ليس مضاعفًا للعدد 5؟",
+          "points": 1,
+          "explanation": "12 لا ينتهي بـ0 أو 5.",
+          "options": [
+            "55",
+            "12",
+            "30",
+            "15"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-8",
+          "number": 8,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "إذا كان ⁦80 = 4 ÷ 320⁩، فإن المقسوم هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "المقسوم هو العدد الذي نقسمه: 320.",
+          "options": [
+            "80",
+            "4",
+            "320",
+            "0"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-9",
+          "number": 9,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "ساعتان و35 دقيقة ⁦= .....⁩ دقيقة.",
+          "points": 1,
+          "explanation": "2 ساعة ⁦= 120⁩ دقيقة، و⁦120 + 35 = 155.⁩",
+          "options": [
+            "155",
+            "120",
+            "150",
+            "180"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-10",
+          "number": 10,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "⁦99 - 10 × 9 + 1 = .....⁩",
+          "points": 1,
+          "explanation": "الضرب أولًا: ⁦99 - 90 + 1 = 9 + 1 = 10.⁩",
+          "options": [
+            "9",
+            "100",
+            "802",
+            "10"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov07-11",
+          "number": 11,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "الأعداد 25,682 ، 364,000 ، 26,450 مرتبة تصاعديًا هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الأصغر 25,682 ثم 26,450 ثم 364,000.",
+          "options": [
+            "364,000 ، 26,450 ، 25,682",
+            "25,682 ، 26,450 ، 364,000",
+            "26,450 ، 25,682 ، 364,000",
+            "25,682 ، 364,000 ، 26,450"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-12",
+          "number": 12,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 9 ، 12 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 9: 1 ، 3 ، 9. عوامل 12: 1 ، 2 ، 3 ، 4 ، 6 ، 12. الأكبر المشترك 3.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "6"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-13",
+          "number": 13,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "اشترت سلمى قميصًا بمبلغ 130 جنيهًا وحذاءً بمبلغ 190 جنيهًا. ما دفعته سلمى ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦130 + 190 = 320⁩ جنيهًا.",
+          "options": [
+            "320 جنيهًا",
+            "60 جنيهًا",
+            "310 جنيهات",
+            "420 جنيهًا"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov07-14",
+          "number": 14,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "محيط الشكل المقابل ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "أطوال الأضلاع: ⁦2 + 2 + 4 + 1 + 6 + 3 = 18⁩ سم (الضلع السفلي ⁦= 4 + 2 = 6).⁩",
+          "options": [
+            "16 سم",
+            "18 سم",
+            "12 سم",
+            "20 سم"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov07-15",
+          "number": 15,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "أراد محمد توزيع 320 كتابًا في مكتبة على 8 صناديق بالتساوي. عدد الكتب في كل صندوق ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦320 ÷ 8 = 40.⁩",
+          "options": [
+            "400",
+            "4",
+            "40",
+            "312"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov07-16",
+          "number": 16,
+          "governorate": "المنوفية (بركة السبع) 2026",
+          "question": "تدّخر هند 45 جنيهًا شهريًا. إجمالي ما تدّخره خلال 5 أشهر ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦45 × 5 = 225.⁩",
+          "options": [
+            "225 جنيهًا",
+            "50 جنيهًا",
+            "250 جنيهًا",
+            "200 جنيه"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov08",
+      "title": "اختبار محافظة الدقهلية: ميت غمر",
+      "subtitle": "اختبار من سلاح التلميذ، ص 278 و279",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov08-1",
+          "number": 1,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "مربع طول ضلعه 7 سم، فإن مساحته ⁦= .....⁩ سم².",
+          "points": 1,
+          "explanation": "المساحة ⁦= 7 × 7 = 49⁩ سم².",
+          "options": [
+            "49",
+            "14",
+            "28",
+            "21"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-2",
+          "number": 2,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "5 لترات و450 ملل ⁦= .....⁩ ملل.",
+          "points": 1,
+          "explanation": "5 لترات ⁦= 5,000⁩ ملل، و⁦5,000 + 450 = 5,450.⁩",
+          "options": [
+            "5,250",
+            "5,450",
+            "5,050",
+            "55,500"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-3",
+          "number": 3,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "19 مائة ⁦= .....⁩ عشرة.",
+          "points": 1,
+          "explanation": "19 مائة ⁦= 1,900 = 190⁩ عشرة.",
+          "options": [
+            "19",
+            "1,090",
+            "190",
+            "1,900"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-4",
+          "number": 4,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "إذا كان ⁦56 ÷ 7 = 8⁩، فإن المقسوم هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "المقسوم هو العدد الذي نقسمه: 56.",
+          "options": [
+            "7",
+            "8",
+            "15",
+            "56"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov08-5",
+          "number": 5,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "قيمة p في المعادلة: ⁦6,050 = p + 4,000⁩ تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦p = 6,050 - 4,000 = 2,050.⁩",
+          "options": [
+            "2,050",
+            "1,050",
+            "8,050",
+            "650"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-6",
+          "number": 6,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "تقريب العدد 718,251 لأقرب مائة ألف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم عشرات الألوف 1 أصغر من 5، فنقرّب لأسفل: 700,000.",
+          "options": [
+            "720,000",
+            "700,000",
+            "800,000",
+            "718,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-7",
+          "number": 7,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "الصيغة القياسية للعدد: 35 مليونًا و125 ألفًا و430 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦35,000,000 + 125,000 + 430 = 35,125,430.⁩",
+          "options": [
+            "43,012,535",
+            "35,125",
+            "35,125,430",
+            "125,430"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-8",
+          "number": 8,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "45 كجم ⁦= .....⁩ جم.",
+          "points": 1,
+          "explanation": "⁦45 × 1,000 = 45,000⁩ جم.",
+          "options": [
+            "45",
+            "450",
+            "4,500",
+            "45,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov08-9",
+          "number": 9,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "العدد 18 يساوي 3 أضعاف العدد ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦18 ÷ 3 = 6.⁩",
+          "options": [
+            "6",
+            "54",
+            "31",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-10",
+          "number": 10,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 8 ، 16 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 8: 1 ، 2 ، 4 ، 8 وكلها من عوامل 16. الأكبر 8.",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "16"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-11",
+          "number": 11,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "إذا كان ثمن الكتاب الواحد 300 جنيه، فما ثمن 7 كتب من النوع نفسه؟",
+          "points": 1,
+          "explanation": "⁦300 × 7 = 2,100⁩ جنيه.",
+          "options": [
+            "300 جنيه",
+            "2,100 جنيه",
+            "700 جنيه",
+            "2,700 جنيه"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-12",
+          "number": 12,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "بدأ محمد العمل الساعة 9:35 صباحًا، وانتهى الساعة 10:45 صباحًا. الوقت الذي قضاه في العمل ⁦= .....⁩",
+          "points": 1,
+          "explanation": "10:45 - 9:⁦35 = 1⁩:10، أي ساعة و10 دقائق.",
+          "options": [
+            "ساعة و10 دقائق",
+            "ساعة و5 دقائق",
+            "ساعتان و10 دقائق",
+            "50 دقيقة"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov08-13",
+          "number": 13,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "مجموعة من النمل تتكون من 3,652 نملة، ومجموعة أخرى من 2,751 نملة. إجمالي عدد النمل في المجموعتين ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦3,652 + 2,751 = 6,403.⁩",
+          "options": [
+            "6,303 نملات",
+            "5,403 نملات",
+            "6,413 نملة",
+            "6,403 نملات"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov08-14",
+          "number": 14,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "سجادة على شكل مستطيل طولها 6 أمتار وعرضها 3 أمتار. محيطها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 2 × (6 + 3) = 18⁩ م.",
+          "options": [
+            "9 م",
+            "18 م",
+            "12 م",
+            "36 م"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov08-15",
+          "number": 15,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "رتب تصاعديًا: 305,115 ، 99,900 ، 305,298 ، 200,000 ، 145,315. الترتيب الصحيح هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "الأصغر 99,900 ثم 145,315 ثم 200,000 ثم 305,115 ثم 305,298.",
+          "options": [
+            "99,900 ، 145,315 ، 305,115 ، 305,298 ، 200,000",
+            "145,315 ، 99,900 ، 200,000 ، 305,115 ، 305,298",
+            "99,900 ، 145,315 ، 200,000 ، 305,115 ، 305,298",
+            "305,298 ، 305,115 ، 200,000 ، 145,315 ، 99,900"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov08-16",
+          "number": 16,
+          "governorate": "الدقهلية (ميت غمر) 2026",
+          "question": "مضاعفات العدد 8 الأقل من 25 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦0 × 8 = 0⁩ ، ⁦1 × 8 = 8⁩ ، ⁦2 × 8 = 16⁩ ، ⁦3 × 8 = 24.⁩",
+          "options": [
+            "0 ، 8 ، 16 ، 24",
+            "8 ، 16 ، 24",
+            "0 ، 8 ، 16",
+            "8 ، 16 ، 24 ، 32"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov09",
+      "title": "اختبار محافظة دمياط: كفر سعد",
+      "subtitle": "اختبار من سلاح التلميذ، ص 279 و280",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov09-1",
+          "number": 1,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "قيمة الرقم 2 في خانة مئات الألوف تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "خانة مئات الألوف: ⁦2 × 100,000 = 200,000.⁩",
+          "options": [
+            "20",
+            "200,000",
+            "200",
+            "20,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-2",
+          "number": 2,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "الوحدة المناسبة لقياس طول نهر النيل هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الأطوال الكبيرة جدًا تُقاس بالكيلومتر.",
+          "options": [
+            "كيلومتر",
+            "متر",
+            "سنتيمتر",
+            "ملليمتر"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-3",
+          "number": 3,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "مربع طول ضلعه S، فإن مساحته ⁦= .....⁩",
+          "points": 1,
+          "explanation": "مساحة المربع ⁦=⁩ الضلع ⁦×⁩ نفسه ⁦= S × S.⁩",
+          "options": [
+            "⁦S × 4⁩",
+            "⁦S + S⁩",
+            "⁦S × S⁩",
+            "⁦S × 2⁩"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-4",
+          "number": 4,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "العدد ⁦.....⁩ هو مضاعف مشترك للعددين 4 ، 5.",
+          "points": 1,
+          "explanation": "⁦20 = 4 × 5 = 5 × 4⁩، وهو من مضاعفات كليهما.",
+          "options": [
+            "1",
+            "9",
+            "50",
+            "20"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov09-5",
+          "number": 5,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "8,000 جرام ⁦= 7⁩ كيلوجرامات ⁦+ .....⁩",
+          "points": 1,
+          "explanation": "7 كجم ⁦= 7,000⁩ جم، و⁦8,000 - 7,000 = 1,000⁩ جم.",
+          "options": [
+            "1,000 جرام",
+            "1,000 كيلوجرام",
+            "10 كيلوجرامات",
+            "1 جرام"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-6",
+          "number": 6,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "⁦9 ÷ 3 + 2 = .....⁩",
+          "points": 1,
+          "explanation": "القسمة أولًا: ⁦9 ÷ 3 = 3⁩، ثم ⁦3 + 2 = 5.⁩",
+          "options": [
+            "14",
+            "5",
+            "9",
+            "6"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-7",
+          "number": 7,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "⁦40 × 40 = .....⁩",
+          "points": 1,
+          "explanation": "⁦4 × 4 = 16⁩ ومعه صفران: 1,600.",
+          "options": [
+            "800",
+            "160",
+            "1,600",
+            "80"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-8",
+          "number": 8,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "5 أضعاف العدد 9 تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦5 × 9 = 45.⁩",
+          "options": [
+            "4",
+            "9",
+            "14",
+            "45"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov09-9",
+          "number": 9,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "العدد 5,632 ≈ 5,630 لأقرب ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم الآحاد 2 أصغر من 5، فنقرّب لأقرب عشرة: 5,630.",
+          "options": [
+            "10",
+            "100",
+            "1,000",
+            "10,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-10",
+          "number": 10,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "باستخدام نموذج مساحة المستطيل: ⁦57 × 6 = .....⁩",
+          "points": 1,
+          "explanation": "⁦50 × 6 = 300⁩ ، ⁦7 × 6 = 42⁩ ، و⁦300 + 42 = 342.⁩",
+          "options": [
+            "300",
+            "342",
+            "42",
+            "392"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-11",
+          "number": 11,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 9 ، 12 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 9: 1 ، 3 ، 9. عوامل 12: 1 ، 2 ، 3 ، 4 ، 6 ، 12. الأكبر المشترك 3.",
+          "options": [
+            "1",
+            "6",
+            "3",
+            "36"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-12",
+          "number": 12,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "نموذج الشريط: الكل 8,456، وأحد الجزأين 2,400، والجزء الآخر x. قيمة ⁦x = .....⁩",
+          "points": 1,
+          "explanation": "⁦x = 8,456 - 2,400 = 6,056.⁩",
+          "options": [
+            "8,456",
+            "2,400",
+            "10,856",
+            "6,056"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov09-13",
+          "number": 13,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "غادرت عاملات النمل المستعمرة الساعة 7:30 صباحًا، وعادت الساعة 9:15 صباحًا. المدة التي استغرقتها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "9:15 - 7:⁦30 = 1⁩:45، أي ساعة و45 دقيقة.",
+          "options": [
+            "45 دقيقة",
+            "ساعة و45 دقيقة",
+            "ساعتان و45 دقيقة",
+            "ساعة و15 دقيقة"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov09-14",
+          "number": 14,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "رتب تصاعديًا: 16,320 ، 13,306 ، 16,230 ، 12,360 ، 13,062 ، 12,630. الترتيب الصحيح هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "نقارن خانة خانة من اليسار: 12,360 ثم 12,630 ثم 13,062 ثم 13,306 ثم 16,230 ثم 16,320.",
+          "options": [
+            "12,360 ، 12,630 ، 13,062 ، 13,306 ، 16,230 ، 16,320",
+            "12,630 ، 12,360 ، 13,062 ، 13,306 ، 16,230 ، 16,320",
+            "12,360 ، 12,630 ، 13,306 ، 13,062 ، 16,230 ، 16,320",
+            "16,320 ، 16,230 ، 13,306 ، 13,062 ، 12,630 ، 12,360"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov09-15",
+          "number": 15,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "يحتوي قطار على 798 مقعدًا للركاب في 7 عربات، وكل عربة بها العدد نفسه من المقاعد. عدد المقاعد في كل عربة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦798 ÷ 7 = 114.⁩",
+          "options": [
+            "111",
+            "140",
+            "114",
+            "98"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov09-16",
+          "number": 16,
+          "governorate": "دمياط (كفر سعد) 2026",
+          "question": "مستطيل مساحته 24 م² وطوله 8 م. البُعد المجهول b ومحيط المستطيل هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦b = 24 ÷ 8 = 3⁩ م. المحيط ⁦= (8 + 3) × 2 = 22⁩ م.",
+          "options": [
+            "⁦b = 4⁩ م ، والمحيط 24 م",
+            "⁦b = 3⁩ م ، والمحيط 22 م",
+            "⁦b = 3⁩ م ، والمحيط 11 م",
+            "⁦b = 6⁩ م ، والمحيط 28 م"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov10",
+      "title": "اختبار محافظة كفر الشيخ: غرب كفر الشيخ",
+      "subtitle": "اختبار من سلاح التلميذ، ص 281",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov10-1",
+          "number": 1,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "⁦250 ÷ 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦250 ÷ 5 = 50.⁩",
+          "options": [
+            "5",
+            "245",
+            "50",
+            "500"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-2",
+          "number": 2,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "إذا كان ⁦400 = a + 128⁩، فإن قيمة ⁦a = .....⁩",
+          "points": 1,
+          "explanation": "⁦a = 400 - 128 = 272.⁩",
+          "options": [
+            "226",
+            "225",
+            "277",
+            "272"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-3",
+          "number": 3,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "الأعداد 4 ، 8 ، 12 جميعها من مضاعفات العدد ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦4 = 4 × 1⁩ ، ⁦8 = 4 × 2⁩ ، ⁦12 = 4 × 3⁩، فكلها من مضاعفات 4.",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-4",
+          "number": 4,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "⁦(4 × 5) × 3 = 4 × (..... × 3).⁩ العدد الناقص هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "خاصية الدمج: نفس العوامل بتجميع مختلف، فالناقص 5.",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "20"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov10-5",
+          "number": 5,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "⁦6 + 15 ÷ 3 + 2 = .....⁩",
+          "points": 1,
+          "explanation": "القسمة أولًا: ⁦15 ÷ 3 = 5⁩، ثم ⁦6 + 5 + 2 = 13.⁩",
+          "options": [
+            "9",
+            "11",
+            "13",
+            "15"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-6",
+          "number": 6,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "⁦50 × 50 = .....⁩",
+          "points": 1,
+          "explanation": "⁦5 × 5 = 25⁩ ومعه صفران: 2,500.",
+          "options": [
+            "250",
+            "100",
+            "25",
+            "2,500"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-7",
+          "number": 7,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "مربع محيطه 12 سم، فإن طول ضلعه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦12 ÷ 4 = 3⁩ سم.",
+          "options": [
+            "3",
+            "7",
+            "10",
+            "11"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-8",
+          "number": 8,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "3 دقائق و20 ثانية ⁦= .....⁩ ثانية.",
+          "points": 1,
+          "explanation": "3 دقائق ⁦= 180⁩ ثانية، و⁦180 + 20 = 200.⁩",
+          "options": [
+            "20",
+            "200",
+            "202",
+            "2,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov10-9",
+          "number": 9,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "القيمة المكانية للرقم 8 في العدد 8,147,369 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 8 في خانة آحاد الملايين.",
+          "options": [
+            "آحاد الألوف",
+            "عشرات الألوف",
+            "آحاد الملايين",
+            "عشرات الملايين"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-10",
+          "number": 10,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "باستخدام نموذج مساحة المستطيل: ⁦36 × 7 = .....⁩",
+          "points": 1,
+          "explanation": "⁦30 × 7 = 210⁩ ، ⁦6 × 7 = 42⁩ ، و⁦210 + 42 = 252.⁩",
+          "options": [
+            "210",
+            "42",
+            "245",
+            "252"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-11",
+          "number": 11,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "مستطيل طوله 9 سم وعرضه 5 سم. محيطه ومساحته هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= (9 + 5) × 2 = 28⁩ سم. المساحة ⁦= 9 × 5 = 45⁩ سم².",
+          "options": [
+            "المحيط 28 سم ، والمساحة 45 سم²",
+            "المحيط 45 سم ، والمساحة 28 سم²",
+            "المحيط 14 سم ، والمساحة 45 سم²",
+            "المحيط 28 سم ، والمساحة 40 سم²"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-12",
+          "number": 12,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "شريطان من القماش، طول الأول 45 مترًا وطول الثاني 3,500 سم. الفرق بين طوليهما ⁦= .....⁩",
+          "points": 1,
+          "explanation": "45 م ⁦= 4,500⁩ سم، و⁦4,500 - 3,500 = 1,000⁩ سم.",
+          "options": [
+            "3,455 سم",
+            "1,000 سم",
+            "100 سم",
+            "10 سم"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov10-13",
+          "number": 13,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "باستخدام خواص الجمع: ⁦67 + 25 + 33 = .....⁩",
+          "points": 1,
+          "explanation": "⁦67 + 33 = 100⁩، ثم ⁦100 + 25 = 125.⁩",
+          "options": [
+            "115",
+            "135",
+            "125",
+            "100"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov10-14",
+          "number": 14,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 6 ، 18 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 6: 1 ، 2 ، 3 ، 6 وكلها من عوامل 18. الأكبر 6.",
+          "options": [
+            "3",
+            "2",
+            "18",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov10-15",
+          "number": 15,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "باعت هدى 6 لوحات، ثمن اللوحة الواحدة 275 جنيهًا. ثمن اللوحات جميعًا ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦275 × 6 = 1,650⁩ جنيهًا.",
+          "options": [
+            "1,650 جنيهًا",
+            "1,500 جنيه",
+            "1,620 جنيهًا",
+            "1,725 جنيهًا"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov10-16",
+          "number": 16,
+          "governorate": "كفر الشيخ (غرب كفر الشيخ) 2026",
+          "question": "العدد 4,520,600 بالصيغة اللفظية هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦4,520,600 = 4⁩ ملايين ⁦+ 520⁩ ألفًا ⁦+ 600.⁩",
+          "options": [
+            "أربعة ملايين وخمسمائة وعشرون ألفًا وستة",
+            "أربعة ملايين وخمسمائة وعشرون ألفًا وستمائة",
+            "أربعة ملايين وخمسمائة وألفان وستمائة",
+            "أربعون مليونًا وخمسمائة وعشرون ألفًا وستمائة"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov11",
+      "title": "اختبار محافظة الشرقية: القنايات",
+      "subtitle": "اختبار من سلاح التلميذ، ص 282 و283",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov11-1",
+          "number": 1,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "المليون هو أصغر عدد مكون من ⁦.....⁩ أرقام.",
+          "points": 1,
+          "explanation": "1,000,000 مكوّن من 7 أرقام.",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "6"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-2",
+          "number": 2,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "العنصر المحايد الجمعي هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "أي عدد ⁦+ 0 =⁩ العدد نفسه.",
+          "options": [
+            "1",
+            "10",
+            "1,000",
+            "0"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov11-3",
+          "number": 3,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "6 لترات ⁦+ 75⁩ ملل ⁦= .....⁩ ملل.",
+          "points": 1,
+          "explanation": "6 لترات ⁦= 6,000⁩ ملل، و⁦6,000 + 75 = 6,075.⁩",
+          "options": [
+            "6,075",
+            "675",
+            "6,750",
+            "6,705"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov11-4",
+          "number": 4,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "⁦30 × 40 = .....⁩",
+          "points": 1,
+          "explanation": "⁦3 × 4 = 12⁩ ومعه صفران: 1,200.",
+          "options": [
+            "120",
+            "1,200",
+            "34",
+            "12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-5",
+          "number": 5,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "⁦11 - 2 × 3 = .....⁩",
+          "points": 1,
+          "explanation": "الضرب أولًا: ⁦11 - 6 = 5.⁩",
+          "options": [
+            "27",
+            "16",
+            "5",
+            "17"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-6",
+          "number": 6,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "العدد 24 يساوي 3 أضعاف العدد ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦24 ÷ 3 = 8.⁩",
+          "options": [
+            "6",
+            "7",
+            "9",
+            "8"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov11-7",
+          "number": 7,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "عدد أولي مجموع عامليه 8 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عاملا 7 هما 1 و7، و⁦1 + 7 = 8.⁩",
+          "options": [
+            "5",
+            "7",
+            "11",
+            "15"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-8",
+          "number": 8,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "2 يوم ونصف ⁦= .....⁩ ساعة.",
+          "points": 1,
+          "explanation": "⁦2 × 24 + 12 = 48 + 12 = 60⁩ ساعة.",
+          "options": [
+            "18",
+            "36",
+            "60",
+            "50"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-9",
+          "number": 9,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "مستطيل طوله 6 سم وعرضه 4 سم، فإن مساحته ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 6 × 4 = 24⁩ سم².",
+          "options": [
+            "24 سم²",
+            "10 سم²",
+            "20 سم²",
+            "48 سم²"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov11-10",
+          "number": 10,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "نموذج الشريط: الكل 8,745، وأحد الجزأين 5,320، والجزء الآخر d. قيمة ⁦d = .....⁩",
+          "points": 1,
+          "explanation": "⁦d = 8,745 - 5,320 = 3,425.⁩",
+          "options": [
+            "14,065",
+            "3,425",
+            "3,320",
+            "3,525"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-11",
+          "number": 11,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 9 ، 15 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 9: 1 ، 3 ، 9. عوامل 15: 1 ، 3 ، 5 ، 15. الأكبر المشترك 3.",
+          "options": [
+            "9",
+            "15",
+            "3",
+            "45"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-12",
+          "number": 12,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "معرض للكتاب به 360 كتابًا وُضعت بالتساوي على 9 أرفف. عدد الكتب على كل رف ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦360 ÷ 9 = 40⁩ كتابًا.",
+          "options": [
+            "45",
+            "36",
+            "400",
+            "40"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov11-13",
+          "number": 13,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "العدد 50,231 بالصيغة الممتدة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦50,231 = 50,000 + 200 + 30 + 1.⁩",
+          "options": [
+            "⁦50,000 + 200 + 30 + 1⁩",
+            "⁦50,000 + 2,000 + 30 + 1⁩",
+            "⁦5,000 + 200 + 30 + 1⁩",
+            "⁦50,000 + 200 + 300 + 1⁩"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov11-14",
+          "number": 14,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "باستخدام خاصيتي الإبدال والدمج: ⁦2 × 9 × 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦(2 × 5) × 9 = 10 × 9 = 90.⁩",
+          "options": [
+            "45",
+            "90",
+            "19",
+            "95"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov11-15",
+          "number": 15,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "قطعة أرض مربعة الشكل طول ضلعها 9 أمتار. مساحتها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 9 × 9 = 81⁩ م².",
+          "options": [
+            "18 م²",
+            "36 م²",
+            "81 م²",
+            "729 م²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov11-16",
+          "number": 16,
+          "governorate": "الشرقية (القنايات) 2026",
+          "question": "صندوق كتلته 7 كجم و35 جم. كتلته بالجرامات ⁦= .....⁩",
+          "points": 1,
+          "explanation": "7 كجم ⁦= 7,000⁩ جم، و⁦7,000 + 35 = 7,035.⁩",
+          "options": [
+            "735 جم",
+            "7,350 جم",
+            "70,035 جم",
+            "7,035 جم"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov12",
+      "title": "اختبار محافظة الإسماعيلية",
+      "subtitle": "اختبار من سلاح التلميذ، ص 283 و284",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov12-1",
+          "number": 1,
+          "governorate": "الإسماعيلية 2026",
+          "question": "القيمة المكانية للرقم 4 في العدد 5,174,265 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 4 في خانة آحاد الألوف.",
+          "options": [
+            "آحاد الألوف",
+            "مئات",
+            "عشرات الألوف",
+            "عشرات الملايين"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-2",
+          "number": 2,
+          "governorate": "الإسماعيلية 2026",
+          "question": "⁦2 × 10 - 4 ÷ 4 = .....⁩",
+          "points": 1,
+          "explanation": "الضرب والقسمة أولًا: ⁦20 - 1 = 19.⁩",
+          "options": [
+            "4",
+            "19",
+            "8",
+            "16"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-3",
+          "number": 3,
+          "governorate": "الإسماعيلية 2026",
+          "question": "⁦654,000 = .....⁩ مائة.",
+          "points": 1,
+          "explanation": "⁦654,000 ÷ 100 = 6,540.⁩",
+          "options": [
+            "65,400",
+            "654",
+            "6,540",
+            "354"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-4",
+          "number": 4,
+          "governorate": "الإسماعيلية 2026",
+          "question": "3,540 ديسيمترًا ⁦..... 342⁩ مترًا (ضع العلامة المناسبة)",
+          "points": 1,
+          "explanation": "3,540 ديسيمترًا ⁦= 354⁩ مترًا، و354 أكبر من 342.",
+          "options": [
+            "أصغر من",
+            "تساوي",
+            "غير ذلك",
+            "أكبر من"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov12-5",
+          "number": 5,
+          "governorate": "الإسماعيلية 2026",
+          "question": "تقدير ناتج جمع: ⁦235 + 274⁩ هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "235 ≈ 200 و274 ≈ 300، و⁦200 + 300 = 500.⁩",
+          "options": [
+            "500",
+            "400",
+            "100",
+            "300"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-6",
+          "number": 6,
+          "governorate": "الإسماعيلية 2026",
+          "question": "⁦.....⁩ أطنان ⁦= 7,000⁩ كيلوجرام.",
+          "points": 1,
+          "explanation": "الطن ⁦= 1,000⁩ كجم، و⁦7,000 ÷ 1,000 = 7.⁩",
+          "options": [
+            "14",
+            "7",
+            "700",
+            "70"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-7",
+          "number": 7,
+          "governorate": "الإسماعيلية 2026",
+          "question": "أي عدد مما يلي من مضاعفات العدد 6؟",
+          "points": 1,
+          "explanation": "⁦42 = 6 × 7.⁩",
+          "options": [
+            "17",
+            "25",
+            "42",
+            "3"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-8",
+          "number": 8,
+          "governorate": "الإسماعيلية 2026",
+          "question": "العدد الذي إذا ضُرب في 10 يكون الناتج 2,100 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦2,100 ÷ 10 = 210.⁩",
+          "options": [
+            "2,000",
+            "21",
+            "20",
+            "210"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov12-9",
+          "number": 9,
+          "governorate": "الإسماعيلية 2026",
+          "question": "عند إجراء عملية القسمة ⁦285 ÷ 7⁩ يكون خارج القسمة 40 والباقي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦285 = 7 × 40 + 5⁩، فالباقي 5.",
+          "options": [
+            "5",
+            "4",
+            "3",
+            "2"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-10",
+          "number": 10,
+          "governorate": "الإسماعيلية 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 8 ، 26 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 8: 1 ، 2 ، 4 ، 8. عوامل 26: 1 ، 2 ، 13 ، 26. الأكبر المشترك 2.",
+          "options": [
+            "4",
+            "2",
+            "8",
+            "13"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-11",
+          "number": 11,
+          "governorate": "الإسماعيلية 2026",
+          "question": "اشترت زينة ثوبًا من القماش طوله 56 مترًا، وأرادت تقطيعه إلى 7 قطع متساوية. طول القطعة الواحدة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦56 ÷ 7 = 8⁩ أمتار.",
+          "options": [
+            "7 أمتار",
+            "9 أمتار",
+            "8 أمتار",
+            "49 مترًا"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-12",
+          "number": 12,
+          "governorate": "الإسماعيلية 2026",
+          "question": "5 أطنان و43 كجم ⁦= .....⁩ كجم.",
+          "points": 1,
+          "explanation": "5 أطنان ⁦= 5,000⁩ كجم، و⁦5,000 + 43 = 5,043.⁩",
+          "options": [
+            "543",
+            "5,430",
+            "48",
+            "5,043"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov12-13",
+          "number": 13,
+          "governorate": "الإسماعيلية 2026",
+          "question": "اشترى خالد 20 كتابًا، ثمن الكتاب الواحد 40 جنيهًا. إجمالي ما دفعه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦20 × 40 = 800⁩ جنيه.",
+          "options": [
+            "800 جنيه",
+            "80 جنيهًا",
+            "8,000 جنيه",
+            "60 جنيهًا"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov12-14",
+          "number": 14,
+          "governorate": "الإسماعيلية 2026",
+          "question": "محيط المستطيل الذي طوله 7 سم وعرضه 3 سم ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= (7 + 3) × 2 = 20⁩ سم.",
+          "options": [
+            "10 سم",
+            "20 سم",
+            "21 سم",
+            "40 سم"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov12-15",
+          "number": 15,
+          "governorate": "الإسماعيلية 2026",
+          "question": "4 دقائق و34 ثانية ⁦= .....⁩ ثانية.",
+          "points": 1,
+          "explanation": "⁦4 × 60 = 240⁩، و⁦240 + 34 = 274.⁩",
+          "options": [
+            "240",
+            "38",
+            "274",
+            "434"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov12-16",
+          "number": 16,
+          "governorate": "الإسماعيلية 2026",
+          "question": "إذا كان ⁦a × 3 = 36⁩، فإن قيمة ⁦a = .....⁩",
+          "points": 1,
+          "explanation": "⁦a = 36 ÷ 3 = 12.⁩",
+          "options": [
+            "3",
+            "39",
+            "108",
+            "12"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov13",
+      "title": "اختبار محافظة بورسعيد: شمال",
+      "subtitle": "اختبار من سلاح التلميذ، ص 284 و285",
+      "timeLimitMinutes": 20,
+      "totalPoints": 16,
+      "questions": [
+        {
+          "id": "cp-u9-gov13-1",
+          "number": 1,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "⁦123 + 0 = 123⁩ تُسمّى خاصية ⁦.....⁩",
+          "points": 1,
+          "explanation": "إضافة الصفر لا تغير العدد: العنصر المحايد الجمعي.",
+          "options": [
+            "الإبدال",
+            "العنصر المحايد الجمعي",
+            "التوزيع",
+            "الدمج"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-2",
+          "number": 2,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "361,934 ≈ ⁦..... (⁩لأقرب عشرات الألوف)",
+          "points": 1,
+          "explanation": "رقم الألوف 1 أصغر من 5، فنقرّب لأسفل: 360,000.",
+          "options": [
+            "362,000",
+            "400,000",
+            "360,000",
+            "370,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-3",
+          "number": 3,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "من المضاعفات المشتركة للعددين 2 ، 7 معًا هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦14 = 2 × 7⁩، وهو من مضاعفات كليهما.",
+          "options": [
+            "14",
+            "2",
+            "9",
+            "1"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov13-4",
+          "number": 4,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "7 كيلوجرامات - 3,500 جرام ⁦= .....⁩ جرام.",
+          "points": 1,
+          "explanation": "7 كجم ⁦= 7,000⁩ جم، و⁦7,000 - 3,500 = 3,500.⁩",
+          "options": [
+            "2,500",
+            "3,500",
+            "4,000",
+            "4,500"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-5",
+          "number": 5,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "مربع محيطه 12 سم، فإن طول ضلعه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦12 ÷ 4 = 3⁩ سم.",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "6"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-6",
+          "number": 6,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "من نموذج مساحة المستطيل: العدد المجهول ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦40 × 4 = 160 (⁩و⁦7 × 4 = 28).⁩",
+          "options": [
+            "16",
+            "280",
+            "28",
+            "160"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov13-7",
+          "number": 7,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "35 تساوي ⁦.....⁩ أضعاف العدد 7.",
+          "points": 1,
+          "explanation": "⁦35 ÷ 7 = 5.⁩",
+          "options": [
+            "3",
+            "5",
+            "7",
+            "9"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-8",
+          "number": 8,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "القيمة المكانية للرقم 3 في العدد 53,102,889 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 3 في خانة آحاد الملايين.",
+          "options": [
+            "آحاد الألوف",
+            "عشرات الألوف",
+            "آحاد الملايين",
+            "عشرات الملايين"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-9",
+          "number": 9,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "مستطيل بُعداه 40 سم ، 30 سم، فإن محيطه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "المحيط ⁦= (40 + 30) × 2 = 140⁩ سم.",
+          "options": [
+            "140",
+            "120",
+            "70",
+            "700"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov13-10",
+          "number": 10,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "زجاجة زيت سعتها 7 لترات. سعتها بالملليلترات ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦7 × 1,000 = 7,000⁩ ملل.",
+          "options": [
+            "700 ملل",
+            "70 ملل",
+            "70,000 ملل",
+            "7,000 ملل"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov13-11",
+          "number": 11,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "رتب تصاعديًا: 2,713,678 ، 2,456,120 ، 2,763,678. الترتيب الصحيح هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "الأصغر 2,456,120 ثم 2,713,678 ثم 2,763,678.",
+          "options": [
+            "2,713,678 ، 2,456,120 ، 2,763,678",
+            "2,456,120 ، 2,713,678 ، 2,763,678",
+            "2,763,678 ، 2,713,678 ، 2,456,120",
+            "2,456,120 ، 2,763,678 ، 2,713,678"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-12",
+          "number": 12,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "العدد: 3 ملايين، و906 آلاف، و128 بالصيغة القياسية هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦3,000,000 + 906,000 + 128 = 3,906,128.⁩",
+          "options": [
+            "3,960,128",
+            "3,096,128",
+            "3,906,128",
+            "39,060,128"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov13-13",
+          "number": 13,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "نموذج الشريط: الكل C، والجزءان 9,000 و3,125. قيمة ⁦C = .....⁩",
+          "points": 1,
+          "explanation": "⁦C = 9,000 + 3,125 = 12,125.⁩",
+          "options": [
+            "5,875",
+            "12,000",
+            "13,125",
+            "12,125"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov13-14",
+          "number": 14,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "فندق به 525 غرفة موزعة بالتساوي على 5 أدوار. عدد الغرف في كل دور ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦525 ÷ 5 = 105⁩ غرف.",
+          "options": [
+            "105",
+            "15",
+            "100",
+            "125"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov13-15",
+          "number": 15,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "أيهما أكبر: مساحة مستطيل طوله 7 سم وعرضه 2 سم، أم مساحة مربع طول ضلعه 4 سم؟",
+          "points": 1,
+          "explanation": "المستطيل: ⁦7 × 2 = 14⁩ سم². المربع: ⁦4 × 4 = 16⁩ سم². 16 أكبر من 14.",
+          "options": [
+            "مساحة المستطيل أكبر (14 سم²)",
+            "مساحة المربع أكبر (16 سم²)",
+            "متساويتان",
+            "مساحة المستطيل ضعف مساحة المربع"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov13-16",
+          "number": 16,
+          "governorate": "بورسعيد (شمال) 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 10 ، 25 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 10: 1 ، 2 ، 5 ، 10. عوامل 25: 1 ، 5 ، 25. الأكبر المشترك 5.",
+          "options": [
+            "10",
+            "25",
+            "5",
+            "2"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov14",
+      "title": "اختبار محافظة السويس",
+      "subtitle": "اختبار من سلاح التلميذ، ص 286",
+      "timeLimitMinutes": 20,
+      "totalPoints": 17,
+      "questions": [
+        {
+          "id": "cp-u9-gov14-1",
+          "number": 1,
+          "governorate": "السويس 2026",
+          "question": "⁦3 × (4 × 2) = (3 × 4) × 2⁩ تُسمّى خاصية ⁦.....⁩",
+          "points": 1,
+          "explanation": "تغيير تجميع العوامل لا يغير الناتج: خاصية الدمج.",
+          "options": [
+            "الدمج",
+            "الإبدال",
+            "التوزيع",
+            "العنصر المحايد الضربي"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-2",
+          "number": 2,
+          "governorate": "السويس 2026",
+          "question": "6 كجم ⁦= .....⁩ جم.",
+          "points": 1,
+          "explanation": "⁦6 × 1,000 = 6,000⁩ جم.",
+          "options": [
+            "6",
+            "6,000",
+            "60",
+            "600"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-3",
+          "number": 3,
+          "governorate": "السويس 2026",
+          "question": "⁦945 = 900 + 40 + .....⁩",
+          "points": 1,
+          "explanation": "⁦945 - 940 = 5.⁩",
+          "options": [
+            "50",
+            "500",
+            "5",
+            "5,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-4",
+          "number": 4,
+          "governorate": "السويس 2026",
+          "question": "إذا كان ⁦4 × m = 20⁩، فإن قيمة ⁦m = .....⁩",
+          "points": 1,
+          "explanation": "⁦m = 20 ÷ 4 = 5.⁩",
+          "options": [
+            "6",
+            "3",
+            "7",
+            "5"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov14-5",
+          "number": 5,
+          "governorate": "السويس 2026",
+          "question": "ساعة وربع ⁦= .....⁩ دقيقة.",
+          "points": 1,
+          "explanation": "⁦60 + 15 = 75⁩ دقيقة.",
+          "options": [
+            "75",
+            "60",
+            "120",
+            "90"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-6",
+          "number": 6,
+          "governorate": "السويس 2026",
+          "question": "تقريب العدد 6,342 لأقرب عشرة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم الآحاد 2 أصغر من 5، فنقرّب لأسفل: 6,340.",
+          "options": [
+            "6,350",
+            "6,340",
+            "6,300",
+            "6,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-7",
+          "number": 7,
+          "governorate": "السويس 2026",
+          "question": "مربع طول ضلعه 6 سم، فإن محيطه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "المحيط ⁦= 6 × 4 = 24⁩ سم.",
+          "options": [
+            "36",
+            "12",
+            "24",
+            "18"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-8",
+          "number": 8,
+          "governorate": "السويس 2026",
+          "question": "⁦160 ÷ 4 = .....⁩",
+          "points": 1,
+          "explanation": "⁦16 ÷ 4 = 4⁩، ومعها صفر: 40.",
+          "options": [
+            "4",
+            "20",
+            "400",
+            "40"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov14-9",
+          "number": 9,
+          "governorate": "السويس 2026",
+          "question": "5 أضعاف العدد 3 يساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦5 × 3 = 15.⁩",
+          "options": [
+            "15",
+            "10",
+            "9",
+            "6"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-10",
+          "number": 10,
+          "governorate": "السويس 2026",
+          "question": "من الأرقام 4 ، 3 ، 9 ، 5 ، 6: أكبر عدد وأصغر عدد هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "الأكبر: نرتب تنازليًا 96,543. الأصغر: نرتب تصاعديًا 34,569.",
+          "options": [
+            "96,543 ، 34,596",
+            "96,543 ، 34,569",
+            "96,534 ، 34,569",
+            "69,543 ، 34,569"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-11",
+          "number": 11,
+          "governorate": "السويس 2026",
+          "question": "حديقة على شكل مربع طول ضلعها 5 أمتار. مساحتها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 5 × 5 = 25⁩ م².",
+          "options": [
+            "10 م²",
+            "20 م²",
+            "25 م²",
+            "125 م²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-12",
+          "number": 12,
+          "governorate": "السويس 2026",
+          "question": "⁦5,561 + 7,634 = .....⁩",
+          "points": 1,
+          "explanation": "⁦5,561 + 7,634 = 13,195.⁩",
+          "options": [
+            "12,195",
+            "13,095",
+            "13,205",
+            "13,195"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov14-13",
+          "number": 13,
+          "governorate": "السويس 2026",
+          "question": "⁦3 × 5 - 4 = .....⁩",
+          "points": 1,
+          "explanation": "الضرب أولًا: ⁦15 - 4 = 11.⁩",
+          "options": [
+            "11",
+            "1",
+            "9",
+            "19"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-14",
+          "number": 14,
+          "governorate": "السويس 2026",
+          "question": "جميع عوامل العدد 15 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦15 = 1 × 15 = 3 × 5⁩، فالعوامل: 1 ، 3 ، 5 ، 15.",
+          "options": [
+            "1 ، 5 ، 15",
+            "1 ، 3 ، 5 ، 15",
+            "3 ، 5 ، 15",
+            "1 ، 3 ، 5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov14-15",
+          "number": 15,
+          "governorate": "السويس 2026",
+          "question": "محيط مستطيل طوله 6 سم وعرضه 3 سم ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= (6 + 3) × 2 = 18⁩ سم.",
+          "options": [
+            "9 سم",
+            "36 سم",
+            "18 سم",
+            "18 سم²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov14-16",
+          "number": 16,
+          "governorate": "السويس 2026",
+          "question": "في العدد 5,689,432: القيمة المكانية للرقم 6 وقيمته هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 6 في خانة مئات الألوف: 600,000.",
+          "options": [
+            "مئات الألوف ، 600,000",
+            "عشرات الألوف ، 60,000",
+            "آحاد الملايين ، 6,000,000",
+            "مئات ، 600"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov14-17",
+          "number": 17,
+          "governorate": "السويس 2026",
+          "question": "مدرسة بها 20 فصلًا، كل فصل به 30 تلميذًا. عدد تلاميذ المدرسة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦20 × 30 = 600⁩ تلميذ.",
+          "options": [
+            "60 تلميذًا",
+            "600 تلميذ",
+            "6,000 تلميذ",
+            "50 تلميذًا"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov15",
+      "title": "اختبار الدمج",
+      "subtitle": "اختبار من سلاح التلميذ، ص 287 و288",
+      "timeLimitMinutes": 20,
+      "totalPoints": 20,
+      "questions": [
+        {
+          "id": "cp-u9-gov15-1",
+          "number": 1,
+          "governorate": "اختبار الدمج 2026",
+          "question": "أي مما يلي يمثل عددًا أوليًا؟",
+          "points": 1,
+          "explanation": "11 عدد أولي: عاملاه 1 و11 فقط.",
+          "options": [
+            "1",
+            "10",
+            "11",
+            "50"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-2",
+          "number": 2,
+          "governorate": "اختبار الدمج 2026",
+          "question": "تقضي نادية 6 ساعات في المدرسة. لحساب الوقت الذي تقضيه بالدقائق فإننا ⁦.....⁩",
+          "points": 1,
+          "explanation": "الساعة ⁦= 60⁩ دقيقة، فنضرب: ⁦6 × 60.⁩",
+          "options": [
+            "نضرب 6 في 60",
+            "نجمع 6 مع 60",
+            "نجمع 6 مع 24",
+            "نضرب 6 في 24"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-3",
+          "number": 3,
+          "governorate": "اختبار الدمج 2026",
+          "question": "⁦613 - 247 = .....⁩",
+          "points": 1,
+          "explanation": "⁦613 - 247 = 366.⁩",
+          "options": [
+            "567",
+            "366",
+            "434",
+            "807"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-4",
+          "number": 4,
+          "governorate": "اختبار الدمج 2026",
+          "question": "تقريب العدد 34,049 لأقرب عشرة آلاف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم الألوف 4 أصغر من 5، فنقرّب لأسفل: 30,000.",
+          "options": [
+            "34,000",
+            "34,090",
+            "30,000",
+            "35,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-5",
+          "number": 5,
+          "governorate": "اختبار الدمج 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 12 ، 6 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 6: 1 ، 2 ، 3 ، 6 وكلها من عوامل 12. الأكبر 6.",
+          "options": [
+            "2",
+            "3",
+            "12",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-6",
+          "number": 6,
+          "governorate": "اختبار الدمج 2026",
+          "question": "قيمة الرقم 2 في العدد 5,234,694 تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 2 في خانة مئات الألوف: 200,000.",
+          "options": [
+            "200,000",
+            "20,000",
+            "2,000",
+            "2,000,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-7",
+          "number": 7,
+          "governorate": "اختبار الدمج 2026",
+          "question": "العامل المشترك لجميع الأعداد هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "العدد 1 عامل لكل عدد.",
+          "options": [
+            "2",
+            "1",
+            "10",
+            "0"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-8",
+          "number": 8,
+          "governorate": "اختبار الدمج 2026",
+          "question": "5 كيلومترات ⁦= .....⁩ متر.",
+          "points": 1,
+          "explanation": "⁦5 × 1,000 = 5,000⁩ متر.",
+          "options": [
+            "500",
+            "50",
+            "5,000",
+            "50,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-9",
+          "number": 9,
+          "governorate": "اختبار الدمج 2026",
+          "question": "مربع محيطه 36 سم، فإن طول ضلعه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦36 ÷ 4 = 9⁩ سم.",
+          "options": [
+            "6",
+            "18",
+            "72",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-10",
+          "number": 10,
+          "governorate": "اختبار الدمج 2026",
+          "question": "⁦35 × 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦35 × 5 = 175.⁩",
+          "options": [
+            "175",
+            "150",
+            "170",
+            "225"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-11",
+          "number": 11,
+          "governorate": "اختبار الدمج 2026",
+          "question": "أصغر عدد يمكن تكوينه من الأرقام: 8 ، 1 ، 0 ، 2 ، 6 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "نبدأ بأصغر رقم غير الصفر (1) ثم نرتب تصاعديًا: 10,268.",
+          "options": [
+            "12,068",
+            "10,268",
+            "10,286",
+            "86,210"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-12",
+          "number": 12,
+          "governorate": "اختبار الدمج 2026",
+          "question": "المضاعف المشترك للعددين 3 ، 2 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦6 = 3 × 2⁩، وهو من مضاعفات كليهما.",
+          "options": [
+            "5",
+            "7",
+            "6",
+            "9"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-13",
+          "number": 13,
+          "governorate": "اختبار الدمج 2026",
+          "question": "علبة زيت سعتها 1 لتر و500 ملل. سعتها بالملليلترات ⁦= .....⁩",
+          "points": 1,
+          "explanation": "1 لتر ⁦= 1,000⁩ ملل، و⁦1,000 + 500 = 1,500.⁩",
+          "options": [
+            "150",
+            "1,150",
+            "15,000",
+            "1,500"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-14",
+          "number": 14,
+          "governorate": "اختبار الدمج 2026",
+          "question": "⁦9 ÷ 3 × 4 = .....⁩",
+          "points": 1,
+          "explanation": "من اليسار: ⁦9 ÷ 3 = 3⁩، ثم ⁦3 × 4 = 12.⁩",
+          "options": [
+            "12",
+            "3",
+            "9",
+            "20"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-15",
+          "number": 15,
+          "governorate": "اختبار الدمج 2026",
+          "question": "مستطيل طوله 6 سم وعرضه 5 سم، فإن مساحته ⁦= .....⁩ سم².",
+          "points": 1,
+          "explanation": "المساحة ⁦= 6 × 5 = 30⁩ سم².",
+          "options": [
+            "11",
+            "30",
+            "22",
+            "300"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-16",
+          "number": 16,
+          "governorate": "اختبار الدمج 2026",
+          "question": "⁦5 × ..... = 5 + 5 + 5 + 5⁩",
+          "points": 1,
+          "explanation": "أربع خمسات: ⁦5 × 4.⁩",
+          "options": [
+            "20",
+            "5",
+            "4",
+            "25"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov15-17",
+          "number": 17,
+          "governorate": "اختبار الدمج 2026",
+          "question": "العنصر المحايد الجمعي هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "أي عدد ⁦+ 0 =⁩ العدد نفسه.",
+          "options": [
+            "1",
+            "10",
+            "70,000",
+            "0"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov15-18",
+          "number": 18,
+          "governorate": "اختبار الدمج 2026",
+          "question": "أصغر عدد أولي فردي هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "2 أولي لكنه زوجي، والعدد 1 ليس أوليًا، فأصغر أولي فردي هو 3.",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "9"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov15-19",
+          "number": 19,
+          "governorate": "اختبار الدمج 2026",
+          "question": "700 مائة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦700 × 100 = 70,000.⁩",
+          "options": [
+            "700",
+            "70,000",
+            "7,000",
+            "700,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov15-20",
+          "number": 20,
+          "governorate": "اختبار الدمج 2026",
+          "question": "⁦124 × 6 = .....⁩",
+          "points": 1,
+          "explanation": "⁦124 × 6 = 744.⁩",
+          "options": [
+            "624",
+            "720",
+            "744",
+            "684"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-gov16",
+      "title": "اختبار الأزهر الشريف",
+      "subtitle": "اختبار من سلاح التلميذ، ص 288",
+      "timeLimitMinutes": 20,
+      "totalPoints": 12,
+      "questions": [
+        {
+          "id": "cp-u9-gov16-1",
+          "number": 1,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "القيمة المكانية للرقم 4 في العدد 34,502 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 4 في خانة آحاد الألوف.",
+          "options": [
+            "آحاد الألوف",
+            "آحاد",
+            "مئات",
+            "ملايين"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov16-2",
+          "number": 2,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "العدد الأولي الذي مجموع عامليه 12 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عاملا 11 هما 1 و11، و⁦1 + 11 = 12.⁩",
+          "options": [
+            "12",
+            "11",
+            "9",
+            "66"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov16-3",
+          "number": 3,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "4 كيلوجرامات ⁦= .....⁩ جرام.",
+          "points": 1,
+          "explanation": "⁦4 × 1,000 = 4,000⁩ جم.",
+          "options": [
+            "40",
+            "400",
+            "4,000",
+            "40,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov16-4",
+          "number": 4,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "العنصر المحايد الضربي مضافًا إليه 5 يساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦1 + 5 = 6.⁩",
+          "options": [
+            "5",
+            "15",
+            "11",
+            "6"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov16-5",
+          "number": 5,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 3 ، 6 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 3: 1 ، 3 وكلها من عوامل 6. الأكبر 3.",
+          "options": [
+            "3",
+            "6",
+            "12",
+            "8"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov16-6",
+          "number": 6,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "3 أيام و5 ساعات ⁦= .....⁩ ساعة.",
+          "points": 1,
+          "explanation": "⁦3 × 24 = 72⁩، و⁦72 + 5 = 77⁩ ساعة.",
+          "options": [
+            "72",
+            "77",
+            "75",
+            "80"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov16-7",
+          "number": 7,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "نموذج الشريط: الكل 700، وأحد الجزأين 200، والجزء الآخر x. قيمة ⁦x = .....⁩",
+          "points": 1,
+          "explanation": "⁦x = 700 - 200 = 500.⁩",
+          "options": [
+            "200",
+            "700",
+            "500",
+            "900"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov16-8",
+          "number": 8,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "العدد التالي في النمط: 1 ، 1 ، 2 ، 3 ، 5 ، 8 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "كل عدد ⁦=⁩ مجموع العددين قبله: ⁦5 + 8 = 13.⁩",
+          "options": [
+            "11",
+            "10",
+            "21",
+            "13"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-gov16-9",
+          "number": 9,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "المستطيل الذي مساحته 24 سم² وطوله 6 سم، فإن محيطه ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "العرض ⁦= 24 ÷ 6 = 4⁩ سم. المحيط ⁦= (6 + 4) × 2 = 20⁩ سم.",
+          "options": [
+            "20",
+            "10",
+            "24",
+            "28"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-gov16-10",
+          "number": 10,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "27 تساوي ⁦.....⁩ أمثال العدد 9.",
+          "points": 1,
+          "explanation": "⁦27 ÷ 9 = 3.⁩",
+          "options": [
+            "2",
+            "3",
+            "9",
+            "18"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-gov16-11",
+          "number": 11,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "أكل أحمد 4 ثمرات من التين في الصباح، وأكل شقيقه الأكبر 3 أضعاف هذا العدد. عدد الثمرات التي أكلها الشقيقان معًا ⁦= .....⁩",
+          "points": 1,
+          "explanation": "الشقيق الأكبر: ⁦4 × 3 = 12.⁩ معًا: ⁦4 + 12 = 16.⁩",
+          "options": [
+            "12 ثمرة",
+            "7 ثمرات",
+            "16 ثمرة",
+            "64 ثمرة"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-gov16-12",
+          "number": 12,
+          "governorate": "الأزهر الشريف 2026",
+          "question": "سجادة على شكل مربع طول ضلعها 5 أمتار. محيطها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 5 × 4 = 20⁩ م.",
+          "options": [
+            "25 م",
+            "10 م",
+            "15 م",
+            "20 م"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod1",
+      "title": "النموذج الاسترشادي 1",
+      "subtitle": "نموذج من سلاح التلميذ، ص 289 و290",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod1-1",
+          "number": 1,
+          "governorate": "النموذج 1",
+          "question": "700 عشرة ⁦= .....⁩ مائة.",
+          "points": 1,
+          "explanation": "⁦700 × 10 = 7,000 = 70 × 100.⁩",
+          "options": [
+            "7",
+            "70",
+            "700",
+            "7,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod1-2",
+          "number": 2,
+          "governorate": "النموذج 1",
+          "question": "تقدير ناتج جمع ⁦135 + 174⁩ باستخدام التقريب لأقرب مائة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "135 ≈ 100 و174 ≈ 200، و⁦100 + 200 = 300.⁩",
+          "options": [
+            "300",
+            "200",
+            "400",
+            "500"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-3",
+          "number": 3,
+          "governorate": "النموذج 1",
+          "question": "15 تساوي ⁦.....⁩ أمثال العدد 5.",
+          "points": 1,
+          "explanation": "⁦15 ÷ 5 = 3.⁩",
+          "options": [
+            "1",
+            "5",
+            "3",
+            "15"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod1-4",
+          "number": 4,
+          "governorate": "النموذج 1",
+          "question": "مستطيل طوله 7 سم وعرضه 3 سم، فإن مساحته ⁦= .....⁩ سم².",
+          "points": 1,
+          "explanation": "المساحة ⁦= 7 × 3 = 21⁩ سم².",
+          "options": [
+            "10",
+            "14",
+            "20",
+            "21"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod1-5",
+          "number": 5,
+          "governorate": "النموذج 1",
+          "question": "⁦99 - 10 × 9 + 7 = .....⁩",
+          "points": 1,
+          "explanation": "الضرب أولًا: ⁦10 × 9 = 90⁩، ثم ⁦99 - 90 + 7 = 16.⁩",
+          "options": [
+            "16",
+            "2",
+            "808",
+            "872"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-6",
+          "number": 6,
+          "governorate": "النموذج 1",
+          "question": "أراد ناجي توزيع 150 كتابًا على 5 أرفف بالتساوي، فإن عدد الكتب في كل رف ⁦= .....⁩ كتابًا.",
+          "points": 1,
+          "explanation": "⁦150 ÷ 5 = 30⁩ كتابًا.",
+          "options": [
+            "750",
+            "30",
+            "300",
+            "155"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod1-7",
+          "number": 7,
+          "governorate": "النموذج 1",
+          "question": "سجادة على شكل مربع طول ضلعها 7 أمتار. محيطها ومساحتها هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 7 × 4 = 28⁩ م. المساحة ⁦= 7 × 7 = 49⁩ م².",
+          "options": [
+            "49 م ، 28 م²",
+            "28 م ، 28 م²",
+            "28 م ، 49 م²",
+            "14 م ، 49 م²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod1-8",
+          "number": 8,
+          "governorate": "النموذج 1",
+          "question": "تمشي نملة كل يوم 25 مترًا، فما عدد الأمتار التي تمشيها في 5 أيام؟",
+          "points": 1,
+          "explanation": "⁦25 × 5 = 125⁩ مترًا.",
+          "options": [
+            "30 مترًا",
+            "100 متر",
+            "625 مترًا",
+            "125 مترًا"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod1-9",
+          "number": 9,
+          "governorate": "النموذج 1",
+          "question": "العدد 6,708,907 بالصيغة الممتدة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "6 ملايين و700 ألف و8 آلاف و900 و7.",
+          "options": [
+            "⁦6,000,000 + 700,000 + 8,000 + 900 + 7⁩",
+            "⁦6,000,000 + 70,000 + 8,000 + 900 + 7⁩",
+            "⁦6,000,000 + 700,000 + 800 + 90 + 7⁩",
+            "⁦600,000 + 70,000 + 8,000 + 900 + 7⁩"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-10",
+          "number": 10,
+          "governorate": "النموذج 1",
+          "question": "خمسة مضاعفات للعدد 4 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "من مضاعفات 4: 0 ، 4 ، 8 ، 12 ، 16 (توجد إجابات أخرى).",
+          "options": [
+            "4 ، 8 ، 12 ، 16 ، 20",
+            "0 ، 4 ، 8 ، 12 ، 16",
+            "1 ، 2 ، 4 ، 8 ، 16",
+            "0 ، 4 ، 8 ، 10 ، 12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod1-11",
+          "number": 11,
+          "governorate": "النموذج 1",
+          "question": "جميع عوامل العدد 18 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦18 = 1 × 18 = 2 × 9 = 3 × 6.⁩",
+          "options": [
+            "1 ، 2 ، 3 ، 6 ، 18",
+            "2 ، 3 ، 6 ، 9 ، 18",
+            "1 ، 2 ، 3 ، 6 ، 9 ، 18",
+            "1 ، 3 ، 6 ، 9 ، 18"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod1-12",
+          "number": 12,
+          "governorate": "النموذج 1",
+          "question": "أصغر عدد يُكوَّن من الأرقام 4 ، 7 ، 0 ، 8 ، 5 ، 9 ، 2 ثم تقريبه لأقرب ألف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "نبدأ بأصغر رقم غير الصفر ثم نرتب تصاعديًا: 2,045,789، ورقم المئات 7 ≥ 5 فنقرّب لأعلى: 2,046,000.",
+          "options": [
+            "2,045,789 ، 2,045,000",
+            "2,450,789 ، 2,045,000",
+            "2,045,789 ، 2,050,000",
+            "2,045,789 ، 2,046,000"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod1-13",
+          "number": 13,
+          "governorate": "النموذج 1",
+          "question": "باع محل حلوى 1,753 قطعة زلابية في يوم واحد، منها 678 قطعة في الصباح. عدد القطع التي باعها خلال بقية اليوم ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦1,753 - 678 = 1,075⁩ قطعة.",
+          "options": [
+            "1,075",
+            "1,125",
+            "2,431",
+            "975"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod1-14",
+          "number": 14,
+          "governorate": "النموذج 1",
+          "question": "باستخدام نموذج مساحة المستطيل: ⁦9 × 142 = .....⁩",
+          "points": 1,
+          "explanation": "⁦900 + 360 + 18 = 1,278.⁩",
+          "options": [
+            "1,168",
+            "1,278",
+            "1,260",
+            "1,388"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod2",
+      "title": "النموذج الاسترشادي 2",
+      "subtitle": "نموذج من سلاح التلميذ، ص 290 و291",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod2-1",
+          "number": 1,
+          "governorate": "النموذج 2",
+          "question": "قيمة الرقم 8 في العدد 789,325,105 تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 8 في خانة عشرات الملايين: 80,000,000.",
+          "options": [
+            "800",
+            "8,000",
+            "80,000,000",
+            "800,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-2",
+          "number": 2,
+          "governorate": "النموذج 2",
+          "question": "العدد ⁦.....⁩ هو أحد عوامل العدد 18.",
+          "points": 1,
+          "explanation": "⁦18 = 2 × 9⁩، فالعدد 9 عامل للعدد 18.",
+          "options": [
+            "12",
+            "7",
+            "4",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod2-3",
+          "number": 3,
+          "governorate": "النموذج 2",
+          "question": "250 دقيقة ⁦= .....⁩ ساعات و10 دقائق.",
+          "points": 1,
+          "explanation": "⁦4 × 60 = 240⁩، و⁦240 + 10 = 250.⁩",
+          "options": [
+            "4",
+            "40",
+            "6",
+            "3"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod2-4",
+          "number": 4,
+          "governorate": "النموذج 2",
+          "question": "تقريب العدد 675,231 لأقرب عشرات الألوف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "رقم الألوف 5 فنقرّب لأعلى: 680,000.",
+          "options": [
+            "670,000",
+            "680,000",
+            "675,000",
+            "700,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod2-5",
+          "number": 5,
+          "governorate": "النموذج 2",
+          "question": "إذا كان ⁦6,000 + n = 14,000⁩، فإن قيمة ⁦n = .....⁩",
+          "points": 1,
+          "explanation": "⁦n = 14,000 - 6,000 = 8,000.⁩",
+          "options": [
+            "12,000",
+            "20,000",
+            "8,000",
+            "80,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-6",
+          "number": 6,
+          "governorate": "النموذج 2",
+          "question": "إذا كان ⁦328 ÷ 8 = 41⁩، فإن المقسوم هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "المقسوم هو العدد الذي يُقسم: 328.",
+          "options": [
+            "8",
+            "41",
+            "12",
+            "328"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod2-7",
+          "number": 7,
+          "governorate": "النموذج 2",
+          "question": "اشترك محمد وياسر في مشروع، فدفع محمد 5,250 جنيهًا ودفع ياسر 4,750 جنيهًا. تكلفة المشروع ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦5,250 + 4,750 = 10,000⁩ جنيه.",
+          "options": [
+            "10,000 جنيه",
+            "500 جنيه",
+            "9,900 جنيه",
+            "10,500 جنيه"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod2-8",
+          "number": 8,
+          "governorate": "النموذج 2",
+          "question": "العوامل المشتركة للعددين 16 ، 24 وع.م.أ لهما هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 16: 1 ، 2 ، 4 ، 8 ، 16. عوامل 24: 1 ، 2 ، 3 ، 4 ، 6 ، 8 ، 12 ، 24. المشتركة: 1 ، 2 ، 4 ، 8، والأكبر 8.",
+          "options": [
+            "1 ، 2 ، 4 ؛ 4",
+            "1 ، 2 ، 4 ، 8 ؛ 8",
+            "2 ، 4 ، 8 ؛ 8",
+            "1 ، 2 ، 4 ، 8 ، 16 ؛ 16"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod2-9",
+          "number": 9,
+          "governorate": "النموذج 2",
+          "question": "مستطيل مساحته 30 سم² وعرضه 5 سم، فإن طوله ومحيطه هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "الطول ⁦= 30 ÷ 5 = 6⁩ سم. المحيط ⁦= (6 + 5) × 2 = 22⁩ سم.",
+          "options": [
+            "6 سم ، 24 سم",
+            "25 سم ، 60 سم",
+            "6 سم ، 22 سم",
+            "6 سم ، 11 سم"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-10",
+          "number": 10,
+          "governorate": "النموذج 2",
+          "question": "معادلة «عدد ما يساوي 10 أمثال العدد 5» وحلها هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "أمثال تعني الضرب: ⁦m = 10 × 5 = 50.⁩",
+          "options": [
+            "⁦m = 10 + 5⁩ ؛ ⁦m = 15⁩",
+            "⁦m = 5 × 5⁩ ؛ ⁦m = 25⁩",
+            "⁦m = 10 × 10⁩ ؛ ⁦m = 100⁩",
+            "⁦m = 10 × 5⁩ ؛ ⁦m = 50⁩"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod2-11",
+          "number": 11,
+          "governorate": "النموذج 2",
+          "question": "مع شيرين 30 ملصقًا، ضاع منها 6 ملصقات، ووزعت الباقي بالتساوي على 3 من صديقاتها، فكم ملصقًا أخذت كل صديقة؟",
+          "points": 1,
+          "explanation": "⁦30 - 6 = 24⁩، و⁦24 ÷ 3 = 8⁩ ملصقات.",
+          "options": [
+            "8",
+            "10",
+            "24",
+            "6"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod2-12",
+          "number": 12,
+          "governorate": "النموذج 2",
+          "question": "خارج قسمة ⁦784 ÷ 7 = .....⁩",
+          "points": 1,
+          "explanation": "⁦700 ÷ 7 = 100⁩ و⁦84 ÷ 7 = 12⁩، فالناتج 112.",
+          "options": [
+            "110",
+            "112",
+            "102",
+            "122"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod2-13",
+          "number": 13,
+          "governorate": "النموذج 2",
+          "question": "أربعة مضاعفات مشتركة للعددين 2 ، 3 أكبر من الصفر هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "المضاعفات المشتركة هي مضاعفات 6 (توجد إجابات أخرى).",
+          "options": [
+            "2 ، 3 ، 6 ، 12",
+            "4 ، 6 ، 8 ، 10",
+            "6 ، 12 ، 18 ، 24",
+            "6 ، 12 ، 24 ، 36"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod2-14",
+          "number": 14,
+          "governorate": "النموذج 2",
+          "question": "حوّل الوحدات: 3,645 م ⁦= .....⁩ ؛ 12 لترًا و530 ملل ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦3,645 = 3,000 + 645⁩: أي 3 كم و645 م⁦. 12 × 1,000 + 530 = 12,530⁩ ملل.",
+          "options": [
+            "36 كم و45 م ؛ 12,530 ملل",
+            "3 كم و645 م ؛ 1,253 ملل",
+            "3 كم و465 م ؛ 12,053 ملل",
+            "3 كم و645 م ؛ 12,530 ملل"
+          ],
+          "correctIndex": 3
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod3",
+      "title": "النموذج الاسترشادي 3",
+      "subtitle": "نموذج من سلاح التلميذ، ص 292 و293",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod3-1",
+          "number": 1,
+          "governorate": "النموذج 3",
+          "question": "القيمة المكانية للرقم 7 في العدد 13,705,862 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 7 في خانة مئات الألوف.",
+          "options": [
+            "مئات الألوف",
+            "عشرات الألوف",
+            "آحاد الملايين",
+            "عشرات الملايين"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-2",
+          "number": 2,
+          "governorate": "النموذج 3",
+          "question": "القيمة المجهولة في نموذج مساحة المستطيل المقابل ⁦(7 × 50 =⁩ ؟ ، ⁦7 × 2 = 14)⁩ تساوي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦7 × 50 = 350.⁩",
+          "options": [
+            "57",
+            "350",
+            "63",
+            "72"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod3-3",
+          "number": 3,
+          "governorate": "النموذج 3",
+          "question": "العدد ⁦.....⁩ مضاعف مشترك للعددين: 4 ، 8.",
+          "points": 1,
+          "explanation": "⁦8 = 4 × 2 = 8 × 1⁩، فهو مضاعف لكليهما.",
+          "options": [
+            "13",
+            "30",
+            "8",
+            "31"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod3-4",
+          "number": 4,
+          "governorate": "النموذج 3",
+          "question": "خزان مياه سعته 43 لترًا و650 ملليلترًا، فإن سعته بالملليلترات ⁦= .....⁩ ملل.",
+          "points": 1,
+          "explanation": "⁦43 × 1,000 + 650 = 43,650⁩ ملل.",
+          "options": [
+            "693",
+            "34,650",
+            "43,000,650",
+            "43,650"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod3-5",
+          "number": 5,
+          "governorate": "النموذج 3",
+          "question": "عدد له عاملان فقط ومجموعهما 6 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عاملا 5 هما 1 و5، و⁦1 + 5 = 6.⁩",
+          "options": [
+            "5",
+            "2",
+            "3",
+            "7"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-6",
+          "number": 6,
+          "governorate": "النموذج 3",
+          "question": "بدأ التلميذ المذاكرة الساعة 5:15 مساءً وانتهى الساعة 6:10 مساءً، فإن المدة التي قضاها في المذاكرة ⁦= .....⁩ دقيقة.",
+          "points": 1,
+          "explanation": "من 5:15 إلى 6:00 خمس وأربعون دقيقة، وإلى 6:10 عشر دقائق أخرى: 55 دقيقة.",
+          "options": [
+            "45",
+            "55",
+            "65",
+            "95"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod3-7",
+          "number": 7,
+          "governorate": "النموذج 3",
+          "question": "الصيغة اللفظية للعدد 46,569 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦46,569 =⁩ ستة وأربعون ألفًا وخمسمائة وتسعة وستون.",
+          "options": [
+            "أربعة وستون ألفًا وخمسمائة وتسعة وستون",
+            "ستة وأربعون ألفًا وخمسة آلاف وتسعة وستون",
+            "ستة وأربعون ألفًا وخمسمائة وتسعة وستون",
+            "ستة وأربعون ألفًا وخمسمائة وستة وستون"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod3-8",
+          "number": 8,
+          "governorate": "النموذج 3",
+          "question": "يمتلك صاحب متجر لبيع العصائر 1,260 كوبًا، وأراد استخدامها بالتساوي لمدة 3 شهور. عدد الأكواب المستخدمة في كل شهر ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦1,260 ÷ 3 = 420⁩ كوبًا.",
+          "options": [
+            "630",
+            "4,200",
+            "126",
+            "420"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod3-9",
+          "number": 9,
+          "governorate": "النموذج 3",
+          "question": "الترتيب التنازلي للصيغ: 561,782 ، مليون ، 9,528 ، مائة ألف ، 651,432 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "مليون ⁦= 1,000,000⁩ الأكبر، ثم 651,432، ثم 561,782، ثم مائة ألف ⁦= 100,000⁩، ثم 9,528.",
+          "options": [
+            "مليون ، 651,432 ، 561,782 ، مائة ألف ، 9,528",
+            "مليون ، 561,782 ، 651,432 ، مائة ألف ، 9,528",
+            "مائة ألف ، 651,432 ، 561,782 ، مليون ، 9,528",
+            "مليون ، 651,432 ، 561,782 ، 9,528 ، مائة ألف"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-10",
+          "number": 10,
+          "governorate": "النموذج 3",
+          "question": "مع هاني 18 قطعة كعك، وهذا يساوي 6 أضعاف عدد القطع مع أخيه سامح. عدد القطع مع سامح ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦18 ÷ 6 = 3⁩ قطع.",
+          "options": [
+            "12",
+            "3",
+            "24",
+            "108"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod3-11",
+          "number": 11,
+          "governorate": "النموذج 3",
+          "question": "⁦27 × 1 = .....⁩ ، ⁦190 ÷ 10 = .....⁩",
+          "points": 1,
+          "explanation": "⁦27 × 1 = 27 (⁩المحايد الضربي)، و⁦190 ÷ 10 = 19.⁩",
+          "options": [
+            "19 ، 27",
+            "27 ، 18",
+            "27 ، 19",
+            "26 ، 19"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod3-12",
+          "number": 12,
+          "governorate": "النموذج 3",
+          "question": "باستخدام خاصيتي الإبدال والدمج: ⁦2 × 9 × 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦2 × 9 × 5 = (2 × 5) × 9 = 10 × 9 = 90.⁩",
+          "options": [
+            "45",
+            "99",
+            "900",
+            "90"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod3-13",
+          "number": 13,
+          "governorate": "النموذج 3",
+          "question": "في النموذج الشريطي: الكل 8,365 وأحد الجزأين 4,608، فإن قيمة ⁦x = .....⁩",
+          "points": 1,
+          "explanation": "⁦x = 8,365 - 4,608 = 3,757.⁩",
+          "options": [
+            "3,757",
+            "3,667",
+            "12,973",
+            "3,747"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod3-14",
+          "number": 14,
+          "governorate": "النموذج 3",
+          "question": "أيهما أكبر في المساحة: مربع طول ضلعه 7 سم أم مستطيل طوله 9 سم وعرضه 4 سم؟",
+          "points": 1,
+          "explanation": "مساحة المربع ⁦= 7 × 7 = 49⁩ سم²، ومساحة المستطيل ⁦= 9 × 4 = 36⁩ سم². المربع أكبر.",
+          "options": [
+            "المستطيل (36 سم² أكبر من 49 سم²)",
+            "المربع (49 سم² أكبر من 36 سم²)",
+            "متساويان في المساحة",
+            "المستطيل بفارق 13 سم²"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod4",
+      "title": "النموذج الاسترشادي 4",
+      "subtitle": "نموذج من سلاح التلميذ، ص 293 و294",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod4-1",
+          "number": 1,
+          "governorate": "النموذج 4",
+          "question": "الرقم الموجود في خانة عشرات الألوف في العدد 7,240,503 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "7,240,503: الرقم 4 في خانة عشرات الألوف.",
+          "options": [
+            "0",
+            "4",
+            "2",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod4-2",
+          "number": 2,
+          "governorate": "النموذج 4",
+          "question": "⁦25 + ..... = 25 × 1⁩",
+          "points": 1,
+          "explanation": "⁦25 × 1 = 25⁩، و⁦25 + 0 = 25.⁩",
+          "options": [
+            "1",
+            "2",
+            "0",
+            "3"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod4-3",
+          "number": 3,
+          "governorate": "النموذج 4",
+          "question": "لإيجاد ناتج: ⁦2 × 18 - 16 + 32⁩ يجب إجراء عملية ⁦.....⁩ أولًا.",
+          "points": 1,
+          "explanation": "الضرب والقسمة قبل الجمع والطرح.",
+          "options": [
+            "الضرب",
+            "القسمة",
+            "الجمع",
+            "الطرح"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-4",
+          "number": 4,
+          "governorate": "النموذج 4",
+          "question": "5 أسابيع ⁦= .....⁩ يومًا.",
+          "points": 1,
+          "explanation": "⁦5 × 7 = 35⁩ يومًا.",
+          "options": [
+            "12",
+            "25",
+            "30",
+            "35"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod4-5",
+          "number": 5,
+          "governorate": "النموذج 4",
+          "question": "العدد 25,514 ≈ 26,000 مقربًا لأقرب ⁦.....⁩",
+          "points": 1,
+          "explanation": "26,000 أقرب ألف لـ 25,514.",
+          "options": [
+            "1,000",
+            "10",
+            "100",
+            "10,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-6",
+          "number": 6,
+          "governorate": "النموذج 4",
+          "question": "مستطيل طوله L وعرضه W، فإن محيطه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= (⁩الطول ⁦+⁩ العرض⁦) × 2.⁩",
+          "options": [
+            "⁦L + W⁩",
+            "⁦(L + W) × 2⁩",
+            "⁦W × L⁩",
+            "⁦(L × W) + 2⁩"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod4-7",
+          "number": 7,
+          "governorate": "النموذج 4",
+          "question": "مضاعفات العدد 4 المحصورة بين 17 و41 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "أول مضاعف أكبر من 17 هو 20، وآخر مضاعف أصغر من 41 هو 40.",
+          "options": [
+            "16 ، 20 ، 24 ، 28 ، 32 ، 36 ، 40",
+            "20 ، 24 ، 28 ، 32 ، 36",
+            "20 ، 24 ، 28 ، 32 ، 36 ، 40",
+            "18 ، 24 ، 30 ، 36"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod4-8",
+          "number": 8,
+          "governorate": "النموذج 4",
+          "question": "⁦8,049 + 6,199 = .....⁩ ، ⁦20 × 47 = .....⁩",
+          "points": 1,
+          "explanation": "⁦8,049 + 6,199 = 14,248⁩، و⁦20 × 47 = 940.⁩",
+          "options": [
+            "14,248 ، 1,340",
+            "13,248 ، 940",
+            "14,248 ، 927",
+            "14,248 ، 940"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod4-9",
+          "number": 9,
+          "governorate": "النموذج 4",
+          "question": "مسألة القسمة التي يعبّر عنها النموذج المقابل هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "85 مقسومة على 5 تعطي 17.",
+          "options": [
+            "⁦85 ÷ 5 = 17⁩",
+            "⁦85 ÷ 17 = 5⁩",
+            "⁦17 × 5 = 85⁩",
+            "⁦85 - 5 = 80⁩"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-10",
+          "number": 10,
+          "governorate": "النموذج 4",
+          "question": "لدى شريف 4 ثمرات من البرتقال، ولدى شقيقه الأكبر 5 أضعاف هذا العدد. عدد الثمرات التي يمتلكها الشقيقان معًا ⁦= .....⁩",
+          "points": 1,
+          "explanation": "الشقيق الأكبر: ⁦4 × 5 = 20.⁩ معًا: ⁦20 + 4 = 24.⁩",
+          "options": [
+            "20",
+            "24",
+            "9",
+            "29"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod4-11",
+          "number": 11,
+          "governorate": "النموذج 4",
+          "question": "مستطيل محيطه 24 سم وطوله 7 سم، فإن عرضه ومساحته هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦24 ÷ 2 = 12⁩، والعرض ⁦= 12 - 7 = 5⁩ سم. المساحة ⁦= 7 × 5 = 35⁩ سم².",
+          "options": [
+            "7 سم ، 84 سم²",
+            "5 سم ، 60 سم²",
+            "5 سم ، 35 سم²",
+            "12 سم ، 84 سم²"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod4-12",
+          "number": 12,
+          "governorate": "النموذج 4",
+          "question": "باستخدام خواص عملية الجمع: ⁦47 + 15 + 5 + 53 = .....⁩",
+          "points": 1,
+          "explanation": "⁦= (53 + 47) + (15 + 5) = 100 + 20 = 120.⁩",
+          "options": [
+            "110",
+            "130",
+            "100",
+            "120"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod4-13",
+          "number": 13,
+          "governorate": "النموذج 4",
+          "question": "بترتيب إجراء العمليات: ⁦77 ÷ (3 + 4) - 10 = .....⁩",
+          "points": 1,
+          "explanation": "⁦= 77 ÷ 7 - 10 = 11 - 10 = 1.⁩",
+          "options": [
+            "1",
+            "11",
+            "67",
+            "0"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod4-14",
+          "number": 14,
+          "governorate": "النموذج 4",
+          "question": "محيط الشكل المقابل ومساحته هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "المحيط: ⁦5 + 3 + 4 + 1 + 9 + 4 = 26⁩ سم. المساحة: ⁦5 × 4 + 4 × 1 = 24⁩ سم².",
+          "options": [
+            "24 سم ، 26 سم²",
+            "26 سم ، 24 سم²",
+            "26 سم ، 26 سم²",
+            "20 سم ، 24 سم²"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u9-mod5",
+      "title": "النموذج الاسترشادي 5",
+      "subtitle": "نموذج من سلاح التلميذ، ص 295 و296",
+      "timeLimitMinutes": 20,
+      "totalPoints": 14,
+      "questions": [
+        {
+          "id": "cp-u9-mod5-1",
+          "number": 1,
+          "governorate": "النموذج 5",
+          "question": "المليون هو أصغر عدد مكون من ⁦.....⁩ أرقام.",
+          "points": 1,
+          "explanation": "1,000,000 يتكون من 7 أرقام.",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-2",
+          "number": 2,
+          "governorate": "النموذج 5",
+          "question": "العدد 12 ليس مضاعفًا للعدد ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦12 ÷ 5⁩ لا يعطي عددًا صحيحًا.",
+          "options": [
+            "2",
+            "3",
+            "5",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod5-3",
+          "number": 3,
+          "governorate": "النموذج 5",
+          "question": "مخطط الشرائط (6 ، 6 ، 6 ، 6) يُعبِّر عن أن العدد ⁦.....⁩ يساوي 4 أضعاف العدد 6.",
+          "points": 1,
+          "explanation": "⁦4 × 6 = 24.⁩",
+          "options": [
+            "24",
+            "36",
+            "18",
+            "16"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-4",
+          "number": 4,
+          "governorate": "النموذج 5",
+          "question": "إذا كان ⁦28 = 7 × b⁩، فإن قيمة ⁦b = .....⁩",
+          "points": 1,
+          "explanation": "⁦b = 28 ÷ 7 = 4.⁩",
+          "options": [
+            "21",
+            "35",
+            "196",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod5-5",
+          "number": 5,
+          "governorate": "النموذج 5",
+          "question": "أكمل المقارنة: سبعمائة ⁦..... 80,000 + 3,000 + 200⁩",
+          "points": 1,
+          "explanation": "سبعمائة ⁦= 700⁩، والمجموع 83,200، و700 أصغر من 83,200.",
+          "options": [
+            "أصغر من",
+            "أكبر من",
+            "يساوي",
+            "لا يمكن المقارنة"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-6",
+          "number": 6,
+          "governorate": "النموذج 5",
+          "question": "العامل المجهول في قوس قزح العوامل للعدد 18 (1 ، 2 ، 3 ، ؟ ، 9 ، 18) هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦18 = 3 × 6⁩، فالعامل الناقص 6.",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "5"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-7",
+          "number": 7,
+          "governorate": "النموذج 5",
+          "question": "يوجد 72 تلميذًا في الملعب، ونريد تقسيمهم إلى فرق ليضم كل فريق 9 تلاميذ. عدد الفرق التي يمكن تكوينها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦72 ÷ 9 = 8⁩ فرق.",
+          "options": [
+            "9",
+            "7",
+            "8",
+            "63"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod5-8",
+          "number": 8,
+          "governorate": "النموذج 5",
+          "question": "ينتج مصنع يوميًا 11,650 علبة عصير من المانجو والبرتقال معًا، منها 6,500 علبة برتقال. عدد علب عصير المانجو ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦11,650 - 6,500 = 5,150⁩ علبة.",
+          "options": [
+            "5,150",
+            "5,050",
+            "18,150",
+            "6,150"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-9",
+          "number": 9,
+          "governorate": "النموذج 5",
+          "question": "مستطيل مساحته 28 سم² وأحد بُعديه 4 سم، فإن البُعد المجهول ⁦L = .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦L = 28 ÷ 4 = 7⁩ سم.",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "24"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-10",
+          "number": 10,
+          "governorate": "النموذج 5",
+          "question": "صندوق كتلته 3 كيلوجرامات و200 جرام، فما كتلته بالجرامات؟",
+          "points": 1,
+          "explanation": "⁦3 × 1,000 + 200 = 3,200⁩ جرام.",
+          "options": [
+            "3,020 جرامًا",
+            "320 جرامًا",
+            "3,200 جرام",
+            "32,000 جرام"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-mod5-11",
+          "number": 11,
+          "governorate": "النموذج 5",
+          "question": "العامل المشترك الأكبر (ع.م.أ) للعددين 45 ، 54 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "عوامل 45: 1 ، 3 ، 5 ، 9 ، 15 ، 45. عوامل 54: 1 ، 2 ، 3 ، 6 ، 9 ، 18 ، 27 ، 54. المشتركة: 1 ، 3 ، 9، والأكبر 9.",
+          "options": [
+            "3",
+            "6",
+            "18",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-mod5-12",
+          "number": 12,
+          "governorate": "النموذج 5",
+          "question": "اشترك 7 أشخاص في مسابقة وفاز كل منهم بمبلغ 132 جنيهًا. إجمالي المبلغ الذي فازوا به ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦7 × 132 = 924⁩ جنيهًا.",
+          "options": [
+            "924 جنيهًا",
+            "139 جنيهًا",
+            "864 جنيهًا",
+            "1,324 جنيهًا"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-mod5-13",
+          "number": 13,
+          "governorate": "النموذج 5",
+          "question": "⁦252 ÷ 7 = .....⁩ ، ⁦3,459 - 1,129 = .....⁩",
+          "points": 1,
+          "explanation": "⁦252 ÷ 7 = 36⁩، و⁦3,459 - 1,129 = 2,330.⁩",
+          "options": [
+            "32 ، 2,330",
+            "36 ، 2,330",
+            "36 ، 2,230",
+            "42 ، 2,330"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-mod5-14",
+          "number": 14,
+          "governorate": "النموذج 5",
+          "question": "مربع محيطه 32 سم، فإن طول ضلعه ومساحته هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "الضلع ⁦= 32 ÷ 4 = 8⁩ سم. المساحة ⁦= 8 × 8 = 64⁩ سم².",
+          "options": [
+            "8 سم ، 32 سم²",
+            "16 سم ، 64 سم²",
+            "8 سم ، 64 سم²",
+            "4 سم ، 16 سم²"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-rev1",
+      "title": "مراجعة ليلة الامتحان (1)",
+      "subtitle": "مراجعة من سلاح التلميذ، ص 297 و298",
+      "timeLimitMinutes": 20,
+      "totalPoints": 23,
+      "questions": [
+        {
+          "id": "cp-u9-rev1-1",
+          "number": 1,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "⁦(1 × 100,000) + (2 × 10,000) + (6 × 100) + (3 × 1) = .....⁩",
+          "points": 1,
+          "explanation": "⁦100,000 + 20,000 + 600 + 3 = 120,603.⁩",
+          "options": [
+            "1,263",
+            "12,603",
+            "120,603",
+            "120,063"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-2",
+          "number": 2,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "المليار هو أصغر عدد مكون من ⁦.....⁩ أرقام.",
+          "points": 1,
+          "explanation": "1,000,000,000 يتكون من 10 أرقام.",
+          "options": [
+            "10",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-3",
+          "number": 3,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "العنصر المحايد الجمعي مضافًا إليه العنصر المحايد الضربي ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦0 + 1 = 1.⁩",
+          "options": [
+            "0",
+            "1",
+            "10",
+            "100"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-4",
+          "number": 4,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "الرقم الذي يجعل الجملة «6,20_,351 أصغر من 6,201,351» صحيحة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "6,200,351 أصغر من 6,201,351 لأن 0 أصغر من 1 في خانة المئات.",
+          "options": [
+            "1",
+            "2",
+            "0",
+            "3"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-5",
+          "number": 5,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "الوحدة المناسبة لقياس طول القلم هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "طول القلم يقاس بالسنتيمتر.",
+          "options": [
+            "الكيلومتر",
+            "السنتيمتر",
+            "المتر",
+            "الملليمتر"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-6",
+          "number": 6,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "3 أمتار و40 سم ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦3 × 100 + 40 = 340⁩ سم.",
+          "options": [
+            "340 سم",
+            "340 م",
+            "304 م",
+            "304 سم"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-7",
+          "number": 7,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "30,000 جم ⁦= .....⁩ كجم.",
+          "points": 1,
+          "explanation": "⁦30,000 ÷ 1,000 = 30⁩ كجم.",
+          "options": [
+            "3",
+            "300",
+            "30",
+            "3,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-8",
+          "number": 8,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "مربع طول ضلعه 5 سم، يكون محيطه ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المحيط ⁦= 5 × 4 = 20⁩ سم.",
+          "options": [
+            "20 سم²",
+            "25 سم",
+            "25 سم²",
+            "20 سم"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-9",
+          "number": 9,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "مستطيل طوله 7 ديسم، وعرضه 3 ديسم، فإن مساحته ⁦= .....⁩ ديسم².",
+          "points": 1,
+          "explanation": "المساحة ⁦= 7 × 3 = 21⁩ ديسم².",
+          "options": [
+            "21",
+            "25",
+            "35",
+            "49"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-10",
+          "number": 10,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "أي مما يلي يمثل عددًا أوليًا؟",
+          "points": 1,
+          "explanation": "17 عاملاه 1 و17 فقط.",
+          "options": [
+            "8",
+            "17",
+            "10",
+            "12"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-11",
+          "number": 11,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "أي مما يلي ليس مضاعفًا مشتركًا للعددين: 4 و5؟",
+          "points": 1,
+          "explanation": "35 من مضاعفات 5 وليس من مضاعفات 4.",
+          "options": [
+            "0",
+            "20",
+            "35",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-12",
+          "number": 12,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "القيمة المجهولة في نموذج مساحة المستطيل المقابل ⁦(7 × 60 = 420⁩ ، ⁦7 × 2 = a)⁩ هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦a = 7 × 2 = 14.⁩",
+          "options": [
+            "7",
+            "10",
+            "21",
+            "14"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-13",
+          "number": 13,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "لإيجاد ناتج: ⁦3 ÷ 15 + 10 - 24⁩ يجب إجراء عملية ⁦.....⁩ أولًا.",
+          "points": 1,
+          "explanation": "القسمة قبل الجمع والطرح.",
+          "options": [
+            "القسمة",
+            "الجمع",
+            "الطرح",
+            "الضرب"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-14",
+          "number": 14,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "القيمة المكانية وقيمة الرقم 5 في العدد 5,789,432 هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "الرقم 5 في خانة آحاد الملايين: 5,000,000.",
+          "options": [
+            "مئات الألوف ، 500,000",
+            "آحاد الملايين ، 5,000,000",
+            "آحاد الملايين ، 500,000",
+            "عشرات الملايين ، 50,000,000"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-15",
+          "number": 15,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "أكبر وأصغر عدد يُكوَّنان من الأرقام 9 ، 7 ، 5 ، 4 ، 0 ، 3 والفرق بينهما هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "الأكبر 975,430 والأصغر 304,579، والفرق: ⁦975,430 - 304,579 = 670,851.⁩",
+          "options": [
+            "975,430 ، 304,579 ، 670,959",
+            "975,430 ، 345,790 ، 629,640",
+            "975,430 ، 304,579 ، 670,851",
+            "975,430 ، 304,579 ، 679,851"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-16",
+          "number": 16,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "الصيغة القياسية للعدد: 5 ملايين ، و100 ألف ، و400 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦5,000,000 + 100,000 + 400 = 5,100,400.⁩",
+          "options": [
+            "5,100,040",
+            "5,010,400",
+            "5,100,004",
+            "5,100,400"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-17",
+          "number": 17,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "العدد 61,452 بالصيغة الممتدة ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦61,452 = 60,000 + 1,000 + 400 + 50 + 2.⁩",
+          "options": [
+            "⁦60,000 + 1,000 + 400 + 50 + 2⁩",
+            "⁦60,000 + 1,000 + 400 + 52⁩",
+            "⁦6,000 + 1,000 + 400 + 50 + 2⁩",
+            "⁦60,000 + 1,400 + 50 + 2⁩"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-18",
+          "number": 18,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "تحليل العدد 800,504 بالصيغة الممتدة هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦800,504 = 800,000 + 500 + 4.⁩",
+          "options": [
+            "⁦800,000 + 5,000 + 4⁩",
+            "⁦800,000 + 500 + 4⁩",
+            "⁦800,000 + 500 + 40⁩",
+            "⁦80,000 + 500 + 4⁩"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-19",
+          "number": 19,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "الترتيب التنازلي للأعداد: 63,251 ، 63,521 ، 36,485 ، 36,435 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "نقارن من خانة عشرات الألوف ثم الألوف: 63,521 أكبر من 63,251.",
+          "options": [
+            "63,521 ، 63,251 ، 36,435 ، 36,485",
+            "63,251 ، 63,521 ، 36,485 ، 36,435",
+            "63,521 ، 63,251 ، 36,485 ، 36,435",
+            "36,435 ، 36,485 ، 63,251 ، 63,521"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev1-20",
+          "number": 20,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "الترتيب التصاعدي: 6 مليارات ، 8 ملايين وسبعمائة ، 356,546 ، 300 ألف هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "300,000 أصغر من 356,546 أصغر من 8,000,700 أصغر من 6,000,000,000.",
+          "options": [
+            "6 مليارات ، 8 ملايين وسبعمائة ، 356,546 ، 300 ألف",
+            "300 ألف ، 8 ملايين وسبعمائة ، 356,546 ، 6 مليارات",
+            "356,546 ، 300 ألف ، 8 ملايين وسبعمائة ، 6 مليارات",
+            "300 ألف ، 356,546 ، 8 ملايين وسبعمائة ، 6 مليارات"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev1-21",
+          "number": 21,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "التقريب: 5,316 لأقرب مائة ⁦= .....⁩ ؛ 25,815 لأقرب ألف ⁦= .....⁩",
+          "points": 1,
+          "explanation": "5,316 ≈ 5,300 (1 أصغر من 5)؛ 25,815 ≈ 26,000 (8 أكبر من 5).",
+          "options": [
+            "5,300 ، 26,000",
+            "5,400 ، 26,000",
+            "5,300 ، 25,000",
+            "5,400 ، 25,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev1-22",
+          "number": 22,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "باستخدام خاصيتي الإبدال والدمج في الضرب: ⁦5 × 8 × 2 = .....⁩",
+          "points": 1,
+          "explanation": "⁦5 × 8 × 2 = (5 × 2) × 8 = 10 × 8 = 80.⁩",
+          "options": [
+            "40",
+            "80",
+            "100",
+            "85"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev1-23",
+          "number": 23,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "باستخدام خواص الجمع: ⁦36 + 57 + 24 = .....⁩ ؛ ⁦60 + 18 + 40 + 22 = .....⁩",
+          "points": 1,
+          "explanation": "⁦(24 + 36) + 57 = 60 + 57 = 117⁩؛ ⁦(22 + 18) + (40 + 60) = 40 + 100 = 140.⁩",
+          "options": [
+            "117 ، 120",
+            "107 ، 140",
+            "117 ، 140",
+            "117 ، 142"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u9-rev2",
+      "title": "مراجعة ليلة الامتحان (2)",
+      "subtitle": "مراجعة من سلاح التلميذ، ص 299 و300",
+      "timeLimitMinutes": 20,
+      "totalPoints": 25,
+      "questions": [
+        {
+          "id": "cp-u9-rev2-1",
+          "number": 1,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "اشترت ولاء مكنسة كهربية بمبلغ 8,000 جنيه ومروحة بمبلغ 1,500 جنيه، وكان معها 12,000 جنيه. ما يتبقى معها ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦8,000 + 1,500 = 9,500⁩، و⁦12,000 - 9,500 = 2,500⁩ جنيه.",
+          "options": [
+            "2,500 جنيه",
+            "9,500 جنيه",
+            "3,500 جنيه",
+            "10,500 جنيه"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-2",
+          "number": 2,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "قيم المجهولات في النماذج الشريطية: y في ⁦140 + y = 270⁩ ، c في ⁦c + 2,100 = 5,100⁩ ، b في ⁦4,540 + 8,750 = b⁩ هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦y = 270 - 140 = 130⁩؛ ⁦c = 5,100 - 2,100 = 3,000⁩؛ ⁦b = 4,540 + 8,750 = 13,290.⁩",
+          "options": [
+            "130 ، 3,000 ، 12,290",
+            "130 ، 3,000 ، 13,290",
+            "140 ، 3,000 ، 13,290",
+            "130 ، 2,900 ، 13,290"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-3",
+          "number": 3,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "اشترت مريم عبوة عصير سعتها لتران، فشربت منها 1,200 ملليلتر. كمية العصير المتبقية ⁦= .....⁩ ملليلتر.",
+          "points": 1,
+          "explanation": "لتران ⁦= 2,000⁩ ملل، و⁦2,000 - 1,200 = 800⁩ ملل.",
+          "options": [
+            "1,200",
+            "3,200",
+            "800",
+            "2,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-4",
+          "number": 4,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "3 أيام و8 ساعات ⁦= .....⁩ ساعة.",
+          "points": 1,
+          "explanation": "⁦3 × 24 = 72⁩، و⁦72 + 8 = 80⁩ ساعة.",
+          "options": [
+            "72",
+            "78",
+            "84",
+            "80"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-5",
+          "number": 5,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "5 أسابيع ⁦= .....⁩ يومًا.",
+          "points": 1,
+          "explanation": "⁦5 × 7 = 35⁩ يومًا.",
+          "options": [
+            "35",
+            "30",
+            "25",
+            "40"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-6",
+          "number": 6,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "أكمل: 10 كم و25 م ⁦= .....⁩ م ؛ 7,823 جم ⁦= .....⁩ كجم و ⁦.....⁩ جم ؛ 4 لترات و100 ملل ⁦= .....⁩ ملل",
+          "points": 1,
+          "explanation": "⁦10 × 1,000 + 25 = 10,025⁩؛ ⁦7,823 = 7,000 + 823⁩؛ ⁦4 × 1,000 + 100 = 4,100.⁩",
+          "options": [
+            "10,250 ؛ 7 ، 823 ؛ 4,100",
+            "10,025 ؛ 7 ، 823 ؛ 4,100",
+            "10,025 ؛ 78 ، 23 ؛ 4,100",
+            "10,025 ؛ 7 ، 823 ؛ 4,010"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-7",
+          "number": 7,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "بدأت آية المذاكرة الساعة 2:20 مساءً وانتهت الساعة 4:00 مساءً. الوقت الذي استغرقته ⁦= .....⁩",
+          "points": 1,
+          "explanation": "من 2:20 إلى 4:00: ساعة و40 دقيقة.",
+          "options": [
+            "ساعتان و20 دقيقة",
+            "ساعة و20 دقيقة",
+            "ساعة و40 دقيقة",
+            "ساعتان"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-8",
+          "number": 8,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "بدأ مهند التمرين الساعة 10:15 صباحًا واستمر لمدة 45 دقيقة. انتهى التمرين الساعة ⁦.....⁩",
+          "points": 1,
+          "explanation": "10:⁦15 + 45⁩ دقيقة ⁦= 11⁩:00.",
+          "options": [
+            "10:45",
+            "11:15",
+            "11:30",
+            "11:00"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-9",
+          "number": 9,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "محيط مستطيل طوله 12 سم وعرضه 4 سم ⁦= .....⁩ سم.",
+          "points": 1,
+          "explanation": "⁦12 + 4 + 12 + 4 = 32⁩ أو ⁦(12 + 4) × 2 = 32⁩ سم.",
+          "options": [
+            "32",
+            "16",
+            "48",
+            "24"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-10",
+          "number": 10,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "أرضية حجرة مربعة الشكل طول أحد جوانبها 5 أمتار. مساحة الأرضية ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المساحة ⁦= 5 × 5 = 25⁩ م².",
+          "options": [
+            "20 م²",
+            "25 م²",
+            "10 م²",
+            "25 م"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-11",
+          "number": 11,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "مستطيل طوله ⁦L = 5⁩ سم ومساحته ⁦A = 20⁩ سم²، فإن عرضه W ومحيطه P هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦W = 20 ÷ 5 = 4⁩ سم⁦. P = (5 + 4) × 2 = 18⁩ سم.",
+          "options": [
+            "4 سم ، 20 سم",
+            "15 سم ، 38 سم",
+            "4 سم ، 18 سم",
+            "4 سم ، 9 سم"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-12",
+          "number": 12,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "العدد 18 يساوي ⁦.....⁩ أمثال العدد 2.",
+          "points": 1,
+          "explanation": "⁦18 = 9 × 2.⁩",
+          "options": [
+            "8",
+            "6",
+            "16",
+            "9"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-13",
+          "number": 13,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "في المعادلة: ⁦41,400 - r = 30,500⁩، أوجد قيمة r.",
+          "points": 1,
+          "explanation": "⁦r = 41,400 - 30,500 = 10,900.⁩",
+          "options": [
+            "10,900",
+            "11,900",
+            "71,900",
+            "10,000"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-14",
+          "number": 14,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "معادلة الجملة «عدد يساوي 10 أضعاف العدد 6» وحلها هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "أمثال تعني الضرب: ⁦a = 10 × 6 = 60.⁩",
+          "options": [
+            "⁦a = 10 + 6⁩ ؛ ⁦a = 16⁩",
+            "⁦a = 10 × 6⁩ ؛ ⁦a = 60⁩",
+            "⁦a = 6 × 6⁩ ؛ ⁦a = 36⁩",
+            "⁦a = 10 × 60⁩ ؛ ⁦a = 600⁩"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-15",
+          "number": 15,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "يوفر أحمد 800 جنيه كل شهر. ما يوفره في 7 شهور ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦800 × 7 = 5,600⁩ جنيه.",
+          "options": [
+            "4,800 جنيه",
+            "5,000 جنيه",
+            "5,600 جنيه",
+            "56,000 جنيه"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-16",
+          "number": 16,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "عوامل العدد 15 هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦15 = 1 × 15 = 3 × 5.⁩",
+          "options": [
+            "1 ، 5 ، 15",
+            "3 ، 5 ، 15",
+            "1 ، 3 ، 5",
+            "1 ، 3 ، 5 ، 15"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-17",
+          "number": 17,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "خمسة مضاعفات للعدد 4 بخلاف الصفر هي ⁦.....⁩",
+          "points": 1,
+          "explanation": "مضاعفات 4: 4 ، 8 ، 12 ، 16 ، 20 (توجد إجابات أخرى).",
+          "options": [
+            "4 ، 8 ، 12 ، 16 ، 20",
+            "0 ، 4 ، 8 ، 12 ، 16",
+            "4 ، 8 ، 12 ، 14 ، 16",
+            "2 ، 4 ، 6 ، 8 ، 10"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-18",
+          "number": 18,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "العوامل المشتركة للعددين 12 ، 24 وع.م.أ لهما هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "كل عوامل 12 من عوامل 24، فالعوامل المشتركة: 1 ، 2 ، 3 ، 4 ، 6 ، 12، والأكبر 12.",
+          "options": [
+            "1 ، 2 ، 3 ، 4 ، 6 ؛ 6",
+            "1 ، 2 ، 3 ، 4 ، 6 ، 12 ؛ 12",
+            "1 ، 2 ، 4 ، 12 ؛ 12",
+            "2 ، 4 ، 6 ، 12 ؛ 24"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-19",
+          "number": 19,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "اشترك 4 أشخاص في مسابقة وفاز كل منهم بمبلغ 523 جنيهًا. المبلغ الذي فازوا به جميعًا ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦4 × 523 = 2,092⁩ جنيهًا.",
+          "options": [
+            "2,282 جنيهًا",
+            "1,692 جنيهًا",
+            "2,092 جنيهًا",
+            "527 جنيهًا"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-20",
+          "number": 20,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "باستخدام نموذج مساحة المستطيل: ⁦9 × 36 = .....⁩",
+          "points": 1,
+          "explanation": "⁦9 × 30 = 270⁩ و⁦9 × 6 = 54⁩، و⁦270 + 54 = 324.⁩",
+          "options": [
+            "314",
+            "279",
+            "2,106",
+            "324"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-21",
+          "number": 21,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "باستخدام نموذج مساحة المستطيل: ⁦5 × 407 = .....⁩",
+          "points": 1,
+          "explanation": "⁦5 × 400 = 2,000⁩ و⁦5 × 7 = 35⁩، و⁦2,000 + 35 = 2,035.⁩",
+          "options": [
+            "2,035",
+            "2,350",
+            "2,045",
+            "20,035"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u9-rev2-22",
+          "number": 22,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "شاحنة بها 464 صندوقًا يُراد توزيعها بالتساوي على 8 من التجار. نصيب كل تاجر ⁦= .....⁩ صندوقًا.",
+          "points": 1,
+          "explanation": "⁦464 ÷ 8 = 58⁩ صندوقًا.",
+          "options": [
+            "56",
+            "58",
+            "68",
+            "62"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u9-rev2-23",
+          "number": 23,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "أوجد النواتج: ⁦40 × 40 = .....⁩ ؛ ⁦20 × 36 = .....⁩ ؛ ⁦1,721 × 4 = .....⁩ ؛ ⁦725 ÷ 8 = .....⁩",
+          "points": 1,
+          "explanation": "⁦40 × 40 = 1,600⁩؛ ⁦20 × 36 = 720⁩؛ ⁦1,721 × 4 = 6,884⁩؛ ⁦725 ÷ 8 = 90⁩ والباقي 5.",
+          "options": [
+            "1,600 ؛ 720 ؛ 6,484 ؛ 90 والباقي 5",
+            "1,600 ؛ 720 ؛ 6,884 ؛ 91",
+            "1,600 ؛ 720 ؛ 6,884 ؛ 90 والباقي 5",
+            "1,600 ؛ 700 ؛ 6,884 ؛ 90 والباقي 5"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u9-rev2-24",
+          "number": 24,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "أوجد النواتج: ⁦23,640 - 19,635 = .....⁩ ؛ ⁦1,225 + 5,774 = .....⁩ ؛ ⁦12 - 72 ÷ 12 + 2 = .....⁩ ؛ ⁦21 ÷ (9 - 2) + 9 = .....⁩",
+          "points": 1,
+          "explanation": "⁦23,640 - 19,635 = 4,005⁩؛ ⁦1,225 + 5,774 = 6,999⁩؛ ⁦12 - 6 + 2 = 8⁩؛ ⁦3 + 9 = 12.⁩",
+          "options": [
+            "4,005 ؛ 6,999 ؛ 3 ؛ 12",
+            "4,005 ؛ 6,999 ؛ 8 ؛ 30",
+            "4,095 ؛ 6,999 ؛ 8 ؛ 12",
+            "4,005 ؛ 6,999 ؛ 8 ؛ 12"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u9-rev2-25",
+          "number": 25,
+          "governorate": "مراجعة ليلة الامتحان",
+          "question": "محيط الشكل المقابل ومساحته هما ⁦.....⁩",
+          "points": 1,
+          "explanation": "المحيط: ⁦12 + 2 + 7 + 4 + 4 + 1 + 2 + 4 = 36⁩ سم. المساحة: ⁦12 × 2 + 4 × 4 = 24 + 16 = 40⁩ سم².",
+          "options": [
+            "36 سم ، 40 سم²",
+            "36 سم ، 36 سم²",
+            "40 سم ، 36 سم²",
+            "28 سم ، 40 سم²"
+          ],
+          "correctIndex": 0
         }
       ]
     }
