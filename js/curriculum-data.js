@@ -15866,6 +15866,812 @@ window.CURRICULUM_DATA_EN = {
           }
         ]
       }
+    },
+{
+      "id": "u8-l1",
+      "number": "Lesson 1",
+      "title": "Order of Operations",
+      "subtitle": "Brackets first, then multiply and divide, then add and subtract",
+      "concept": "Unit 8 - Order of Operations",
+      "parts": [
+        {
+          "id": "part-u8-1-1",
+          "title": "Part 1: Why Do We Need an Order?",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">When a problem has more than one operation, we must know which operation to do first. This is called the <b>order of operations</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Moaz and Salma</h4><div class=\"text-sm text-sky-800\"><p>Moaz and Salma each solved 4 + 5 × 2 and got different answers.</p><p>Moaz added first: 4 + 5 = 9, then 9 × 2 = 18.</p><p>Salma multiplied first: 5 × 2 = 10, then 4 + 10 = 14.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Who is right?</h4><div class=\"text-sm text-emerald-800\"><p>Salma is right because she followed the order of operations: multiply first, then add. So 4 + 5 × 2 = 14.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 253)",
+            "problem": "Soliman bought 3 juice cartons at 7 pounds each and a chocolate bag for 15 pounds. What is the total? Write (3 × 7) + 15 and work it out.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "3 × 7 = 21"
+              },
+              {
+                "item": "Step 2",
+                "explanation": "21 + 15 = 36"
+              },
+              {
+                "item": "Step 3",
+                "explanation": "So the total is 36 pounds, not 63."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-1-1",
+              "question": "21 + 9 × 6 = .....",
+              "options": [
+                "180",
+                "54",
+                "75",
+                "63"
+              ],
+              "correctIndex": 2,
+              "explanation": "Multiply first: 9 × 6 = 54, then 21 + 54 = 75."
+            }
+          ]
+        },
+        {
+          "id": "part-u8-1-2",
+          "title": "Part 2: The Steps",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Always follow these steps in order.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Steps of the order of operations</h4><div class=\"text-sm text-indigo-800\"><p><b>1</b> Start with the operations inside brackets, if there are any.</p><p><b>2</b> Multiply or divide in order, from left to right.</p><p><b>3</b> Add or subtract in order, from left to right.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>Multiplication and division are on the same level, and so are addition and subtraction. We work from the left.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 254)",
+            "problem": "Find: 35 - 24 ÷ 6 + 12",
+            "steps": [
+              {
+                "item": "Step 1 (division)",
+                "explanation": "35 - 24 ÷ 6 + 12 = 35 - 4 + 12"
+              },
+              {
+                "item": "Step 2 (subtraction)",
+                "explanation": "35 - 4 + 12 = 31 + 12"
+              },
+              {
+                "item": "Step 3 (addition)",
+                "explanation": "31 + 12 = 43"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-1-2",
+              "question": "10 + ( 60 - 15 ) ÷ 5 = .....",
+              "options": [
+                "25",
+                "19",
+                "11",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "Brackets first: 60 - 15 = 45, then 45 ÷ 5 = 9, then 10 + 9 = 19."
+            }
+          ]
+        },
+        {
+          "id": "part-u8-1-3",
+          "title": "Part 3: Brackets and Working Left to Right",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Brackets change the order: what is inside comes first. When two operations are on the same level, we start from the left.</p><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Common mistake</h4><div class=\"text-sm text-rose-800\"><p>20 - 9 + 5: do not add 9 + 5 first. Subtract first from the left: 20 - 9 = 11, then 11 + 5 = 16.</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example with brackets</h4><div class=\"text-sm text-sky-800\"><p>500 - (200 × 2) = 500 - 400 = 100</p><p>6 + (17 - 7) ÷ 2 = 6 + 10 ÷ 2 = 6 + 5 = 11</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 254)",
+            "problem": "Find: 6 + (17 - 7) ÷ 2",
+            "steps": [
+              {
+                "item": "Step 1 (brackets)",
+                "explanation": "6 + (17 - 7) ÷ 2 = 6 + 10 ÷ 2"
+              },
+              {
+                "item": "Step 2 (division)",
+                "explanation": "6 + 10 ÷ 2 = 6 + 5"
+              },
+              {
+                "item": "Step 3 (addition)",
+                "explanation": "6 + 5 = 11"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-1-3",
+              "question": "20 - 9 + 5 = .....",
+              "options": [
+                "6",
+                "24",
+                "14",
+                "16"
+              ],
+              "correctIndex": 3,
+              "explanation": "From the left: 20 - 9 = 11, then 11 + 5 = 16."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 1 (Order of Operations)",
+        "questions": [
+          {
+            "id": "fp-u8-1-1",
+            "question": "3 + 5 × 6 = .....",
+            "explanation": "3 + 5 × 6 = 3 + 30 = 33.",
+            "options": [
+              "33",
+              "48",
+              "43",
+              "32"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-1-2",
+            "question": "60 ÷ 5 + 9 = .....",
+            "explanation": "60 ÷ 5 + 9 = 12 + 9 = 21.",
+            "options": [
+              "31",
+              "20",
+              "21",
+              "22"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-1-3",
+            "question": "(4 × 3) + 2 = .....",
+            "explanation": "(4 × 3) + 2 = 12 + 2 = 14.",
+            "options": [
+              "24",
+              "14",
+              "13",
+              "15"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-1-4",
+            "question": "80 ÷ 8 - 7 = .....",
+            "explanation": "80 ÷ 8 - 7 = 10 - 7 = 3.",
+            "options": [
+              "13",
+              "2",
+              "4",
+              "3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-1-5",
+            "question": "8 ÷ (4 - 2) = .....",
+            "explanation": "8 ÷ (4 - 2) = 8 ÷ 2 = 4.",
+            "options": [
+              "4",
+              "0",
+              "14",
+              "3"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-1-6",
+            "question": "(60 + 40) × 10 = .....",
+            "explanation": "(60 + 40) × 10 = 100 × 10 = 1000.",
+            "options": [
+              "1010",
+              "1000",
+              "999",
+              "1001"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-1-7",
+            "question": "24 ÷ (4 - 1) - 3 = .....",
+            "explanation": "24 ÷ (4 - 1) - 3 = 24 ÷ 3 - 3 = 8 - 3 = 5.",
+            "options": [
+              "2",
+              "15",
+              "5",
+              "4"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-1-8",
+            "question": "11 × 6 ÷ 3 + 3 = .....",
+            "explanation": "11 × 6 ÷ 3 + 3 = 66 ÷ 3 + 3 = 22 + 3 = 25.",
+            "options": [
+              "35",
+              "24",
+              "26",
+              "25"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-1-9",
+            "question": "The first step in solving 18 - 15 + 3 × 8 - 2 is .....",
+            "explanation": "Multiply first: 3 × 8.",
+            "options": [
+              "3 × 8",
+              "18 - 15",
+              "8 - 2",
+              "15 + 3"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-1-10",
+            "question": "Which of these equals 18?",
+            "explanation": "(2 + 4) × 3 = 6 × 3 = 18.",
+            "options": [
+              "2 + 4 × 3",
+              "2 × 4 + 3",
+              "(2 + 4) × 3",
+              "2 + (4 + 3)"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lesson 1 (Order of Operations)",
+        "description": "10 questions from the El Moasser Lesson 1 practice and governorate exams.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u8-1-1",
+            "number": 1,
+            "governorate": "Alexandria 2026",
+            "question": "26 + 7 × 6 - 13 = .....",
+            "points": 1,
+            "explanation": "26 + 7 × 6 - 13 = 26 + 42 - 13 = 68 - 13 = 55.",
+            "options": [
+              "185",
+              "55",
+              "65",
+              "54"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-1-2",
+            "number": 2,
+            "governorate": "Qena 2026",
+            "question": "6 + (8 × 3) - 2 = .....",
+            "points": 1,
+            "explanation": "6 + (8 × 3) - 2 = 6 + 24 - 2 = 30 - 2 = 28.",
+            "options": [
+              "40",
+              "38",
+              "28",
+              "27"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-1-3",
+            "number": 3,
+            "governorate": "Gharbia 2026",
+            "question": "(20 - 5) ÷ 3 + 3 = .....",
+            "points": 1,
+            "explanation": "(20 - 5) ÷ 3 + 3 = 15 ÷ 3 + 3 = 5 + 3 = 8.",
+            "options": [
+              "8",
+              "18",
+              "7",
+              "9"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-1-4",
+            "number": 4,
+            "governorate": "Cairo 2024",
+            "question": "Which of these equals 6?",
+            "points": 1,
+            "explanation": "18 - 3 × 4 = 18 - 12 = 6.",
+            "options": [
+              "24 ÷ 6 - 2",
+              "3 × 1 + 1",
+              "12 ÷ 6 + 3",
+              "18 - 3 × 4"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-1-5",
+            "number": 5,
+            "governorate": "Cairo 2025",
+            "question": "The first step in solving 12 + 45 ÷ 5 is .....",
+            "points": 1,
+            "explanation": "Division comes before addition.",
+            "options": [
+              "12 + 45",
+              "45 ÷ 5",
+              "12 ÷ 5",
+              "12 + 5"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-1-6",
+            "number": 6,
+            "governorate": "Luxor 2026",
+            "question": "80 ÷ (10 - 6) + 3 = .....",
+            "points": 1,
+            "explanation": "80 ÷ (10 - 6) + 3 = 80 ÷ 4 + 3 = 20 + 3 = 23.",
+            "options": [
+              "5",
+              "33",
+              "23",
+              "22"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-1-7",
+            "number": 7,
+            "governorate": "Alexandria 2026",
+            "question": "10 + 8 × (4 + 6) = .....",
+            "points": 1,
+            "explanation": "10 + 8 × (4 + 6) = 10 + 8 × 10 = 10 + 80 = 90.",
+            "options": [
+              "90",
+              "78",
+              "100",
+              "89"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-1-8",
+            "number": 8,
+            "governorate": "Cairo 2026",
+            "question": "3 + 50 ÷ 10 - 2 = .....",
+            "points": 1,
+            "explanation": "3 + 50 ÷ 10 - 2 = 3 + 5 - 2 = 8 - 2 = 6.",
+            "options": [
+              "3",
+              "16",
+              "5",
+              "6"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-1-9",
+            "number": 9,
+            "governorate": "El Moasser p. 257",
+            "question": "Which problem has a different answer from the others?",
+            "points": 1,
+            "explanation": "The other three equal 20, but 60 + 20 - 50 = 30.",
+            "options": [
+              "100 - 80 × 1",
+              "60 + 20 - 50",
+              "6 × 4 - 4",
+              "2,356 - 2,336"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-1-10",
+            "number": 10,
+            "governorate": "Gharbia 2026",
+            "question": "Find: 8 × 2 + 24 - 12",
+            "points": 1,
+            "explanation": "8 × 2 = 16, then 16 + 24 = 40, then 40 - 12 = 28.",
+            "options": [
+              "28",
+              "4",
+              "36",
+              "20"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+{
+      "id": "u8-l2",
+      "number": "Lesson 2",
+      "title": "Word Problems on the Order of Operations",
+      "subtitle": "Write the problem as an equation, then solve it in order",
+      "concept": "Unit 8 - Order of Operations",
+      "parts": [
+        {
+          "id": "part-u8-2-1",
+          "title": "Part 1: From the Problem to an Equation",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">In a word problem we read the steps in order, write an operation for each step, and join them in one equation. We use brackets when the first step of the story would not come first in the writing.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example</h4><div class=\"text-sm text-sky-800\"><p>Mahmoud has 25 sweets. He ate 4, then shared the rest equally among 3 friends.</p><p>First: subtract 25 - 4. Second: divide by 3.</p><p>(25 - 4) ÷ 3</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice that</h4><div class=\"text-sm text-amber-800\"><p>We used brackets because the first step in the story was the subtraction.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 255)",
+            "problem": "Mahmoud has 25 sweets. He ate 4, then shared the rest equally among 3 friends. How many sweets does each friend get?",
+            "steps": [
+              {
+                "item": "Step 1 (brackets)",
+                "explanation": "(25 - 4) ÷ 3 = 21 ÷ 3"
+              },
+              {
+                "item": "Step 2 (division)",
+                "explanation": "21 ÷ 3 = 7"
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Each friend gets 7 sweets."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-2-1",
+              "question": "A farmer picked 4 baskets of apples with 25 apples in each, and sold 40 apples. The equation is .....",
+              "options": [
+                "4 × 25 - 40",
+                "4 + 25 - 40",
+                "4 × (25 - 40)",
+                "(4 × 25) + 40"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 × 25 = 100, then 100 - 40 = 60 apples."
+            }
+          ]
+        },
+        {
+          "id": "part-u8-2-2",
+          "title": "Part 2: Multiplying and Then Dividing",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Some problems need a multiplication to find the whole, then a division to share it equally. We do not need brackets here because we work from the left.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Example</h4><div class=\"text-sm text-indigo-800\"><p>A teacher bought 3 boxes of pencils with 18 pencils in each, and wants to share them equally among 9 students.</p><p>3 × 18 ÷ 9</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Another way</h4><div class=\"text-sm text-emerald-800\"><p>All the pencils = 3 × 18 = 54.</p><p>Each student gets 54 ÷ 9 = 6.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 255)",
+            "problem": "A teacher bought 3 boxes of colored pencils with 18 pencils in each box. He wants to share them equally among 9 students. How many pencils will each student get?",
+            "steps": [
+              {
+                "item": "Step 1 (multiplication)",
+                "explanation": "3 × 18 ÷ 9 = 54 ÷ 9"
+              },
+              {
+                "item": "Step 2 (division)",
+                "explanation": "54 ÷ 9 = 6"
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Each student gets 6 pencils."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-2-2",
+              "question": "Sherif has 16 peaches. He ate 4, then shared the rest equally on 2 plates. The number of peaches on each plate = .....",
+              "options": [
+                "8",
+                "10",
+                "6",
+                "12"
+              ],
+              "correctIndex": 2,
+              "explanation": "(16 - 4) ÷ 2 = 12 ÷ 2 = 6."
+            }
+          ]
+        },
+        {
+          "id": "part-u8-2-3",
+          "title": "Part 3: Adding Before Multiplying, and Checking",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">If we must add two numbers and then multiply the result, we put the addition in brackets.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example</h4><div class=\"text-sm text-sky-800\"><p>Ashraf walks 27 minutes and then 12 minutes on his way to work each day. How many minutes in 5 days?</p><p>(27 + 12) × 5 = 39 × 5 = 195 minutes.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Spot the mistake</h4><div class=\"text-sm text-rose-800\"><p>The problem is 74 - 61 + 8 × 5. Salim said 105 and Sara said 53. Sara is right because she multiplied first: 8 × 5 = 40, then 74 - 61 = 13, then 13 + 40 = 53.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 257)",
+            "problem": "Ashraf walks 27 minutes and then 12 minutes each day on his way to work. How many minutes does he spend in 5 days?",
+            "steps": [
+              {
+                "item": "Step 1 (brackets)",
+                "explanation": "(27 + 12) × 5 = 39 × 5"
+              },
+              {
+                "item": "Step 2 (multiplication)",
+                "explanation": "39 × 5 = 195"
+              },
+              {
+                "item": "Step 3",
+                "explanation": "He spends 195 minutes."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-2-3",
+              "question": "74 - 61 + 8 × 5 = .....",
+              "options": [
+                "53",
+                "105",
+                "13",
+                "40"
+              ],
+              "correctIndex": 0,
+              "explanation": "8 × 5 = 40, then 74 - 61 = 13, then 13 + 40 = 53."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 2 (Word Problems)",
+        "questions": [
+          {
+            "id": "fp-u8-2-1",
+            "question": "Karim has 30 stickers. He gave away 6, then shared the rest equally among 4 friends. How many stickers does each friend get?",
+            "explanation": "The equation: (30 - 6) ÷ 4 = 24 ÷ 4 = 6.",
+            "options": [
+              "6",
+              "7",
+              "5",
+              "24"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-2-2",
+            "question": "Mona has 4 boxes with 15 pencils in each. She shared them equally among 5 girls. How many pencils does each girl get?",
+            "explanation": "The equation: 4 × 15 ÷ 5 = 60 ÷ 5 = 12.",
+            "options": [
+              "10",
+              "12",
+              "13",
+              "60"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-2-3",
+            "question": "A shop has 8 bags with 5 apples in each, and 12 more loose apples. How many apples are there in all?",
+            "explanation": "The equation: 8 × 5 + 12 = 40 + 12 = 52.",
+            "options": [
+              "100",
+              "25",
+              "52",
+              "60"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-2-4",
+            "question": "Dalia has 50 pounds. She bought 3 notebooks at 9 pounds each. How many pounds are left?",
+            "explanation": "The equation: 50 - 3 × 9 = 50 - 27 = 23.",
+            "options": [
+              "14",
+              "32",
+              "41",
+              "23"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-2-5",
+            "question": "Dalia has 50 pounds. She bought 3 notebooks at 9 pounds each. The equation that finds what is left is .....",
+            "explanation": "We subtract the cost of the notebooks (3 × 9) from 50.",
+            "options": [
+              "50 - 3 × 9",
+              "(50 - 3) × 9",
+              "50 - 3 + 9",
+              "50 ÷ 3 × 9"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-2-6",
+            "question": "Omar reads 12 pages every day for 5 days, then reads 8 more pages. How many pages did he read?",
+            "explanation": "The equation: 12 × 5 + 8 = 60 + 8 = 68.",
+            "options": [
+              "100",
+              "68",
+              "60",
+              "88"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-2-7",
+            "question": "A teacher has 48 pencils. She gave 3 students 6 pencils each. How many pencils are left?",
+            "explanation": "The equation: 48 - 3 × 6 = 48 - 18 = 30.",
+            "options": [
+              "270",
+              "36",
+              "30",
+              "24"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-2-8",
+            "question": "Hany walks 6 km every day for 4 days, and Sara walks 9 km. How many kilometres did they walk together?",
+            "explanation": "The equation: 6 × 4 + 9 = 24 + 9 = 33.",
+            "options": [
+              "60",
+              "19",
+              "45",
+              "33"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-2-9",
+            "question": "3 friends each bought a ticket that costs 14 pounds, with a discount of 2 pounds on each ticket. How much did they pay?",
+            "explanation": "The equation: (14 - 2) × 3 = 12 × 3 = 36.",
+            "options": [
+              "36",
+              "40",
+              "42",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-2-10",
+            "question": "Nour has 3 boxes with 12 cards in each. She gave away 6 cards, then shared the rest equally among 5 friends. How many cards does each friend get?",
+            "explanation": "The equation: (3 × 12 - 6) ÷ 5 = 30 ÷ 5 = 6.",
+            "options": [
+              "7",
+              "30",
+              "6",
+              "18"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lesson 2 (Word Problems on the Order of Operations)",
+        "description": "10 questions from the El Moasser Lesson 2 examples and applications.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u8-2-1",
+            "number": 1,
+            "governorate": "El Moasser p. 255",
+            "question": "Mahmoud has 25 sweets. He ate 4, then shared the rest equally among 3 friends. Each friend gets ..... sweets",
+            "points": 1,
+            "explanation": "The equation: (25 - 4) ÷ 3 = 21 ÷ 3 = 7.",
+            "options": [
+              "7",
+              "8",
+              "6",
+              "21"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-2-2",
+            "number": 2,
+            "governorate": "El Moasser p. 255",
+            "question": "A teacher bought 3 boxes of colored pencils with 18 in each box, and shares them equally among 9 students. Each student gets ..... pencils",
+            "points": 1,
+            "explanation": "The equation: 3 × 18 ÷ 9 = 54 ÷ 9 = 6.",
+            "options": [
+              "54",
+              "6",
+              "3",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-2-3",
+            "number": 3,
+            "governorate": "El Moasser p. 257",
+            "question": "Bilal has 6 bags of balloons with 18 balloons in each bag, and shares them equally among 9 friends. Each friend gets ..... balloons",
+            "points": 1,
+            "explanation": "The equation: 6 × 18 ÷ 9 = 108 ÷ 9 = 12.",
+            "options": [
+              "108",
+              "3",
+              "12",
+              "9"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-2-4",
+            "number": 4,
+            "governorate": "El Moasser p. 257",
+            "question": "Maha walked 14 km every day for two weeks, and in the third week she walked 56 km. The total distance = ..... km",
+            "points": 1,
+            "explanation": "The equation: 14 × 14 + 56 = 196 + 56 = 252.",
+            "options": [
+              "84",
+              "196",
+              "812",
+              "252"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-2-5",
+            "number": 5,
+            "governorate": "El Moasser p. 258",
+            "question": "A teacher shared 25 pencils equally among 5 students, and each student already had 3 other pencils. The number of pencils each student has = .....",
+            "points": 1,
+            "explanation": "The equation: 25 ÷ 5 + 3 = 5 + 3 = 8.",
+            "options": [
+              "8",
+              "4",
+              "10",
+              "5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-2-6",
+            "number": 6,
+            "governorate": "El Moasser p. 258",
+            "question": "A shop owner has 9 boxes of lamps with 12 lamps in each box, and sold 36 lamps. The number of lamps left = .....",
+            "points": 1,
+            "explanation": "The equation: 9 × 12 - 36 = 108 - 36 = 72.",
+            "options": [
+              "21",
+              "72",
+              "60",
+              "144"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-2-7",
+            "number": 7,
+            "governorate": "El Moasser p. 258",
+            "question": "Ashraf walks 27 minutes and then 12 minutes each day on the way to work. The minutes in 5 days = .....",
+            "points": 1,
+            "explanation": "The equation: (27 + 12) × 5 = 39 × 5 = 195.",
+            "options": [
+              "147",
+              "39",
+              "195",
+              "100"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-2-8",
+            "number": 8,
+            "governorate": "El Moasser p. 258",
+            "question": "Ahmed bought 700 sweets. He and his family ate 75, then he shared the rest equally among 25 families. Each family gets ..... sweets",
+            "points": 1,
+            "explanation": "The equation: (700 - 75) ÷ 25 = 625 ÷ 25 = 25.",
+            "options": [
+              "28",
+              "5",
+              "20",
+              "25"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-2-9",
+            "number": 9,
+            "governorate": "Kafr El-Sheikh 2025",
+            "question": "Mohand bought 9 meals at 60 pounds each and juices for 95 pounds. The amount he paid = ..... pounds",
+            "points": 1,
+            "explanation": "The equation: 9 × 60 + 95 = 540 + 95 = 635.",
+            "options": [
+              "635",
+              "155",
+              "545",
+              "540"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-2-10",
+            "number": 10,
+            "governorate": "El Moasser p. 258",
+            "question": "Salim and Sara solved 74 - 61 + 8 × 5. Salim said 105 and Sara said 53. The correct answer is .....",
+            "points": 1,
+            "explanation": "Sara is right: 8 × 5 = 40, then 74 - 61 = 13, then 13 + 40 = 53.",
+            "options": [
+              "105",
+              "53",
+              "13",
+              "40"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -17529,6 +18335,255 @@ window.CURRICULUM_DATA_EN = {
           "420"
         ],
         "correctIndex": 3
+      }
+    ]
+  },
+  "unit8Assessment": {
+    "id": "unit8Assessment",
+    "title": "Unit 8 Test (Order of Operations)",
+    "subtitle": "A full test on Unit 8, from the El Moasser Unit 8 test, p. 260",
+    "timeLimitMinutes": 25,
+    "totalPoints": 16,
+    "questions": [
+      {
+        "id": "u8t-1",
+        "number": 1,
+        "governorate": "Cairo 2026",
+        "question": "3 + (5 × 2) = .....",
+        "points": 1,
+        "explanation": "3 + (5 × 2) = 3 + 10 = 13.",
+        "options": [
+          "10",
+          "13",
+          "16",
+          "21"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-2",
+        "number": 2,
+        "governorate": "Red Sea 2026",
+        "question": "The value of the numerical expression 6 × 4 + 2 is .....",
+        "points": 1,
+        "explanation": "6 × 4 + 2 = 24 + 2 = 26.",
+        "options": [
+          "12",
+          "20",
+          "26",
+          "38"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u8t-3",
+        "number": 3,
+        "governorate": "Fayoum 2026",
+        "question": "7 + 6 ÷ 3 = .....",
+        "points": 1,
+        "explanation": "7 + 6 ÷ 3 = 7 + 2 = 9.",
+        "options": [
+          "1",
+          "3",
+          "4",
+          "9"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-4",
+        "number": 4,
+        "governorate": "Dakahlia 2026",
+        "question": "5 × 4 - 15 ÷ 3 = .....",
+        "points": 1,
+        "explanation": "5 × 4 - 15 ÷ 3 = 20 - 15 ÷ 3 = 20 - 5 = 15.",
+        "options": [
+          "10",
+          "15",
+          "20",
+          "25"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-5",
+        "number": 5,
+        "governorate": "Qalyubia 2025",
+        "question": "Mohamed has 400 pounds and his sister has 100 pounds. They share the total equally among five poor people. The expression for each person's share is .....",
+        "points": 1,
+        "explanation": "Add the two amounts first, then divide: (400 + 100) ÷ 5 = 100.",
+        "options": [
+          "(400 ÷ 5) + 100",
+          "(400 + 100) ÷ 5",
+          "(100 ÷ 5) + 400",
+          "400 + 100 ÷ 5"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-6",
+        "number": 6,
+        "governorate": "Sharqia 2026",
+        "question": "To find 24 - 10 + 15 ÷ 5, we start with ..... first.",
+        "points": 1,
+        "explanation": "We start with division by the order of operations.",
+        "options": [
+          "addition",
+          "subtraction",
+          "multiplication",
+          "division"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-7",
+        "number": 7,
+        "governorate": "Dakahlia 2025",
+        "question": "330 - 60 × 2 - 10 = .....",
+        "points": 1,
+        "explanation": "330 - 60 × 2 - 10 = 330 - 120 - 10 = 210 - 10 = 200.",
+        "options": [
+          "80",
+          "60",
+          "10",
+          "200"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-8",
+        "number": 8,
+        "governorate": "Sharqia 2024",
+        "question": "2 × 7 - 3 × 3 = .....",
+        "points": 1,
+        "explanation": "2 × 7 - 3 × 3 = 14 - 3 × 3 = 14 - 9 = 5.",
+        "options": [
+          "2",
+          "3",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u8t-9",
+        "number": 9,
+        "governorate": "Damietta 2026",
+        "question": "To find 8 - 2 × 3 + 9, we start with ..... first.",
+        "points": 1,
+        "explanation": "We start with multiplication by the order of operations.",
+        "options": [
+          "multiplication",
+          "addition",
+          "subtraction",
+          "division"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u8t-10",
+        "number": 10,
+        "governorate": "Giza 2026",
+        "question": "100 - 80 × 1 = .....",
+        "points": 1,
+        "explanation": "100 - 80 × 1 = 100 - 80 = 20.",
+        "options": [
+          "20",
+          "1",
+          "19",
+          "180"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u8t-11",
+        "number": 11,
+        "governorate": "Minya 2026",
+        "question": "8 + 24 ÷ 3 - 12 = .....",
+        "points": 1,
+        "explanation": "8 + 24 ÷ 3 - 12 = 8 + 8 - 12 = 16 - 12 = 4.",
+        "options": [
+          "0",
+          "4",
+          "12",
+          "16"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-12",
+        "number": 12,
+        "governorate": "Menoufia 2026",
+        "question": "6 + (17 - 7) ÷ 2 = .....",
+        "points": 1,
+        "explanation": "6 + (17 - 7) ÷ 2 = 6 + 10 ÷ 2 = 6 + 5 = 11.",
+        "options": [
+          "8",
+          "13",
+          "11",
+          "16"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u8t-13",
+        "number": 13,
+        "governorate": "Beni Suef 2026",
+        "question": "35 ÷ (7 - 2) + 15 = .....",
+        "points": 1,
+        "explanation": "35 ÷ (7 - 2) + 15 = 35 ÷ 5 + 15 = 7 + 15 = 22.",
+        "options": [
+          "8",
+          "10",
+          "30",
+          "22"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-14",
+        "number": 14,
+        "governorate": "Qalyubia 2026",
+        "question": "10 + 25 ÷ 5 × 2 = .....",
+        "points": 1,
+        "explanation": "10 + 25 ÷ 5 × 2 = 10 + 5 × 2 = 10 + 10 = 20.",
+        "options": [
+          "20",
+          "14",
+          "24",
+          "70"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u8t-15",
+        "number": 15,
+        "governorate": "Alexandria 2026",
+        "question": "101 × 6 ÷ 3 + 3 = .....",
+        "points": 1,
+        "explanation": "101 × 6 ÷ 3 + 3 = 606 ÷ 3 + 3 = 202 + 3 = 205.",
+        "options": [
+          "202",
+          "205",
+          "208",
+          "603"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-16",
+        "number": 16,
+        "governorate": "El Moasser p. 260",
+        "question": "Khaled browses the internet 35 minutes every day after lunch, then studies for 65 minutes. What is the total number of minutes in 5 days?",
+        "points": 1,
+        "explanation": "The equation: (65 + 35) × 5 = 100 × 5 = 500.",
+        "options": [
+          "240",
+          "335",
+          "500",
+          "100"
+        ],
+        "correctIndex": 2
       }
     ]
   },
@@ -20640,6 +21695,165 @@ window.CURRICULUM_DATA_EN = {
             "64"
           ],
           "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u8-concept-1",
+      "title": "Unit 8 Checkpoint (Order of Operations)",
+      "subtitle": "Lessons 1 and 2: order of operations and word problems",
+      "timeLimitMinutes": 15,
+      "totalPoints": 10,
+      "questions": [
+        {
+          "id": "cp-u8-c1-1",
+          "number": 1,
+          "governorate": "Sharqia 2025",
+          "question": "30 + 5 × 10 = .....",
+          "points": 1,
+          "explanation": "30 + 5 × 10 = 30 + 50 = 80.",
+          "options": [
+            "350",
+            "45",
+            "80",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u8-c1-2",
+          "number": 2,
+          "governorate": "Fayoum 2026",
+          "question": "4 × (9 + 1) ÷ 5 = .....",
+          "points": 1,
+          "explanation": "4 × (9 + 1) ÷ 5 = 4 × 10 ÷ 5 = 40 ÷ 5 = 8.",
+          "options": [
+            "8",
+            "2",
+            "10",
+            "20"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u8-c1-3",
+          "number": 3,
+          "governorate": "Qalyubia 2026",
+          "question": "99 - 10 × 9 + 1 = .....",
+          "points": 1,
+          "explanation": "99 - 10 × 9 + 1 = 99 - 90 + 1 = 9 + 1 = 10.",
+          "options": [
+            "810",
+            "0",
+            "1",
+            "10"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u8-c1-4",
+          "number": 4,
+          "governorate": "Menoufia 2026",
+          "question": "10 - 24 ÷ 3 + 2 = .....",
+          "points": 1,
+          "explanation": "10 - 24 ÷ 3 + 2 = 10 - 8 + 2 = 2 + 2 = 4.",
+          "options": [
+            "0",
+            "4",
+            "6",
+            "2"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u8-c1-5",
+          "number": 5,
+          "governorate": "Minya 2026",
+          "question": "21 ÷ 7 + 3 × 5 = .....",
+          "points": 1,
+          "explanation": "21 ÷ 7 + 3 × 5 = 3 + 3 × 5 = 3 + 15 = 18.",
+          "options": [
+            "15",
+            "20",
+            "18",
+            "25"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u8-c1-6",
+          "number": 6,
+          "governorate": "Cairo 2026",
+          "question": "To find 20 - 2 × 9 ÷ 6, we start with ..... first.",
+          "points": 1,
+          "explanation": "We start with multiplication by the order of operations.",
+          "options": [
+            "multiplication",
+            "addition",
+            "subtraction",
+            "division"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u8-c1-7",
+          "number": 7,
+          "governorate": "El Moasser p. 256",
+          "question": "To find 54 - 10 + 33 ÷ 3, we start with ..... first.",
+          "points": 1,
+          "explanation": "We start with division by the order of operations.",
+          "options": [
+            "addition",
+            "division",
+            "subtraction",
+            "multiplication"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u8-c1-8",
+          "number": 8,
+          "governorate": "El Moasser p. 257",
+          "question": "99 - 10 × 9 + 7 = .....",
+          "points": 1,
+          "explanation": "99 - 10 × 9 + 7 = 99 - 90 + 7 = 9 + 7 = 16.",
+          "options": [
+            "16",
+            "808",
+            "98",
+            "106"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u8-c1-9",
+          "number": 9,
+          "governorate": "El Moasser",
+          "question": "A bakery bakes 6 trays with 12 rolls on each tray and sells 40 rolls. The number of rolls left = .....",
+          "points": 1,
+          "explanation": "The equation: 6 × 12 - 40 = 72 - 40 = 32.",
+          "options": [
+            "28",
+            "38",
+            "432",
+            "32"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u8-c1-10",
+          "number": 10,
+          "governorate": "El Moasser p. 257",
+          "question": "7 + 70 ÷ 10 - 2 = .....",
+          "points": 1,
+          "explanation": "7 + 70 ÷ 10 - 2 = 7 + 7 - 2 = 14 - 2 = 12.",
+          "options": [
+            "14",
+            "12",
+            "77",
+            "10"
+          ],
+          "correctIndex": 1
         }
       ]
     }
@@ -36506,6 +37720,812 @@ window.CURRICULUM_DATA_AR = {
           }
         ]
       }
+    },
+{
+      "id": "u8-l1",
+      "number": "الدرس 1",
+      "title": "ترتيب إجراء العمليات الحسابية",
+      "subtitle": "الأقواس أولًا ثم الضرب والقسمة ثم الجمع والطرح",
+      "concept": "الوحدة الثامنة - ترتيب العمليات",
+      "parts": [
+        {
+          "id": "part-u8-1-1",
+          "title": "الجزء 1: لماذا نحتاج إلى ترتيب؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عندما تحتوي المسألة على أكثر من عملية حسابية، يجب أن نعرف أي عملية نبدأ بها. وهذا هو <b>ترتيب إجراء العمليات الحسابية</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">معاذ وسلمى</h4><div class=\"text-sm text-sky-800\"><p>حل كل منهما المسألة ⁦4 + 5 × 2⁩ فجاء الناتج مختلفًا.</p><p>معاذ جمع أولًا: ⁦4 + 5 = 9⁩ ثم ⁦9 × 2 = 18.⁩</p><p>سلمى ضربت أولًا: ⁦5 × 2 = 10⁩ ثم ⁦4 + 10 = 14.⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">من على صواب؟</h4><div class=\"text-sm text-emerald-800\"><p>حل سلمى هو الصحيح لأنها راعت ترتيب العمليات: الضرب أولًا ثم الجمع. إذن ⁦4 + 5 × 2 = 14.⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 253)",
+            "problem": "اشترى سليمان 3 علب عصير ثمن العلبة 7 جنيهات، وكيس شيكولاتة بـ 15 جنيهًا. ما المبلغ الكلي؟ اكتب ⁦(3 × 7) + 15⁩ واحسبه.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦3 × 7 = 21⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦21 + 15 = 36⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "إذن المبلغ الكلي 36 جنيهًا، وليس 63."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-1-1",
+              "question": "⁦21 + 9 × 6 = .....⁩",
+              "options": [
+                "180",
+                "54",
+                "75",
+                "63"
+              ],
+              "correctIndex": 2,
+              "explanation": "نضرب أولًا: ⁦9 × 6 = 54⁩ ثم ⁦21 + 54 = 75.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u8-1-2",
+          "title": "الجزء 2: خطوات الترتيب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نتبع هذه الخطوات بالترتيب دائمًا.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">خطوات ترتيب إجراء العمليات الحسابية</h4><div class=\"text-sm text-indigo-800\"><p><b>1</b> ابدأ بالعمليات الموجودة داخل الأقواس إن وُجدت.</p><p><b>2</b> اضرب أو اقسم بالترتيب من اليسار إلى اليمين.</p><p><b>3</b> اجمع أو اطرح بالترتيب من اليسار إلى اليمين.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>الضرب والقسمة في مستوى واحد، والجمع والطرح في مستوى واحد. نبدأ من اليسار.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 254)",
+            "problem": "أوجد ناتج: ⁦35 - 24 ÷ 6 + 12⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1 (القسمة)",
+                "explanation": "⁦35 - 24 ÷ 6 + 12 = 35 - 4 + 12⁩"
+              },
+              {
+                "item": "الخطوة 2 (الطرح)",
+                "explanation": "⁦35 - 4 + 12 = 31 + 12⁩"
+              },
+              {
+                "item": "الخطوة 3 (الجمع)",
+                "explanation": "⁦31 + 12 = 43⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-1-2",
+              "question": "⁦10 + ( 60 - 15 ) ÷ 5 = .....⁩",
+              "options": [
+                "25",
+                "19",
+                "11",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "الأقواس أولًا: ⁦60 - 15 = 45⁩ ثم ⁦45 ÷ 5 = 9⁩ ثم ⁦10 + 9 = 19.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u8-1-3",
+          "title": "الجزء 3: الأقواس والعمليات من اليسار",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">الأقواس تغيّر الترتيب: ما بداخلها أولًا. وإذا تساوى مستوى العمليتين نبدأ من اليسار.</p><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>⁦20 - 9 + 5⁩: لا نجمع ⁦9 + 5⁩ أولًا. نطرح أولًا من اليسار: ⁦20 - 9 = 11⁩ ثم ⁦11 + 5 = 16.⁩</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال بأقواس</h4><div class=\"text-sm text-sky-800\"><p>⁦500 - (200 × 2) = 500 - 400 = 100⁩</p><p>⁦6 + (17 - 7) ÷ 2 = 6 + 10 ÷ 2 = 6 + 5 = 11⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 254)",
+            "problem": "أوجد ناتج: ⁦6 + (17 - 7) ÷ 2⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1 (الأقواس)",
+                "explanation": "⁦6 + (17 - 7) ÷ 2 = 6 + 10 ÷ 2⁩"
+              },
+              {
+                "item": "الخطوة 2 (القسمة)",
+                "explanation": "⁦6 + 10 ÷ 2 = 6 + 5⁩"
+              },
+              {
+                "item": "الخطوة 3 (الجمع)",
+                "explanation": "⁦6 + 5 = 11⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-1-3",
+              "question": "⁦20 - 9 + 5 = .....⁩",
+              "options": [
+                "6",
+                "24",
+                "14",
+                "16"
+              ],
+              "correctIndex": 3,
+              "explanation": "من اليسار: ⁦20 - 9 = 11⁩ ثم ⁦11 + 5 = 16.⁩"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 1 (ترتيب إجراء العمليات الحسابية)",
+        "questions": [
+          {
+            "id": "fp-u8-1-1",
+            "question": "⁦3 + 5 × 6 = .....⁩",
+            "explanation": "⁦3 + 5 × 6 = 3 + 30 = 33.⁩",
+            "options": [
+              "33",
+              "48",
+              "43",
+              "32"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-1-2",
+            "question": "⁦60 ÷ 5 + 9 = .....⁩",
+            "explanation": "⁦60 ÷ 5 + 9 = 12 + 9 = 21.⁩",
+            "options": [
+              "31",
+              "20",
+              "21",
+              "22"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-1-3",
+            "question": "⁦(4 × 3) + 2 = .....⁩",
+            "explanation": "⁦(4 × 3) + 2 = 12 + 2 = 14.⁩",
+            "options": [
+              "24",
+              "14",
+              "13",
+              "15"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-1-4",
+            "question": "⁦80 ÷ 8 - 7 = .....⁩",
+            "explanation": "⁦80 ÷ 8 - 7 = 10 - 7 = 3.⁩",
+            "options": [
+              "13",
+              "2",
+              "4",
+              "3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-1-5",
+            "question": "⁦8 ÷ (4 - 2) = .....⁩",
+            "explanation": "⁦8 ÷ (4 - 2) = 8 ÷ 2 = 4.⁩",
+            "options": [
+              "4",
+              "0",
+              "14",
+              "3"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-1-6",
+            "question": "⁦(60 + 40) × 10 = .....⁩",
+            "explanation": "⁦(60 + 40) × 10 = 100 × 10 = 1000.⁩",
+            "options": [
+              "1010",
+              "1000",
+              "999",
+              "1001"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-1-7",
+            "question": "⁦24 ÷ (4 - 1) - 3 = .....⁩",
+            "explanation": "⁦24 ÷ (4 - 1) - 3 = 24 ÷ 3 - 3 = 8 - 3 = 5.⁩",
+            "options": [
+              "2",
+              "15",
+              "5",
+              "4"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-1-8",
+            "question": "⁦11 × 6 ÷ 3 + 3 = .....⁩",
+            "explanation": "⁦11 × 6 ÷ 3 + 3 = 66 ÷ 3 + 3 = 22 + 3 = 25.⁩",
+            "options": [
+              "35",
+              "24",
+              "26",
+              "25"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-1-9",
+            "question": "الخطوة الأولى في حل المسألة: ⁦18 - 15 + 3 × 8 - 2⁩ هي ⁦.....⁩",
+            "explanation": "نضرب أولًا: ⁦3 × 8.⁩",
+            "options": [
+              "⁦3 × 8⁩",
+              "18 - 15",
+              "8 - 2",
+              "⁦15 + 3⁩"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-1-10",
+            "question": "أي مما يلي قيمته تساوي 18؟",
+            "explanation": "⁦(2 + 4) × 3 = 6 × 3 = 18.⁩",
+            "options": [
+              "⁦2 + 4 × 3⁩",
+              "⁦2 × 4 + 3⁩",
+              "⁦(2 + 4) × 3⁩",
+              "⁦2 + (4 + 3)⁩"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 1: ترتيب إجراء العمليات الحسابية",
+        "description": "10 أسئلة من تدريبات سلاح التلميذ وأسئلة الإدارات على الدرس الأول.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u8-1-1",
+            "number": 1,
+            "governorate": "الإسكندرية 2026",
+            "question": "⁦26 + 7 × 6 - 13 = .....⁩",
+            "points": 1,
+            "explanation": "⁦26 + 7 × 6 - 13 = 26 + 42 - 13 = 68 - 13 = 55.⁩",
+            "options": [
+              "185",
+              "55",
+              "65",
+              "54"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-1-2",
+            "number": 2,
+            "governorate": "قنا 2026",
+            "question": "⁦6 + (8 × 3) - 2 = .....⁩",
+            "points": 1,
+            "explanation": "⁦6 + (8 × 3) - 2 = 6 + 24 - 2 = 30 - 2 = 28.⁩",
+            "options": [
+              "40",
+              "38",
+              "28",
+              "27"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-1-3",
+            "number": 3,
+            "governorate": "الغربية 2026",
+            "question": "⁦(20 - 5) ÷ 3 + 3 = .....⁩",
+            "points": 1,
+            "explanation": "⁦(20 - 5) ÷ 3 + 3 = 15 ÷ 3 + 3 = 5 + 3 = 8.⁩",
+            "options": [
+              "8",
+              "18",
+              "7",
+              "9"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-1-4",
+            "number": 4,
+            "governorate": "القاهرة 2024",
+            "question": "أي مما يلي يساوي العدد 6؟",
+            "points": 1,
+            "explanation": "⁦18 - 3 × 4 = 18 - 12 = 6.⁩",
+            "options": [
+              "⁦24 ÷ 6 - 2⁩",
+              "⁦3 × 1 + 1⁩",
+              "⁦12 ÷ 6 + 3⁩",
+              "⁦18 - 3 × 4⁩"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-1-5",
+            "number": 5,
+            "governorate": "القاهرة 2025",
+            "question": "الخطوة الأولى في حل المسألة: ⁦12 + 45 ÷ 5⁩ هي ⁦.....⁩",
+            "points": 1,
+            "explanation": "القسمة قبل الجمع.",
+            "options": [
+              "⁦12 + 45⁩",
+              "⁦45 ÷ 5⁩",
+              "⁦12 ÷ 5⁩",
+              "⁦12 + 5⁩"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-1-6",
+            "number": 6,
+            "governorate": "الأقصر 2026",
+            "question": "⁦80 ÷ (10 - 6) + 3 = .....⁩",
+            "points": 1,
+            "explanation": "⁦80 ÷ (10 - 6) + 3 = 80 ÷ 4 + 3 = 20 + 3 = 23.⁩",
+            "options": [
+              "5",
+              "33",
+              "23",
+              "22"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-1-7",
+            "number": 7,
+            "governorate": "الإسكندرية 2026",
+            "question": "⁦10 + 8 × (4 + 6) = .....⁩",
+            "points": 1,
+            "explanation": "⁦10 + 8 × (4 + 6) = 10 + 8 × 10 = 10 + 80 = 90.⁩",
+            "options": [
+              "90",
+              "78",
+              "100",
+              "89"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-1-8",
+            "number": 8,
+            "governorate": "القاهرة 2026",
+            "question": "⁦3 + 50 ÷ 10 - 2 = .....⁩",
+            "points": 1,
+            "explanation": "⁦3 + 50 ÷ 10 - 2 = 3 + 5 - 2 = 8 - 2 = 6.⁩",
+            "options": [
+              "3",
+              "16",
+              "5",
+              "6"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-1-9",
+            "number": 9,
+            "governorate": "ص 257",
+            "question": "أي المسائل التالية ناتجها مختلف عن الباقي؟",
+            "points": 1,
+            "explanation": "الثلاثة الأخرى ناتجها 20، أما ⁦60 + 20 - 50 = 30.⁩",
+            "options": [
+              "⁦100 - 80 × 1⁩",
+              "⁦60 + 20 - 50⁩",
+              "⁦6 × 4 - 4⁩",
+              "2,356 - 2,336"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-1-10",
+            "number": 10,
+            "governorate": "الغربية 2026",
+            "question": "أوجد ناتج: ⁦8 × 2 + 24 - 12⁩",
+            "points": 1,
+            "explanation": "⁦8 × 2 = 16⁩ ثم ⁦16 + 24 = 40⁩ ثم ⁦40 - 12 = 28.⁩",
+            "options": [
+              "28",
+              "4",
+              "36",
+              "20"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+{
+      "id": "u8-l2",
+      "number": "الدرس 2",
+      "title": "مسائل كلامية على ترتيب العمليات",
+      "subtitle": "نكتب المسألة على صورة معادلة ثم نحلها بالترتيب",
+      "concept": "الوحدة الثامنة - ترتيب العمليات",
+      "parts": [
+        {
+          "id": "part-u8-2-1",
+          "title": "الجزء 1: من المسألة إلى المعادلة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في المسألة الكلامية نقرأ الخطوات بالترتيب، ثم نكتب عملية لكل خطوة ونجمعها في معادلة واحدة. نستخدم الأقواس إذا كانت أول خطوة في المسألة لا تأتي أولًا في الكتابة.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>لدى محمود 25 قطعة حلوى، أكل منها 4 قطع، ثم وزّع الباقي بالتساوي على 3 من أصدقائه.</p><p>أولًا: الطرح 25 - 4. ثانيًا: القسمة على 3.</p><p>⁦(25 - 4) ÷ 3⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>وضعنا الأقواس لأن أول خطوة في حل المسألة كانت الطرح.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 255)",
+            "problem": "لدى محمود 25 قطعة حلوى، أكل منها 4 قطع، ثم وزع الباقي على 3 من أصدقائه بالتساوي. ما عدد القطع التي يأخذها كل صديق؟",
+            "steps": [
+              {
+                "item": "الخطوة 1 (الأقواس)",
+                "explanation": "⁦(25 - 4) ÷ 3 = 21 ÷ 3⁩"
+              },
+              {
+                "item": "الخطوة 2 (القسمة)",
+                "explanation": "⁦21 ÷ 3 = 7⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "كل صديق يأخذ 7 قطع حلوى."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-2-1",
+              "question": "جمع فلاح 4 سلال تفاح، في كل سلة 25 تفاحة، وباع 40 تفاحة. المعادلة هي ⁦.....⁩",
+              "options": [
+                "⁦4 × 25 - 40⁩",
+                "⁦4 + 25 - 40⁩",
+                "⁦4 × (25 - 40)⁩",
+                "⁦(4 × 25) + 40⁩"
+              ],
+              "correctIndex": 0,
+              "explanation": "⁦4 × 25 = 100⁩ ثم ⁦100 - 40 = 60⁩ تفاحة."
+            }
+          ]
+        },
+        {
+          "id": "part-u8-2-2",
+          "title": "الجزء 2: الضرب ثم القسمة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">بعض المسائل تحتاج إلى ضرب لإيجاد الكل، ثم قسمة لتوزيعه بالتساوي. هنا لا نحتاج أقواسًا لأننا نحل من اليسار.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-indigo-800\"><p>اشترى معلم 3 علب أقلام، في كل علبة 18 قلمًا، ويريد توزيعها على 9 تلاميذ بالتساوي.</p><p>⁦3 × 18 ÷ 9⁩</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">حل آخر</h4><div class=\"text-sm text-emerald-800\"><p>عدد الأقلام كلها ⁦= 3 × 18 = 54.⁩</p><p>نصيب كل تلميذ ⁦= 54 ÷ 9 = 6.⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 255)",
+            "problem": "اشترى معلم 3 علب أقلام ألوان، تحتوي كل علبة على 18 قلمًا، ويريد أن يوزع الأقلام على 9 تلاميذ بالتساوي. ما عدد الأقلام التي سيأخذها كل تلميذ؟",
+            "steps": [
+              {
+                "item": "الخطوة 1 (الضرب)",
+                "explanation": "⁦3 × 18 ÷ 9 = 54 ÷ 9⁩"
+              },
+              {
+                "item": "الخطوة 2 (القسمة)",
+                "explanation": "⁦54 ÷ 9 = 6⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "كل تلميذ يأخذ 6 أقلام."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-2-2",
+              "question": "مع شريف 16 حبة خوخ، أكل منها 4 ثم قسّم الباقي بالتساوي على طبقين. عدد الحبات في كل طبق ⁦= .....⁩",
+              "options": [
+                "8",
+                "10",
+                "6",
+                "12"
+              ],
+              "correctIndex": 2,
+              "explanation": "⁦(16 - 4) ÷ 2 = 12 ÷ 2 = 6.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u8-2-3",
+          "title": "الجزء 3: الجمع قبل الضرب والتحقق من الحل",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">إذا كان علينا جمع عددين ثم ضرب الناتج، فنضع الجمع بين قوسين.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>يمشي أشرف 27 دقيقة ثم 12 دقيقة في طريقه للعمل كل يوم. كم دقيقة في 5 أيام؟</p><p>⁦(27 + 12) × 5 = 39 × 5 = 195⁩ دقيقة.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">اكتشف الخطأ</h4><div class=\"text-sm text-rose-800\"><p>المسألة ⁦74 - 61 + 8 × 5.⁩ قال سليم: 105، وقالت سارة: 53. سارة على صواب لأنها ضربت أولًا: ⁦8 × 5 = 40⁩ ثم ⁦74 - 61 = 13⁩ ثم ⁦13 + 40 = 53.⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 257)",
+            "problem": "يمشي أشرف 27 دقيقة ثم 12 دقيقة كل يوم في طريقه إلى العمل. كم دقيقة يقضيها في 5 أيام؟",
+            "steps": [
+              {
+                "item": "الخطوة 1 (الأقواس)",
+                "explanation": "⁦(27 + 12) × 5 = 39 × 5⁩"
+              },
+              {
+                "item": "الخطوة 2 (الضرب)",
+                "explanation": "⁦39 × 5 = 195⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "يقضي 195 دقيقة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u8-2-3",
+              "question": "⁦74 - 61 + 8 × 5 = .....⁩",
+              "options": [
+                "53",
+                "105",
+                "13",
+                "40"
+              ],
+              "correctIndex": 0,
+              "explanation": "⁦8 × 5 = 40⁩ ثم ⁦74 - 61 = 13⁩ ثم ⁦13 + 40 = 53.⁩"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 2 (مسائل كلامية)",
+        "questions": [
+          {
+            "id": "fp-u8-2-1",
+            "question": "مع كريم 30 ملصقًا، أعطى منها 6 ثم وزع الباقي بالتساوي على 4 أصدقاء. كم ملصقًا لكل صديق؟",
+            "explanation": "المعادلة: ⁦(30 - 6) ÷ 4 = 24 ÷ 4 = 6.⁩",
+            "options": [
+              "6",
+              "7",
+              "5",
+              "24"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-2-2",
+            "question": "مع منى 4 علب في كل علبة 15 قلمًا، وزعتها بالتساوي على 5 تلميذات. كم قلمًا لكل تلميذة؟",
+            "explanation": "المعادلة: ⁦4 × 15 ÷ 5 = 60 ÷ 5 = 12.⁩",
+            "options": [
+              "10",
+              "12",
+              "13",
+              "60"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-2-3",
+            "question": "باع متجر 8 أكياس، في كل كيس 5 تفاحات، ومعه 12 تفاحة أخرى. كم تفاحة معه كلها؟",
+            "explanation": "المعادلة: ⁦8 × 5 + 12 = 40 + 12 = 52.⁩",
+            "options": [
+              "100",
+              "25",
+              "52",
+              "60"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-2-4",
+            "question": "مع دالية 50 جنيهًا، اشترت 3 كراسات ثمن الكراس 9 جنيهات. كم جنيهًا تبقى معها؟",
+            "explanation": "المعادلة: ⁦50 - 3 × 9 = 50 - 27 = 23.⁩",
+            "options": [
+              "14",
+              "32",
+              "41",
+              "23"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-2-5",
+            "question": "مع دالية 50 جنيهًا، اشترت 3 كراسات ثمن الكراس 9 جنيهات. المعادلة المناسبة لإيجاد الباقي هي ⁦.....⁩",
+            "explanation": "نطرح ثمن الكراسات ⁦(3 × 9)⁩ من 50.",
+            "options": [
+              "⁦50 - 3 × 9⁩",
+              "⁦(50 - 3) × 9⁩",
+              "⁦50 - 3 + 9⁩",
+              "⁦50 ÷ 3 × 9⁩"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-2-6",
+            "question": "يقرأ عمر 12 صفحة كل يوم لمدة 5 أيام، ثم قرأ 8 صفحات أخرى. كم صفحة قرأ؟",
+            "explanation": "المعادلة: ⁦12 × 5 + 8 = 60 + 8 = 68.⁩",
+            "options": [
+              "100",
+              "68",
+              "60",
+              "88"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u8-2-7",
+            "question": "مع معلمة 48 قلمًا، أعطت 3 تلاميذ 6 أقلام لكل تلميذ. كم قلمًا تبقى؟",
+            "explanation": "المعادلة: ⁦48 - 3 × 6 = 48 - 18 = 30.⁩",
+            "options": [
+              "270",
+              "36",
+              "30",
+              "24"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u8-2-8",
+            "question": "يمشي هاني 6 كيلومترات كل يوم لمدة 4 أيام، وتمشي سارة 9 كيلومترات. كم كيلومترًا مشيا معًا؟",
+            "explanation": "المعادلة: ⁦6 × 4 + 9 = 24 + 9 = 33.⁩",
+            "options": [
+              "60",
+              "19",
+              "45",
+              "33"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u8-2-9",
+            "question": "اشترى 3 أصدقاء تذكرة لكل منهم ثمنها 14 جنيهًا مع خصم جنيهين على كل تذكرة. كم دفعوا؟",
+            "explanation": "المعادلة: ⁦(14 - 2) × 3 = 12 × 3 = 36.⁩",
+            "options": [
+              "36",
+              "40",
+              "42",
+              "12"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u8-2-10",
+            "question": "مع نور 3 علب في كل علبة 12 بطاقة، أعطت 6 بطاقات ثم وزعت الباقي بالتساوي على 5 صديقات. كم بطاقة لكل صديقة؟",
+            "explanation": "المعادلة: ⁦(3 × 12 - 6) ÷ 5 = 30 ÷ 5 = 6.⁩",
+            "options": [
+              "7",
+              "30",
+              "6",
+              "18"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 2: مسائل كلامية على ترتيب العمليات",
+        "description": "10 أسئلة من أمثلة وتطبيقات سلاح التلميذ على الدرس الثاني.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u8-2-1",
+            "number": 1,
+            "governorate": "ص 255",
+            "question": "لدى محمود 25 قطعة حلوى، أكل منها 4 قطع، ثم وزع الباقي بالتساوي على 3 من أصدقائه. عدد القطع لكل صديق ⁦= .....⁩",
+            "points": 1,
+            "explanation": "المعادلة: ⁦(25 - 4) ÷ 3 = 21 ÷ 3 = 7.⁩",
+            "options": [
+              "7",
+              "8",
+              "6",
+              "21"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-2-2",
+            "number": 2,
+            "governorate": "ص 255",
+            "question": "اشترى معلم 3 علب أقلام ألوان في كل علبة 18 قلمًا، ويوزعها بالتساوي على 9 تلاميذ. نصيب كل تلميذ ⁦= .....⁩ أقلام",
+            "points": 1,
+            "explanation": "المعادلة: ⁦3 × 18 ÷ 9 = 54 ÷ 9 = 6.⁩",
+            "options": [
+              "54",
+              "6",
+              "3",
+              "9"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-2-3",
+            "number": 3,
+            "governorate": "ص 257",
+            "question": "لدى بلال 6 أكياس بالونات، في كل كيس 18 بالونًا، ويوزعها بالتساوي على 9 أصدقاء. نصيب كل صديق ⁦= .....⁩ بالونًا",
+            "points": 1,
+            "explanation": "المعادلة: ⁦6 × 18 ÷ 9 = 108 ÷ 9 = 12.⁩",
+            "options": [
+              "108",
+              "3",
+              "12",
+              "9"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-2-4",
+            "number": 4,
+            "governorate": "ص 257",
+            "question": "مشت مها 14 كيلومترًا كل يوم لمدة أسبوعين، وفي الأسبوع الثالث مشت 56 كيلومترًا. المسافة الكلية ⁦= .....⁩ كيلومترًا",
+            "points": 1,
+            "explanation": "المعادلة: ⁦14 × 14 + 56 = 196 + 56 = 252.⁩",
+            "options": [
+              "84",
+              "196",
+              "812",
+              "252"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-2-5",
+            "number": 5,
+            "governorate": "ص 258",
+            "question": "وزع معلم 25 قلمًا على 5 طلاب بالتساوي، وكان مع كل طالب 3 أقلام أخرى. عدد الأقلام مع كل طالب ⁦= .....⁩",
+            "points": 1,
+            "explanation": "المعادلة: ⁦25 ÷ 5 + 3 = 5 + 3 = 8.⁩",
+            "options": [
+              "8",
+              "4",
+              "10",
+              "5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-2-6",
+            "number": 6,
+            "governorate": "ص 258",
+            "question": "لدى صاحب محل 9 صناديق مصابيح، في كل صندوق 12 مصباحًا، وباع 36 مصباحًا. عدد المصابيح المتبقية ⁦= .....⁩",
+            "points": 1,
+            "explanation": "المعادلة: ⁦9 × 12 - 36 = 108 - 36 = 72.⁩",
+            "options": [
+              "21",
+              "72",
+              "60",
+              "144"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u8-2-7",
+            "number": 7,
+            "governorate": "ص 258",
+            "question": "يمشي أشرف 27 دقيقة ثم 12 دقيقة كل يوم في طريقه للعمل. عدد الدقائق خلال 5 أيام ⁦= .....⁩",
+            "points": 1,
+            "explanation": "المعادلة: ⁦(27 + 12) × 5 = 39 × 5 = 195.⁩",
+            "options": [
+              "147",
+              "39",
+              "195",
+              "100"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u8-2-8",
+            "number": 8,
+            "governorate": "ص 258",
+            "question": "اشترى أحمد 700 قطعة حلوى، أكل منها هو وأسرته 75 قطعة، ثم وزع الباقي على 25 أسرة بالتساوي. نصيب كل أسرة ⁦= .....⁩ قطعة",
+            "points": 1,
+            "explanation": "المعادلة: ⁦(700 - 75) ÷ 25 = 625 ÷ 25 = 25.⁩",
+            "options": [
+              "28",
+              "5",
+              "20",
+              "25"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u8-2-9",
+            "number": 9,
+            "governorate": "كفر الشيخ 2025",
+            "question": "اشترى مهند 9 وجبات سعر الوجبة 60 جنيهًا، واشترى عصائر بمبلغ 95 جنيهًا. المبلغ الذي دفعه ⁦= .....⁩ جنيهًا",
+            "points": 1,
+            "explanation": "المعادلة: ⁦9 × 60 + 95 = 540 + 95 = 635.⁩",
+            "options": [
+              "635",
+              "155",
+              "545",
+              "540"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u8-2-10",
+            "number": 10,
+            "governorate": "ص 258",
+            "question": "حل سليم وسارة المسألة ⁦74 - 61 + 8 × 5.⁩ قال سليم: 105، وقالت سارة: 53. الإجابة الصحيحة هي ⁦.....⁩",
+            "points": 1,
+            "explanation": "سارة على صواب: ⁦8 × 5 = 40⁩ ثم ⁦74 - 61 = 13⁩ ثم ⁦13 + 40 = 53.⁩",
+            "options": [
+              "105",
+              "53",
+              "13",
+              "40"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -38167,6 +40187,255 @@ window.CURRICULUM_DATA_AR = {
           "420"
         ],
         "correctIndex": 3
+      }
+    ]
+  },
+  "unit8Assessment": {
+    "id": "unit8Assessment",
+    "title": "اختبار الوحدة الثامنة (ترتيب العمليات)",
+    "subtitle": "اختبار شامل على الوحدة الثامنة، من اختبار سلاح التلميذ ص 260",
+    "timeLimitMinutes": 25,
+    "totalPoints": 16,
+    "questions": [
+      {
+        "id": "u8t-1",
+        "number": 1,
+        "governorate": "القاهرة 2026",
+        "question": "⁦3 + (5 × 2) = .....⁩",
+        "points": 1,
+        "explanation": "⁦3 + (5 × 2) = 3 + 10 = 13.⁩",
+        "options": [
+          "10",
+          "13",
+          "16",
+          "21"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-2",
+        "number": 2,
+        "governorate": "البحر الأحمر 2026",
+        "question": "قيمة التعبير العددي: ⁦6 × 4 + 2⁩ تساوي ⁦.....⁩",
+        "points": 1,
+        "explanation": "⁦6 × 4 + 2 = 24 + 2 = 26.⁩",
+        "options": [
+          "12",
+          "20",
+          "26",
+          "38"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u8t-3",
+        "number": 3,
+        "governorate": "الفيوم 2026",
+        "question": "⁦7 + 6 ÷ 3 = .....⁩",
+        "points": 1,
+        "explanation": "⁦7 + 6 ÷ 3 = 7 + 2 = 9.⁩",
+        "options": [
+          "1",
+          "3",
+          "4",
+          "9"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-4",
+        "number": 4,
+        "governorate": "الدقهلية 2026",
+        "question": "⁦5 × 4 - 15 ÷ 3 = .....⁩",
+        "points": 1,
+        "explanation": "⁦5 × 4 - 15 ÷ 3 = 20 - 15 ÷ 3 = 20 - 5 = 15.⁩",
+        "options": [
+          "10",
+          "15",
+          "20",
+          "25"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-5",
+        "number": 5,
+        "governorate": "القليوبية 2025",
+        "question": "مع محمد 400 جنيه ومع أخته 100 جنيه، وقاما بتوزيع المبلغ الكلي على خمسة من الفقراء بالتساوي. المسألة التي تعبر عن نصيب كل فقير هي ⁦.....⁩",
+        "points": 1,
+        "explanation": "نجمع المبلغين أولًا ثم نقسم: ⁦(400 + 100) ÷ 5 = 100.⁩",
+        "options": [
+          "⁦(400 ÷ 5) + 100⁩",
+          "⁦(400 + 100) ÷ 5⁩",
+          "⁦(100 ÷ 5) + 400⁩",
+          "⁦400 + 100 ÷ 5⁩"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-6",
+        "number": 6,
+        "governorate": "الشرقية 2026",
+        "question": "لإيجاد ناتج: ⁦24 - 10 + 15 ÷ 5⁩ نبدأ بعملية ⁦.....⁩ أولًا.",
+        "points": 1,
+        "explanation": "نبدأ بـالقسمة حسب ترتيب العمليات.",
+        "options": [
+          "الجمع",
+          "الطرح",
+          "الضرب",
+          "القسمة"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-7",
+        "number": 7,
+        "governorate": "الدقهلية 2025",
+        "question": "⁦330 - 60 × 2 - 10 = .....⁩",
+        "points": 1,
+        "explanation": "⁦330 - 60 × 2 - 10 = 330 - 120 - 10 = 210 - 10 = 200.⁩",
+        "options": [
+          "80",
+          "60",
+          "10",
+          "200"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-8",
+        "number": 8,
+        "governorate": "الشرقية 2024",
+        "question": "⁦2 × 7 - 3 × 3 = .....⁩",
+        "points": 1,
+        "explanation": "⁦2 × 7 - 3 × 3 = 14 - 3 × 3 = 14 - 9 = 5.⁩",
+        "options": [
+          "2",
+          "3",
+          "5",
+          "6"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u8t-9",
+        "number": 9,
+        "governorate": "دمياط 2026",
+        "question": "لإيجاد ناتج: ⁦8 - 2 × 3 + 9⁩ نبدأ بعملية ⁦.....⁩ أولًا.",
+        "points": 1,
+        "explanation": "نبدأ بـالضرب حسب ترتيب العمليات.",
+        "options": [
+          "الضرب",
+          "الجمع",
+          "الطرح",
+          "القسمة"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u8t-10",
+        "number": 10,
+        "governorate": "الجيزة 2026",
+        "question": "⁦100 - 80 × 1 = .....⁩",
+        "points": 1,
+        "explanation": "⁦100 - 80 × 1 = 100 - 80 = 20.⁩",
+        "options": [
+          "20",
+          "1",
+          "19",
+          "180"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u8t-11",
+        "number": 11,
+        "governorate": "المنيا 2026",
+        "question": "⁦8 + 24 ÷ 3 - 12 = .....⁩",
+        "points": 1,
+        "explanation": "⁦8 + 24 ÷ 3 - 12 = 8 + 8 - 12 = 16 - 12 = 4.⁩",
+        "options": [
+          "0",
+          "4",
+          "12",
+          "16"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-12",
+        "number": 12,
+        "governorate": "المنوفية 2026",
+        "question": "⁦6 + (17 - 7) ÷ 2 = .....⁩",
+        "points": 1,
+        "explanation": "⁦6 + (17 - 7) ÷ 2 = 6 + 10 ÷ 2 = 6 + 5 = 11.⁩",
+        "options": [
+          "8",
+          "13",
+          "11",
+          "16"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u8t-13",
+        "number": 13,
+        "governorate": "بني سويف 2026",
+        "question": "⁦35 ÷ (7 - 2) + 15 = .....⁩",
+        "points": 1,
+        "explanation": "⁦35 ÷ (7 - 2) + 15 = 35 ÷ 5 + 15 = 7 + 15 = 22.⁩",
+        "options": [
+          "8",
+          "10",
+          "30",
+          "22"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u8t-14",
+        "number": 14,
+        "governorate": "القليوبية 2026",
+        "question": "⁦10 + 25 ÷ 5 × 2 = .....⁩",
+        "points": 1,
+        "explanation": "⁦10 + 25 ÷ 5 × 2 = 10 + 5 × 2 = 10 + 10 = 20.⁩",
+        "options": [
+          "20",
+          "14",
+          "24",
+          "70"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u8t-15",
+        "number": 15,
+        "governorate": "الإسكندرية 2026",
+        "question": "⁦101 × 6 ÷ 3 + 3 = .....⁩",
+        "points": 1,
+        "explanation": "⁦101 × 6 ÷ 3 + 3 = 606 ÷ 3 + 3 = 202 + 3 = 205.⁩",
+        "options": [
+          "202",
+          "205",
+          "208",
+          "603"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u8t-16",
+        "number": 16,
+        "governorate": "ص 260",
+        "question": "يتصفح خالد الإنترنت يوميًا 35 دقيقة بعد تناول الغداء، ثم يذاكر لمدة 65 دقيقة. ما إجمالي الدقائق خلال 5 أيام؟",
+        "points": 1,
+        "explanation": "المعادلة: ⁦(65 + 35) × 5 = 100 × 5 = 500.⁩",
+        "options": [
+          "240",
+          "335",
+          "500",
+          "100"
+        ],
+        "correctIndex": 2
       }
     ]
   },
@@ -41278,6 +43547,165 @@ window.CURRICULUM_DATA_AR = {
             "64"
           ],
           "correctIndex": 2
+        }
+      ]
+    },
+{
+      "id": "cp-u8-concept-1",
+      "title": "تقييم الوحدة الثامنة (ترتيب العمليات)",
+      "subtitle": "الدرسان 1 و 2: ترتيب إجراء العمليات الحسابية والمسائل الكلامية",
+      "timeLimitMinutes": 15,
+      "totalPoints": 10,
+      "questions": [
+        {
+          "id": "cp-u8-c1-1",
+          "number": 1,
+          "governorate": "الشرقية 2025",
+          "question": "⁦30 + 5 × 10 = .....⁩",
+          "points": 1,
+          "explanation": "⁦30 + 5 × 10 = 30 + 50 = 80.⁩",
+          "options": [
+            "350",
+            "45",
+            "80",
+            "40"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u8-c1-2",
+          "number": 2,
+          "governorate": "الفيوم 2026",
+          "question": "⁦4 × (9 + 1) ÷ 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦4 × (9 + 1) ÷ 5 = 4 × 10 ÷ 5 = 40 ÷ 5 = 8.⁩",
+          "options": [
+            "8",
+            "2",
+            "10",
+            "20"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u8-c1-3",
+          "number": 3,
+          "governorate": "القليوبية 2026",
+          "question": "⁦99 - 10 × 9 + 1 = .....⁩",
+          "points": 1,
+          "explanation": "⁦99 - 10 × 9 + 1 = 99 - 90 + 1 = 9 + 1 = 10.⁩",
+          "options": [
+            "810",
+            "0",
+            "1",
+            "10"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u8-c1-4",
+          "number": 4,
+          "governorate": "المنوفية 2026",
+          "question": "⁦10 - 24 ÷ 3 + 2 = .....⁩",
+          "points": 1,
+          "explanation": "⁦10 - 24 ÷ 3 + 2 = 10 - 8 + 2 = 2 + 2 = 4.⁩",
+          "options": [
+            "0",
+            "4",
+            "6",
+            "2"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u8-c1-5",
+          "number": 5,
+          "governorate": "المنيا 2026",
+          "question": "⁦21 ÷ 7 + 3 × 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦21 ÷ 7 + 3 × 5 = 3 + 3 × 5 = 3 + 15 = 18.⁩",
+          "options": [
+            "15",
+            "20",
+            "18",
+            "25"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u8-c1-6",
+          "number": 6,
+          "governorate": "القاهرة 2026",
+          "question": "لإيجاد ناتج: ⁦20 - 2 × 9 ÷ 6⁩ نبدأ بعملية ⁦.....⁩ أولًا.",
+          "points": 1,
+          "explanation": "نبدأ بـالضرب حسب ترتيب العمليات.",
+          "options": [
+            "الضرب",
+            "الجمع",
+            "الطرح",
+            "القسمة"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u8-c1-7",
+          "number": 7,
+          "governorate": "ص 256",
+          "question": "لإيجاد ناتج: ⁦54 - 10 + 33 ÷ 3⁩ نبدأ بعملية ⁦.....⁩ أولًا.",
+          "points": 1,
+          "explanation": "نبدأ بـالقسمة حسب ترتيب العمليات.",
+          "options": [
+            "الجمع",
+            "القسمة",
+            "الطرح",
+            "الضرب"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u8-c1-8",
+          "number": 8,
+          "governorate": "ص 257",
+          "question": "⁦99 - 10 × 9 + 7 = .....⁩",
+          "points": 1,
+          "explanation": "⁦99 - 10 × 9 + 7 = 99 - 90 + 7 = 9 + 7 = 16.⁩",
+          "options": [
+            "16",
+            "808",
+            "98",
+            "106"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u8-c1-9",
+          "number": 9,
+          "governorate": "سلاح التلميذ",
+          "question": "يخبز مخبز 6 صواني في كل صينية 12 قطعة خبز، وباع 40 قطعة. عدد القطع المتبقية ⁦= .....⁩",
+          "points": 1,
+          "explanation": "المعادلة: ⁦6 × 12 - 40 = 72 - 40 = 32.⁩",
+          "options": [
+            "28",
+            "38",
+            "432",
+            "32"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u8-c1-10",
+          "number": 10,
+          "governorate": "ص 257",
+          "question": "⁦7 + 70 ÷ 10 - 2 = .....⁩",
+          "points": 1,
+          "explanation": "⁦7 + 70 ÷ 10 - 2 = 7 + 7 - 2 = 14 - 2 = 12.⁩",
+          "options": [
+            "14",
+            "12",
+            "77",
+            "10"
+          ],
+          "correctIndex": 1
         }
       ]
     }
