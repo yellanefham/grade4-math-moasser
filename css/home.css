@@ -58,3 +58,31 @@ main { padding-top: 1rem !important; }
   #student-login-text { display: none !important; }
   html, body { overflow-x: hidden; max-width: 100%; }
 }
+
+/* ===== Mobile pass 2: bigger type, full width, bigger touch targets ===== */
+@media (max-width: 767px) {
+  html { -webkit-text-size-adjust: 100%; }
+  main { padding-left: 8px !important; padding-right: 8px !important; }
+  main .text-xs { font-size: 15px !important; line-height: 1.5 !important; }
+  main .text-sm { font-size: 18px !important; line-height: 1.65 !important; }
+  main .text-base { font-size: 19px !important; line-height: 1.65 !important; }
+  main .text-lg { font-size: 21px !important; line-height: 1.5 !important; }
+  main .text-xl { font-size: 23px !important; line-height: 1.4 !important; }
+  main .text-2xl { font-size: 26px !important; line-height: 1.35 !important; }
+  main [class*="text-[9px]"], main [class*="text-[10px]"], main [class*="text-[11px]"], main [class*="text-[12px]"] { font-size: 14px !important; }
+  main p, main li, main td, main th { font-size: max(1em, 18px); line-height: 1.7; }
+  main .p-6, main .p-5, main .sm\:p-8 { padding: 14px !important; }
+  main .p-4 { padding: 12px !important; }
+  main .rounded-3xl { border-radius: 20px !important; }
+  main button, main [role="button"] { min-height: 48px; }
+  main label, main .quiz-option, main button[data-option], main button[class*="text-left"], main button[class*="text-right"] { min-height: 56px; font-size: 18px !important; line-height: 1.5 !important; padding-top: 12px !important; padding-bottom: 12px !important; }
+  main table { font-size: 17px !important; }
+  main td, main th { padding: 8px 6px !important; }
+  /* figures full width */
+  main .my-3.flex { padding: 4px !important; margin-left: -4px; margin-right: -4px; }
+  main .my-3.flex svg { max-width: 100% !important; width: 100% !important; }
+  .hm-lesson-btn, .hm-btn, .hm-lessons button, .hm-rows button { min-height: 52px; font-size: 18px; }
+}
+@media (max-width: 767px) {
+  #app-brand-title { font-size: 14px !important; line-height: 1.25 !important; max-width: 96px; }
+}
