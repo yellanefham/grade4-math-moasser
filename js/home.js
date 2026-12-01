@@ -149,6 +149,7 @@
     },
     cp: function (id) { S.unit = unitOf(id); S.level = "content"; $("home-view").classList.add("hidden"); window.switchView("quiz"); window.promptStartQuiz("checkpoint", id); chrome(); window.scrollTo(0, 0); },
     test: function (key) {
+      var m = /unit(\d+)Assessment/.exec(String(key)); if (m) S.unit = +m[1];
       S.level = "content"; $("home-view").classList.add("hidden");
       window.switchView("assessment");
       var f = function () { window.startUnitAssessmentFlow(key); };
