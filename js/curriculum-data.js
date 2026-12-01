@@ -13045,6 +13045,2827 @@ window.CURRICULUM_DATA_EN = {
           }
         ]
       }
+    },
+{
+      "id": "u7-l1-2",
+      "number": "Lessons 1 & 2",
+      "title": "Multiplying with Area Models and the Distributive Property",
+      "subtitle": "Multiplying a 1-digit number by a 2-digit or larger number using quick pictures, area models and the distributive property",
+      "concept": "Unit 7 - Concept 1: Multiplying by a 1-digit or 2-digit Number",
+      "parts": [
+        {
+          "id": "part-u7-1-1",
+          "title": "Part 1: Quick Pictures and the Area Model",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A chef puts 13 sweets on each tray and wants to know how many sweets are on 4 trays. We find 13 × 4 in two ways.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Way 1: Quick picture</h4><div class=\"text-sm text-sky-800\"><p>Draw 4 groups. Each group has 1 rod for the tens (10) and 3 cubes for the ones. In 4 groups there are 4 rods and 12 cubes.</p><div class=\"my-2 text-center\"><div class=\"inline-flex items-end gap-1 flex-wrap justify-center\" dir=\"ltr\"><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block w-3\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span></div></div><p>4 tens = 40 and 12 ones = 12, so 40 + 12 = 52.</p></div></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Way 2: Rectangle area model</h4><div class=\"text-sm text-indigo-800\"><p>Break 13 into 10 + 3. Multiply each part by 4, then add:</p><p>4 × 10 = 40, 4 × 3 = 12, 40 + 12 = <b>52</b>.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>The area model splits a number by the value of each digit: tens and ones (and hundreds and thousands for larger numbers).</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 214)",
+            "problem": "What is 13 × 4 using the rectangle area model?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Break 13 into 10 + 3."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "4 × 10 = 40 and 4 × 3 = 12."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Add: 40 + 12 = 52. So 13 × 4 = 52."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-1-1",
+              "question": "In the area model for 4 × 13, we break 13 into 10 + 3. The product is .....",
+              "options": [
+                "43",
+                "52",
+                "40",
+                "12"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 × 10 = 40 and 4 × 3 = 12, then 40 + 12 = 52."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-1-2",
+          "title": "Part 2: The Area Model with Larger Numbers",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">The same idea works for larger numbers: break the number by the value of its digits, multiply each part, then add the parts.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Example: 2 × 354</h4><div class=\"text-sm text-indigo-800\"><p>Break 354 into 300 + 50 + 4.</p><p>2 × 300 = 600, 2 × 50 = 100, 2 × 4 = 8</p><p>600 + 100 + 8 = <b>708</b></p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Example: 3 × 6,234</h4><div class=\"text-sm text-emerald-800\"><p>Break 6,234 into 6,000 + 200 + 30 + 4.</p><p>3 × 6,000 = 18,000, 3 × 200 = 600, 3 × 30 = 90, 3 × 4 = 12</p><p>18,000 + 600 + 90 + 12 = <b>18,702</b></p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Watch out</h4><div class=\"text-sm text-rose-800\"><p>Write each partial product with its real value (600, not 6), then add all the parts. Do not leave one out.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 215)",
+            "problem": "Find 2 × 354 using the rectangle area model.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Break 354 into 300 + 50 + 4."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "2 × 300 = 600, 2 × 50 = 100, 2 × 4 = 8."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "600 + 100 + 8 = 708. So 2 × 354 = 708."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-1-2",
+              "question": "In the area model for 3 × 6,234, the partial product 3 × 200 = .....",
+              "options": [
+                "6",
+                "60",
+                "600",
+                "6,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "3 × 200 = 600."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-1-3",
+          "title": "Part 3: The Distributive Property",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We can write the area model steps in a shorter way with the <b>distributive property</b>: to multiply a number by a sum, multiply it by each part and add.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Distributive property</h4><div class=\"text-sm text-violet-800\"><p>7 × 408 = 7 × (400 + 8) = (7 × 400) + (7 × 8) = 2,800 + 56 = <b>2,856</b></p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Another example</h4><div class=\"text-sm text-sky-800\"><p>5 × 1,417 = 5 × (1,000 + 400 + 10 + 7)</p><p>= 5,000 + 2,000 + 50 + 35 = <b>7,085</b></p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice</h4><div class=\"text-sm text-amber-800\"><p>85 × 4 + 85 × 2 = 85 × (4 + 2) = 85 × 6. Multiplication distributes over addition.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 216)",
+            "problem": "Find 7 × 408 using the distributive property.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Break 408 into 400 + 8."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "7 × 408 = (7 × 400) + (7 × 8)."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "2,800 + 56 = 2,856."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-1-3",
+              "question": "7 × 408 = (7 × 400) + (7 × .....)",
+              "options": [
+                "4",
+                "8",
+                "40",
+                "80"
+              ],
+              "correctIndex": 1,
+              "explanation": "Break 408 into 400 + 8, so the second term is 7 × 8."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lessons 1 & 2 (Area Model and Distributive Property)",
+        "questions": [
+          {
+            "id": "fp-u7-1-1",
+            "question": "In the area model shown (4 × (20 + 9)), the missing number in the first box is .....",
+            "explanation": "4 × 20 = 80, then 80 + 36 = 116 = 4 × 29.",
+            "options": [
+              "5",
+              "80",
+              "100",
+              "112"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-1-2",
+            "question": "2 × 35 = (2 × .....) + (2 × 5)",
+            "explanation": "Break 35 into 30 + 5.",
+            "options": [
+              "3",
+              "30",
+              "300",
+              "3000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-1-3",
+            "question": "From the area model shown: the product 3 × 36 = .....",
+            "explanation": "3 × 30 = 90 and 3 × 6 = 18, 90 + 18 = 108.",
+            "options": [
+              "108",
+              "500",
+              "545",
+              "100"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-1-4",
+            "question": "8 × ..... = 8 × (9,000 + 40)",
+            "explanation": "9,000 + 40 = 9,040.",
+            "options": [
+              "4,090",
+              "9,040",
+              "9,004",
+              "9,400"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-1-5",
+            "question": "From the model shown: the value of b = .....",
+            "explanation": "4 × 30 = 120.",
+            "options": [
+              "4",
+              "6",
+              "34",
+              "120"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-1-6",
+            "question": "Which of the following represents 7 × 45?",
+            "explanation": "45 = 40 + 5.",
+            "options": [
+              "(40 × 7) + (5 × 7)",
+              "(5 × 7) + (4 × 7)",
+              "(7 × 50) + (40 × 7)",
+              "(50 × 7) + (40 × 7)"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-1-7",
+            "question": "The value of the unknown a in the model shown is .....",
+            "explanation": "The second part of the model = 5 × 5 = 25.",
+            "options": [
+              "5 × 5",
+              "5 + 5",
+              "40 × 5",
+              "200 × 5"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-1-8",
+            "question": "Using the area model shown: the product 213 × 4 = .....",
+            "explanation": "800 + 40 + 12 = 852.",
+            "options": [
+              "800",
+              "840",
+              "852",
+              "843"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-1-9",
+            "question": "(5 × 8) + (20 × 5) + (600 × 5) = ..... × 5",
+            "explanation": "8 + 20 + 600 = 628.",
+            "options": [
+              "268",
+              "682",
+              "628",
+              "826"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-1-10",
+            "question": "(85 × 4) + (85 × 2) = 85 × .....",
+            "explanation": "4 + 2 = 6.",
+            "options": [
+              "6",
+              "42",
+              "24",
+              "8"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lessons 1 & 2 (Area Model and Distributive Property)",
+        "description": "10 questions in the style of the El Moasser governorate exam questions for Lessons 1 and 2.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-1-1",
+            "number": 1,
+            "governorate": "Cairo 2026",
+            "question": "(2 × 3) + (2 × 70) + (400 × 2) = ..... × 2",
+            "points": 1,
+            "explanation": "3 + 70 + 400 = 473.",
+            "options": [
+              "347",
+              "437",
+              "473",
+              "743"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-1-2",
+            "number": 2,
+            "governorate": "Alexandria 2026",
+            "question": "From the area model shown: the value of a = .....",
+            "points": 1,
+            "explanation": "5 × 4 = 20.",
+            "options": [
+              "7",
+              "10",
+              "14",
+              "20"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-1-3",
+            "number": 3,
+            "governorate": "Giza 2026",
+            "question": "8 × 44 = (8 × .....) + (4 × 8)",
+            "points": 1,
+            "explanation": "44 = 40 + 4.",
+            "options": [
+              "4",
+              "40",
+              "44",
+              "400"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-1-4",
+            "number": 4,
+            "governorate": "Gharbia 2026",
+            "question": "15 × 4 = .....",
+            "points": 1,
+            "explanation": "10 × 4 = 40 and 5 × 4 = 20, 40 + 20 = 60.",
+            "options": [
+              "20",
+              "40",
+              "60",
+              "80"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-1-5",
+            "number": 5,
+            "governorate": "Kafr El-Sheikh 2026",
+            "question": "The missing number in the area model shown is .....",
+            "points": 1,
+            "explanation": "42 ÷ 7 = 6, or 7 × 6 = 42.",
+            "options": [
+              "6",
+              "42",
+              "230",
+              "294"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-1-6",
+            "number": 6,
+            "governorate": "Menoufia 2026",
+            "question": "66 × ..... = (66 × 7) + (66 × 10)",
+            "points": 1,
+            "explanation": "7 + 10 = 17.",
+            "options": [
+              "3",
+              "17",
+              "20",
+              "71"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-1-7",
+            "number": 7,
+            "governorate": "Giza 2026",
+            "question": "From the model shown: the product equals .....",
+            "points": 1,
+            "explanation": "210 + 15 = 225.",
+            "options": [
+              "3",
+              "225",
+              "75",
+              "2115"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-1-8",
+            "number": 8,
+            "governorate": "Sharqia 2026",
+            "question": "From the model shown: the value of x = .....",
+            "points": 1,
+            "explanation": "8 × 50 = 400.",
+            "options": [
+              "400",
+              "40",
+              "480",
+              "4000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-1-9",
+            "number": 9,
+            "governorate": "Kafr El-Sheikh 2026",
+            "question": "4 × 67 = (4 × 60) + (4 × .....)",
+            "points": 1,
+            "explanation": "67 = 60 + 7.",
+            "options": [
+              "8",
+              "38",
+              "7",
+              "70"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-1-10",
+            "number": 10,
+            "governorate": "Minya 2024",
+            "question": "9 × 1,426 = 9 × (1,000 + 400 + ..... + 6)",
+            "points": 1,
+            "explanation": "1,426 = 1,000 + 400 + 20 + 6.",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "20"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l3-4",
+      "number": "Lessons 3 & 4",
+      "title": "Partial Products and the Standard Algorithm",
+      "subtitle": "Multiplying a 1-digit number by a 2-digit to 4-digit number, and estimating products",
+      "concept": "Unit 7 - Concept 1: Multiplying by a 1-digit or 2-digit Number",
+      "parts": [
+        {
+          "id": "part-u7-3-1",
+          "title": "Part 1: The Partial Products Algorithm",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A camel drinks 35 liters of water a day. How many liters does it drink in 7 days? Find 7 × 35 with partial products: multiply the ones, then the tens, then add.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">    3 5\n×     7\n-------\n    3 5   (7 × 5)\n+ 2 1 0   (7 × 30)\n-------\n  2 4 5</pre></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Steps</h4><div class=\"text-sm text-indigo-800\"><p>1) Multiply the ones: 7 × 5 = 35.</p><p>2) Multiply the tens: 7 × 30 = 210.</p><p>3) Add the products: 35 + 210 = <b>245</b> liters.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">With larger numbers</h4><div class=\"text-sm text-emerald-800\"><p>493 × 9: (9 × 3) + (9 × 90) + (9 × 400) = 27 + 810 + 3,600 = <b>4,437</b>.</p><p>3,962 × 5 = 10 + 300 + 4,500 + 15,000 = <b>19,810</b>.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>Write the partial products one under the other so the place values line up (ones under ones, tens under tens) before you add.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 219)",
+            "problem": "Find 493 × 9 using the partial products algorithm.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Multiply the ones: 9 × 3 = 27."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Multiply the tens: 9 × 90 = 810."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Multiply the hundreds: 9 × 400 = 3,600."
+              },
+              {
+                "item": "Step 4",
+                "explanation": "Add: 27 + 810 + 3,600 = 4,437."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-3-1",
+              "question": "In the partial products algorithm for 7 × 35, the product 7 × 30 is .....",
+              "options": [
+                "21",
+                "210",
+                "245",
+                "2,100"
+              ],
+              "correctIndex": 1,
+              "explanation": "7 × 30 = 210."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-3-2",
+          "title": "Part 2: The Standard Multiplication Algorithm",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">The standard algorithm is shorter. Multiply the ones digit first, then the tens, then the hundreds, and so on. If a product is more than 9, write the ones digit and carry the tens to the next place.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Example: 26 × 3</h4><div class=\"text-sm text-indigo-800\"><p>Ones: 3 × 6 = 18 ones = 8 ones and 1 ten (carry 1).</p><p>Tens: 3 × 2 tens = 6 tens, and 6 + 1 = 7 tens.</p><p>So 26 × 3 = <b>78</b>.</p></div></div><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">  1\n  2 6\n×   3\n-----\n  7 8</pre></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">More examples</h4><div class=\"text-sm text-emerald-800\"><p>216 × 5 = <b>1,080</b>.</p><p>1,043 × 6 = <b>6,258</b>.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Common mistake</h4><div class=\"text-sm text-rose-800\"><p>Never write two digits in one place. For 64 × 7, do not write 28 in the ones place. Write 8 and carry 2 above the tens place.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 220)",
+            "problem": "Find 1,043 × 6 using the standard algorithm.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "6 × 3 = 18, write 8 and carry 1."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "6 × 4 = 24, 24 + 1 = 25, write 5 and carry 2."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "6 × 0 = 0, 0 + 2 = 2, then 6 × 1 = 6."
+              },
+              {
+                "item": "Step 4",
+                "explanation": "So 1,043 × 6 = 6,258."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-3-2",
+              "question": "216 × 5 = .....",
+              "options": [
+                "1,080",
+                "1,008",
+                "1,180",
+                "1,030"
+              ],
+              "correctIndex": 0,
+              "explanation": "5 × 6 = 30 (write 0, carry 3), 5 × 1 = 5 and 5 + 3 = 8, 5 × 2 = 10, so 1,080."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-3-3",
+          "title": "Part 3: Estimating Products",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Before calculating, estimate the product to check that your answer makes sense. Round the larger number, then multiply.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Round to the nearest 10</h4><div class=\"text-sm text-sky-800\"><p>64 × 7: round 64 to 60, so the estimate is 60 × 7 = 420. The actual product, 448, is close to 420.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Use the first digit from the left</h4><div class=\"text-sm text-violet-800\"><p>132 × 8: round 132 to 100, so the estimate is 100 × 8 = 800. The actual product is 1,056.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice</h4><div class=\"text-sm text-amber-800\"><p>You can round to the nearest 10, 100 or 1,000, or use the first digit from the left. An estimate is not the exact answer.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 220)",
+            "problem": "Estimate 64 × 7, then find the actual product.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Round 64 to the nearest 10 to get 60."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Estimate: 60 × 7 = 420."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Actual product: 64 × 7 = 448, which is close to the estimate."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-3-3",
+              "question": "Estimating 4 × 58 by rounding to the nearest 10 gives .....",
+              "options": [
+                "200",
+                "240",
+                "232",
+                "280"
+              ],
+              "correctIndex": 1,
+              "explanation": "58 rounds to 60, and 4 × 60 = 240."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lessons 3 & 4 (Partial Products and the Standard Algorithm)",
+        "questions": [
+          {
+            "id": "fp-u7-3-1",
+            "question": "643 × 5 = .....",
+            "explanation": "15 + 200 + 3,000 = 3,215.",
+            "options": [
+              "3,215",
+              "3,015",
+              "3,205",
+              "3,125"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-3-2",
+            "question": "502 × 7 = .....",
+            "explanation": "7 × 2 = 14, 7 × 500 = 3,500, total 3,514.",
+            "options": [
+              "3,014",
+              "3,504",
+              "3,514",
+              "3,540"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-3-3",
+            "question": "2,543 × 7 = .....",
+            "explanation": "21 + 280 + 3,500 + 14,000 = 17,801.",
+            "options": [
+              "17,701",
+              "17,801",
+              "17,081",
+              "18,801"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-3-4",
+            "question": "The product of 7 × 73 is .....",
+            "explanation": "7 × 3 = 21, 7 × 70 = 490, 21 + 490 = 511.",
+            "options": [
+              "491",
+              "501",
+              "511",
+              "773"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-3-5",
+            "question": "The product of 6 × 6,421 is .....",
+            "explanation": "6 × 6,421 = 38,526.",
+            "options": [
+              "36,426",
+              "38,526",
+              "37,526",
+              "38,256"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-3-6",
+            "question": "What is the tens digit in the product of 65 × 8?",
+            "explanation": "65 × 8 = 520, and the tens digit is 2.",
+            "options": [
+              "0",
+              "5",
+              "8",
+              "2"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-3-7",
+            "question": "What is the missing digit in 1,078 × 4 = 4,_12?",
+            "explanation": "1,078 × 4 = 4,312.",
+            "options": [
+              "0",
+              "1",
+              "3",
+              "4"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-3-8",
+            "question": "Estimating 862 × 5 using the first digit from the left gives .....",
+            "explanation": "862 rounds to 800, and 800 × 5 = 4,000.",
+            "options": [
+              "4,000",
+              "400",
+              "805",
+              "4,500"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-3-9",
+            "question": "Which problem has the product 1,458?",
+            "explanation": "162 × 9 = 1,458.",
+            "options": [
+              "192 × 4",
+              "162 × 9",
+              "212 × 4",
+              "534 × 2"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-3-10",
+            "question": "Sara found 472 × 3 and wrote 9,300, which is wrong. The correct product is .....",
+            "explanation": "3 × 2 = 6, 3 × 70 = 210, 3 × 400 = 1,200, 6 + 210 + 1,200 = 1,416.",
+            "options": [
+              "1,426",
+              "1,436",
+              "1,316",
+              "1,416"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lessons 3 & 4 (Partial Products and the Standard Algorithm)",
+        "description": "10 questions in the style of the El Moasser governorate exam questions for Lessons 3 and 4.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-3-1",
+            "number": 1,
+            "governorate": "Cairo 2026",
+            "question": "532 × 3 = .....",
+            "points": 1,
+            "explanation": "3 × 2 = 6, 3 × 30 = 90, 3 × 500 = 1,500, total 1,596.",
+            "options": [
+              "1,566",
+              "1,596",
+              "1,696",
+              "1,506"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-3-2",
+            "number": 2,
+            "governorate": "Sohag 2025",
+            "question": "541 × 7 = .....",
+            "points": 1,
+            "explanation": "7 × 1 = 7, 7 × 40 = 280, 7 × 500 = 3,500, total 3,787.",
+            "options": [
+              "3,787",
+              "3,687",
+              "3,887",
+              "3,781"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-3-3",
+            "number": 3,
+            "governorate": "Sharqia 2026",
+            "question": "2,541 × 3 = .....",
+            "points": 1,
+            "explanation": "3 + 120 + 1,500 + 6,000 = 7,623.",
+            "options": [
+              "7,523",
+              "7,632",
+              "7,623",
+              "6,623"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-3-4",
+            "number": 4,
+            "governorate": "Fayoum 2026",
+            "question": "63 × 4 = .....",
+            "points": 1,
+            "explanation": "4 × 3 = 12 and 4 × 60 = 240, 12 + 240 = 252.",
+            "options": [
+              "252",
+              "242",
+              "262",
+              "232"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-3-5",
+            "number": 5,
+            "governorate": "Minya 2025",
+            "question": "72 × 5 = .....",
+            "points": 1,
+            "explanation": "5 × 2 = 10 and 5 × 70 = 350, 10 + 350 = 360.",
+            "options": [
+              "350",
+              "370",
+              "360",
+              "310"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-3-6",
+            "number": 6,
+            "governorate": "Menoufia 2026",
+            "question": "127 × 5 = .....",
+            "points": 1,
+            "explanation": "5 × 7 = 35, 5 × 20 = 100 and 5 × 100 = 500, total 635.",
+            "options": [
+              "625",
+              "635",
+              "645",
+              "735"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-3-7",
+            "number": 7,
+            "governorate": "Alexandria 2026",
+            "question": "Huda bought 63 pens at 8 pounds each. The total she paid = ..... pounds",
+            "points": 1,
+            "explanation": "63 × 8 = 24 + 480 = 504.",
+            "options": [
+              "494",
+              "514",
+              "484",
+              "504"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-3-8",
+            "number": 8,
+            "governorate": "Cairo 2026",
+            "question": "A box has a mass of 124 kg, so the mass of 5 boxes of the same mass is ..... kg",
+            "points": 1,
+            "explanation": "124 × 5 = 20 + 100 + 500 = 620.",
+            "options": [
+              "600",
+              "620",
+              "630",
+              "520"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-3-9",
+            "number": 9,
+            "governorate": "Kafr El-Sheikh 2026",
+            "question": "Aya sold 6 paintings at 279 pounds each. The price of the paintings she sold = ..... pounds",
+            "points": 1,
+            "explanation": "6 × 279 = 54 + 420 + 1,200 = 1,674.",
+            "options": [
+              "1,674",
+              "1,664",
+              "1,774",
+              "1,574"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-3-10",
+            "number": 10,
+            "governorate": "Gharbia 2025",
+            "question": "An estimate of 9 × 49 is .....",
+            "points": 1,
+            "explanation": "49 rounds to 50, and 9 × 50 = 450.",
+            "options": [
+              "360",
+              "450",
+              "540",
+              "500"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l5",
+      "number": "Lesson 5",
+      "title": "Multiplying by Multiples of 10",
+      "subtitle": "Multiplying multiples of 10, and a 2-digit number by a multiple of 10 using the area model and the standard algorithm",
+      "concept": "Unit 7 - Concept 1: Multiplying by a 1-digit or 2-digit Number",
+      "parts": [
+        {
+          "id": "part-u7-5-1",
+          "title": "Part 1: Multiplying Multiples of 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">To multiply two multiples of 10, such as 30 × 50, follow two steps.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Steps</h4><div class=\"text-sm text-indigo-800\"><p>1) Multiply the numbers without the zeros: 3 × 5 = 15.</p><p>2) Write two zeros (00) after the product: 30 × 50 = <b>1,500</b>.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-emerald-800\"><p>20 × 50 = 1,000 because 2 × 5 = 10, then add 00.</p><p>70 × 80 = 5,600 because 7 × 8 = 56, then add 00.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>The product has all the zeros from both numbers. It can have one more zero when the product of the digits ends in zero (like 2 × 5 = 10).</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 226)",
+            "problem": "Find 30 × 50.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Multiply 3 × 5 = 15."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Write 00 after the product: 1,500."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-5-1",
+              "question": "70 × 80 = .....",
+              "options": [
+                "150",
+                "560",
+                "5,600",
+                "7,080"
+              ],
+              "correctIndex": 2,
+              "explanation": "7 × 8 = 56, then add 00 to get 5,600."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-5-2",
+          "title": "Part 2: The Area Model for a 2-digit Number Times a Multiple of 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We can find 40 × 34 with a rectangle area model by breaking 34 into 30 + 4.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Example: 40 × 34</h4><div class=\"text-sm text-indigo-800\"><p>40 × 30 = 1,200, 40 × 4 = 160</p><p>1,200 + 160 = <b>1,360</b></p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example: 20 × 50 and 23 × 60</h4><div class=\"text-sm text-sky-800\"><p>20 × 50 = 1,000.</p><p>23 × 60 = (60 × 20) + (60 × 3) = 1,200 + 180 = <b>1,380</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 226)",
+            "problem": "Find 40 × 34 using a rectangle area model.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Break 34 into 30 + 4."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "40 × 30 = 1,200 and 40 × 4 = 160."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "1,200 + 160 = 1,360."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-5-2",
+              "question": "In the area model for 40 × 34, the product 40 × 30 is .....",
+              "options": [
+                "120",
+                "1,200",
+                "160",
+                "1,360"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 × 3 = 12, then add 00 to get 1,200."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-5-3",
+          "title": "Part 3: The Standard Algorithm and Estimating",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">In the standard algorithm, multiply 34 × 4 first, then write a 0 in the ones place of the answer because we are multiplying by 40.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">    1\n    3 4\n×   4 0\n-------\n  1 3 6 0</pre></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Steps</h4><div class=\"text-sm text-indigo-800\"><p>1) 34 × 4 = 136.</p><p>2) Write 0 after 136 to get <b>1,360</b>.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">Estimating the product</h4><div class=\"text-sm text-violet-800\"><p>To estimate 40 × 34, round 34 to 30: the estimate is 30 × 40 = 1,200. The actual product, 1,360, is close to it.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 226)",
+            "problem": "Find 23 × 60 using the standard algorithm.",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Multiply 23 × 6 = 138."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Write 0 after 138."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "So 23 × 60 = 1,380."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-5-3",
+              "question": "Estimating 29 × 90 by rounding 29 to the nearest 10 gives .....",
+              "options": [
+                "2,610",
+                "2,700",
+                "270",
+                "1,800"
+              ],
+              "correctIndex": 1,
+              "explanation": "29 rounds to 30, and 30 × 90 = 2,700."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 5 (Multiplying by Multiples of 10)",
+        "questions": [
+          {
+            "id": "fp-u7-5-1",
+            "question": "20 × 30 = .....",
+            "explanation": "2 × 3 = 6, then add 00.",
+            "options": [
+              "600",
+              "60",
+              "6,000",
+              "50"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-2",
+            "question": "70 × 80 = .....",
+            "explanation": "7 × 8 = 56, then add 00.",
+            "options": [
+              "5,600",
+              "560",
+              "7,080",
+              "150"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-3",
+            "question": "49 × 20 = .....",
+            "explanation": "49 × 2 = 98, then add 0 to get 980.",
+            "options": [
+              "880",
+              "69",
+              "980",
+              "67"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-5-4",
+            "question": "From the area model shown: 40 × 34 = .....",
+            "explanation": "1,200 + 160 = 1,360.",
+            "options": [
+              "1,200",
+              "1,260",
+              "1,360",
+              "160"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-5-5",
+            "question": "23 × 60 = .....",
+            "explanation": "23 × 6 = 138, then add 0.",
+            "options": [
+              "1,280",
+              "1,380",
+              "1,180",
+              "138"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-5-6",
+            "question": "Compare: 50 × 40 ..... 20 × 100",
+            "explanation": "50 × 40 = 2,000 and 20 × 100 = 2,000.",
+            "options": [
+              "=",
+              ">",
+              "<",
+              "Not enough information"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-7",
+            "question": "..... × 60 = 3,600",
+            "explanation": "3,600 ÷ 60 = 60.",
+            "options": [
+              "600",
+              "6",
+              "60",
+              "3"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-5-8",
+            "question": "Compare: 60 × 30 ..... 45 × 20",
+            "explanation": "60 × 30 = 1,800 and 45 × 20 = 900.",
+            "options": [
+              "<",
+              ">",
+              "=",
+              "Not enough information"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-5-9",
+            "question": "25 × 40 = .....",
+            "explanation": "25 × 4 = 100, then add 0.",
+            "options": [
+              "1,000",
+              "10,000",
+              "100",
+              "65"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-10",
+            "question": "Which product is the smallest?",
+            "explanation": "14 × 20 = 280, the smallest.",
+            "options": [
+              "80 × 40",
+              "70 × 40",
+              "14 × 40",
+              "14 × 20"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lesson 5 (Multiplying by Multiples of 10)",
+        "description": "10 questions in the style of the El Moasser governorate exam questions for Lesson 5.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-5-1",
+            "number": 1,
+            "governorate": "Fayoum 2026",
+            "question": "If 120 = k × 12, then k = .....",
+            "points": 1,
+            "explanation": "120 ÷ 12 = 10.",
+            "options": [
+              "5",
+              "10",
+              "30",
+              "100"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-5-2",
+            "number": 2,
+            "governorate": "Qalyubia 2026",
+            "question": "35 × 20 = .....",
+            "points": 1,
+            "explanation": "35 × 2 = 70, then add 0 to get 700.",
+            "options": [
+              "70",
+              "600",
+              "700",
+              "702"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-5-3",
+            "number": 3,
+            "governorate": "Kafr El-Sheikh 2024",
+            "question": "The model shown is for 20 × 29. The missing number is .....",
+            "points": 1,
+            "explanation": "20 × 9 = 180.",
+            "options": [
+              "9",
+              "180",
+              "20",
+              "580"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-5-4",
+            "number": 4,
+            "governorate": "Sharqia 2026",
+            "question": "The product of 50 × 70 is .....",
+            "points": 1,
+            "explanation": "5 × 7 = 35, then add 00.",
+            "options": [
+              "3,500",
+              "35",
+              "75",
+              "4,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-5",
+            "number": 5,
+            "governorate": "Fayoum 2024",
+            "question": "An estimate of 10 × 15 is .....",
+            "points": 1,
+            "explanation": "15 rounds to 20, and 10 × 20 = 200.",
+            "options": [
+              "200",
+              "400",
+              "500",
+              "505"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-6",
+            "number": 6,
+            "governorate": "Giza 2025",
+            "question": "2,400 = 24 × .....",
+            "points": 1,
+            "explanation": "24 × 100 = 2,400.",
+            "options": [
+              "1",
+              "10",
+              "100",
+              "1,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-5-7",
+            "number": 7,
+            "governorate": "Fayoum 2024",
+            "question": "The product of 70 × 73 is closest to .....",
+            "points": 1,
+            "explanation": "70 × 70 = 4,900, which is closest to 5,000.",
+            "options": [
+              "5,000",
+              "4,000",
+              "5,500",
+              "6,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-8",
+            "number": 8,
+            "governorate": "Menoufia 2026",
+            "question": "Hani bought 10 kg of bananas at 30 pounds per kilogram. The amount Hani paid = ..... pounds",
+            "points": 1,
+            "explanation": "10 × 30 = 300.",
+            "options": [
+              "30",
+              "300",
+              "40",
+              "3,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-5-9",
+            "number": 9,
+            "governorate": "Suez 2026",
+            "question": "A school has 30 classes with 40 students in each class. The number of students in the school = .....",
+            "points": 1,
+            "explanation": "3 × 4 = 12, then add 00 to get 1,200.",
+            "options": [
+              "1,200",
+              "120",
+              "70",
+              "12,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-10",
+            "number": 10,
+            "governorate": "Beni Suef 2026",
+            "question": "32 people travel by train and one ticket costs 50 pounds. The cost of the tickets for the travelers = ..... pounds",
+            "points": 1,
+            "explanation": "32 × 5 = 160, then add 0 to get 1,600.",
+            "options": [
+              "160",
+              "82",
+              "16,000",
+              "1,600"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l6",
+      "number": "Lesson 6",
+      "title": "Exploring Remainders",
+      "subtitle": "Dividend, divisor, quotient and remainder",
+      "concept": "Unit 7 - Concept 2: Division by a 1-digit Number",
+      "parts": [
+        {
+          "id": "part-u7-6-1",
+          "title": "Part 1: The Parts of a Division",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Division means sharing an amount into equal groups. The result is called the <b>quotient</b>. The amount left over that cannot be shared is called the <b>remainder</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example: 9 ÷ 4</h4><div class=\"text-sm text-sky-800\"><p>Share 9 marbles equally among 4 students: each gets 2 marbles and 1 marble is left.</p><p>9 ÷ 4 = 2 (remainder 1)</p></div></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Names of the numbers</h4><div class=\"text-sm text-indigo-800\"><p>9 = dividend, 4 = divisor, 2 = quotient, 1 = remainder.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Remember</h4><div class=\"text-sm text-amber-800\"><p>8 ÷ 4 = 2 with remainder 0, so nothing is left.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 232)",
+            "problem": "Find the quotient and the remainder: 10 ÷ 2",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Share 10 marbles equally into 2 groups: 5 marbles each."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "No marbles are left, so 10 ÷ 2 = 5 (remainder 0)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-6-1",
+              "question": "In 9 ÷ 4 = 2 (remainder 1), the number 4 is the .....",
+              "options": [
+                "dividend",
+                "divisor",
+                "quotient",
+                "remainder"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 is the number we divide by."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-6-2",
+          "title": "Part 2: Finding the Quotient and the Remainder",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Look for the largest number that, multiplied by the divisor, gives a product less than or equal to the dividend. The difference is the remainder.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Example: 22 ÷ 5</h4><div class=\"text-sm text-indigo-800\"><p>5 × 4 = 20 (the closest product that is not more than 22).</p><p>22 = (5 × 4) + 2</p><p>So 22 ÷ 5 = 4 (remainder 2).</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">Check</h4><div class=\"text-sm text-emerald-800\"><p>quotient × divisor + remainder = dividend: (4 × 5) + 2 = 22.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 232)",
+            "problem": "Find the quotient and the remainder: 22 ÷ 5",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Find a number that, multiplied by 5, gives 22 or less: 5 × 4 = 20."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Remainder = 22 - 20 = 2."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "So 22 ÷ 5 = 4 (remainder 2)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-6-2",
+              "question": "33 ÷ 4 = .....",
+              "options": [
+                "8 remainder 1",
+                "8 remainder 2",
+                "8 remainder 3",
+                "7 remainder 5"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 × 8 = 32 and 33 - 32 = 1."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-6-3",
+          "title": "Part 3: The Remainder Is Less Than the Divisor",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">In every division problem, the remainder is always <b>less than</b> the divisor. If the remainder is equal to or greater than the divisor, more can still be shared.</p><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">Common mistake</h4><div class=\"text-sm text-rose-800\"><p>Marwan said 33 ÷ 4 = 7 (remainder 5). This is wrong because 5 is greater than 4. The correct answer is 33 ÷ 4 = 8 (remainder 1).</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">In word problems</h4><div class=\"text-sm text-sky-800\"><p>38 oranges on 5 plates equally: 38 ÷ 5 = 7 (remainder 3), so 3 oranges are left.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 233)",
+            "problem": "38 oranges are shared equally on 5 plates. How many oranges are left?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "5 × 7 = 35, the closest product not more than 38."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Remainder = 38 - 35 = 3."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "So 3 oranges are left."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-6-3",
+              "question": "Which of the following cannot be a remainder when dividing by 6?",
+              "options": [
+                "0",
+                "3",
+                "5",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "The remainder must be less than 6."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 6 (Remainders)",
+        "questions": [
+          {
+            "id": "fp-u7-6-1",
+            "question": "If 45 ÷ 9 = 5, the dividend is .....",
+            "explanation": "The dividend is the number being divided: 45.",
+            "options": [
+              "45",
+              "9",
+              "5",
+              "0"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-6-2",
+            "question": "If 40 ÷ 8 = 5, the number 5 is the .....",
+            "explanation": "5 is the result of the division, the quotient.",
+            "options": [
+              "dividend",
+              "divisor",
+              "quotient",
+              "remainder"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-6-3",
+            "question": "If 20 ÷ 6 = 3 (remainder 2), the divisor is .....",
+            "explanation": "The divisor is 6.",
+            "options": [
+              "2",
+              "6",
+              "3",
+              "20"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-6-4",
+            "question": "24 ÷ 3 = .....",
+            "explanation": "3 × 8 = 24.",
+            "options": [
+              "8",
+              "9",
+              "7",
+              "6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-6-5",
+            "question": "33 ÷ 4 = .....",
+            "explanation": "4 × 8 = 32 and the remainder is 1.",
+            "options": [
+              "8 remainder 2",
+              "8 remainder 1",
+              "8 remainder 3",
+              "8"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-6-6",
+            "question": "The remainder of 71 ÷ 7 is .....",
+            "explanation": "7 × 10 = 70 and the remainder is 1.",
+            "options": [
+              "10",
+              "7",
+              "1",
+              "0"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-6-7",
+            "question": "38 oranges are shared equally on 5 plates. How many oranges are left?",
+            "explanation": "38 ÷ 5 = 7 with remainder 3.",
+            "options": [
+              "7",
+              "5",
+              "4",
+              "3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-6-8",
+            "question": "The remainder of 42 ÷ 8 is .....",
+            "explanation": "8 × 5 = 40 and the remainder is 2.",
+            "options": [
+              "2",
+              "5",
+              "0",
+              "6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-6-9",
+            "question": "The remainder of 35 ÷ 6 is .....",
+            "explanation": "6 × 5 = 30 and the remainder is 5.",
+            "options": [
+              "6",
+              "5",
+              "0",
+              "1"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-6-10",
+            "question": "Yahia shared 21 juice bottles equally on 3 tables. The number of bottles on each table = .....",
+            "explanation": "21 ÷ 3 = 7.",
+            "options": [
+              "6",
+              "8",
+              "7",
+              "18"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lesson 6 (Remainders)",
+        "description": "10 questions from the El Moasser Lesson 6 practice.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-6-1",
+            "number": 1,
+            "governorate": "El Moasser p. 233",
+            "question": "37 ÷ 5 = .....",
+            "points": 1,
+            "explanation": "5 × 7 = 35 and the remainder is 2.",
+            "options": [
+              "7 remainder 2",
+              "7 remainder 3",
+              "8 remainder 2",
+              "6 remainder 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-6-2",
+            "number": 2,
+            "governorate": "El Moasser p. 233",
+            "question": "42 ÷ 4 = .....",
+            "points": 1,
+            "explanation": "4 × 10 = 40 and the remainder is 2.",
+            "options": [
+              "10 remainder 1",
+              "10 remainder 2",
+              "11 remainder 2",
+              "9 remainder 2"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-6-3",
+            "number": 3,
+            "governorate": "El Moasser p. 233",
+            "question": "26 ÷ 6 = .....",
+            "points": 1,
+            "explanation": "6 × 4 = 24 and the remainder is 2.",
+            "options": [
+              "4 remainder 1",
+              "5 remainder 2",
+              "4 remainder 2",
+              "3 remainder 2"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-6-4",
+            "number": 4,
+            "governorate": "El Moasser p. 234",
+            "question": "93 ÷ 9 = .....",
+            "points": 1,
+            "explanation": "9 × 10 = 90 and the remainder is 3.",
+            "options": [
+              "10 remainder 2",
+              "9 remainder 3",
+              "11 remainder 3",
+              "10 remainder 3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-6-5",
+            "number": 5,
+            "governorate": "El Moasser p. 234",
+            "question": "47 ÷ 5 = .....",
+            "points": 1,
+            "explanation": "5 × 9 = 45 and the remainder is 2.",
+            "options": [
+              "9 remainder 2",
+              "9 remainder 3",
+              "8 remainder 2",
+              "10 remainder 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-6-6",
+            "number": 6,
+            "governorate": "El Moasser p. 234",
+            "question": "50 ÷ 6 = .....",
+            "points": 1,
+            "explanation": "6 × 8 = 48 and the remainder is 2.",
+            "options": [
+              "8 remainder 3",
+              "8 remainder 2",
+              "9 remainder 2",
+              "7 remainder 2"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-6-7",
+            "number": 7,
+            "governorate": "El Moasser p. 234",
+            "question": "A box has 56 biscuits to be shared equally among 7 students. Each student gets ..... biscuits",
+            "points": 1,
+            "explanation": "56 ÷ 7 = 8.",
+            "options": [
+              "7",
+              "9",
+              "8",
+              "49"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-6-8",
+            "number": 8,
+            "governorate": "El Moasser p. 234",
+            "question": "A teacher wants to share 37 pencils equally among 9 students. Each student gets ..... pencils",
+            "points": 1,
+            "explanation": "9 × 4 = 36, and 1 pencil is left with the teacher.",
+            "options": [
+              "4",
+              "3",
+              "5",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-6-9",
+            "number": 9,
+            "governorate": "El Moasser p. 234",
+            "question": "A swimming team will travel by bus. Each bus holds 40 students and 60 students will come. The number of buses needed = .....",
+            "points": 1,
+            "explanation": "60 ÷ 40 = 1 with remainder 20, so we need one more bus. That makes 2.",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "20"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-6-10",
+            "number": 10,
+            "governorate": "El Moasser p. 234",
+            "question": "Marwan says 33 ÷ 4 = 7 (remainder 5). The correct answer is .....",
+            "points": 1,
+            "explanation": "The remainder 5 is greater than 4. The correct answer is 8 remainder 1.",
+            "options": [
+              "7 remainder 5",
+              "8 remainder 2",
+              "9 remainder 0",
+              "8 remainder 1"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l7",
+      "number": "Lesson 7",
+      "title": "Patterns in Division",
+      "subtitle": "Dividing multiples of 10, 100 and 1,000 by a 1-digit number using basic facts",
+      "concept": "Unit 7 - Concept 2: Division by a 1-digit Number",
+      "parts": [
+        {
+          "id": "part-u7-7-1",
+          "title": "Part 1: The Pattern for Multiples of 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use basic facts and patterns to divide multiples of 10, 100 and 1,000 by a 1-digit number.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">The pattern</h4><div class=\"text-sm text-indigo-800\"><p>8 ÷ 4 = 2</p><p>80 ÷ 4 = 20</p><p>800 ÷ 4 = 200</p><p>8,000 ÷ 4 = 2,000</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice</h4><div class=\"text-sm text-amber-800\"><p>Each time the dividend gets one more zero, the quotient gets one more zero.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 235)",
+            "problem": "Find 8,000 ÷ 4",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Related fact: 8 ÷ 4 = 2."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "8,000 has 3 zeros, so write 3 zeros after 2."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "8,000 ÷ 4 = 2,000."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-7-1",
+              "question": "4,800 ÷ 6 = .....",
+              "options": [
+                "80",
+                "800",
+                "8,000",
+                "8"
+              ],
+              "correctIndex": 1,
+              "explanation": "48 ÷ 6 = 8, then add 00."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-7-2",
+          "title": "Part 2: Using a Related Fact",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Find a simple division fact that goes with the problem, then add the zeros.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>240 ÷ 6: related fact 24 ÷ 6 = 4, so 240 ÷ 6 = <b>40</b>.</p><p>4,900 ÷ 7: related fact 49 ÷ 7 = 7, so 4,900 ÷ 7 = <b>700</b>.</p><p>30,000 ÷ 6: related fact 30 ÷ 6 = 5, so 30,000 ÷ 6 = <b>5,000</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 235)",
+            "problem": "Find 30,000 ÷ 6",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Related fact: 30 ÷ 6 = 5."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "30,000 = 30 × 1,000, so write 000 after 5."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "30,000 ÷ 6 = 5,000."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-7-2",
+              "question": "4,900 ÷ 7 = .....",
+              "options": [
+                "700",
+                "70",
+                "7,000",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "49 ÷ 7 = 7, then add 00."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-7-3",
+          "title": "Part 3: Finding the Missing Number",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use the same patterns to find a missing dividend or divisor.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-indigo-800\"><p>80 ÷ 2 = ..... : 8 ÷ 2 = 4 so the answer is 40.</p><p>200 ÷ ..... = 40 : 20 ÷ 5 = 4 so the missing number is 5.</p><p>..... ÷ 3 = 6,000 : 18 ÷ 3 = 6 so the missing number is 18,000.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 235)",
+            "problem": "Complete: ..... ÷ 3 = 6,000",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Related fact: 18 ÷ 3 = 6."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "The quotient 6,000 has 3 zeros, so write 3 zeros after 18."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "The missing number is 18,000."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-7-3",
+              "question": "..... ÷ 5 = 30",
+              "options": [
+                "35",
+                "6",
+                "150",
+                "1,500"
+              ],
+              "correctIndex": 2,
+              "explanation": "5 × 30 = 150."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 7 (Patterns in Division)",
+        "questions": [
+          {
+            "id": "fp-u7-7-1",
+            "question": "480 ÷ 6 = .....",
+            "explanation": "48 ÷ 6 = 8, then add 0.",
+            "options": [
+              "80",
+              "8",
+              "800",
+              "70"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-7-2",
+            "question": "4,800 ÷ 6 = .....",
+            "explanation": "48 ÷ 6 = 8, then add 00.",
+            "options": [
+              "80",
+              "800",
+              "8,000",
+              "700"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-7-3",
+            "question": "48,000 ÷ 6 = .....",
+            "explanation": "48 ÷ 6 = 8, then add 000.",
+            "options": [
+              "800",
+              "80,000",
+              "8,000",
+              "7,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-7-4",
+            "question": "5,600 ÷ 8 = .....",
+            "explanation": "56 ÷ 8 = 7, then add 00.",
+            "options": [
+              "700",
+              "70",
+              "7,000",
+              "800"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-7-5",
+            "question": "6,600 ÷ 6 = .....",
+            "explanation": "66 ÷ 6 = 11, then add 00.",
+            "options": [
+              "110",
+              "1,000",
+              "11,000",
+              "1,100"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-7-6",
+            "question": "81,000 ÷ 9 = .....",
+            "explanation": "81 ÷ 9 = 9, then add 000.",
+            "options": [
+              "900",
+              "9,000",
+              "90,000",
+              "8,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-7-7",
+            "question": "200 ÷ ..... = 40",
+            "explanation": "200 ÷ 40 = 5.",
+            "options": [
+              "4",
+              "50",
+              "5",
+              "10"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-7-8",
+            "question": "..... ÷ 5 = 30",
+            "explanation": "5 × 30 = 150.",
+            "options": [
+              "150",
+              "35",
+              "6",
+              "1,500"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-7-9",
+            "question": "21,000 ÷ ..... = 3,000",
+            "explanation": "21 ÷ 3 = 7.",
+            "options": [
+              "70",
+              "7",
+              "3",
+              "8"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-7-10",
+            "question": "Khaled saved 100 pounds to buy a toy. If he saves 5 pounds each day, how many days does he save?",
+            "explanation": "100 ÷ 5 = 20.",
+            "options": [
+              "5",
+              "50",
+              "15",
+              "20"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lesson 7 (Patterns in Division)",
+        "description": "10 questions from the El Moasser Lesson 7 practice.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-7-1",
+            "number": 1,
+            "governorate": "El Moasser p. 236",
+            "question": "420 ÷ 7 = .....",
+            "points": 1,
+            "explanation": "42 ÷ 7 = 6, then add 0.",
+            "options": [
+              "60",
+              "6",
+              "600",
+              "70"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-7-2",
+            "number": 2,
+            "governorate": "El Moasser p. 236",
+            "question": "180 ÷ 2 = .....",
+            "points": 1,
+            "explanation": "18 ÷ 2 = 9, then add 0.",
+            "options": [
+              "9",
+              "90",
+              "900",
+              "80"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-7-3",
+            "number": 3,
+            "governorate": "El Moasser p. 236",
+            "question": "6,400 ÷ 8 = .....",
+            "points": 1,
+            "explanation": "64 ÷ 8 = 8, then add 00.",
+            "options": [
+              "80",
+              "8,000",
+              "800",
+              "700"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-7-4",
+            "number": 4,
+            "governorate": "El Moasser p. 236",
+            "question": "300 ÷ 6 = .....",
+            "points": 1,
+            "explanation": "30 ÷ 6 = 5, then add 0.",
+            "options": [
+              "5",
+              "500",
+              "60",
+              "50"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-7-5",
+            "number": 5,
+            "governorate": "El Moasser p. 236",
+            "question": "1,200 ÷ 2 = .....",
+            "points": 1,
+            "explanation": "12 ÷ 2 = 6, then add 00.",
+            "options": [
+              "600",
+              "60",
+              "6,000",
+              "1,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-7-6",
+            "number": 6,
+            "governorate": "El Moasser p. 236",
+            "question": "4,500 ÷ 5 = .....",
+            "points": 1,
+            "explanation": "45 ÷ 5 = 9, then add 00.",
+            "options": [
+              "90",
+              "900",
+              "9,000",
+              "800"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-7-7",
+            "number": 7,
+            "governorate": "El Moasser p. 236",
+            "question": "45,000 ÷ 9 = .....",
+            "points": 1,
+            "explanation": "45 ÷ 9 = 5, then add 000.",
+            "options": [
+              "500",
+              "50,000",
+              "5,000",
+              "4,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-7-8",
+            "number": 8,
+            "governorate": "El Moasser p. 236",
+            "question": "3,200 ÷ 4 = .....",
+            "points": 1,
+            "explanation": "32 ÷ 4 = 8, then add 00.",
+            "options": [
+              "800",
+              "80",
+              "8,000",
+              "700"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-7-9",
+            "number": 9,
+            "governorate": "El Moasser p. 236",
+            "question": "42,000 ÷ 7 = .....",
+            "points": 1,
+            "explanation": "42 ÷ 7 = 6, then add 000.",
+            "options": [
+              "600",
+              "6,000",
+              "60,000",
+              "7,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-7-10",
+            "number": 10,
+            "governorate": "El Moasser p. 236",
+            "question": "Malek wants to make decoration necklaces and bought 3,600 beads. If one necklace needs 60 beads, how many necklaces can he make?",
+            "points": 1,
+            "explanation": "3,600 ÷ 60 = 60.",
+            "options": [
+              "6",
+              "600",
+              "30",
+              "60"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l8-9",
+      "number": "Lessons 8 and 9",
+      "title": "Division with Area Models and Partial Quotients",
+      "subtitle": "Dividing by a 1-digit number using an area model and the partial quotients method",
+      "concept": "Unit 7 - Concept 2: Division by a 1-digit Number",
+      "parts": [
+        {
+          "id": "part-u7-8-1",
+          "title": "Part 1: The Area Model for Division",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">In division we know the area of the rectangle (the dividend) and one side (the divisor). We look for the other side (the quotient). We split the quotient into easy parts such as multiples of 10 and 100.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">The steps</h4><div class=\"text-sm text-indigo-800\"><p>1) Draw a rectangle whose side is the divisor.</p><p>2) Choose the biggest easy product that does not go over the dividend.</p><p>3) Subtract, and repeat with what is left.</p><p>4) Add the parts of the quotient. What is left is the remainder.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice</h4><div class=\"text-sm text-amber-800\"><p>Dividend = (divisor × quotient) + remainder.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 237)",
+            "problem": "Find 362 ÷ 3 using an area model",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "3 × 100 = 300. Subtract: 362 - 300 = 62."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "3 × 20 = 60. Subtract: 62 - 60 = 2."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Add: 100 + 20 = 120, and the remainder is 2. So 362 ÷ 3 = 120 R 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-8-1",
+              "question": "84 ÷ 2 = .....",
+              "options": [
+                "4",
+                "24",
+                "42",
+                "82"
+              ],
+              "correctIndex": 2,
+              "explanation": "2 × 40 = 80 and 2 × 2 = 4, so 40 + 2 = 42."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-8-2",
+          "title": "Part 2: Area Model with a Remainder",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We use the same method when the dividend has more places. Sometimes a remainder is left over at the end.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Example</h4><div class=\"text-sm text-sky-800\"><p>638 ÷ 6: 6 × 100 = 600 leaves 38, then 6 × 5 = 30 leaves 8, then 6 × 1 = 6 leaves 2.</p><p>100 + 5 + 1 = 106 R <b>2</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 237)",
+            "problem": "Find 638 ÷ 6",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "6 × 100 = 600. Subtract: 638 - 600 = 38."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "6 × 5 = 30. Subtract: 38 - 30 = 8. Then 6 × 1 = 6. Subtract: 8 - 6 = 2."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "100 + 5 + 1 = 106, and the remainder is 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-8-2",
+              "question": "92 ÷ 6 = .....",
+              "options": [
+                "15 R 3",
+                "15 R 2",
+                "16 R 2",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "6 × 15 = 90, and the remainder is 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-8-3",
+          "title": "Part 3: The Partial Quotients Method",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We write the problem in a column: subtract multiples of the divisor step by step, record each partial quotient at the side, then add them up.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">847 ÷ 4\n- 800   (4 × 200)\n  ---\n   47\n-  40   (4 × 10)\n  ---\n    7\n-   4   (4 × 1)\n  ---\n    3   remainder\n200 + 10 + 1 = 211</pre></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Notice</h4><div class=\"text-sm text-amber-800\"><p>The quotient is 211 and the remainder is 3.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 239)",
+            "problem": "Find 639 ÷ 3",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "3 × 200 = 600. 639 - 600 = 39."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "3 × 10 = 30. 39 - 30 = 9. Then 3 × 3 = 9. 9 - 9 = 0."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "200 + 10 + 3 = 213 with no remainder."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-8-3",
+              "question": "48 ÷ 2 = .....",
+              "options": [
+                "14",
+                "42",
+                "26",
+                "24"
+              ],
+              "correctIndex": 3,
+              "explanation": "2 × 20 = 40 and 2 × 4 = 8, so 20 + 4 = 24."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lessons 8 and 9 (Area Models and Partial Quotients)",
+        "questions": [
+          {
+            "id": "fp-u7-8-1",
+            "question": "The area model shows 69 ÷ 5. What are the quotient and the remainder?",
+            "explanation": "5 × 13 = 65, and the remainder is 69 - 65 = 4.",
+            "options": [
+              "13 R 4",
+              "13 R 3",
+              "14 R 4",
+              "13"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-8-2",
+            "question": "The area model shows 492 ÷ 4. What are the quotient and the remainder?",
+            "explanation": "4 × 123 = 492, so 492 ÷ 4 = 123.",
+            "options": [
+              "133",
+              "123",
+              "122",
+              "1,230"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-8-3",
+            "question": "The area model shows 520 ÷ 3. What are the quotient and the remainder?",
+            "explanation": "3 × 173 = 519, and the remainder is 520 - 519 = 1.",
+            "options": [
+              "173 R 2",
+              "174 R 1",
+              "173 R 1",
+              "173"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-8-4",
+            "question": "The area model shows 207 ÷ 4. What are the quotient and the remainder?",
+            "explanation": "4 × 51 = 204, and the remainder is 207 - 204 = 3.",
+            "options": [
+              "51 R 2",
+              "52 R 3",
+              "51",
+              "51 R 3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-8-5",
+            "question": "3,542 ÷ 7 = .....",
+            "explanation": "7 × 506 = 3,542, so 3,542 ÷ 7 = 506.",
+            "options": [
+              "506",
+              "516",
+              "505",
+              "5,060"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-8-6",
+            "question": "1,902 ÷ 9 = .....",
+            "explanation": "9 × 211 = 1,899, and the remainder is 1,902 - 1,899 = 3.",
+            "options": [
+              "211 R 4",
+              "211 R 3",
+              "212 R 3",
+              "211"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-8-7",
+            "question": "812 ÷ 4 = .....",
+            "explanation": "4 × 203 = 812, so 812 ÷ 4 = 203.",
+            "options": [
+              "213",
+              "202",
+              "203",
+              "2,030"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-8-8",
+            "question": "897 ÷ 4 = .....",
+            "explanation": "4 × 224 = 896, and the remainder is 897 - 896 = 1.",
+            "options": [
+              "224 R 2",
+              "225 R 1",
+              "224",
+              "224 R 1"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-8-9",
+            "question": "1,830 ÷ 6 = .....",
+            "explanation": "6 × 305 = 1,830, so 1,830 ÷ 6 = 305.",
+            "options": [
+              "305",
+              "315",
+              "304",
+              "3,050"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-8-10",
+            "question": "5,159 ÷ 9 = .....",
+            "explanation": "9 × 573 = 5,157, and the remainder is 5,159 - 5,157 = 2.",
+            "options": [
+              "573 R 3",
+              "573 R 2",
+              "574 R 2",
+              "573"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lessons 8 and 9 (Area Models and Partial Quotients)",
+        "description": "10 questions from the El Moasser practice for Lessons 8 and 9.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-8-1",
+            "number": 1,
+            "governorate": "El Moasser p. 240",
+            "question": "The area model shows division by 2. The partial products are 20 and 16 and the partial quotients are 10 and 8. What is the dividend?",
+            "points": 1,
+            "explanation": "The dividend = 20 + 16 = 36.",
+            "options": [
+              "36",
+              "28",
+              "26",
+              "18"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-8-2",
+            "number": 2,
+            "governorate": "El Moasser p. 240",
+            "question": "In the area model the divisor is 7, the partial quotients are 100, 10 and 7, and the partial products are 700, 70 and y. What is y?",
+            "points": 1,
+            "explanation": "y = 7 × 7 = 49.",
+            "options": [
+              "1",
+              "14",
+              "49",
+              "117"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-8-3",
+            "number": 3,
+            "governorate": "El Moasser p. 240",
+            "question": "255 ÷ 3 ..... 255 ÷ 5",
+            "points": 1,
+            "explanation": "255 ÷ 3 = 85 and 255 ÷ 5 = 51, and 85 is greater than 51.",
+            "options": [
+              "<",
+              "=",
+              "None of these",
+              ">"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-8-4",
+            "number": 4,
+            "governorate": "El Moasser p. 240",
+            "question": "If ■ is the number of pages Dina reads in 5 days, and she reads the same number each day, which shows the pages she reads in one day?",
+            "points": 1,
+            "explanation": "Divide the total by the 5 days.",
+            "options": [
+              "■ × 5",
+              "■ ÷ 5",
+              "■ + 5",
+              "5 ÷ ■"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-8-5",
+            "number": 5,
+            "governorate": "El Moasser p. 240",
+            "question": "The area model has divisor 6, partial quotients 50, 10 and 3, partial products 300, 60 and 18, and a remainder of 1. Which division problem does it show?",
+            "points": 1,
+            "explanation": "300 + 60 + 18 = 378, and with the remainder 1 the dividend is 379.",
+            "options": [
+              "379 ÷ 6",
+              "63 ÷ 6",
+              "368 ÷ 6",
+              "378 ÷ 6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-8-6",
+            "number": 6,
+            "governorate": "El Moasser p. 240",
+            "question": "There are 48 cups to pack in boxes for shipping. Each box holds 5 cups. How many boxes can be filled completely?",
+            "points": 1,
+            "explanation": "48 ÷ 5 = 9 R 3, so 9 boxes are full.",
+            "options": [
+              "10",
+              "9",
+              "8",
+              "3"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-8-7",
+            "number": 7,
+            "governorate": "El Moasser p. 240",
+            "question": "Rashida saved 545 pounds to buy a toy car, saving 5 pounds each day. How many days did she need to work?",
+            "points": 1,
+            "explanation": "545 ÷ 5 = 109.",
+            "options": [
+              "190",
+              "19",
+              "109",
+              "108"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-8-8",
+            "number": 8,
+            "governorate": "El Moasser p. 240",
+            "question": "A book has 92 stickers. Amir wants to share them equally among 4 friends. How many stickers does each friend get?",
+            "points": 1,
+            "explanation": "92 ÷ 4 = 23.",
+            "options": [
+              "32",
+              "13",
+              "24",
+              "23"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-8-9",
+            "number": 9,
+            "governorate": "El Moasser p. 240",
+            "question": "492 cars need parking at a stadium, which has 4 car parks that hold the same number of cars. How many cars go in each car park?",
+            "points": 1,
+            "explanation": "492 ÷ 4 = 123.",
+            "options": [
+              "123",
+              "132",
+              "103",
+              "113"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-8-10",
+            "number": 10,
+            "governorate": "El Moasser p. 238",
+            "question": "3,542 ÷ 7 = .....",
+            "points": 1,
+            "explanation": "7 × 506 = 3,542, so 3,542 ÷ 7 = 506.",
+            "options": [
+              "516",
+              "506",
+              "505",
+              "5,060"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l10-11",
+      "number": "Lessons 10 and 11",
+      "title": "The Division Algorithm, Estimating and Checking",
+      "subtitle": "Dividing by a 1-digit number with the standard algorithm, estimating the quotient and checking with multiplication",
+      "concept": "Unit 7 - Concept 2: Division by a 1-digit Number",
+      "parts": [
+        {
+          "id": "part-u7-10-1",
+          "title": "Part 1: The Standard Division Algorithm",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We divide place by place, starting with the greatest place value, and repeat four steps: divide, multiply, subtract, bring down the next digit.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">   216\n3)648\n  -6      6 ÷ 3 = 2\n   --\n   04\n   -3     3 ÷ 3 = 1\n   --\n    18\n   -18    18 ÷ 3 = 6\n   ---\n     0</pre></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">The steps</h4><div class=\"text-sm text-indigo-800\"><p>Divide, multiply, subtract, bring down, then repeat.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 241)",
+            "problem": "Find 648 ÷ 3",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "6 ÷ 3 = 2. Write 2 in the hundreds place. 2 × 3 = 6. 6 - 6 = 0."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Bring down 4: 4 ÷ 3 = 1. 1 × 3 = 3. 4 - 3 = 1."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "Bring down 8 to make 18: 18 ÷ 3 = 6. 6 × 3 = 18. 18 - 18 = 0. So 648 ÷ 3 = 216."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-10-1",
+              "question": "98 ÷ 2 = .....",
+              "options": [
+                "94",
+                "49",
+                "48",
+                "39"
+              ],
+              "correctIndex": 1,
+              "explanation": "9 ÷ 2 = 4 R 1, then 18 ÷ 2 = 9, so 49."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-10-2",
+          "title": "Part 2: Remainders and Zeros in the Quotient",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">If the number we have is too small to divide, we write a zero in the quotient. What is left at the end, always less than the divisor, is the remainder.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-sky-800\"><p>506 ÷ 4 = 126 R 2.</p><p>812 ÷ 4 = 203. The zero is in the tens place because 1 is less than 4.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 241)",
+            "problem": "Find 812 ÷ 4",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "8 ÷ 4 = 2. 2 × 4 = 8. 8 - 8 = 0."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Bring down 1: 1 ÷ 4 = 0. Write 0 in the quotient, then bring down 2."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "12 ÷ 4 = 3. So 812 ÷ 4 = 203."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-10-2",
+              "question": "506 ÷ 4 = .....",
+              "options": [
+                "126 R 2",
+                "126 R 3",
+                "127 R 2",
+                "126"
+              ],
+              "correctIndex": 0,
+              "explanation": "4 × 126 = 504, and the remainder is 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-10-3",
+          "title": "Part 3: Estimating and Checking with Multiplication",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">We estimate the quotient between two multiples of 10, then check the answer with multiplication: (quotient × divisor) + remainder = dividend.</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">Examples</h4><div class=\"text-sm text-amber-800\"><p>64 ÷ 4 is between 10 and 20 because 4 × 10 = 40 and 4 × 20 = 80.</p><p>Check: 136 ÷ 5 = 27 R 1, and (27 × 5) + 1 = 136.</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 243)",
+            "problem": "Estimate 569 ÷ 8",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "8 × 70 = 560 and 8 × 80 = 640."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "569 is between 560 and 640."
+              },
+              {
+                "item": "Step 3",
+                "explanation": "So the quotient is between 70 and 80."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-10-3",
+              "question": "Estimate 324 ÷ 2. The quotient is .....",
+              "options": [
+                "between 150 and 160",
+                "between 170 and 180",
+                "between 160 and 170",
+                "between 100 and 110"
+              ],
+              "correctIndex": 2,
+              "explanation": "2 × 160 = 320 and 2 × 170 = 340, and 324 is between them."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lessons 10 and 11 (The Division Algorithm)",
+        "questions": [
+          {
+            "id": "fp-u7-10-1",
+            "question": "68 ÷ 2 = .....",
+            "explanation": "2 × 34 = 68, so 68 ÷ 2 = 34.",
+            "options": [
+              "34",
+              "44",
+              "33",
+              "340"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-10-2",
+            "question": "778 ÷ 2 = .....",
+            "explanation": "2 × 389 = 778, so 778 ÷ 2 = 389.",
+            "options": [
+              "399",
+              "389",
+              "388",
+              "3,890"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-10-3",
+            "question": "454 ÷ 3 = .....",
+            "explanation": "3 × 151 = 453, and the remainder is 454 - 453 = 1.",
+            "options": [
+              "151 R 2",
+              "152 R 1",
+              "151 R 1",
+              "151"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-10-4",
+            "question": "879 ÷ 6 = .....",
+            "explanation": "6 × 146 = 876, and the remainder is 879 - 876 = 3.",
+            "options": [
+              "146 R 4",
+              "147 R 3",
+              "146",
+              "146 R 3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-10-5",
+            "question": "789 ÷ 5 = .....",
+            "explanation": "5 × 157 = 785, and the remainder is 789 - 785 = 4.",
+            "options": [
+              "157 R 4",
+              "157 R 3",
+              "158 R 4",
+              "157"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-10-6",
+            "question": "1,784 ÷ 9 = .....",
+            "explanation": "9 × 198 = 1,782, and the remainder is 1,784 - 1,782 = 2.",
+            "options": [
+              "198 R 3",
+              "198 R 2",
+              "199 R 2",
+              "198"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-10-7",
+            "question": "8,932 ÷ 7 = .....",
+            "explanation": "7 × 1,276 = 8,932, so 8,932 ÷ 7 = 1,276.",
+            "options": [
+              "1,286",
+              "1,275",
+              "1,276",
+              "12,760"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-10-8",
+            "question": "Estimate 346 ÷ 5. The quotient is .....",
+            "explanation": "5 × 60 = 300 and 5 × 70 = 350, and 346 is between them, so the quotient is between 60 and 70.",
+            "options": [
+              "between 70 and 80",
+              "between 50 and 60",
+              "between 80 and 90",
+              "between 60 and 70"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-10-9",
+            "question": "Estimate 562 ÷ 8. The quotient is .....",
+            "explanation": "8 × 70 = 560 and 8 × 80 = 640, and 562 is between them, so the quotient is between 70 and 80.",
+            "options": [
+              "between 70 and 80",
+              "between 80 and 90",
+              "between 60 and 70",
+              "between 90 and 100"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-10-10",
+            "question": "Estimate 1,429 ÷ 7. The quotient is .....",
+            "explanation": "7 × 200 = 1,400 and 7 × 210 = 1,470, and 1,429 is between them, so the quotient is between 200 and 210.",
+            "options": [
+              "between 210 and 220",
+              "between 200 and 210",
+              "between 190 and 200",
+              "between 220 and 230"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Quiz: Lessons 10 and 11 (The Division Algorithm)",
+        "description": "10 questions from the El Moasser practice for Lessons 10 and 11.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-10-1",
+            "number": 1,
+            "governorate": "El Moasser p. 244",
+            "question": "936 ÷ 3 = .....",
+            "points": 1,
+            "explanation": "3 × 312 = 936.",
+            "options": [
+              "312",
+              "302",
+              "321",
+              "342"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-10-2",
+            "number": 2,
+            "governorate": "El Moasser p. 244",
+            "question": "A number divided by 5 gives a quotient of 11 and a remainder of 4. What is the number?",
+            "points": 1,
+            "explanation": "(5 × 11) + 4 = 59.",
+            "options": [
+              "55",
+              "59",
+              "54",
+              "64"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-10-3",
+            "number": 3,
+            "governorate": "El Moasser p. 244",
+            "question": "Estimate 122 ÷ 5. The quotient is between .....",
+            "points": 1,
+            "explanation": "5 × 24 = 120 and 5 × 25 = 125, and 122 is between them.",
+            "options": [
+              "21 and 22",
+              "22 and 23",
+              "24 and 25",
+              "25 and 26"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-10-4",
+            "number": 4,
+            "governorate": "El Moasser p. 244",
+            "question": "A number divided by 9 gives a quotient of 103 and no remainder. What is the number?",
+            "points": 1,
+            "explanation": "9 × 103 = 927.",
+            "options": [
+              "912",
+              "937",
+              "103",
+              "927"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-10-5",
+            "number": 5,
+            "governorate": "El Moasser p. 244",
+            "question": "If 584 = 73 × 8 then 584 ÷ 8 = .....",
+            "points": 1,
+            "explanation": "Division is the opposite of multiplication.",
+            "options": [
+              "73",
+              "8",
+              "584",
+              "76"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-10-6",
+            "number": 6,
+            "governorate": "El Moasser p. 244",
+            "question": "To check that 136 ÷ 5 = 27 R 1 we use .....",
+            "points": 1,
+            "explanation": "(27 × 5) + 1 = 136.",
+            "options": [
+              "(27 + 5) + 1",
+              "(27 × 5) + 1",
+              "(27 × 1) + 5",
+              "(136 × 5) + 27"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-10-7",
+            "number": 7,
+            "governorate": "El Moasser p. 244",
+            "question": "A train has 7 cars and 784 seats shared equally. How many seats are in each car?",
+            "points": 1,
+            "explanation": "784 ÷ 7 = 112.",
+            "options": [
+              "102",
+              "122",
+              "112",
+              "111"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-10-8",
+            "number": 8,
+            "governorate": "El Moasser p. 244",
+            "question": "A garden has an area of 162 m² and a width of 6 m. What is its length?",
+            "points": 1,
+            "explanation": "162 ÷ 6 = 27.",
+            "options": [
+              "26 m",
+              "28 m",
+              "72 m",
+              "27 m"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-10-9",
+            "number": 9,
+            "governorate": "El Moasser p. 244",
+            "question": "4 friends bought a gift for 452 pounds and shared the cost equally. How much does each pay?",
+            "points": 1,
+            "explanation": "452 ÷ 4 = 113.",
+            "options": [
+              "113",
+              "103",
+              "123",
+              "112"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-10-10",
+            "number": 10,
+            "governorate": "El Moasser p. 244",
+            "question": "6,534 ÷ 9 = .....",
+            "points": 1,
+            "explanation": "9 × 726 = 6,534.",
+            "options": [
+              "736",
+              "726",
+              "716",
+              "706"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -14444,6 +17265,270 @@ window.CURRICULUM_DATA_EN = {
           "24"
         ],
         "correctIndex": 1
+      }
+    ]
+  },
+  "unit7Assessment": {
+    "id": "unit7Assessment",
+    "title": "Unit 7 Test (Multiplication and Division)",
+    "subtitle": "A full test on Unit 7, from the El Moasser Unit 7 test, pp. 247-248",
+    "timeLimitMinutes": 25,
+    "totalPoints": 17,
+    "questions": [
+      {
+        "id": "u7t-1",
+        "number": 1,
+        "governorate": "Giza 2026",
+        "question": "9 × 22 = (9 × .....) + (9 × 2)",
+        "points": 1,
+        "explanation": "22 = 20 + 2.",
+        "options": [
+          "300",
+          "30",
+          "20",
+          "2"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-2",
+        "number": 2,
+        "governorate": "Qena 2026",
+        "question": "490 ÷ 7 = .....",
+        "points": 1,
+        "explanation": "49 ÷ 7 = 7, then add 0.",
+        "options": [
+          "70",
+          "9",
+          "700",
+          "9,000"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-3",
+        "number": 3,
+        "governorate": "Menoufia 2026",
+        "question": "55 × ..... = (55 × 8) + (55 × 10)",
+        "points": 1,
+        "explanation": "8 + 10 = 18.",
+        "options": [
+          "81",
+          "18",
+          "20",
+          "2"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-4",
+        "number": 4,
+        "governorate": "Gharbia 2026",
+        "question": "If r × 6 = 54 then r = .....",
+        "points": 1,
+        "explanation": "54 ÷ 6 = 9.",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-5",
+        "number": 5,
+        "governorate": "Red Sea 2026",
+        "question": "The remainder of 39 ÷ 5 is .....",
+        "points": 1,
+        "explanation": "5 × 7 = 35, and the remainder is 4.",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "4"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u7t-6",
+        "number": 6,
+        "governorate": "Giza 2026",
+        "question": "In the model the side is 5, the top numbers are 70 and 5 and the products are 350 and 25. The product equals .....",
+        "points": 1,
+        "explanation": "350 + 25 = 375.",
+        "options": [
+          "375",
+          "3",
+          "75",
+          "2,115"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-7",
+        "number": 7,
+        "governorate": "Cairo 2026",
+        "question": "The number that is the quotient in 30 ÷ 5 = 6 is .....",
+        "points": 1,
+        "explanation": "The quotient is 6.",
+        "options": [
+          "5",
+          "6",
+          "30",
+          "35"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-8",
+        "number": 8,
+        "governorate": "Cairo 2024",
+        "question": "From the area model: the divisor is 2, the partial products are 200, 50 and 2 and the partial quotients are 100, 25 and 1. The quotient equals .....",
+        "points": 1,
+        "explanation": "100 + 25 + 1 = 126.",
+        "options": [
+          "2,500",
+          "252",
+          "126",
+          "2"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-9",
+        "number": 9,
+        "governorate": "Sharqia 2025",
+        "question": "(8 × 6) + (8 × 7) = .....",
+        "points": 1,
+        "explanation": "6 + 7 = 13.",
+        "options": [
+          "8 × 5",
+          "8 × 6",
+          "8 × 42",
+          "8 × 13"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u7t-10",
+        "number": 10,
+        "governorate": "Cairo 2026",
+        "question": "423 × 6 = .....",
+        "points": 1,
+        "explanation": "423 × 6 = 2,538.",
+        "options": [
+          "2,538",
+          "2,438",
+          "2,528",
+          "2,638"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-11",
+        "number": 11,
+        "governorate": "Cairo 2026",
+        "question": "1,200 ÷ 3 = .....",
+        "points": 1,
+        "explanation": "12 ÷ 3 = 4, then add 00.",
+        "options": [
+          "40",
+          "400",
+          "4,000",
+          "300"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-12",
+        "number": 12,
+        "governorate": "Aswan 2026",
+        "question": "Using the area model (side 4, parts 500, 10 and 2), 512 × 4 = .....",
+        "points": 1,
+        "explanation": "2,000 + 40 + 8 = 2,048.",
+        "options": [
+          "2,028",
+          "2,148",
+          "1,048",
+          "2,048"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u7t-13",
+        "number": 13,
+        "governorate": "Giza 2026",
+        "question": "Using the distributive property, 2 × 435 = .....",
+        "points": 1,
+        "explanation": "(2 × 400) + (2 × 30) + (2 × 5) = 870.",
+        "options": [
+          "870",
+          "860",
+          "970",
+          "780"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-14",
+        "number": 14,
+        "governorate": "Gharbia 2026",
+        "question": "Huda bought 15 meters of cloth at 20 pounds per meter. She paid ..... pounds",
+        "points": 1,
+        "explanation": "15 × 20 = 300.",
+        "options": [
+          "30",
+          "200",
+          "300",
+          "350"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-15",
+        "number": 15,
+        "governorate": "Cairo 2026",
+        "question": "Amal shared 742 pounds equally among 7 children. How much does each child get?",
+        "points": 1,
+        "explanation": "742 ÷ 7 = 106.",
+        "options": [
+          "160",
+          "106",
+          "116",
+          "102"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-16",
+        "number": 16,
+        "governorate": "Menoufia 2026",
+        "question": "A bus is 1,425 cm long. How long are 4 buses of the same kind?",
+        "points": 1,
+        "explanation": "1,425 × 4 = 5,700.",
+        "options": [
+          "5,700 cm",
+          "5,600 cm",
+          "4,700 cm",
+          "1,429 cm"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-17",
+        "number": 17,
+        "governorate": "Beni Suef 2026",
+        "question": "A charity gave 840 pounds equally to two families. How much does each family get?",
+        "points": 1,
+        "explanation": "840 ÷ 2 = 420.",
+        "options": [
+          "42",
+          "820",
+          "240",
+          "420"
+        ],
+        "correctIndex": 3
       }
     ]
   },
@@ -17177,6 +20262,384 @@ window.CURRICULUM_DATA_EN = {
             "greater than"
           ],
           "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u7-concept-1",
+      "title": "Concept 1 Checkpoint (Multiplication)",
+      "subtitle": "Lessons 1 to 5: multiplying by 1-digit and 2-digit numbers",
+      "timeLimitMinutes": 15,
+      "totalPoints": 12,
+      "questions": [
+        {
+          "id": "cp-u7-c1-1",
+          "number": 1,
+          "governorate": "Damietta 2026",
+          "question": "923 × 2 = .....",
+          "points": 1,
+          "explanation": "923 × 2 = 1,846.",
+          "options": [
+            "2",
+            "923",
+            "925",
+            "1,846"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c1-2",
+          "number": 2,
+          "governorate": "Minya 2026",
+          "question": "90 × 90 = .....",
+          "points": 1,
+          "explanation": "9 × 9 = 81, then add 00.",
+          "options": [
+            "180",
+            "810",
+            "8,100",
+            "81,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-3",
+          "number": 3,
+          "governorate": "Cairo 2026",
+          "question": "(4 × 7) + (50 × 4) = ..... × 4",
+          "points": 1,
+          "explanation": "This is (7 + 50) × 4, which is 57 × 4.",
+          "options": [
+            "35",
+            "57",
+            "73",
+            "75"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c1-4",
+          "number": 4,
+          "governorate": "Dakahlia 2026",
+          "question": "Estimating 3 × 875 using the first digit from the left gives .....",
+          "points": 1,
+          "explanation": "875 rounds to 900, and 3 × 900 = 2,700.",
+          "options": [
+            "2,700",
+            "2,400",
+            "270",
+            "240"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c1-5",
+          "number": 5,
+          "governorate": "Sohag 2025",
+          "question": "22 × 30 = .....",
+          "points": 1,
+          "explanation": "22 × 3 = 66, then add 0.",
+          "options": [
+            "250",
+            "560",
+            "660",
+            "2,230"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-6",
+          "number": 6,
+          "governorate": "Sohag 2025",
+          "question": "Which of these shows 5 × 38?",
+          "points": 1,
+          "explanation": "38 = 30 + 8.",
+          "options": [
+            "(3 × 5) + (80 × 5)",
+            "(30 × 5) + (80 × 5)",
+            "(3 × 5) + (8 × 5)",
+            "(30 × 5) + (8 × 5)"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c1-7",
+          "number": 7,
+          "governorate": "Dakahlia 2026",
+          "question": "In the area model, the side is 6, the top numbers are 40 and 5 and the first product is 240. What is b?",
+          "points": 1,
+          "explanation": "b = 6 × 5 = 30.",
+          "options": [
+            "40",
+            "35",
+            "30",
+            "11"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-8",
+          "number": 8,
+          "governorate": "Alexandria 2026",
+          "question": "125 × 6 = .....",
+          "points": 1,
+          "explanation": "125 × 6 = 750.",
+          "options": [
+            "750",
+            "650",
+            "730",
+            "850"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c1-9",
+          "number": 9,
+          "governorate": "Fayoum 2026",
+          "question": "42 × 9 = .....",
+          "points": 1,
+          "explanation": "42 × 9 = 378.",
+          "options": [
+            "368",
+            "378",
+            "388",
+            "348"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c1-10",
+          "number": 10,
+          "governorate": "Damietta 2026",
+          "question": "Using the area model (side 3, parts 1,000, 300, 20 and 4), 1,324 × 3 = .....",
+          "points": 1,
+          "explanation": "3,000 + 900 + 60 + 12 = 3,972.",
+          "options": [
+            "3,672",
+            "3,962",
+            "4,272",
+            "3,972"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c1-11",
+          "number": 11,
+          "governorate": "Gharbia 2026",
+          "question": "If one chocolate bar costs 20 pounds, then 50 bars of the same kind cost ..... pounds",
+          "points": 1,
+          "explanation": "20 × 50 = 1,000.",
+          "options": [
+            "100",
+            "70",
+            "1,000",
+            "10,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-12",
+          "number": 12,
+          "governorate": "Kafr El-Sheikh 2026",
+          "question": "There are 532 cars and each car has 4 tires. The total number of tires is .....",
+          "points": 1,
+          "explanation": "532 × 4 = 2,128.",
+          "options": [
+            "2,028",
+            "2,128",
+            "2,138",
+            "536"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u7-concept-2",
+      "title": "Concept 2 Checkpoint (Division)",
+      "subtitle": "Lessons 6 to 11: dividing by a 1-digit number",
+      "timeLimitMinutes": 15,
+      "totalPoints": 12,
+      "questions": [
+        {
+          "id": "cp-u7-c2-1",
+          "number": 1,
+          "governorate": "Menoufia 2026",
+          "question": "If 450 ÷ 9 = 50 then the divisor is .....",
+          "points": 1,
+          "explanation": "The divisor is the number we divide by: 9.",
+          "options": [
+            "50",
+            "450",
+            "9",
+            "540"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c2-2",
+          "number": 2,
+          "governorate": "Luxor 2026",
+          "question": "The remainder of 28 ÷ 6 is .....",
+          "points": 1,
+          "explanation": "6 × 4 = 24, and the remainder is 4.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c2-3",
+          "number": 3,
+          "governorate": "Qalyubia 2026",
+          "question": "210 ÷ 7 = .....",
+          "points": 1,
+          "explanation": "21 ÷ 7 = 3, then add 0.",
+          "options": [
+            "30",
+            "3",
+            "280",
+            "300"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c2-4",
+          "number": 4,
+          "governorate": "Alexandria 2026",
+          "question": "In the division model the divisor is 4, the partial products are 80 and 16 and the partial quotients are 20 and ?. The missing number is .....",
+          "points": 1,
+          "explanation": "16 ÷ 4 = 4.",
+          "options": [
+            "6",
+            "4",
+            "16",
+            "21"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c2-5",
+          "number": 5,
+          "governorate": "Minya 2026",
+          "question": "3,606 ÷ 6 = .....",
+          "points": 1,
+          "explanation": "6 × 601 = 3,606.",
+          "options": [
+            "6",
+            "16",
+            "61",
+            "601"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c2-6",
+          "number": 6,
+          "governorate": "Cairo 2026",
+          "question": "The number that is the dividend in the division problem 20 ÷ 5 = 4 is .....",
+          "points": 1,
+          "explanation": "The dividend is 20.",
+          "options": [
+            "25",
+            "5",
+            "20",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c2-7",
+          "number": 7,
+          "governorate": "Beni Suef 2025",
+          "question": "393 ÷ 3 = .....",
+          "points": 1,
+          "explanation": "3 × 131 = 393.",
+          "options": [
+            "131",
+            "113",
+            "311",
+            "313"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c2-8",
+          "number": 8,
+          "governorate": "Alexandria 2026",
+          "question": "628 ÷ 5 = .....",
+          "points": 1,
+          "explanation": "5 × 125 = 625, and the remainder is 3.",
+          "options": [
+            "125 R 2",
+            "125 R 3",
+            "126 R 3",
+            "125"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c2-9",
+          "number": 9,
+          "governorate": "Cairo 2026",
+          "question": "250 ÷ 50 = .....",
+          "points": 1,
+          "explanation": "25 ÷ 5 = 5.",
+          "options": [
+            "50",
+            "5",
+            "500",
+            "25"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c2-10",
+          "number": 10,
+          "governorate": "Beni Suef 2026",
+          "question": "A teacher wants to share 120 books equally among 4 boxes. How many books go in each box?",
+          "points": 1,
+          "explanation": "120 ÷ 4 = 30.",
+          "options": [
+            "3",
+            "40",
+            "24",
+            "30"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c2-11",
+          "number": 11,
+          "governorate": "Kafr El-Sheikh 2026",
+          "question": "A shop owner has 480 cups and uses them equally over 3 months. How many cups does he use each month?",
+          "points": 1,
+          "explanation": "480 ÷ 3 = 160.",
+          "options": [
+            "160",
+            "16",
+            "1,440",
+            "150"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c2-12",
+          "number": 12,
+          "governorate": "Cairo 2024",
+          "question": "The number that, divided by 6, gives a quotient of 11 and a remainder of 4 is .....",
+          "points": 1,
+          "explanation": "(6 × 11) + 4 = 70.",
+          "options": [
+            "66",
+            "74",
+            "70",
+            "64"
+          ],
+          "correctIndex": 2
         }
       ]
     }
@@ -30222,6 +33685,2827 @@ window.CURRICULUM_DATA_AR = {
           }
         ]
       }
+    },
+{
+      "id": "u7-l1-2",
+      "number": "الدرسان 1 و 2",
+      "title": "الضرب باستخدام نموذج المساحة وخاصية التوزيع",
+      "subtitle": "ضرب عدد من رقم واحد في عدد من رقمين أو أكثر باستخدام الرسم السريع ونموذج مساحة المستطيل وخاصية التوزيع",
+      "concept": "الوحدة السابعة - المفهوم الأول: الضرب في عدد من رقم أو رقمين",
+      "parts": [
+        {
+          "id": "part-u7-1-1",
+          "title": "الجزء 1: الرسم السريع ونموذج مساحة المستطيل",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يضع الطباخ 13 قطعة حلوى في كل صينية، ويريد معرفة عدد القطع في 4 صواني. نجد الناتج ⁦13 × 4⁩ بطريقتين.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">الطريقة الأولى: الرسم السريع</h4><div class=\"text-sm text-sky-800\"><p>نرسم 4 مجموعات، في كل مجموعة قضيب واحد للعشرات (10) و 3 مكعبات للآحاد. في 4 مجموعات يكون لدينا 4 قضبان و 12 مكعبًا.</p><div class=\"my-2 text-center\"><div class=\"inline-flex items-end gap-1 flex-wrap justify-center\" dir=\"ltr\"><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block bg-sky-400 border border-sky-700 rounded-sm\" style=\"width:10px;height:44px\"></span><span class=\"inline-block w-3\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span><span class=\"inline-block bg-amber-300 border border-amber-700 rounded-sm\" style=\"width:10px;height:10px\"></span></div></div><p>4 عشرات ⁦= 40⁩ ، و 12 آحادًا ⁦= 12⁩ ، إذن ⁦40 + 12 = 52.⁩</p></div></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">الطريقة الثانية: نموذج مساحة المستطيل</h4><div class=\"text-sm text-indigo-800\"><p>نحلل العدد 13 إلى ⁦10 + 3⁩، ثم نضرب كل جزء في 4 ونجمع النواتج:</p><p>⁦4 × 10 = 40⁩ ، ⁦4 × 3 = 12⁩ ، ⁦40 + 12 =⁩ <b>52</b>.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>نموذج مساحة المستطيل يقسم العدد حسب قيمة كل رقم فيه: العشرات والآحاد (والمئات والآلاف في الأعداد الأكبر).</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 214)",
+            "problem": "ما ناتج ⁦13 × 4⁩ باستخدام نموذج مساحة المستطيل؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نحلل 13 إلى ⁦10 + 3.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦4 × 10 = 40⁩ و ⁦4 × 3 = 12.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "نجمع: ⁦40 + 12 = 52.⁩ إذن ⁦13 × 4 = 52.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-1-1",
+              "question": "في نموذج مساحة المستطيل لحساب ⁦4 × 13⁩ نحلل 13 إلى ⁦10 + 3.⁩ ناتج الضرب ⁦= .....⁩",
+              "options": [
+                "43",
+                "52",
+                "40",
+                "12"
+              ],
+              "correctIndex": 1,
+              "explanation": "⁦4 × 10 = 40⁩ و ⁦4 × 3 = 12⁩ ، ثم ⁦40 + 12 = 52.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u7-1-2",
+          "title": "الجزء 2: نموذج المساحة مع الأعداد الكبيرة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم نفس الفكرة مع الأعداد الأكبر: نحلل العدد حسب قيمة أرقامه، ونضرب كل جزء، ثم نجمع الأجزاء.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">مثال: ⁦2 × 354⁩</h4><div class=\"text-sm text-indigo-800\"><p>نحلل 354 إلى ⁦300 + 50 + 4.⁩</p><p>⁦2 × 300 = 600⁩ ، ⁦2 × 50 = 100⁩ ، ⁦2 × 4 = 8⁩</p><p>⁦600 + 100 + 8 =⁩ <b>708</b></p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مثال: ⁦3 × 6,234⁩</h4><div class=\"text-sm text-emerald-800\"><p>نحلل 6,234 إلى ⁦6,000 + 200 + 30 + 4.⁩</p><p>⁦3 × 6,000 = 18,000⁩ ، ⁦3 × 200 = 600⁩ ، ⁦3 × 30 = 90⁩ ، ⁦3 × 4 = 12⁩</p><p>⁦18,000 + 600 + 90 + 12 =⁩ <b>18,702</b></p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">انتبه</h4><div class=\"text-sm text-rose-800\"><p>اكتب كل ناتج جزئي وفق قيمته (مثل 600 وليس 6)، ثم اجمع الأجزاء كلها ولا تنس أي جزء.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 215)",
+            "problem": "أوجد ناتج ⁦2 × 354⁩ باستخدام نموذج مساحة المستطيل.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نحلل 354 إلى ⁦300 + 50 + 4.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦2 × 300 = 600⁩ ، ⁦2 × 50 = 100⁩ ، ⁦2 × 4 = 8.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦600 + 100 + 8 = 708.⁩ إذن ⁦2 × 354 = 708.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-1-2",
+              "question": "في نموذج المساحة لحساب ⁦3 × 6,234⁩ يكون الناتج الجزئي ⁦3 × 200 = .....⁩",
+              "options": [
+                "6",
+                "60",
+                "600",
+                "6,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "⁦3 × 200 = 600.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u7-1-3",
+          "title": "الجزء 3: خاصية التوزيع",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا كتابة نفس خطوات نموذج المساحة بشكل مختصر باستخدام <b>خاصية التوزيع</b>: لضرب عدد في مجموع، نضربه في كل حد ثم نجمع.</p><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">خاصية التوزيع</h4><div class=\"text-sm text-violet-800\"><p>⁦7 × 408 = 7 × (400 + 8) = (7 × 400) + (7 × 8) = 2,800 + 56 =⁩ <b>2,856</b></p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال آخر</h4><div class=\"text-sm text-sky-800\"><p>⁦5 × 1,417 = 5 × (1,000 + 400 + 10 + 7)⁩</p><p>⁦= 5,000 + 2,000 + 50 + 35 =⁩ <b>7,085</b></p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>⁦85 × 4 + 85 × 2 = 85 × (4 + 2) = 85 × 6.⁩ الضرب يتوزع على الجمع.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 216)",
+            "problem": "أوجد ناتج ⁦7 × 408⁩ باستخدام خاصية التوزيع.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نحلل 408 إلى ⁦400 + 8.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦7 × 408 = (7 × 400) + (7 × 8).⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦2,800 + 56 = 2,856.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-1-3",
+              "question": "⁦7 × 408 = (7 × 400) + (7 × .....)⁩",
+              "options": [
+                "4",
+                "8",
+                "40",
+                "80"
+              ],
+              "correctIndex": 1,
+              "explanation": "نحلل 408 إلى ⁦400 + 8⁩ فيكون الحد الثاني ⁦7 × 8.⁩"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرسان 1 و 2 (نموذج المساحة وخاصية التوزيع)",
+        "questions": [
+          {
+            "id": "fp-u7-1-1",
+            "question": "في نموذج المساحة المقابل ⁦(4 × (20 + 9))⁩ العدد الناقص في المربع الأول هو ⁦.....⁩",
+            "explanation": "⁦4 × 20 = 80⁩ ، ثم ⁦80 + 36 = 116 = 4 × 29.⁩",
+            "options": [
+              "5",
+              "80",
+              "100",
+              "112"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-1-2",
+            "question": "⁦2 × 35 = (2 × .....) + (2 × 5)⁩",
+            "explanation": "نحلل 35 إلى ⁦30 + 5.⁩",
+            "options": [
+              "3",
+              "30",
+              "300",
+              "3000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-1-3",
+            "question": "من نموذج مساحة المستطيل المقابل: حاصل ضرب ⁦3 × 36 = .....⁩",
+            "explanation": "⁦3 × 30 = 90⁩ و ⁦3 × 6 = 18⁩ ، ⁦90 + 18 = 108.⁩",
+            "options": [
+              "108",
+              "500",
+              "545",
+              "100"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-1-4",
+            "question": "⁦8 × ..... = 8 × (9,000 + 40)⁩",
+            "explanation": "⁦9,000 + 40 = 9,040.⁩",
+            "options": [
+              "4,090",
+              "9,040",
+              "9,004",
+              "9,400"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-1-5",
+            "question": "من النموذج المقابل: قيمة ⁦b = .....⁩",
+            "explanation": "⁦4 × 30 = 120.⁩",
+            "options": [
+              "4",
+              "6",
+              "34",
+              "120"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-1-6",
+            "question": "أي مما يلي يمثل حاصل ضرب ⁦7 × 45⁩؟",
+            "explanation": "⁦45 = 40 + 5.⁩",
+            "options": [
+              "⁦(40 × 7) + (5 × 7)⁩",
+              "⁦(5 × 7) + (4 × 7)⁩",
+              "⁦(7 × 50) + (40 × 7)⁩",
+              "⁦(50 × 7) + (40 × 7)⁩"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-1-7",
+            "question": "قيمة المجهول a في النموذج المقابل تساوي ⁦.....⁩",
+            "explanation": "الجزء الثاني من النموذج ⁦= 5 × 5 = 25.⁩",
+            "options": [
+              "⁦5 × 5⁩",
+              "⁦5 + 5⁩",
+              "⁦40 × 5⁩",
+              "⁦200 × 5⁩"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-1-8",
+            "question": "باستخدام نموذج مساحة المستطيل المقابل: حاصل ضرب ⁦213 × 4⁩ يساوي ⁦.....⁩",
+            "explanation": "⁦800 + 40 + 12 = 852.⁩",
+            "options": [
+              "800",
+              "840",
+              "852",
+              "843"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-1-9",
+            "question": "⁦(5 × 8) + (20 × 5) + (600 × 5) = ..... × 5⁩",
+            "explanation": "⁦8 + 20 + 600 = 628.⁩",
+            "options": [
+              "268",
+              "682",
+              "628",
+              "826"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-1-10",
+            "question": "⁦(85 × 4) + (85 × 2) = 85 × .....⁩",
+            "explanation": "⁦4 + 2 = 6.⁩",
+            "options": [
+              "6",
+              "42",
+              "24",
+              "8"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرسين 1 و 2: نموذج المساحة وخاصية التوزيع",
+        "description": "10 أسئلة من نمط أسئلة الإدارات في سلاح التلميذ للدرسين الأول والثاني.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-1-1",
+            "number": 1,
+            "governorate": "القاهرة 2026",
+            "question": "⁦(2 × 3) + (2 × 70) + (400 × 2) = ..... × 2⁩",
+            "points": 1,
+            "explanation": "⁦3 + 70 + 400 = 473.⁩",
+            "options": [
+              "347",
+              "437",
+              "473",
+              "743"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-1-2",
+            "number": 2,
+            "governorate": "الإسكندرية 2026",
+            "question": "من نموذج المساحة المقابل: قيمة ⁦a = .....⁩",
+            "points": 1,
+            "explanation": "⁦5 × 4 = 20.⁩",
+            "options": [
+              "7",
+              "10",
+              "14",
+              "20"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-1-3",
+            "number": 3,
+            "governorate": "الجيزة 2026",
+            "question": "⁦8 × 44 = (8 × .....) + (4 × 8)⁩",
+            "points": 1,
+            "explanation": "⁦44 = 40 + 4.⁩",
+            "options": [
+              "4",
+              "40",
+              "44",
+              "400"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-1-4",
+            "number": 4,
+            "governorate": "الغربية 2026",
+            "question": "⁦15 × 4 = .....⁩",
+            "points": 1,
+            "explanation": "⁦10 × 4 = 40⁩ و ⁦5 × 4 = 20⁩ ، ⁦40 + 20 = 60.⁩",
+            "options": [
+              "20",
+              "40",
+              "60",
+              "80"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-1-5",
+            "number": 5,
+            "governorate": "كفر الشيخ 2026",
+            "question": "العدد الناقص في نموذج مساحة المستطيل المقابل هو ⁦.....⁩",
+            "points": 1,
+            "explanation": "⁦42 ÷ 7 = 6⁩ ، أو ⁦7 × 6 = 42.⁩",
+            "options": [
+              "6",
+              "42",
+              "230",
+              "294"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-1-6",
+            "number": 6,
+            "governorate": "المنوفية 2026",
+            "question": "⁦66 × ..... = (66 × 7) + (66 × 10)⁩",
+            "points": 1,
+            "explanation": "⁦7 + 10 = 17.⁩",
+            "options": [
+              "3",
+              "17",
+              "20",
+              "71"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-1-7",
+            "number": 7,
+            "governorate": "الجيزة 2026",
+            "question": "من النموذج المقابل: ناتج الضرب يساوي ⁦.....⁩",
+            "points": 1,
+            "explanation": "⁦210 + 15 = 225.⁩",
+            "options": [
+              "3",
+              "225",
+              "75",
+              "2115"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-1-8",
+            "number": 8,
+            "governorate": "الشرقية 2026",
+            "question": "من النموذج المقابل: قيمة ⁦x = .....⁩",
+            "points": 1,
+            "explanation": "⁦8 × 50 = 400.⁩",
+            "options": [
+              "400",
+              "40",
+              "480",
+              "4000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-1-9",
+            "number": 9,
+            "governorate": "كفر الشيخ 2026",
+            "question": "⁦4 × 67 = (4 × 60) + (4 × .....)⁩",
+            "points": 1,
+            "explanation": "⁦67 = 60 + 7.⁩",
+            "options": [
+              "8",
+              "38",
+              "7",
+              "70"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-1-10",
+            "number": 10,
+            "governorate": "المنيا 2024",
+            "question": "⁦9 × 1,426 = 9 × (1,000 + 400 + ..... + 6)⁩",
+            "points": 1,
+            "explanation": "⁦1,426 = 1,000 + 400 + 20 + 6.⁩",
+            "options": [
+              "2",
+              "4",
+              "6",
+              "20"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l3-4",
+      "number": "الدرسان 3 و 4",
+      "title": "خوارزمية الضرب بالتجزئة والخوارزمية المعيارية",
+      "subtitle": "ضرب عدد من رقم واحد في عدد من رقمين إلى أربعة أرقام، وتقدير حاصل الضرب",
+      "concept": "الوحدة السابعة - المفهوم الأول: الضرب في عدد من رقم أو رقمين",
+      "parts": [
+        {
+          "id": "part-u7-3-1",
+          "title": "الجزء 1: خوارزمية الضرب بالتجزئة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يشرب الجمل 35 لترًا من الماء في اليوم. كم لترًا يشرب في 7 أيام؟ نجد ⁦7 × 35⁩ بالتجزئة: نضرب الآحاد ثم العشرات، ثم نجمع النواتج.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">    3 5\n×     7\n-------\n    3 5   (7 × 5)\n+ 2 1 0   (7 × 30)\n-------\n  2 4 5</pre></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">الخطوات</h4><div class=\"text-sm text-indigo-800\"><p>1) نضرب الآحاد: ⁦7 × 5 = 35.⁩</p><p>2) نضرب العشرات: ⁦7 × 30 = 210.⁩</p><p>3) نجمع النواتج: ⁦35 + 210 =⁩ <b>245</b> لترًا.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">مع الأعداد الأكبر</h4><div class=\"text-sm text-emerald-800\"><p>⁦493 × 9⁩: ⁦(9 × 3) + (9 × 90) + (9 × 400) = 27 + 810 + 3,600 =⁩ <b>4,437</b>.</p><p>⁦3,962 × 5 = 10 + 300 + 4,500 + 15,000 =⁩ <b>19,810</b>.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>اكتب النواتج الجزئية تحت بعضها بحيث تتطابق القيم المكانية (آحاد تحت آحاد، عشرات تحت عشرات) قبل الجمع.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 219)",
+            "problem": "أوجد ناتج ⁦493 × 9⁩ باستخدام خوارزمية الضرب بالتجزئة.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نضرب الآحاد: ⁦9 × 3 = 27.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نضرب العشرات: ⁦9 × 90 = 810.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "نضرب المئات: ⁦9 × 400 = 3,600.⁩"
+              },
+              {
+                "item": "الخطوة 4",
+                "explanation": "نجمع: ⁦27 + 810 + 3,600 = 4,437.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-3-1",
+              "question": "في خوارزمية الضرب بالتجزئة لحساب ⁦7 × 35⁩ يكون ناتج ⁦7 × 30⁩ هو ⁦.....⁩",
+              "options": [
+                "21",
+                "210",
+                "245",
+                "2,100"
+              ],
+              "correctIndex": 1,
+              "explanation": "⁦7 × 30 = 210.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u7-3-2",
+          "title": "الجزء 2: الخوارزمية المعيارية للضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">الخوارزمية المعيارية تختصر الخطوات: نضرب الرقم الذي في خانة الآحاد، ثم ننتقل إلى العشرات فالمئات وهكذا، وإذا زاد الناتج عن 9 نكتب الآحاد ونحمل العشرات إلى الخانة التالية.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">مثال: ⁦26 × 3⁩</h4><div class=\"text-sm text-indigo-800\"><p>نضرب الآحاد: ⁦3 × 6 = 18⁩ آحاد ⁦= 8⁩ آحاد ⁦+ 1⁩ عشرة (نحمل 1).</p><p>نضرب العشرات: ⁦3 × 2⁩ عشرات ⁦= 6⁩ عشرات، و ⁦6 + 1 = 7⁩ عشرات.</p><p>إذن ⁦26 × 3 =⁩ <b>78</b>.</p></div></div><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">  1\n  2 6\n×   3\n-----\n  7 8</pre></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة أخرى</h4><div class=\"text-sm text-emerald-800\"><p>⁦216 × 5 =⁩ <b>1,080</b>.</p><p>⁦1,043 × 6 =⁩ <b>6,258</b>.</p></div></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>لا تكتب رقمين في خانة واحدة. عند ضرب ⁦64 × 7⁩ لا تكتب 28 في خانة الآحاد، بل اكتب 8 وارفع 2 فوق خانة العشرات.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 220)",
+            "problem": "أوجد ناتج ⁦1,043 × 6⁩ باستخدام الخوارزمية المعيارية.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦6 × 3 = 18⁩ ، نكتب 8 ونحمل 1."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦6 × 4 = 24⁩ ، ⁦24 + 1 = 25⁩ ، نكتب 5 ونحمل 2."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦6 × 0 = 0⁩ ، ⁦0 + 2 = 2⁩ ، ثم ⁦6 × 1 = 6.⁩"
+              },
+              {
+                "item": "الخطوة 4",
+                "explanation": "إذن ⁦1,043 × 6 = 6,258.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-3-2",
+              "question": "⁦216 × 5 = .....⁩",
+              "options": [
+                "1,080",
+                "1,008",
+                "1,180",
+                "1,030"
+              ],
+              "correctIndex": 0,
+              "explanation": "⁦5 × 6 = 30 (⁩نكتب 0 ونحمل 3) ، ⁦5 × 1 = 5⁩ و ⁦5 + 3 = 8⁩ ، ⁦5 × 2 = 10⁩ ، إذن 1,080."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-3-3",
+          "title": "الجزء 3: تقدير حاصل الضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">قبل الحساب نقدّر الناتج لنتأكد أن إجابتنا معقولة. نقرّب العدد الأكبر ثم نضرب.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">التقريب لأقرب 10</h4><div class=\"text-sm text-sky-800\"><p>⁦64 × 7⁩: نقرب 64 إلى 60، إذن التقدير ⁦= 60 × 7 = 420.⁩ الناتج الفعلي 448 قريب من 420.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">استخدام أول رقم من جهة اليسار</h4><div class=\"text-sm text-violet-800\"><p>⁦132 × 8⁩: نقرب 132 إلى 100، إذن التقدير ⁦= 100 × 8 = 800.⁩ الناتج الفعلي 1,056.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>يمكن التقدير بالتقريب لأقرب 10 أو 100 أو 1,000 أو باستخدام أول رقم من جهة اليسار. التقدير لا يعطي الناتج الدقيق.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 220)",
+            "problem": "قدّر حاصل ضرب ⁦64 × 7⁩ ثم أوجد الناتج الفعلي.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نقرب 64 لأقرب 10 فتصبح 60."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "التقدير: ⁦60 × 7 = 420.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "الناتج الفعلي: ⁦64 × 7 = 448⁩ وهو قريب من التقدير."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-3-3",
+              "question": "تقدير حاصل ضرب ⁦4 × 58⁩ بالتقريب لأقرب 10 هو ⁦.....⁩",
+              "options": [
+                "200",
+                "240",
+                "232",
+                "280"
+              ],
+              "correctIndex": 1,
+              "explanation": "58 تقرب إلى 60 ، و ⁦4 × 60 = 240.⁩"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرسان 3 و 4 (الضرب بالتجزئة والخوارزمية المعيارية)",
+        "questions": [
+          {
+            "id": "fp-u7-3-1",
+            "question": "ناتج ⁦643 × 5 = .....⁩",
+            "explanation": "⁦15 + 200 + 3,000 = 3,215.⁩",
+            "options": [
+              "3,215",
+              "3,015",
+              "3,205",
+              "3,125"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-3-2",
+            "question": "ناتج ⁦502 × 7 = .....⁩",
+            "explanation": "⁦7 × 2 = 14⁩ ، ⁦7 × 500 = 3,500⁩ ، المجموع 3,514.",
+            "options": [
+              "3,014",
+              "3,504",
+              "3,514",
+              "3,540"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-3-3",
+            "question": "ناتج ⁦2,543 × 7 = .....⁩",
+            "explanation": "⁦21 + 280 + 3,500 + 14,000 = 17,801.⁩",
+            "options": [
+              "17,701",
+              "17,801",
+              "17,081",
+              "18,801"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-3-4",
+            "question": "ناتج ضرب ⁦7 × 73⁩ هو ⁦.....⁩",
+            "explanation": "⁦7 × 3 = 21⁩ ، ⁦7 × 70 = 490⁩ ، ⁦21 + 490 = 511.⁩",
+            "options": [
+              "491",
+              "501",
+              "511",
+              "773"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-3-5",
+            "question": "ناتج ⁦6 × 6,421⁩ هو ⁦.....⁩",
+            "explanation": "⁦6 × 6,421 = 38,526.⁩",
+            "options": [
+              "36,426",
+              "38,526",
+              "37,526",
+              "38,256"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-3-6",
+            "question": "ما رقم العشرات في ناتج ⁦65 × 8⁩؟",
+            "explanation": "⁦65 × 8 = 520⁩ ، ورقم العشرات 2.",
+            "options": [
+              "0",
+              "5",
+              "8",
+              "2"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-3-7",
+            "question": "ما الرقم المفقود في ⁦1,078 × 4 = 4,_12⁩ ؟",
+            "explanation": "⁦1,078 × 4 = 4,312.⁩",
+            "options": [
+              "0",
+              "1",
+              "3",
+              "4"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-3-8",
+            "question": "تقدير ناتج ⁦862 × 5⁩ باستخدام أول رقم من جهة اليسار هو ⁦.....⁩",
+            "explanation": "862 تقرب إلى 800 ، و ⁦800 × 5 = 4,000.⁩",
+            "options": [
+              "4,000",
+              "400",
+              "805",
+              "4,500"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-3-9",
+            "question": "أي المسائل التالية ناتج ضربها 1,458؟",
+            "explanation": "⁦162 × 9 = 1,458.⁩",
+            "options": [
+              "⁦192 × 4⁩",
+              "⁦162 × 9⁩",
+              "⁦212 × 4⁩",
+              "⁦534 × 2⁩"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-3-10",
+            "question": "قامت سارة بحساب ⁦472 × 3⁩ فكتبت 9,300 وهي إجابة خاطئة. الناتج الصحيح هو ⁦.....⁩",
+            "explanation": "⁦3 × 2 = 6⁩ ، ⁦3 × 70 = 210⁩ ، ⁦3 × 400 = 1,200⁩ ، ⁦6 + 210 + 1,200 = 1,416.⁩",
+            "options": [
+              "1,426",
+              "1,436",
+              "1,316",
+              "1,416"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرسين 3 و 4: الضرب بالتجزئة والخوارزمية المعيارية",
+        "description": "10 أسئلة من نمط أسئلة الإدارات في سلاح التلميذ للدرسين الثالث والرابع.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-3-1",
+            "number": 1,
+            "governorate": "القاهرة 2026",
+            "question": "ناتج ⁦532 × 3 = .....⁩",
+            "points": 1,
+            "explanation": "⁦3 × 2 = 6⁩ ، ⁦3 × 30 = 90⁩ ، ⁦3 × 500 = 1,500⁩ ، المجموع 1,596.",
+            "options": [
+              "1,566",
+              "1,596",
+              "1,696",
+              "1,506"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-3-2",
+            "number": 2,
+            "governorate": "سوهاج 2025",
+            "question": "ناتج ⁦541 × 7 = .....⁩",
+            "points": 1,
+            "explanation": "⁦7 × 1 = 7⁩ ، ⁦7 × 40 = 280⁩ ، ⁦7 × 500 = 3,500⁩ ، المجموع 3,787.",
+            "options": [
+              "3,787",
+              "3,687",
+              "3,887",
+              "3,781"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-3-3",
+            "number": 3,
+            "governorate": "الشرقية 2026",
+            "question": "ناتج ⁦2,541 × 3 = .....⁩",
+            "points": 1,
+            "explanation": "⁦3 + 120 + 1,500 + 6,000 = 7,623.⁩",
+            "options": [
+              "7,523",
+              "7,632",
+              "7,623",
+              "6,623"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-3-4",
+            "number": 4,
+            "governorate": "الفيوم 2026",
+            "question": "ناتج ⁦63 × 4 = .....⁩",
+            "points": 1,
+            "explanation": "⁦4 × 3 = 12⁩ و ⁦4 × 60 = 240⁩ ، ⁦12 + 240 = 252.⁩",
+            "options": [
+              "252",
+              "242",
+              "262",
+              "232"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-3-5",
+            "number": 5,
+            "governorate": "المنيا 2025",
+            "question": "ناتج ⁦72 × 5 = .....⁩",
+            "points": 1,
+            "explanation": "⁦5 × 2 = 10⁩ و ⁦5 × 70 = 350⁩ ، ⁦10 + 350 = 360.⁩",
+            "options": [
+              "350",
+              "370",
+              "360",
+              "310"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-3-6",
+            "number": 6,
+            "governorate": "المنوفية 2026",
+            "question": "ناتج ⁦127 × 5 = .....⁩",
+            "points": 1,
+            "explanation": "⁦5 × 7 = 35⁩ و ⁦5 × 20 = 100⁩ و ⁦5 × 100 = 500⁩ ، المجموع 635.",
+            "options": [
+              "625",
+              "635",
+              "645",
+              "735"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-3-7",
+            "number": 7,
+            "governorate": "الإسكندرية 2026",
+            "question": "اشترت هدى 63 قلمًا، سعر القلم الواحد 8 جنيهات. إجمالي ما دفعته هدى ⁦= .....⁩ جنيهًا",
+            "points": 1,
+            "explanation": "⁦63 × 8 = 24 + 480 = 504.⁩",
+            "options": [
+              "494",
+              "514",
+              "484",
+              "504"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-3-8",
+            "number": 8,
+            "governorate": "القاهرة 2026",
+            "question": "كتلة صندوق 124 كجم، فتكون كتلة 5 صناديق لها نفس الكتلة ⁦.....⁩ كجم",
+            "points": 1,
+            "explanation": "⁦124 × 5 = 20 + 100 + 500 = 620.⁩",
+            "options": [
+              "600",
+              "620",
+              "630",
+              "520"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-3-9",
+            "number": 9,
+            "governorate": "كفر الشيخ 2026",
+            "question": "باعت آية 6 لوحات ثمن اللوحة الواحدة 279 جنيهًا. ثمن اللوحات التي باعتها ⁦= .....⁩ جنيهًا",
+            "points": 1,
+            "explanation": "⁦6 × 279 = 54 + 420 + 1,200 = 1,674.⁩",
+            "options": [
+              "1,674",
+              "1,664",
+              "1,774",
+              "1,574"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-3-10",
+            "number": 10,
+            "governorate": "الغربية 2025",
+            "question": "تقدير حاصل ضرب ⁦9 × 49⁩ هو ⁦.....⁩",
+            "points": 1,
+            "explanation": "49 تقرب إلى 50 ، و ⁦9 × 50 = 450.⁩",
+            "options": [
+              "360",
+              "450",
+              "540",
+              "500"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l5",
+      "number": "الدرس 5",
+      "title": "ضرب عدد من رقمين في مضاعفات العدد 10",
+      "subtitle": "ضرب مضاعفات العدد 10، وضرب عدد من رقمين في مضاعف للعدد 10 بنموذج المساحة والخوارزمية المعيارية",
+      "concept": "الوحدة السابعة - المفهوم الأول: الضرب في عدد من رقم أو رقمين",
+      "parts": [
+        {
+          "id": "part-u7-5-1",
+          "title": "الجزء 1: ضرب مضاعفات العدد 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لإيجاد حاصل ضرب مضاعفين للعدد 10 مثل ⁦30 × 50⁩ نتبع خطوتين.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">الخطوات</h4><div class=\"text-sm text-indigo-800\"><p>1) نضرب الأعداد دون الأصفار: ⁦3 × 5 = 15.⁩</p><p>2) نضع صفرين (00) على يمين الناتج: ⁦30 × 50 =⁩ <b>1,500</b>.</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-emerald-800\"><p>⁦20 × 50 = 1,000⁩ لأن ⁦2 × 5 = 10⁩ ثم نضع 00.</p><p>⁦70 × 80 = 5,600⁩ لأن ⁦7 × 8 = 56⁩ ثم نضع 00.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>عدد الأصفار في الناتج هو عدد الأصفار في العددين معًا، وقد يزيد صفر إذا كان حاصل ضرب الأرقام ينتهي بصفر (مثل ⁦2 × 5 = 10).⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 226)",
+            "problem": "أوجد ناتج ⁦30 × 50.⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نضرب ⁦3 × 5 = 15.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نضع 00 على يمين الناتج: 1,500."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-5-1",
+              "question": "⁦70 × 80 = .....⁩",
+              "options": [
+                "150",
+                "560",
+                "5,600",
+                "7,080"
+              ],
+              "correctIndex": 2,
+              "explanation": "⁦7 × 8 = 56⁩ ثم نضع 00 فيصبح 5,600."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-5-2",
+          "title": "الجزء 2: نموذج المساحة لضرب عدد من رقمين في مضاعف 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">يمكننا إيجاد ⁦40 × 34⁩ بنموذج مساحة المستطيل بتحليل 34 إلى ⁦30 + 4.⁩</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">مثال: ⁦40 × 34⁩</h4><div class=\"text-sm text-indigo-800\"><p>⁦40 × 30 = 1,200⁩ ، ⁦40 × 4 = 160⁩</p><p>⁦1,200 + 160 =⁩ <b>1,360</b></p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: ⁦20 × 50⁩ و ⁦23 × 60⁩</h4><div class=\"text-sm text-sky-800\"><p>⁦20 × 50 = 1,000.⁩</p><p>⁦23 × 60 = (60 × 20) + (60 × 3) = 1,200 + 180 =⁩ <b>1,380</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 226)",
+            "problem": "أوجد ناتج ⁦40 × 34⁩ بنموذج مساحة المستطيل.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نحلل 34 إلى ⁦30 + 4.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦40 × 30 = 1,200⁩ و ⁦40 × 4 = 160.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦1,200 + 160 = 1,360.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-5-2",
+              "question": "في نموذج المساحة لحساب ⁦40 × 34⁩ ناتج ⁦40 × 30⁩ يساوي ⁦.....⁩",
+              "options": [
+                "120",
+                "1,200",
+                "160",
+                "1,360"
+              ],
+              "correctIndex": 1,
+              "explanation": "⁦4 × 3 = 12⁩ ثم نضع 00 فيصبح 1,200."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-5-3",
+          "title": "الجزء 3: الخوارزمية المعيارية والتقدير",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في الخوارزمية المعيارية نضرب ⁦34 × 4⁩ أولًا، ثم نضع 0 في خانة الآحاد من الناتج لأننا نضرب في 40.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">    1\n    3 4\n×   4 0\n-------\n  1 3 6 0</pre></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">الخطوات</h4><div class=\"text-sm text-indigo-800\"><p>⁦1) 34 × 4 = 136.⁩</p><p>2) نضع 0 على يمين 136 فيصبح الناتج <b>1,360</b>.</p></div></div><div class=\"bg-violet-50 border-2 border-violet-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-violet-900 text-base mb-1\">تقدير الناتج</h4><div class=\"text-sm text-violet-800\"><p>لتقدير ⁦40 × 34⁩ نقرّب 34 إلى 30: التقدير ⁦= 30 × 40 = 1,200⁩، والناتج الفعلي 1,360 قريب منه.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 226)",
+            "problem": "أوجد ناتج ⁦23 × 60⁩ بالخوارزمية المعيارية.",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نضرب ⁦23 × 6 = 138.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نضع 0 على يمين 138."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "إذن ⁦23 × 60 = 1,380.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-5-3",
+              "question": "تقدير حاصل ضرب ⁦29 × 90⁩ بالتقريب لأقرب 10 هو ⁦.....⁩",
+              "options": [
+                "2,610",
+                "2,700",
+                "270",
+                "1,800"
+              ],
+              "correctIndex": 1,
+              "explanation": "29 تقرب إلى 30 و ⁦30 × 90 = 2,700.⁩"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 5 (الضرب في مضاعفات العدد 10)",
+        "questions": [
+          {
+            "id": "fp-u7-5-1",
+            "question": "⁦20 × 30 = .....⁩",
+            "explanation": "⁦2 × 3 = 6⁩ ثم نضع 00.",
+            "options": [
+              "600",
+              "60",
+              "6,000",
+              "50"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-2",
+            "question": "⁦70 × 80 = .....⁩",
+            "explanation": "⁦7 × 8 = 56⁩ ثم نضع 00.",
+            "options": [
+              "5,600",
+              "560",
+              "7,080",
+              "150"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-3",
+            "question": "⁦49 × 20 = .....⁩",
+            "explanation": "⁦49 × 2 = 98⁩ ثم نضع 0 فيصبح 980.",
+            "options": [
+              "880",
+              "69",
+              "980",
+              "67"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-5-4",
+            "question": "من نموذج مساحة المستطيل المقابل: ⁦40 × 34 = .....⁩",
+            "explanation": "⁦1,200 + 160 = 1,360.⁩",
+            "options": [
+              "1,200",
+              "1,260",
+              "1,360",
+              "160"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-5-5",
+            "question": "⁦23 × 60 = .....⁩",
+            "explanation": "⁦23 × 6 = 138⁩ ثم نضع 0.",
+            "options": [
+              "1,280",
+              "1,380",
+              "1,180",
+              "138"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-5-6",
+            "question": "قارن: ⁦50 × 40 .....  20 × 100⁩",
+            "explanation": "⁦50 × 40 = 2,000⁩ و ⁦20 × 100 = 2,000.⁩",
+            "options": [
+              "⁦=⁩",
+              ">",
+              "<",
+              "غير ذلك"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-7",
+            "question": "⁦..... × 60 = 3,600⁩",
+            "explanation": "⁦3,600 ÷ 60 = 60.⁩",
+            "options": [
+              "600",
+              "6",
+              "60",
+              "3"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-5-8",
+            "question": "قارن: ⁦60 × 30 .....  45 × 20⁩",
+            "explanation": "⁦60 × 30 = 1,800⁩ و ⁦45 × 20 = 900.⁩",
+            "options": [
+              "<",
+              ">",
+              "⁦=⁩",
+              "غير ذلك"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-5-9",
+            "question": "⁦25 × 40 = .....⁩",
+            "explanation": "⁦25 × 4 = 100⁩ ثم نضع 0.",
+            "options": [
+              "1,000",
+              "10,000",
+              "100",
+              "65"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-5-10",
+            "question": "أي مما يلي ناتج ضربه أقل؟",
+            "explanation": "⁦14 × 20 = 280⁩ وهو الأصغر.",
+            "options": [
+              "⁦80 × 40⁩",
+              "⁦70 × 40⁩",
+              "⁦14 × 40⁩",
+              "⁦14 × 20⁩"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 5: الضرب في مضاعفات العدد 10",
+        "description": "10 أسئلة من نمط أسئلة الإدارات في سلاح التلميذ للدرس الخامس.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-5-1",
+            "number": 1,
+            "governorate": "الفيوم 2026",
+            "question": "إذا كان: ⁦120 = k × 12⁩ ، فإن قيمة ⁦k = .....⁩",
+            "points": 1,
+            "explanation": "⁦120 ÷ 12 = 10.⁩",
+            "options": [
+              "5",
+              "10",
+              "30",
+              "100"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-5-2",
+            "number": 2,
+            "governorate": "القليوبية 2026",
+            "question": "⁦35 × 20 = .....⁩",
+            "points": 1,
+            "explanation": "⁦35 × 2 = 70⁩ ثم نضع 0 فيصبح 700.",
+            "options": [
+              "70",
+              "600",
+              "700",
+              "702"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-5-3",
+            "number": 3,
+            "governorate": "كفر الشيخ 2024",
+            "question": "النموذج المقابل يوضح حاصل ضرب: ⁦20 × 29⁩ ، فإن قيمة العدد الناقص هي ⁦.....⁩",
+            "points": 1,
+            "explanation": "⁦20 × 9 = 180.⁩",
+            "options": [
+              "9",
+              "180",
+              "20",
+              "580"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-5-4",
+            "number": 4,
+            "governorate": "الشرقية 2026",
+            "question": "حاصل ضرب: ⁦50 × 70⁩ يساوي ⁦.....⁩",
+            "points": 1,
+            "explanation": "⁦5 × 7 = 35⁩ ثم نضع 00.",
+            "options": [
+              "3,500",
+              "35",
+              "75",
+              "4,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-5",
+            "number": 5,
+            "governorate": "الفيوم 2024",
+            "question": "تقدير ضرب: ⁦10 × 15⁩ هو ⁦.....⁩",
+            "points": 1,
+            "explanation": "15 تقرب إلى 20 ، و ⁦10 × 20 = 200.⁩",
+            "options": [
+              "200",
+              "400",
+              "500",
+              "505"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-6",
+            "number": 6,
+            "governorate": "الجيزة 2025",
+            "question": "⁦2,400 = 24 × .....⁩",
+            "points": 1,
+            "explanation": "⁦24 × 100 = 2,400.⁩",
+            "options": [
+              "1",
+              "10",
+              "100",
+              "1,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-5-7",
+            "number": 7,
+            "governorate": "الفيوم 2024",
+            "question": "حاصل ضرب: ⁦70 × 73⁩ أقرب إلى ⁦.....⁩",
+            "points": 1,
+            "explanation": "⁦70 × 70 = 4,900⁩ وهو أقرب إلى 5,000.",
+            "options": [
+              "5,000",
+              "4,000",
+              "5,500",
+              "6,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-8",
+            "number": 8,
+            "governorate": "المنوفية 2026",
+            "question": "اشترى هاني 10 كجم من الموز، وكان سعر الكيلوجرام 30 جنيهًا. المبلغ الذي دفعه هاني ⁦= .....⁩ جنيهًا",
+            "points": 1,
+            "explanation": "⁦10 × 30 = 300.⁩",
+            "options": [
+              "30",
+              "300",
+              "40",
+              "3,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-5-9",
+            "number": 9,
+            "governorate": "السويس 2026",
+            "question": "مدرسة بها 30 فصلًا، كل فصل به 40 تلميذًا. عدد تلاميذ المدرسة ⁦= .....⁩",
+            "points": 1,
+            "explanation": "⁦3 × 4 = 12⁩ ثم نضع 00 فيصبح 1,200.",
+            "options": [
+              "1,200",
+              "120",
+              "70",
+              "12,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-5-10",
+            "number": 10,
+            "governorate": "بني سويف 2026",
+            "question": "يسافر 32 شخصًا بالقطار، وكان سعر التذكرة الواحدة 50 جنيهًا. ثمن التذاكر للمسافرين ⁦= .....⁩ جنيهًا",
+            "points": 1,
+            "explanation": "⁦32 × 5 = 160⁩ ثم نضع 0 فيصبح 1,600.",
+            "options": [
+              "160",
+              "82",
+              "16,000",
+              "1,600"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l6",
+      "number": "الدرس 6",
+      "title": "استكشاف باقي القسمة",
+      "subtitle": "المقسوم والمقسوم عليه وخارج القسمة وباقي القسمة",
+      "concept": "الوحدة السابعة - المفهوم الثاني: القسمة على عدد من رقم واحد",
+      "parts": [
+        {
+          "id": "part-u7-6-1",
+          "title": "الجزء 1: أسماء أجزاء القسمة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">القسمة هي توزيع كمية معينة إلى مجموعات متساوية. الناتج يسمى <b>خارج القسمة</b>، والعدد المتبقي الذي لا يكفي لتوزيعه يسمى <b>باقي القسمة</b>.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال: ⁦9 ÷ 4⁩</h4><div class=\"text-sm text-sky-800\"><p>نوزع 9 كرات على 4 تلاميذ بالتساوي: يأخذ كل تلميذ كرتين، وتبقى كرة واحدة.</p><p>⁦9 ÷ 4 = 2 (⁩والباقي 1)</p></div></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">أسماء الأعداد</h4><div class=\"text-sm text-indigo-800\"><p>⁦9 =⁩ المقسوم ، ⁦4 =⁩ المقسوم عليه ، ⁦2 =⁩ خارج القسمة ، ⁦1 =⁩ باقي القسمة.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">تذكر</h4><div class=\"text-sm text-amber-800\"><p>⁦8 ÷ 4 = 2⁩ والباقي 0، أي لا يتبقى شيء.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 232)",
+            "problem": "أوجد خارج القسمة والباقي: ⁦10 ÷ 2⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نوزع 10 كرات على مجموعتين بالتساوي: كل مجموعة 5 كرات."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "لا تبقى أي كرة، إذن ⁦10 ÷ 2 = 5 (⁩والباقي 0)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-6-1",
+              "question": "في ⁦9 ÷ 4 = 2 (⁩والباقي 1) العدد 4 هو ⁦.....⁩",
+              "options": [
+                "المقسوم",
+                "المقسوم عليه",
+                "خارج القسمة",
+                "باقي القسمة"
+              ],
+              "correctIndex": 1,
+              "explanation": "4 هو العدد الذي نقسم عليه."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-6-2",
+          "title": "الجزء 2: كيف نجد الخارج والباقي؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نبحث عن أكبر عدد إذا ضُرب في المقسوم عليه كان الناتج أقل من المقسوم أو يساويه، والفرق هو الباقي.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">مثال: ⁦22 ÷ 5⁩</h4><div class=\"text-sm text-indigo-800\"><p>⁦5 × 4 = 20 (⁩أقرب ناتج أقل من 22 أو يساويه).</p><p>⁦22 = (5 × 4) + 2⁩</p><p>إذن ⁦22 ÷ 5 = 4 (⁩والباقي 2).</p></div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-1\">تحقق</h4><div class=\"text-sm text-emerald-800\"><p>خارج القسمة ⁦×⁩ المقسوم عليه ⁦+⁩ الباقي ⁦=⁩ المقسوم: ⁦(4 × 5) + 2 = 22.⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 232)",
+            "problem": "أوجد خارج القسمة والباقي: ⁦22 ÷ 5⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "نبحث عن عدد إذا ضُرب في 5 كان الناتج 22 أو أقل: ⁦5 × 4 = 20.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "الباقي ⁦= 22 - 20 = 2.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "إذن ⁦22 ÷ 5 = 4 (⁩والباقي 2)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-6-2",
+              "question": "⁦33 ÷ 4 = .....⁩",
+              "options": [
+                "8 والباقي 1",
+                "8 والباقي 2",
+                "8 والباقي 3",
+                "7 والباقي 5"
+              ],
+              "correctIndex": 0,
+              "explanation": "⁦4 × 8 = 32⁩ والباقي ⁦33 - 32 = 1.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u7-6-3",
+          "title": "الجزء 3: الباقي أقل من المقسوم عليه",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في أي مسألة قسمة يكون الباقي دائمًا <b>أقل</b> من المقسوم عليه. إذا كان الباقي مساويًا للمقسوم عليه أو أكبر منه فيمكن توزيع كمية أخرى.</p><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-1\">خطأ شائع</h4><div class=\"text-sm text-rose-800\"><p>قال مروان: ⁦33 ÷ 4 = 7 (⁩والباقي 5). هذا خطأ لأن الباقي 5 أكبر من 4. الصحيح: ⁦33 ÷ 4 = 8 (⁩والباقي 1).</p></div></div><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">في المسائل الكلامية</h4><div class=\"text-sm text-sky-800\"><p>38 برتقالة على 5 أطباق بالتساوي: ⁦38 ÷ 5 = 7 (⁩والباقي 3)، فيتبقى 3 برتقالات.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 233)",
+            "problem": "وُزعت 38 برتقالة على 5 أطباق بالتساوي. كم برتقالة تتبقى؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦5 × 7 = 35⁩ وهو أقرب ناتج أقل من 38."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "الباقي ⁦= 38 - 35 = 3.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "إذن يتبقى 3 برتقالات."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-6-3",
+              "question": "أي مما يلي لا يمكن أن يكون باقيًا لقسمة عدد على 6؟",
+              "options": [
+                "0",
+                "3",
+                "5",
+                "6"
+              ],
+              "correctIndex": 3,
+              "explanation": "الباقي يجب أن يكون أقل من 6."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 6 (باقي القسمة)",
+        "questions": [
+          {
+            "id": "fp-u7-6-1",
+            "question": "إذا كان ⁦45 ÷ 9 = 5⁩ فإن المقسوم هو ⁦.....⁩",
+            "explanation": "المقسوم هو العدد الذي نقسمه: 45.",
+            "options": [
+              "45",
+              "9",
+              "5",
+              "0"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-6-2",
+            "question": "إذا كان ⁦40 ÷ 8 = 5⁩ فإن العدد 5 يمثل ⁦.....⁩",
+            "explanation": "5 هو ناتج القسمة أي خارج القسمة.",
+            "options": [
+              "المقسوم",
+              "المقسوم عليه",
+              "خارج القسمة",
+              "باقي القسمة"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-6-3",
+            "question": "إذا كان ⁦20 ÷ 6 = 3 (⁩والباقي 2) فإن المقسوم عليه هو ⁦.....⁩",
+            "explanation": "المقسوم عليه هو 6.",
+            "options": [
+              "2",
+              "6",
+              "3",
+              "20"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-6-4",
+            "question": "⁦24 ÷ 3 = .....⁩",
+            "explanation": "⁦3 × 8 = 24.⁩",
+            "options": [
+              "8",
+              "9",
+              "7",
+              "6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-6-5",
+            "question": "⁦33 ÷ 4 = .....⁩",
+            "explanation": "⁦4 × 8 = 32⁩ والباقي 1.",
+            "options": [
+              "8 والباقي 2",
+              "8 والباقي 1",
+              "8 والباقي 3",
+              "8"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-6-6",
+            "question": "باقي قسمة ⁦71 ÷ 7⁩ يساوي ⁦.....⁩",
+            "explanation": "⁦7 × 10 = 70⁩ والباقي 1.",
+            "options": [
+              "10",
+              "7",
+              "1",
+              "0"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-6-7",
+            "question": "وُزعت 38 برتقالة على 5 أطباق بالتساوي. كم تتبقى من البرتقال؟",
+            "explanation": "⁦38 ÷ 5 = 7⁩ والباقي 3.",
+            "options": [
+              "7",
+              "5",
+              "4",
+              "3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-6-8",
+            "question": "باقي قسمة ⁦42 ÷ 8⁩ يساوي ⁦.....⁩",
+            "explanation": "⁦8 × 5 = 40⁩ والباقي 2.",
+            "options": [
+              "2",
+              "5",
+              "0",
+              "6"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-6-9",
+            "question": "باقي قسمة ⁦35 ÷ 6⁩ يساوي ⁦.....⁩",
+            "explanation": "⁦6 × 5 = 30⁩ والباقي 5.",
+            "options": [
+              "6",
+              "5",
+              "0",
+              "1"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-6-10",
+            "question": "وزع يحيى 21 زجاجة عصير بالتساوي على 3 طاولات. عدد الزجاجات على كل طاولة ⁦= .....⁩",
+            "explanation": "⁦21 ÷ 3 = 7.⁩",
+            "options": [
+              "6",
+              "8",
+              "7",
+              "18"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 6: باقي القسمة",
+        "description": "10 أسئلة من تدريبات سلاح التلميذ على الدرس السادس.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-6-1",
+            "number": 1,
+            "governorate": "ص 233",
+            "question": "⁦37 ÷ 5 = .....⁩",
+            "points": 1,
+            "explanation": "⁦5 × 7 = 35⁩ والباقي 2.",
+            "options": [
+              "7 والباقي 2",
+              "7 والباقي 3",
+              "8 والباقي 2",
+              "6 والباقي 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-6-2",
+            "number": 2,
+            "governorate": "ص 233",
+            "question": "⁦42 ÷ 4 = .....⁩",
+            "points": 1,
+            "explanation": "⁦4 × 10 = 40⁩ والباقي 2.",
+            "options": [
+              "10 والباقي 1",
+              "10 والباقي 2",
+              "11 والباقي 2",
+              "9 والباقي 2"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-6-3",
+            "number": 3,
+            "governorate": "ص 233",
+            "question": "⁦26 ÷ 6 = .....⁩",
+            "points": 1,
+            "explanation": "⁦6 × 4 = 24⁩ والباقي 2.",
+            "options": [
+              "4 والباقي 1",
+              "5 والباقي 2",
+              "4 والباقي 2",
+              "3 والباقي 2"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-6-4",
+            "number": 4,
+            "governorate": "ص 234",
+            "question": "⁦93 ÷ 9 = .....⁩",
+            "points": 1,
+            "explanation": "⁦9 × 10 = 90⁩ والباقي 3.",
+            "options": [
+              "10 والباقي 2",
+              "9 والباقي 3",
+              "11 والباقي 3",
+              "10 والباقي 3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-6-5",
+            "number": 5,
+            "governorate": "ص 234",
+            "question": "⁦47 ÷ 5 = .....⁩",
+            "points": 1,
+            "explanation": "⁦5 × 9 = 45⁩ والباقي 2.",
+            "options": [
+              "9 والباقي 2",
+              "9 والباقي 3",
+              "8 والباقي 2",
+              "10 والباقي 2"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-6-6",
+            "number": 6,
+            "governorate": "ص 234",
+            "question": "⁦50 ÷ 6 = .....⁩",
+            "points": 1,
+            "explanation": "⁦6 × 8 = 48⁩ والباقي 2.",
+            "options": [
+              "8 والباقي 3",
+              "8 والباقي 2",
+              "9 والباقي 2",
+              "7 والباقي 2"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-6-7",
+            "number": 7,
+            "governorate": "ص 234",
+            "question": "علبة بسكويت بها 56 قطعة تُوزع بالتساوي على 7 تلاميذ. نصيب كل تلميذ ⁦= .....⁩ قطع",
+            "points": 1,
+            "explanation": "⁦56 ÷ 7 = 8.⁩",
+            "options": [
+              "7",
+              "9",
+              "8",
+              "49"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-6-8",
+            "number": 8,
+            "governorate": "ص 234",
+            "question": "تريد معلمة توزيع 37 قلمًا بين 9 تلاميذ بالتساوي. عدد الأقلام التي يأخذها كل تلميذ ⁦= .....⁩",
+            "points": 1,
+            "explanation": "⁦9 × 4 = 36⁩ ويتبقى قلم واحد مع المعلمة.",
+            "options": [
+              "4",
+              "3",
+              "5",
+              "1"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-6-9",
+            "number": 9,
+            "governorate": "ص 234",
+            "question": "سيستقل فريق السباحة أتوبيسًا: يتسع كل أتوبيس 40 تلميذًا ويحضر 60 تلميذًا. عدد الأتوبيسات المطلوبة ⁦= .....⁩",
+            "points": 1,
+            "explanation": "⁦60 ÷ 40 = 1⁩ والباقي 20 فنحتاج أتوبيسًا آخر، إذن 2.",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "20"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-6-10",
+            "number": 10,
+            "governorate": "ص 234",
+            "question": "يقول مروان: ⁦33 ÷ 4 = 7 (⁩والباقي 5). الناتج الصحيح هو ⁦.....⁩",
+            "points": 1,
+            "explanation": "الباقي 5 أكبر من 4، والصحيح 8 والباقي 1.",
+            "options": [
+              "7 والباقي 5",
+              "8 والباقي 2",
+              "9 والباقي 0",
+              "8 والباقي 1"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l7",
+      "number": "الدرس 7",
+      "title": "الأنماط في عملية القسمة",
+      "subtitle": "قسمة مضاعفات 10 و 100 و 1,000 على عدد من رقم واحد باستخدام حقائق الأعداد",
+      "concept": "الوحدة السابعة - المفهوم الثاني: القسمة على عدد من رقم واحد",
+      "parts": [
+        {
+          "id": "part-u7-7-1",
+          "title": "الجزء 1: نمط القسمة على مضاعفات 10",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم حقائق الأعداد والأنماط لإيجاد خارج قسمة مضاعفات الأعداد 10 و 100 و 1,000 على عدد من رقم واحد.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">النمط</h4><div class=\"text-sm text-indigo-800\"><p>⁦8 ÷ 4 = 2⁩</p><p>⁦80 ÷ 4 = 20⁩</p><p>⁦800 ÷ 4 = 200⁩</p><p>⁦8,000 ÷ 4 = 2,000⁩</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>كلما زاد عدد الأصفار في المقسوم بمقدار صفر، زاد عدد الأصفار في الناتج بمقدار صفر.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 235)",
+            "problem": "أوجد ناتج ⁦8,000 ÷ 4⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "حقيقة ذات صلة: ⁦8 ÷ 4 = 2.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "8,000 فيها 3 أصفار فنضع 3 أصفار على يمين 2."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦8,000 ÷ 4 = 2,000.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-7-1",
+              "question": "⁦4,800 ÷ 6 = .....⁩",
+              "options": [
+                "80",
+                "800",
+                "8,000",
+                "8"
+              ],
+              "correctIndex": 1,
+              "explanation": "⁦48 ÷ 6 = 8⁩ ثم نضع 00."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-7-2",
+          "title": "الجزء 2: حقيقة ذات صلة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نبحث عن حقيقة قسمة بسيطة مرتبطة بالمسألة، ثم نضيف الأصفار.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>⁦240 ÷ 6⁩: حقيقة ذات صلة ⁦24 ÷ 6 = 4⁩، إذن ⁦240 ÷ 6 =⁩ <b>40</b>.</p><p>⁦4,900 ÷ 7⁩: حقيقة ذات صلة ⁦49 ÷ 7 = 7⁩، إذن ⁦4,900 ÷ 7 =⁩ <b>700</b>.</p><p>⁦30,000 ÷ 6⁩: حقيقة ذات صلة ⁦30 ÷ 6 = 5⁩، إذن ⁦30,000 ÷ 6 =⁩ <b>5,000</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 235)",
+            "problem": "أوجد ناتج ⁦30,000 ÷ 6⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "حقيقة ذات صلة: ⁦30 ÷ 6 = 5.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "نحسب الأصفار: ⁦30,000 = 30 × 1,000⁩، فنضع 000 على يمين 5."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦30,000 ÷ 6 = 5,000.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-7-2",
+              "question": "⁦4,900 ÷ 7 = .....⁩",
+              "options": [
+                "700",
+                "70",
+                "7,000",
+                "7"
+              ],
+              "correctIndex": 0,
+              "explanation": "⁦49 ÷ 7 = 7⁩ ثم نضع 00."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-7-3",
+          "title": "الجزء 3: إيجاد العدد الناقص",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم الأنماط نفسها لإيجاد المقسوم أو المقسوم عليه الناقص.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-indigo-800\"><p>⁦80 ÷ 2 = .....⁩ : ⁦8 ÷ 2 = 4⁩ إذن الناتج 40.</p><p>⁦200 ÷ ..... = 40⁩ : ⁦20 ÷ 5 = 4⁩ إذن العدد الناقص 5.</p><p>⁦..... ÷ 3 = 6,000⁩ : ⁦18 ÷ 3 = 6⁩ إذن العدد الناقص 18,000.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 235)",
+            "problem": "أكمل: ⁦..... ÷ 3 = 6,000⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "حقيقة ذات صلة: ⁦18 ÷ 3 = 6.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "الناتج 6,000 فيه 3 أصفار فنضع 3 أصفار على يمين 18."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "العدد الناقص 18,000."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-7-3",
+              "question": "⁦..... ÷ 5 = 30⁩",
+              "options": [
+                "35",
+                "6",
+                "150",
+                "1,500"
+              ],
+              "correctIndex": 2,
+              "explanation": "⁦5 × 30 = 150.⁩"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 7 (أنماط القسمة)",
+        "questions": [
+          {
+            "id": "fp-u7-7-1",
+            "question": "⁦480 ÷ 6 = .....⁩",
+            "explanation": "⁦48 ÷ 6 = 8⁩ ثم نضع 0.",
+            "options": [
+              "80",
+              "8",
+              "800",
+              "70"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-7-2",
+            "question": "⁦4,800 ÷ 6 = .....⁩",
+            "explanation": "⁦48 ÷ 6 = 8⁩ ثم نضع 00.",
+            "options": [
+              "80",
+              "800",
+              "8,000",
+              "700"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-7-3",
+            "question": "⁦48,000 ÷ 6 = .....⁩",
+            "explanation": "⁦48 ÷ 6 = 8⁩ ثم نضع 000.",
+            "options": [
+              "800",
+              "80,000",
+              "8,000",
+              "7,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-7-4",
+            "question": "⁦5,600 ÷ 8 = .....⁩",
+            "explanation": "⁦56 ÷ 8 = 7⁩ ثم نضع 00.",
+            "options": [
+              "700",
+              "70",
+              "7,000",
+              "800"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-7-5",
+            "question": "⁦6,600 ÷ 6 = .....⁩",
+            "explanation": "⁦66 ÷ 6 = 11⁩ ثم نضع 00.",
+            "options": [
+              "110",
+              "1,000",
+              "11,000",
+              "1,100"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-7-6",
+            "question": "⁦81,000 ÷ 9 = .....⁩",
+            "explanation": "⁦81 ÷ 9 = 9⁩ ثم نضع 000.",
+            "options": [
+              "900",
+              "9,000",
+              "90,000",
+              "8,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-7-7",
+            "question": "⁦200 ÷ ..... = 40⁩",
+            "explanation": "⁦200 ÷ 40 = 5.⁩",
+            "options": [
+              "4",
+              "50",
+              "5",
+              "10"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-7-8",
+            "question": "⁦..... ÷ 5 = 30⁩",
+            "explanation": "⁦5 × 30 = 150.⁩",
+            "options": [
+              "150",
+              "35",
+              "6",
+              "1,500"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-7-9",
+            "question": "⁦21,000 ÷ ..... = 3,000⁩",
+            "explanation": "⁦21 ÷ 3 = 7.⁩",
+            "options": [
+              "70",
+              "7",
+              "3",
+              "8"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-7-10",
+            "question": "ادخر خالد 100 جنيه لشراء لعبة، فإذا كان يدخر 5 جنيهات كل يوم فكم يومًا يدخر؟",
+            "explanation": "⁦100 ÷ 5 = 20.⁩",
+            "options": [
+              "5",
+              "50",
+              "15",
+              "20"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 7: أنماط القسمة",
+        "description": "10 أسئلة من تدريبات سلاح التلميذ على الدرس السابع.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-7-1",
+            "number": 1,
+            "governorate": "ص 236",
+            "question": "⁦420 ÷ 7 = .....⁩",
+            "points": 1,
+            "explanation": "⁦42 ÷ 7 = 6⁩ ثم نضع 0.",
+            "options": [
+              "60",
+              "6",
+              "600",
+              "70"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-7-2",
+            "number": 2,
+            "governorate": "ص 236",
+            "question": "⁦180 ÷ 2 = .....⁩",
+            "points": 1,
+            "explanation": "⁦18 ÷ 2 = 9⁩ ثم نضع 0.",
+            "options": [
+              "9",
+              "90",
+              "900",
+              "80"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-7-3",
+            "number": 3,
+            "governorate": "ص 236",
+            "question": "⁦6,400 ÷ 8 = .....⁩",
+            "points": 1,
+            "explanation": "⁦64 ÷ 8 = 8⁩ ثم نضع 00.",
+            "options": [
+              "80",
+              "8,000",
+              "800",
+              "700"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-7-4",
+            "number": 4,
+            "governorate": "ص 236",
+            "question": "⁦300 ÷ 6 = .....⁩",
+            "points": 1,
+            "explanation": "⁦30 ÷ 6 = 5⁩ ثم نضع 0.",
+            "options": [
+              "5",
+              "500",
+              "60",
+              "50"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-7-5",
+            "number": 5,
+            "governorate": "ص 236",
+            "question": "⁦1,200 ÷ 2 = .....⁩",
+            "points": 1,
+            "explanation": "⁦12 ÷ 2 = 6⁩ ثم نضع 00.",
+            "options": [
+              "600",
+              "60",
+              "6,000",
+              "1,000"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-7-6",
+            "number": 6,
+            "governorate": "ص 236",
+            "question": "⁦4,500 ÷ 5 = .....⁩",
+            "points": 1,
+            "explanation": "⁦45 ÷ 5 = 9⁩ ثم نضع 00.",
+            "options": [
+              "90",
+              "900",
+              "9,000",
+              "800"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-7-7",
+            "number": 7,
+            "governorate": "ص 236",
+            "question": "⁦45,000 ÷ 9 = .....⁩",
+            "points": 1,
+            "explanation": "⁦45 ÷ 9 = 5⁩ ثم نضع 000.",
+            "options": [
+              "500",
+              "50,000",
+              "5,000",
+              "4,000"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-7-8",
+            "number": 8,
+            "governorate": "ص 236",
+            "question": "⁦3,200 ÷ 4 = .....⁩",
+            "points": 1,
+            "explanation": "⁦32 ÷ 4 = 8⁩ ثم نضع 00.",
+            "options": [
+              "800",
+              "80",
+              "8,000",
+              "700"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-7-9",
+            "number": 9,
+            "governorate": "ص 236",
+            "question": "⁦42,000 ÷ 7 = .....⁩",
+            "points": 1,
+            "explanation": "⁦42 ÷ 7 = 6⁩ ثم نضع 000.",
+            "options": [
+              "600",
+              "6,000",
+              "60,000",
+              "7,000"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-7-10",
+            "number": 10,
+            "governorate": "ص 236",
+            "question": "أراد مالك أن يصنع عقدًا للزينة، فاشترى 3,600 حبة لولي. إذا احتاج لصناعة عقد واحد إلى 60 حبة فكم عدد العقود التي يمكنه صنعها؟",
+            "points": 1,
+            "explanation": "⁦3,600 ÷ 60 = 60.⁩",
+            "options": [
+              "6",
+              "600",
+              "30",
+              "60"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l8-9",
+      "number": "الدرسان 8 و 9",
+      "title": "القسمة باستخدام نموذج المساحة والنواتج الجزئية",
+      "subtitle": "قسمة عدد على عدد من رقم واحد باستخدام نموذج مساحة المستطيل وخوارزمية خارج القسمة بالتجزئة",
+      "concept": "الوحدة السابعة - المفهوم الثاني: القسمة على عدد من رقم واحد",
+      "parts": [
+        {
+          "id": "part-u7-8-1",
+          "title": "الجزء 1: نموذج مساحة المستطيل للقسمة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">في القسمة نعرف مساحة المستطيل (المقسوم) وأحد بعديه (المقسوم عليه)، ونبحث عن البعد الآخر (خارج القسمة). نقسم البعد إلى أجزاء سهلة من مضاعفات 10 و 100.</p><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">الخطوات</h4><div class=\"text-sm text-indigo-800\"><p>1) نرسم مستطيلًا عرضه المقسوم عليه.</p><p>2) نختار أكبر ناتج ضرب سهل لا يتجاوز المقسوم.</p><p>3) نطرح، ونكرر مع ما تبقى.</p><p>4) نجمع أجزاء خارج القسمة، والباقي هو ما تبقى.</p></div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>المقسوم ⁦= (⁩المقسوم عليه ⁦×⁩ خارج القسمة⁦) +⁩ الباقي.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 237)",
+            "problem": "أوجد ناتج ⁦362 ÷ 3⁩ باستخدام نموذج المساحة",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦3 × 100 = 300⁩، ونطرح: ⁦362 - 300 = 62.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦3 × 20 = 60⁩، ونطرح: ⁦62 - 60 = 2.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "نجمع: ⁦100 + 20 = 120⁩، والباقي 2. إذن ⁦362 ÷ 3 = 120⁩ والباقي 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-8-1",
+              "question": "⁦84 ÷ 2 = .....⁩",
+              "options": [
+                "4",
+                "24",
+                "42",
+                "82"
+              ],
+              "correctIndex": 2,
+              "explanation": "⁦2 × 40 = 80⁩ و ⁦2 × 2 = 4⁩، إذن ⁦40 + 2 = 42.⁩"
+            }
+          ]
+        },
+        {
+          "id": "part-u7-8-2",
+          "title": "الجزء 2: نموذج المساحة مع الباقي",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نستخدم الطريقة نفسها عندما يكون في المقسوم أكثر من خانة. قد لا يكون للجزء الأخير باقٍ.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">مثال</h4><div class=\"text-sm text-sky-800\"><p>⁦638 ÷ 6⁩: ⁦6 × 100 = 600⁩ والباقي 38، ثم ⁦6 × 5 = 30⁩ والباقي 8، ثم ⁦6 × 1 = 6⁩ والباقي 2.</p><p>⁦100 + 5 + 1 = 106⁩ والباقي <b>2</b>.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 237)",
+            "problem": "أوجد ناتج ⁦638 ÷ 6⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦6 × 100 = 600⁩، ونطرح: ⁦638 - 600 = 38.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦6 × 5 = 30⁩، ونطرح: ⁦38 - 30 = 8.⁩ ثم ⁦6 × 1 = 6⁩، ونطرح: ⁦8 - 6 = 2.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦100 + 5 + 1 = 106⁩، والباقي 2."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-8-2",
+              "question": "⁦92 ÷ 6 = .....⁩",
+              "options": [
+                "15 والباقي 3",
+                "15 والباقي 2",
+                "16 والباقي 2",
+                "15"
+              ],
+              "correctIndex": 1,
+              "explanation": "⁦6 × 15 = 90⁩ والباقي 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-8-3",
+          "title": "الجزء 3: خوارزمية خارج القسمة بالتجزئة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نكتب العملية بشكل رأسي: نطرح مضاعفات المقسوم عليه خطوة بعد خطوة، ونسجل أجزاء خارج القسمة على الجانب، ثم نجمعها.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">847 ÷ 4\n- 800   (4 × 200)\n  ---\n   47\n-  40   (4 × 10)\n  ---\n    7\n-   4   (4 × 1)\n  ---\n    3   remainder\n200 + 10 + 1 = 211</pre></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">لاحظ أن</h4><div class=\"text-sm text-amber-800\"><p>خارج القسمة 211 والباقي 3.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 239)",
+            "problem": "أوجد ناتج ⁦639 ÷ 3⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦3 × 200 = 600⁩، ⁦639 - 600 = 39.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "⁦3 × 10 = 30⁩، ⁦39 - 30 = 9.⁩ ثم ⁦3 × 3 = 9⁩، ⁦9 - 9 = 0.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦200 + 10 + 3 = 213⁩ بلا باقٍ."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-8-3",
+              "question": "⁦48 ÷ 2 = .....⁩",
+              "options": [
+                "14",
+                "42",
+                "26",
+                "24"
+              ],
+              "correctIndex": 3,
+              "explanation": "⁦2 × 20 = 40⁩ و ⁦2 × 4 = 8⁩، إذن ⁦20 + 4 = 24.⁩"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرسان 8 و 9 (نموذج المساحة والنواتج الجزئية)",
+        "questions": [
+          {
+            "id": "fp-u7-8-1",
+            "question": "يوضح نموذج المساحة المقابل القسمة ⁦69 ÷ 5.⁩ ما خارج القسمة والباقي؟",
+            "explanation": "⁦5 × 13 = 65⁩ ، والباقي ⁦69 - 65 = 4.⁩",
+            "options": [
+              "13 والباقي 4",
+              "13 والباقي 3",
+              "14 والباقي 4",
+              "13"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-8-2",
+            "question": "يوضح نموذج المساحة المقابل القسمة ⁦492 ÷ 4.⁩ ما خارج القسمة والباقي؟",
+            "explanation": "⁦4 × 123 = 492⁩ ، إذن ⁦492 ÷ 4 = 123.⁩",
+            "options": [
+              "133",
+              "123",
+              "122",
+              "1,230"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-8-3",
+            "question": "يوضح نموذج المساحة المقابل القسمة ⁦520 ÷ 3.⁩ ما خارج القسمة والباقي؟",
+            "explanation": "⁦3 × 173 = 519⁩ ، والباقي ⁦520 - 519 = 1.⁩",
+            "options": [
+              "173 والباقي 2",
+              "174 والباقي 1",
+              "173 والباقي 1",
+              "173"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-8-4",
+            "question": "يوضح نموذج المساحة المقابل القسمة ⁦207 ÷ 4.⁩ ما خارج القسمة والباقي؟",
+            "explanation": "⁦4 × 51 = 204⁩ ، والباقي ⁦207 - 204 = 3.⁩",
+            "options": [
+              "51 والباقي 2",
+              "52 والباقي 3",
+              "51",
+              "51 والباقي 3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-8-5",
+            "question": "⁦3,542 ÷ 7 = .....⁩",
+            "explanation": "⁦7 × 506 = 3,542⁩ ، إذن ⁦3,542 ÷ 7 = 506.⁩",
+            "options": [
+              "506",
+              "516",
+              "505",
+              "5,060"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-8-6",
+            "question": "⁦1,902 ÷ 9 = .....⁩",
+            "explanation": "⁦9 × 211 = 1,899⁩ ، والباقي ⁦1,902 - 1,899 = 3.⁩",
+            "options": [
+              "211 والباقي 4",
+              "211 والباقي 3",
+              "212 والباقي 3",
+              "211"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-8-7",
+            "question": "⁦812 ÷ 4 = .....⁩",
+            "explanation": "⁦4 × 203 = 812⁩ ، إذن ⁦812 ÷ 4 = 203.⁩",
+            "options": [
+              "213",
+              "202",
+              "203",
+              "2,030"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-8-8",
+            "question": "⁦897 ÷ 4 = .....⁩",
+            "explanation": "⁦4 × 224 = 896⁩ ، والباقي ⁦897 - 896 = 1.⁩",
+            "options": [
+              "224 والباقي 2",
+              "225 والباقي 1",
+              "224",
+              "224 والباقي 1"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-8-9",
+            "question": "⁦1,830 ÷ 6 = .....⁩",
+            "explanation": "⁦6 × 305 = 1,830⁩ ، إذن ⁦1,830 ÷ 6 = 305.⁩",
+            "options": [
+              "305",
+              "315",
+              "304",
+              "3,050"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-8-10",
+            "question": "⁦5,159 ÷ 9 = .....⁩",
+            "explanation": "⁦9 × 573 = 5,157⁩ ، والباقي ⁦5,159 - 5,157 = 2.⁩",
+            "options": [
+              "573 والباقي 3",
+              "573 والباقي 2",
+              "574 والباقي 2",
+              "573"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرسين 8 و 9: القسمة بنموذج المساحة والتجزئة",
+        "description": "10 أسئلة من تدريبات سلاح التلميذ على الدرسين 8 و 9.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-8-1",
+            "number": 1,
+            "governorate": "ص 240",
+            "question": "يوضح نموذج المساحة المقابل قسمة على 2، والناتجان الجزئيان 20 و 16 وجزءا خارج القسمة 10 و 8. ما المقسوم؟",
+            "points": 1,
+            "explanation": "المقسوم ⁦= 20 + 16 = 36.⁩",
+            "options": [
+              "36",
+              "28",
+              "26",
+              "18"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-8-2",
+            "number": 2,
+            "governorate": "ص 240",
+            "question": "في نموذج المساحة المقابل: المقسوم عليه 7، وأجزاء خارج القسمة 100 و 10 و 7، والنواتج الجزئية 700 و 70 و y. ما قيمة y؟",
+            "points": 1,
+            "explanation": "⁦y = 7 × 7 = 49.⁩",
+            "options": [
+              "1",
+              "14",
+              "49",
+              "117"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-8-3",
+            "number": 3,
+            "governorate": "ص 240",
+            "question": "⁦255 ÷ 3 ..... 255 ÷ 5⁩",
+            "points": 1,
+            "explanation": "⁦255 ÷ 3 = 85⁩ و ⁦255 ÷ 5 = 51⁩، و 85 أكبر من 51.",
+            "options": [
+              "<",
+              "⁦=⁩",
+              "غير ذلك",
+              ">"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-8-4",
+            "number": 4,
+            "governorate": "ص 240",
+            "question": "إذا كان ■ يعبّر عن عدد الصفحات التي تقرؤها دينا في 5 أيام، وقرأت العدد نفسه كل يوم، فأي مما يلي يمثل عدد الصفحات في اليوم؟",
+            "points": 1,
+            "explanation": "نقسم العدد الكلي على 5 أيام.",
+            "options": [
+              "⁦■ × 5⁩",
+              "⁦■ ÷ 5⁩",
+              "⁦■ + 5⁩",
+              "⁦5 ÷ ■⁩"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-8-5",
+            "number": 5,
+            "governorate": "ص 240",
+            "question": "نموذج المساحة المقابل: المقسوم عليه 6، وأجزاء خارج القسمة 50 و 10 و 3، والنواتج الجزئية 300 و 60 و 18، والباقي 1. ما مسألة القسمة التي يعبّر عنها؟",
+            "points": 1,
+            "explanation": "⁦300 + 60 + 18 = 378⁩، ومع الباقي 1 يكون المقسوم 379.",
+            "options": [
+              "⁦379 ÷ 6⁩",
+              "⁦63 ÷ 6⁩",
+              "⁦368 ÷ 6⁩",
+              "⁦378 ÷ 6⁩"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-8-6",
+            "number": 6,
+            "governorate": "ص 240",
+            "question": "يوجد 48 كوبًا يجب وضعها في صناديق لشحنها، ويتسع كل صندوق لخمسة أكواب. كم صندوقًا يمكن ملؤه بالكامل؟",
+            "points": 1,
+            "explanation": "⁦48 ÷ 5 = 9⁩ والباقي 3، إذن 9 صناديق مملوءة.",
+            "options": [
+              "10",
+              "9",
+              "8",
+              "3"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-8-7",
+            "number": 7,
+            "governorate": "ص 240",
+            "question": "ادخرت رشيدة 545 جنيهًا لشراء سيارة لعبة، وكانت تدخر 5 جنيهات كل يوم. كم يومًا كان عليها أن تعمل؟",
+            "points": 1,
+            "explanation": "⁦545 ÷ 5 = 109.⁩",
+            "options": [
+              "190",
+              "19",
+              "109",
+              "108"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-8-8",
+            "number": 8,
+            "governorate": "ص 240",
+            "question": "يحتوي كتاب على 92 ملصقًا، وأراد أمير أن يعطيها بالتساوي إلى 4 من أصدقائه. كم ملصقًا يحصل عليه كل صديق؟",
+            "points": 1,
+            "explanation": "⁦92 ÷ 4 = 23.⁩",
+            "options": [
+              "32",
+              "13",
+              "24",
+              "23"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-8-9",
+            "number": 9,
+            "governorate": "ص 240",
+            "question": "يوجد 492 سيارة تحتاج إلى مواقف في الاستاد، ويضم الاستاد 4 مواقف بنفس عدد السيارات. كم سيارة في كل موقف؟",
+            "points": 1,
+            "explanation": "⁦492 ÷ 4 = 123.⁩",
+            "options": [
+              "123",
+              "132",
+              "103",
+              "113"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-8-10",
+            "number": 10,
+            "governorate": "ص 238",
+            "question": "⁦3,542 ÷ 7 = .....⁩",
+            "points": 1,
+            "explanation": "⁦7 × 506 = 3,542⁩ ، إذن ⁦3,542 ÷ 7 = 506.⁩",
+            "options": [
+              "516",
+              "506",
+              "505",
+              "5,060"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+{
+      "id": "u7-l10-11",
+      "number": "الدرسان 10 و 11",
+      "title": "خوارزمية القسمة والتقدير والتحقق",
+      "subtitle": "القسمة على عدد من رقم واحد بالخوارزمية القياسية، وتقدير خارج القسمة، والتحقق بالضرب",
+      "concept": "الوحدة السابعة - المفهوم الثاني: القسمة على عدد من رقم واحد",
+      "parts": [
+        {
+          "id": "part-u7-10-1",
+          "title": "الجزء 1: خوارزمية القسمة القياسية",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نقسم خانة بعد خانة بدءًا من أكبر قيمة مكانية، ونكرر أربع خطوات: نقسم، نضرب، نطرح، ننزل الرقم التالي.</p><div class=\"text-center my-2\"><pre dir=\"ltr\" class=\"inline-block text-left font-mono text-lg bg-white border-2 border-slate-300 rounded-lg px-4 py-2 leading-snug\">   216\n3)648\n  -6      6 ÷ 3 = 2\n   --\n   04\n   -3     3 ÷ 3 = 1\n   --\n    18\n   -18    18 ÷ 3 = 6\n   ---\n     0</pre></div><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-1\">الخطوات</h4><div class=\"text-sm text-indigo-800\"><p>اقسم، اضرب، اطرح، انزل الرقم التالي، ثم كرر.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 241)",
+            "problem": "أوجد ناتج ⁦648 ÷ 3⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦6 ÷ 3 = 2⁩، نكتب 2 في خانة المئات، ⁦2 × 3 = 6⁩، ⁦6 - 6 = 0.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "ننزل 4: ⁦4 ÷ 3 = 1⁩، ⁦1 × 3 = 3⁩، ⁦4 - 3 = 1.⁩"
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "ننزل 8 فيصبح 18: ⁦18 ÷ 3 = 6⁩، ⁦6 × 3 = 18⁩، ⁦18 - 18 = 0.⁩ إذن ⁦648 ÷ 3 = 216.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-10-1",
+              "question": "⁦98 ÷ 2 = .....⁩",
+              "options": [
+                "94",
+                "49",
+                "48",
+                "39"
+              ],
+              "correctIndex": 1,
+              "explanation": "⁦9 ÷ 2 = 4⁩ والباقي 1، ثم ⁦18 ÷ 2 = 9⁩، إذن 49."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-10-2",
+          "title": "الجزء 2: الباقي والصفر في خارج القسمة",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">إذا لم يكن الرقم الذي ننزله كافيًا للقسمة نكتب صفرًا في خارج القسمة. وما يبقى في النهاية أقل من المقسوم عليه هو الباقي.</p><div class=\"bg-sky-50 border-2 border-sky-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-sky-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-sky-800\"><p>⁦506 ÷ 4 = 126⁩ والباقي 2.</p><p>⁦812 ÷ 4 = 203⁩، الصفر في خانة العشرات لأن 1 أقل من 4.</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 241)",
+            "problem": "أوجد ناتج ⁦812 ÷ 4⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦8 ÷ 4 = 2⁩، ⁦2 × 4 = 8⁩، ⁦8 - 8 = 0.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "ننزل 1: ⁦1 ÷ 4 = 0⁩، نكتب صفرًا في خارج القسمة، ثم ننزل 2."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "⁦12 ÷ 4 = 3⁩، إذن ⁦812 ÷ 4 = 203.⁩"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-10-2",
+              "question": "⁦506 ÷ 4 = .....⁩",
+              "options": [
+                "126 والباقي 2",
+                "126 والباقي 3",
+                "127 والباقي 2",
+                "126"
+              ],
+              "correctIndex": 0,
+              "explanation": "⁦4 × 126 = 504⁩ والباقي 2."
+            }
+          ]
+        },
+        {
+          "id": "part-u7-10-3",
+          "title": "الجزء 3: التقدير والتحقق بالضرب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نقدّر خارج القسمة بين عددين من مضاعفات 10، ثم نتحقق من الناتج بالضرب: (خارج القسمة ⁦×⁩ المقسوم عليه⁦) +⁩ الباقي ⁦=⁩ المقسوم.</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-base mb-1\">أمثلة</h4><div class=\"text-sm text-amber-800\"><p>⁦64 ÷ 4⁩: بين 10 و 20 لأن ⁦4 × 10 = 40⁩ و ⁦4 × 20 = 80.⁩</p><p>التحقق: ⁦136 ÷ 5 = 27⁩ والباقي 1، و ⁦(27 × 5) + 1 = 136.⁩</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 243)",
+            "problem": "قدّر ناتج ⁦569 ÷ 8⁩",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "⁦8 × 70 = 560⁩ و ⁦8 × 80 = 640.⁩"
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "569 بين 560 و 640."
+              },
+              {
+                "item": "الخطوة 3",
+                "explanation": "إذن الناتج بين 70 و 80."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u7-10-3",
+              "question": "قدّر ⁦324 ÷ 2.⁩ الناتج يقع ⁦.....⁩",
+              "options": [
+                "بين 150 و 160",
+                "بين 170 و 180",
+                "بين 160 و 170",
+                "بين 100 و 110"
+              ],
+              "correctIndex": 2,
+              "explanation": "⁦2 × 160 = 320⁩ و ⁦2 × 170 = 340⁩، و 324 بينهما."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرسان 10 و 11 (خوارزمية القسمة)",
+        "questions": [
+          {
+            "id": "fp-u7-10-1",
+            "question": "⁦68 ÷ 2 = .....⁩",
+            "explanation": "⁦2 × 34 = 68⁩ ، إذن ⁦68 ÷ 2 = 34.⁩",
+            "options": [
+              "34",
+              "44",
+              "33",
+              "340"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-10-2",
+            "question": "⁦778 ÷ 2 = .....⁩",
+            "explanation": "⁦2 × 389 = 778⁩ ، إذن ⁦778 ÷ 2 = 389.⁩",
+            "options": [
+              "399",
+              "389",
+              "388",
+              "3,890"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-10-3",
+            "question": "⁦454 ÷ 3 = .....⁩",
+            "explanation": "⁦3 × 151 = 453⁩ ، والباقي ⁦454 - 453 = 1.⁩",
+            "options": [
+              "151 والباقي 2",
+              "152 والباقي 1",
+              "151 والباقي 1",
+              "151"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-10-4",
+            "question": "⁦879 ÷ 6 = .....⁩",
+            "explanation": "⁦6 × 146 = 876⁩ ، والباقي ⁦879 - 876 = 3.⁩",
+            "options": [
+              "146 والباقي 4",
+              "147 والباقي 3",
+              "146",
+              "146 والباقي 3"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-10-5",
+            "question": "⁦789 ÷ 5 = .....⁩",
+            "explanation": "⁦5 × 157 = 785⁩ ، والباقي ⁦789 - 785 = 4.⁩",
+            "options": [
+              "157 والباقي 4",
+              "157 والباقي 3",
+              "158 والباقي 4",
+              "157"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-10-6",
+            "question": "⁦1,784 ÷ 9 = .....⁩",
+            "explanation": "⁦9 × 198 = 1,782⁩ ، والباقي ⁦1,784 - 1,782 = 2.⁩",
+            "options": [
+              "198 والباقي 3",
+              "198 والباقي 2",
+              "199 والباقي 2",
+              "198"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "fp-u7-10-7",
+            "question": "⁦8,932 ÷ 7 = .....⁩",
+            "explanation": "⁦7 × 1,276 = 8,932⁩ ، إذن ⁦8,932 ÷ 7 = 1,276.⁩",
+            "options": [
+              "1,286",
+              "1,275",
+              "1,276",
+              "12,760"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "fp-u7-10-8",
+            "question": "قدّر خارج قسمة ⁦346 ÷ 5.⁩ الناتج يقع ⁦.....⁩",
+            "explanation": "⁦5 × 60 = 300⁩ و ⁦5 × 70 = 350⁩، و 346 بينهما، إذن الناتج بين 60 و 70.",
+            "options": [
+              "بين 70 و 80",
+              "بين 50 و 60",
+              "بين 80 و 90",
+              "بين 60 و 70"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "fp-u7-10-9",
+            "question": "قدّر خارج قسمة ⁦562 ÷ 8.⁩ الناتج يقع ⁦.....⁩",
+            "explanation": "⁦8 × 70 = 560⁩ و ⁦8 × 80 = 640⁩، و 562 بينهما، إذن الناتج بين 70 و 80.",
+            "options": [
+              "بين 70 و 80",
+              "بين 80 و 90",
+              "بين 60 و 70",
+              "بين 90 و 100"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "fp-u7-10-10",
+            "question": "قدّر خارج قسمة ⁦1,429 ÷ 7.⁩ الناتج يقع ⁦.....⁩",
+            "explanation": "⁦7 × 200 = 1,400⁩ و ⁦7 × 210 = 1,470⁩، و 1,429 بينهما، إذن الناتج بين 200 و 210.",
+            "options": [
+              "بين 210 و 220",
+              "بين 200 و 210",
+              "بين 190 و 200",
+              "بين 220 و 230"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرسين 10 و 11: خوارزمية القسمة",
+        "description": "10 أسئلة من تدريبات سلاح التلميذ على الدرسين 10 و 11.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u7-10-1",
+            "number": 1,
+            "governorate": "ص 244",
+            "question": "⁦936 ÷ 3 = .....⁩",
+            "points": 1,
+            "explanation": "⁦3 × 312 = 936.⁩",
+            "options": [
+              "312",
+              "302",
+              "321",
+              "342"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-10-2",
+            "number": 2,
+            "governorate": "ص 244",
+            "question": "عدد قُسم على 5 فكان خارج القسمة 11 والباقي 4. ما العدد؟",
+            "points": 1,
+            "explanation": "⁦(5 × 11) + 4 = 59.⁩",
+            "options": [
+              "55",
+              "59",
+              "54",
+              "64"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-10-3",
+            "number": 3,
+            "governorate": "ص 244",
+            "question": "قدّر خارج قسمة ⁦122 ÷ 5.⁩ الناتج يقع بين العددين ⁦.....⁩",
+            "points": 1,
+            "explanation": "⁦5 × 24 = 120⁩ و ⁦5 × 25 = 125⁩، و 122 بينهما.",
+            "options": [
+              "21 و 22",
+              "22 و 23",
+              "24 و 25",
+              "25 و 26"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-10-4",
+            "number": 4,
+            "governorate": "ص 244",
+            "question": "عدد قُسم على 9 فكان خارج القسمة 103 بلا باقٍ. ما العدد؟",
+            "points": 1,
+            "explanation": "⁦9 × 103 = 927.⁩",
+            "options": [
+              "912",
+              "937",
+              "103",
+              "927"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-10-5",
+            "number": 5,
+            "governorate": "ص 244",
+            "question": "إذا كان ⁦584 = 73 × 8⁩ فإن ⁦584 ÷ 8 = .....⁩",
+            "points": 1,
+            "explanation": "القسمة عكس الضرب.",
+            "options": [
+              "73",
+              "8",
+              "584",
+              "76"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-10-6",
+            "number": 6,
+            "governorate": "ص 244",
+            "question": "للتحقق من أن ⁦136 ÷ 5 = 27⁩ والباقي 1 نستخدم ⁦.....⁩",
+            "points": 1,
+            "explanation": "⁦(27 × 5) + 1 = 136.⁩",
+            "options": [
+              "⁦(27 + 5) + 1⁩",
+              "⁦(27 × 5) + 1⁩",
+              "⁦(27 × 1) + 5⁩",
+              "⁦(136 × 5) + 27⁩"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "id": "q-u7-10-7",
+            "number": 7,
+            "governorate": "ص 244",
+            "question": "يحتوي قطار على 7 عربات وفيه 784 مقعدًا موزعة بالتساوي. كم مقعدًا في كل عربة؟",
+            "points": 1,
+            "explanation": "⁦784 ÷ 7 = 112.⁩",
+            "options": [
+              "102",
+              "122",
+              "112",
+              "111"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "id": "q-u7-10-8",
+            "number": 8,
+            "governorate": "ص 244",
+            "question": "حديقة مساحتها 162 م² وعرضها 6 م. ما طولها؟",
+            "points": 1,
+            "explanation": "⁦162 ÷ 6 = 27.⁩",
+            "options": [
+              "26 م",
+              "28 م",
+              "72 م",
+              "27 م"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "id": "q-u7-10-9",
+            "number": 9,
+            "governorate": "ص 244",
+            "question": "اشترى 4 أصدقاء هدية بـ 452 جنيهًا وتقاسموا الثمن بالتساوي. كم يدفع كل منهم؟",
+            "points": 1,
+            "explanation": "⁦452 ÷ 4 = 113.⁩",
+            "options": [
+              "113",
+              "103",
+              "123",
+              "112"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "id": "q-u7-10-10",
+            "number": 10,
+            "governorate": "ص 244",
+            "question": "⁦6,534 ÷ 9 = .....⁩",
+            "points": 1,
+            "explanation": "⁦9 × 726 = 6,534.⁩",
+            "options": [
+              "736",
+              "726",
+              "716",
+              "706"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -31619,6 +37903,270 @@ window.CURRICULUM_DATA_AR = {
           "24"
         ],
         "correctIndex": 1
+      }
+    ]
+  },
+  "unit7Assessment": {
+    "id": "unit7Assessment",
+    "title": "اختبار الوحدة السابعة (الضرب والقسمة)",
+    "subtitle": "اختبار شامل على الوحدة السابعة، من اختبار سلاح التلميذ ص 247-248",
+    "timeLimitMinutes": 25,
+    "totalPoints": 17,
+    "questions": [
+      {
+        "id": "u7t-1",
+        "number": 1,
+        "governorate": "الجيزة 2026",
+        "question": "⁦9 × 22 = (9 × .....) + (9 × 2)⁩",
+        "points": 1,
+        "explanation": "⁦22 = 20 + 2.⁩",
+        "options": [
+          "300",
+          "30",
+          "20",
+          "2"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-2",
+        "number": 2,
+        "governorate": "قنا 2026",
+        "question": "⁦490 ÷ 7 = .....⁩",
+        "points": 1,
+        "explanation": "⁦49 ÷ 7 = 7⁩ ثم نضع 0.",
+        "options": [
+          "70",
+          "9",
+          "700",
+          "9,000"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-3",
+        "number": 3,
+        "governorate": "المنوفية 2026",
+        "question": "⁦55 × ..... = (55 × 8) + (55 × 10)⁩",
+        "points": 1,
+        "explanation": "⁦8 + 10 = 18.⁩",
+        "options": [
+          "81",
+          "18",
+          "20",
+          "2"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-4",
+        "number": 4,
+        "governorate": "الغربية 2026",
+        "question": "إذا كان ⁦r × 6 = 54⁩ فإن قيمة ⁦r = .....⁩",
+        "points": 1,
+        "explanation": "⁦54 ÷ 6 = 9.⁩",
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-5",
+        "number": 5,
+        "governorate": "البحر الأحمر 2026",
+        "question": "باقي قسمة ⁦39 ÷ 5⁩ هو ⁦.....⁩",
+        "points": 1,
+        "explanation": "⁦5 × 7 = 35⁩ والباقي 4.",
+        "options": [
+          "0",
+          "1",
+          "2",
+          "4"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u7t-6",
+        "number": 6,
+        "governorate": "الجيزة 2026",
+        "question": "في النموذج المقابل العرض 5 والعددان العلويان 70 و 5 والناتجان 350 و 25. ناتج الضرب يساوي ⁦.....⁩",
+        "points": 1,
+        "explanation": "⁦350 + 25 = 375.⁩",
+        "options": [
+          "375",
+          "3",
+          "75",
+          "2,115"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-7",
+        "number": 7,
+        "governorate": "القاهرة 2026",
+        "question": "العدد الذي يمثل خارج القسمة في مسألة القسمة: ⁦6 = 5 ÷ 30⁩ هو ⁦.....⁩",
+        "points": 1,
+        "explanation": "خارج القسمة هو 6.",
+        "options": [
+          "5",
+          "6",
+          "30",
+          "35"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-8",
+        "number": 8,
+        "governorate": "القاهرة 2024",
+        "question": "من نموذج المساحة المقابل: المقسوم عليه 2 والناتجان الجزئيان 200 و 50 و 2 وجزء خارج القسمة 100 و 25 و 1. خارج القسمة يساوي ⁦.....⁩",
+        "points": 1,
+        "explanation": "⁦100 + 25 + 1 = 126.⁩",
+        "options": [
+          "2,500",
+          "252",
+          "126",
+          "2"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-9",
+        "number": 9,
+        "governorate": "الشرقية 2025",
+        "question": "⁦(8 × 6) + (8 × 7) = .....⁩",
+        "points": 1,
+        "explanation": "⁦6 + 7 = 13.⁩",
+        "options": [
+          "⁦8 × 5⁩",
+          "⁦8 × 6⁩",
+          "⁦8 × 42⁩",
+          "⁦8 × 13⁩"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u7t-10",
+        "number": 10,
+        "governorate": "القاهرة 2026",
+        "question": "⁦423 × 6 = .....⁩",
+        "points": 1,
+        "explanation": "⁦423 × 6 = 2,538.⁩",
+        "options": [
+          "2,538",
+          "2,438",
+          "2,528",
+          "2,638"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-11",
+        "number": 11,
+        "governorate": "القاهرة 2026",
+        "question": "⁦1,200 ÷ 3 = .....⁩",
+        "points": 1,
+        "explanation": "⁦12 ÷ 3 = 4⁩ ثم نضع 00.",
+        "options": [
+          "40",
+          "400",
+          "4,000",
+          "300"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-12",
+        "number": 12,
+        "governorate": "أسوان 2026",
+        "question": "باستخدام نموذج المساحة (العرض 4 والأجزاء 500 و 10 و 2)، ناتج ⁦512 × 4 = .....⁩",
+        "points": 1,
+        "explanation": "⁦2,000 + 40 + 8 = 2,048.⁩",
+        "options": [
+          "2,028",
+          "2,148",
+          "1,048",
+          "2,048"
+        ],
+        "correctIndex": 3
+      },
+      {
+        "id": "u7t-13",
+        "number": 13,
+        "governorate": "الجيزة 2026",
+        "question": "باستخدام خاصية التوزيع، ناتج ⁦2 × 435 = .....⁩",
+        "points": 1,
+        "explanation": "⁦(2 × 400) + (2 × 30) + (2 × 5) = 870.⁩",
+        "options": [
+          "870",
+          "860",
+          "970",
+          "780"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-14",
+        "number": 14,
+        "governorate": "الغربية 2026",
+        "question": "اشترت هدى 15 مترًا من القماش، ثمن المتر الواحد 20 جنيهًا. ما دفعته هدى ⁦= .....⁩ جنيه",
+        "points": 1,
+        "explanation": "⁦15 × 20 = 300.⁩",
+        "options": [
+          "30",
+          "200",
+          "300",
+          "350"
+        ],
+        "correctIndex": 2
+      },
+      {
+        "id": "u7t-15",
+        "number": 15,
+        "governorate": "القاهرة 2026",
+        "question": "وزّعت أمل 742 جنيهًا على 7 أطفال بالتساوي. ما نصيب كل طفل؟",
+        "points": 1,
+        "explanation": "⁦742 ÷ 7 = 106.⁩",
+        "options": [
+          "160",
+          "106",
+          "116",
+          "102"
+        ],
+        "correctIndex": 1
+      },
+      {
+        "id": "u7t-16",
+        "number": 16,
+        "governorate": "المنوفية 2026",
+        "question": "يبلغ طول أتوبيس 1,425 سم. كم يبلغ طول 4 أتوبيسات من النوع نفسه؟",
+        "points": 1,
+        "explanation": "⁦1,425 × 4 = 5,700.⁩",
+        "options": [
+          "5,700 سم",
+          "5,600 سم",
+          "4,700 سم",
+          "1,429 سم"
+        ],
+        "correctIndex": 0
+      },
+      {
+        "id": "u7t-17",
+        "number": 17,
+        "governorate": "بني سويف 2026",
+        "question": "تبرعت جمعية خيرية بمبلغ 840 جنيهًا على أسرتين بالتساوي. ما نصيب كل أسرة؟",
+        "points": 1,
+        "explanation": "⁦840 ÷ 2 = 420.⁩",
+        "options": [
+          "42",
+          "820",
+          "240",
+          "420"
+        ],
+        "correctIndex": 3
       }
     ]
   },
@@ -34352,6 +40900,384 @@ window.CURRICULUM_DATA_AR = {
             "أكبر من"
           ],
           "correctIndex": 0
+        }
+      ]
+    },
+{
+      "id": "cp-u7-concept-1",
+      "title": "تقييم المفهوم الأول (الضرب)",
+      "subtitle": "الدروس 1 إلى 5: ضرب عدد في عدد من رقم أو رقمين",
+      "timeLimitMinutes": 15,
+      "totalPoints": 12,
+      "questions": [
+        {
+          "id": "cp-u7-c1-1",
+          "number": 1,
+          "governorate": "دمياط 2026",
+          "question": "⁦923 × 2 = .....⁩",
+          "points": 1,
+          "explanation": "⁦923 × 2 = 1,846.⁩",
+          "options": [
+            "2",
+            "923",
+            "925",
+            "1,846"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c1-2",
+          "number": 2,
+          "governorate": "المنيا 2026",
+          "question": "⁦90 × 90 = .....⁩",
+          "points": 1,
+          "explanation": "⁦9 × 9 = 81⁩ ثم نضع 00.",
+          "options": [
+            "180",
+            "810",
+            "8,100",
+            "81,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-3",
+          "number": 3,
+          "governorate": "القاهرة 2026",
+          "question": "⁦(4 × 7) + (50 × 4) = ..... × 4⁩",
+          "points": 1,
+          "explanation": "⁦(7 + 50) × 4⁩، أي ⁦57 × 4.⁩",
+          "options": [
+            "35",
+            "57",
+            "73",
+            "75"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c1-4",
+          "number": 4,
+          "governorate": "الدقهلية 2026",
+          "question": "تقدير حاصل ضرب ⁦3 × 875⁩ باستخدام التقدير من أول رقم من جهة اليسار هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "875 تقرّب إلى 900، و ⁦3 × 900 = 2,700.⁩",
+          "options": [
+            "2,700",
+            "2,400",
+            "270",
+            "240"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c1-5",
+          "number": 5,
+          "governorate": "سوهاج 2025",
+          "question": "⁦22 × 30 = .....⁩",
+          "points": 1,
+          "explanation": "⁦22 × 3 = 66⁩ ثم نضع 0.",
+          "options": [
+            "250",
+            "560",
+            "660",
+            "2,230"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-6",
+          "number": 6,
+          "governorate": "سوهاج 2025",
+          "question": "أي مما يلي يمثل ⁦5 × 38⁩؟",
+          "points": 1,
+          "explanation": "⁦38 = 30 + 8.⁩",
+          "options": [
+            "⁦(3 × 5) + (80 × 5)⁩",
+            "⁦(30 × 5) + (80 × 5)⁩",
+            "⁦(3 × 5) + (8 × 5)⁩",
+            "⁦(30 × 5) + (8 × 5)⁩"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c1-7",
+          "number": 7,
+          "governorate": "الدقهلية 2026",
+          "question": "في نموذج المساحة المقابل: العرض 6 والعددان العلويان 40 و 5 والناتج الأول 240. ما قيمة b؟",
+          "points": 1,
+          "explanation": "⁦b = 6 × 5 = 30.⁩",
+          "options": [
+            "40",
+            "35",
+            "30",
+            "11"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-8",
+          "number": 8,
+          "governorate": "الإسكندرية 2026",
+          "question": "⁦125 × 6 = .....⁩",
+          "points": 1,
+          "explanation": "⁦125 × 6 = 750.⁩",
+          "options": [
+            "750",
+            "650",
+            "730",
+            "850"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c1-9",
+          "number": 9,
+          "governorate": "الفيوم 2026",
+          "question": "⁦42 × 9 = .....⁩",
+          "points": 1,
+          "explanation": "⁦42 × 9 = 378.⁩",
+          "options": [
+            "368",
+            "378",
+            "388",
+            "348"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c1-10",
+          "number": 10,
+          "governorate": "دمياط 2026",
+          "question": "باستخدام نموذج مساحة المستطيل (العرض 3 والأجزاء 1,000 و 300 و 20 و 4)، ناتج ⁦1,324 × 3 = .....⁩",
+          "points": 1,
+          "explanation": "⁦3,000 + 900 + 60 + 12 = 3,972.⁩",
+          "options": [
+            "3,672",
+            "3,962",
+            "4,272",
+            "3,972"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c1-11",
+          "number": 11,
+          "governorate": "الغربية 2026",
+          "question": "إذا كان ثمن قطعة شيكولاتة 20 جنيهًا، فثمن 50 قطعة من النوع نفسه ⁦= .....⁩ جنيه",
+          "points": 1,
+          "explanation": "⁦20 × 50 = 1,000.⁩",
+          "options": [
+            "100",
+            "70",
+            "1,000",
+            "10,000"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c1-12",
+          "number": 12,
+          "governorate": "كفر الشيخ 2026",
+          "question": "يوجد 532 سيارة، ولكل سيارة 4 إطارات. إجمالي عدد الإطارات ⁦= .....⁩",
+          "points": 1,
+          "explanation": "⁦532 × 4 = 2,128.⁩",
+          "options": [
+            "2,028",
+            "2,128",
+            "2,138",
+            "536"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+{
+      "id": "cp-u7-concept-2",
+      "title": "تقييم المفهوم الثاني (القسمة)",
+      "subtitle": "الدروس 6 إلى 11: القسمة على عدد من رقم واحد",
+      "timeLimitMinutes": 15,
+      "totalPoints": 12,
+      "questions": [
+        {
+          "id": "cp-u7-c2-1",
+          "number": 1,
+          "governorate": "المنوفية 2026",
+          "question": "إذا كان ⁦450 ÷ 9 = 50⁩ فإن المقسوم عليه هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "المقسوم عليه هو العدد الذي نقسم عليه: 9.",
+          "options": [
+            "50",
+            "450",
+            "9",
+            "540"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c2-2",
+          "number": 2,
+          "governorate": "الأقصر 2026",
+          "question": "باقي قسمة ⁦28 ÷ 6⁩ هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦6 × 4 = 24⁩ والباقي 4.",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c2-3",
+          "number": 3,
+          "governorate": "القليوبية 2026",
+          "question": "⁦210 ÷ 7 = .....⁩",
+          "points": 1,
+          "explanation": "⁦21 ÷ 7 = 3⁩ ثم نضع 0.",
+          "options": [
+            "30",
+            "3",
+            "280",
+            "300"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c2-4",
+          "number": 4,
+          "governorate": "الإسكندرية 2026",
+          "question": "في نموذج القسمة المقابل: المقسوم عليه 4 والناتجان الجزئيان 80 و 16 وجزءا خارج القسمة 20 و ؟. العدد الناقص هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦16 ÷ 4 = 4.⁩",
+          "options": [
+            "6",
+            "4",
+            "16",
+            "21"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c2-5",
+          "number": 5,
+          "governorate": "المنيا 2026",
+          "question": "⁦3,606 ÷ 6 = .....⁩",
+          "points": 1,
+          "explanation": "⁦6 × 601 = 3,606.⁩",
+          "options": [
+            "6",
+            "16",
+            "61",
+            "601"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c2-6",
+          "number": 6,
+          "governorate": "القاهرة 2026",
+          "question": "العدد الذي يمثل المقسوم في مسألة القسمة: ⁦4 = 5 ÷ 20⁩ هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "المقسوم هو 20.",
+          "options": [
+            "25",
+            "5",
+            "20",
+            "4"
+          ],
+          "correctIndex": 2
+        },
+        {
+          "id": "cp-u7-c2-7",
+          "number": 7,
+          "governorate": "بني سويف 2025",
+          "question": "⁦393 ÷ 3 = .....⁩",
+          "points": 1,
+          "explanation": "⁦3 × 131 = 393.⁩",
+          "options": [
+            "131",
+            "113",
+            "311",
+            "313"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c2-8",
+          "number": 8,
+          "governorate": "الإسكندرية 2026",
+          "question": "⁦628 ÷ 5 = .....⁩",
+          "points": 1,
+          "explanation": "⁦5 × 125 = 625⁩ والباقي 3.",
+          "options": [
+            "125 والباقي 2",
+            "125 والباقي 3",
+            "126 والباقي 3",
+            "125"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c2-9",
+          "number": 9,
+          "governorate": "القاهرة 2026",
+          "question": "⁦250 ÷ 50 = .....⁩",
+          "points": 1,
+          "explanation": "⁦25 ÷ 5 = 5.⁩",
+          "options": [
+            "50",
+            "5",
+            "500",
+            "25"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "id": "cp-u7-c2-10",
+          "number": 10,
+          "governorate": "بني سويف 2026",
+          "question": "تريد معلمة توزيع 120 كتابًا بالتساوي على 4 صناديق. ما عدد الكتب في كل صندوق؟",
+          "points": 1,
+          "explanation": "⁦120 ÷ 4 = 30.⁩",
+          "options": [
+            "3",
+            "40",
+            "24",
+            "30"
+          ],
+          "correctIndex": 3
+        },
+        {
+          "id": "cp-u7-c2-11",
+          "number": 11,
+          "governorate": "كفر الشيخ 2026",
+          "question": "يمتلك صاحب متجر 480 كوبًا ويستخدمها لمدة 3 أشهر بالتساوي. كم كوبًا يستخدم كل شهر؟",
+          "points": 1,
+          "explanation": "⁦480 ÷ 3 = 160.⁩",
+          "options": [
+            "160",
+            "16",
+            "1,440",
+            "150"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "id": "cp-u7-c2-12",
+          "number": 12,
+          "governorate": "القاهرة 2024",
+          "question": "العدد الذي إذا قُسم على 6 كان خارج القسمة 11 والباقي 4 هو ⁦.....⁩",
+          "points": 1,
+          "explanation": "⁦(6 × 11) + 4 = 70.⁩",
+          "options": [
+            "66",
+            "74",
+            "70",
+            "64"
+          ],
+          "correctIndex": 2
         }
       ]
     }
