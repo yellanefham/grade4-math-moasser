@@ -16,7 +16,8 @@
       5: ["Multiplication", "الضرب وخواصه", "✖️", "u-amber"],
       6: ["Factors & Multiples", "العوامل والمضاعفات", "🔗", "u-violet"],
       7: ["Multiplication & Division", "الضرب والقسمة", "✖️", "u-violet"],
-      8: ["Order of Operations", "ترتيب العمليات", "🧮", "u-sky"]
+      8: ["Order of Operations", "ترتيب العمليات", "🧮", "u-sky"],
+      9: ["Term 1 Review", "مراجعة الفصل الأول", "📘", "u-amber"]
     },
     science: { 1: ["Living Systems & Adaptation", "الأجهزة الحية والتكيف", "🔬", "u-emerald"] },
     english: { 1: ["Community, Tech & Grammar", "المجتمع والتكنولوجيا والقواعد", "📚", "u-sky"] }
