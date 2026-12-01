@@ -57,7 +57,7 @@ const I18N = {
     navLesson: 'Lesson & Examples',
     navPractice: 'Formative Practice',
     navQuiz: 'Graded Lesson Quiz',
-    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-4)</span>',
+    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1-5)</span>',
     navTeacher: 'Teacher Portal',
     pvBannerBadge: 'Interactive Manipulator',
     pvBannerSub: 'Grade 4 Math Tool',
@@ -109,7 +109,7 @@ const I18N = {
     navLesson: 'الشرح والأمثلة المحلولة',
     navPractice: 'التمارين والتدريب المرحلي',
     navQuiz: 'اختبارات الدروس المعتمدة',
-    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى الرابعة)</span>',
+    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى إلى الخامسة)</span>',
     navTeacher: 'بوابة المعلمة',
     pvBannerBadge: 'أداة تفاعلية تعليمية',
     pvBannerSub: 'رياضيات الصف الرابع',
@@ -1387,6 +1387,83 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
       accentBar: "bg-gradient-to-r from-indigo-500 to-violet-600",
       activeBorder: "border-indigo-500"
     },
+    "u5-l1": {
+      name: "emerald",
+      icon: "✖️",
+      activeBg: "bg-gradient-to-br from-emerald-50/90 via-white to-teal-50/70 border-emerald-500 shadow-emerald-100",
+      activeRing: "ring-2 ring-emerald-500",
+      activeIconBg: "bg-gradient-to-br from-emerald-600 to-teal-600 text-white shadow-md shadow-emerald-200",
+      inactiveIconBg: "bg-emerald-50 text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white",
+      badgeClass: "bg-emerald-100 text-emerald-800 border-emerald-200",
+      accentBar: "bg-gradient-to-r from-emerald-500 to-teal-600",
+      activeBorder: "border-emerald-500"
+    },
+    "u5-l2": {
+      name: "violet",
+      icon: "🔠",
+      activeBg: "bg-gradient-to-br from-violet-50/90 via-white to-fuchsia-50/70 border-violet-500 shadow-violet-100",
+      activeRing: "ring-2 ring-violet-500",
+      activeIconBg: "bg-gradient-to-br from-violet-600 to-fuchsia-600 text-white shadow-md shadow-violet-200",
+      inactiveIconBg: "bg-violet-50 text-violet-600 group-hover:bg-violet-600 group-hover:text-white",
+      badgeClass: "bg-violet-100 text-violet-800 border-violet-200",
+      accentBar: "bg-gradient-to-r from-violet-500 to-fuchsia-600",
+      activeBorder: "border-violet-500"
+    },
+    "u5-l3": {
+      name: "amber",
+      icon: "🧮",
+      activeBg: "bg-gradient-to-br from-amber-50/90 via-white to-orange-50/70 border-amber-500 shadow-amber-100",
+      activeRing: "ring-2 ring-amber-500",
+      activeIconBg: "bg-gradient-to-br from-amber-600 to-orange-600 text-white shadow-md shadow-amber-200",
+      inactiveIconBg: "bg-amber-50 text-amber-600 group-hover:bg-amber-600 group-hover:text-white",
+      badgeClass: "bg-amber-100 text-amber-800 border-amber-200",
+      accentBar: "bg-gradient-to-r from-amber-500 to-orange-600",
+      activeBorder: "border-amber-500"
+    },
+    "u5-l4": {
+      name: "sky",
+      icon: "🔄",
+      activeBg: "bg-gradient-to-br from-sky-50/90 via-white to-blue-50/70 border-sky-500 shadow-sky-100",
+      activeRing: "ring-2 ring-sky-500",
+      activeIconBg: "bg-gradient-to-br from-sky-600 to-blue-600 text-white shadow-md shadow-sky-200",
+      inactiveIconBg: "bg-sky-50 text-sky-600 group-hover:bg-sky-600 group-hover:text-white",
+      badgeClass: "bg-sky-100 text-sky-800 border-sky-200",
+      accentBar: "bg-gradient-to-r from-sky-500 to-blue-600",
+      activeBorder: "border-sky-500"
+    },
+    "u5-l5": {
+      name: "rose",
+      icon: "0️⃣",
+      activeBg: "bg-gradient-to-br from-rose-50/90 via-white to-pink-50/70 border-rose-500 shadow-rose-100",
+      activeRing: "ring-2 ring-rose-500",
+      activeIconBg: "bg-gradient-to-br from-rose-600 to-pink-600 text-white shadow-md shadow-rose-200",
+      inactiveIconBg: "bg-rose-50 text-rose-600 group-hover:bg-rose-600 group-hover:text-white",
+      badgeClass: "bg-rose-100 text-rose-800 border-rose-200",
+      accentBar: "bg-gradient-to-r from-rose-500 to-pink-600",
+      activeBorder: "border-rose-500"
+    },
+    "u5-l6": {
+      name: "lime",
+      icon: "🧲",
+      activeBg: "bg-gradient-to-br from-lime-50/90 via-white to-emerald-50/70 border-lime-500 shadow-lime-100",
+      activeRing: "ring-2 ring-lime-500",
+      activeIconBg: "bg-gradient-to-br from-lime-600 to-emerald-600 text-white shadow-md shadow-lime-200",
+      inactiveIconBg: "bg-lime-50 text-lime-600 group-hover:bg-lime-600 group-hover:text-white",
+      badgeClass: "bg-lime-100 text-lime-800 border-lime-200",
+      accentBar: "bg-gradient-to-r from-lime-500 to-emerald-600",
+      activeBorder: "border-lime-500"
+    },
+    "u5-l7": {
+      name: "cyan",
+      icon: "🔟",
+      activeBg: "bg-gradient-to-br from-cyan-50/90 via-white to-sky-50/70 border-cyan-500 shadow-cyan-100",
+      activeRing: "ring-2 ring-cyan-500",
+      activeIconBg: "bg-gradient-to-br from-cyan-600 to-sky-600 text-white shadow-md shadow-cyan-200",
+      inactiveIconBg: "bg-cyan-50 text-cyan-600 group-hover:bg-cyan-600 group-hover:text-white",
+      badgeClass: "bg-cyan-100 text-cyan-800 border-cyan-200",
+      accentBar: "bg-gradient-to-r from-cyan-500 to-sky-600",
+      activeBorder: "border-cyan-500"
+    },
     // Science Curriculum Themes
     "sci-u1-m1": {
       name: "emerald",
@@ -1483,7 +1560,7 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
                   ? (isAr ? 'وحدات منهج العلوم: الأجهزة الحية والتكيف' : 'Science Modules: Living Systems & Adaptations')
                   : (state.currentSubject === 'english'
                     ? (isAr ? 'وحدات منهج كونكت بلس 4: المجتمع والتكنولوجيا والقواعد' : 'Connect Plus 4 Units: Community, Tech & Grammar')
-                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى الرابعة)' : 'Math Curriculum Lesson Modules (Units 1-4)'))}
+                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدات الأولى إلى الخامسة)' : 'Math Curriculum Lesson Modules (Units 1-5)'))}
               </h3>
               <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
                 ${lessons.length} ${isAr ? 'بطاقات تفاعلية' : 'Interactive Blocks'}
@@ -2195,7 +2272,8 @@ function renderAssessmentLanding() {
     unit1Assessment: state.lang === 'ar' ? 'تقييم الوحدة الأولى الشامل' : 'Unit 1 Comprehensive Assessment',
     unit2Assessment: state.lang === 'ar' ? 'تقييم الوحدة الثانية الشامل' : 'Unit 2 Comprehensive Assessment',
     unit3Assessment: state.lang === 'ar' ? 'تقييم الوحدة الثالثة الشامل' : 'Unit 3 Comprehensive Assessment',
-    unit4Assessment: state.lang === 'ar' ? 'تقييم الوحدة الرابعة الشامل' : 'Unit 4 Comprehensive Assessment'
+    unit4Assessment: state.lang === 'ar' ? 'تقييم الوحدة الرابعة الشامل' : 'Unit 4 Comprehensive Assessment',
+    unit5Assessment: state.lang === 'ar' ? 'تقييم الوحدة الخامسة الشامل' : 'Unit 5 Comprehensive Assessment'
   };
   const assessments = Object.keys(unitLabels)
     .filter(key => curr[key] && curr[key].questions && curr[key].questions.length)
@@ -3096,7 +3174,7 @@ document.addEventListener("DOMContentLoaded", () => {
   console.log("Smile Kids • Grade 4 Math (El Moasser & Selah El Telmeez) Initialized Successfully.");
 });
 
-window.FIGURES = {"part-u4-1-1": {"t": "rect", "w": "6", "h": "4", "u": "m"}, "chk-u4-1-1": {"t": "rect", "w": "9", "h": "4", "u": "cm"}, "part-u4-1-2": {"t": "sq", "s": "5", "u": "m"}, "chk-u4-1-2": {"t": "sq", "s": "11", "u": "cm"}, "part-u4-1-3": {"t": "rect", "w": "100", "h": "50", "u": "m"}, "chk-u4-1-3": {"t": "rect", "w": "?", "h": "?", "u": "m", "c": {"k": "P", "v": "12"}}, "fp-u4-1-3": {"t": "rect", "w": "L", "h": "W", "u": "cm"}, "fp-u4-1-4": {"t": "sq", "s": "S", "u": "cm"}, "fp-u4-1-5": {"t": "sq", "s": "11", "u": "cm"}, "fp-u4-1-6": {"t": "rect", "w": "5", "h": "2", "u": "m"}, "fp-u4-1-7": {"t": "sq", "s": "12", "u": "m"}, "fp-u4-1-8": {"t": "rect", "w": "9", "h": "4", "u": "cm"}, "fp-u4-1-9": {"t": "multi", "items": [{"t": "sq", "s": "8"}, {"t": "rect", "w": "5", "h": "4"}], "u": "cm"}, "fp-u4-1-10": {"t": "rect", "w": "50", "h": "40", "u": "cm"}, "q-u4-1-1": {"t": "rect", "w": "L", "h": "W", "u": "cm"}, "q-u4-1-2": {"t": "sq", "s": "S", "u": "cm"}, "q-u4-1-3": {"t": "rect", "w": "7", "h": "5", "u": "cm"}, "q-u4-1-4": {"t": "sq", "s": "5", "u": "cm"}, "q-u4-1-5": {"t": "rect", "w": "40", "h": "10", "u": "cm"}, "q-u4-1-6": {"t": "rect", "w": "5", "h": "3", "u": "cm"}, "q-u4-1-7": {"t": "sq", "s": "8", "u": "unit"}, "q-u4-1-8": {"t": "rect", "w": "6", "h": "4", "u": "m"}, "q-u4-1-9": {"t": "sq", "s": "20", "u": "m"}, "q-u4-1-10": {"t": "rect", "w": "7", "h": "4", "u": "m"}, "part-u4-2-1": {"t": "rect", "w": "5", "h": "3", "u": "unit", "grid": true}, "chk-u4-2-1": {"t": "rect", "w": "9", "h": "5", "u": "cm"}, "part-u4-2-2": {"t": "sq", "s": "6", "u": "m"}, "chk-u4-2-2": {"t": "sq", "s": "5", "u": "dm"}, "part-u4-2-3": {"t": "rect", "w": "9", "h": "2", "u": "m"}, "fp-u4-2-2": {"t": "rect", "w": "L", "h": "W", "u": "cm"}, "fp-u4-2-3": {"t": "sq", "s": "6", "u": "m"}, "fp-u4-2-4": {"t": "rect", "w": "5", "h": "3", "u": "m"}, "fp-u4-2-5": {"t": "sq", "s": "4", "u": "m"}, "fp-u4-2-6": {"t": "sq", "s": "8", "u": "cm"}, "fp-u4-2-7": {"t": "rect", "w": "8", "h": "6", "u": "m"}, "fp-u4-2-8": {"t": "multi", "items": [{"t": "sq", "s": "30"}, {"t": "rect", "w": "40", "h": "20"}], "u": "cm"}, "fp-u4-2-9": {"t": "rect", "w": "20", "h": "10", "u": "m"}, "fp-u4-2-10": {"t": "cut", "w": 15, "h": 10, "cw": 8, "ch": 8, "ca": "64", "u": "cm", "sqcut": true}, "q-u4-2-2": {"t": "rect", "w": "L", "h": "W", "u": "cm"}, "q-u4-2-3": {"t": "sq", "s": "3", "u": "cm"}, "q-u4-2-4": {"t": "rect", "w": "8", "h": "4", "u": "cm"}, "q-u4-2-5": {"t": "sq", "s": "7", "u": "m"}, "q-u4-2-6": {"t": "rect", "w": "6", "h": "2", "u": "cm"}, "q-u4-2-7": {"t": "sq", "s": "8", "u": "cm"}, "q-u4-2-8": {"t": "rect", "w": "7", "h": "5", "u": "m"}, "q-u4-2-9": {"t": "sq", "s": "L", "u": "cm"}, "q-u4-2-10": {"t": "rect", "w": "9", "h": "5", "u": "cm"}, "part-u4-3-1": {"t": "rect", "w": "?", "h": "5", "u": "m", "c": {"k": "P", "v": "22"}}, "chk-u4-3-1": {"t": "rect", "w": "?", "h": "4", "u": "cm", "c": {"k": "P", "v": "24"}}, "part-u4-3-2": {"t": "rect", "w": "?", "h": "5", "u": "cm", "c": {"k": "A", "v": "30"}}, "chk-u4-3-2": {"t": "rect", "w": "6", "h": "?", "u": "m", "c": {"k": "A", "v": "30"}}, "part-u4-3-3": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "36"}}, "chk-u4-3-3": {"t": "sq", "s": "?", "u": "m", "c": {"k": "A", "v": "64"}}, "fp-u4-3-1": {"t": "rect", "w": "?", "h": "3", "u": "cm", "c": {"k": "P", "v": "18"}}, "fp-u4-3-2": {"t": "rect", "w": "?", "h": "3", "u": "cm", "c": {"k": "P", "v": "18"}}, "fp-u4-3-3": {"t": "rect", "w": "?", "h": "2", "u": "cm", "c": {"k": "A", "v": "16"}}, "fp-u4-3-4": {"t": "rect", "w": "9", "h": "?", "u": "m", "c": {"k": "A", "v": "18"}}, "fp-u4-3-5": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "12"}}, "fp-u4-3-6": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "A", "v": "25"}}, "fp-u4-3-7": {"t": "rect", "w": "?", "h": "4", "u": "cm", "c": {"k": "A", "v": "28"}}, "fp-u4-3-8": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "36"}}, "fp-u4-3-9": {"t": "rect", "w": "6", "h": "?", "u": "cm", "c": {"k": "A", "v": "24"}}, "fp-u4-3-10": {"t": "rect", "w": "50", "h": "?", "u": "m", "c": {"k": "P", "v": "116"}}, "q-u4-3-1": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "36"}}, "q-u4-3-2": {"t": "rect", "w": "9", "h": "?", "u": "cm", "c": {"k": "A", "v": "54"}}, "q-u4-3-3": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "A", "v": "100"}}, "q-u4-3-4": {"t": "rect", "w": "?", "h": "4", "u": "cm", "c": {"k": "P", "v": "20"}}, "q-u4-3-5": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "12"}}, "q-u4-3-6": {"t": "sq", "s": "?", "u": "m", "c": {"k": "P", "v": "16"}}, "q-u4-3-7": {"t": "rect", "w": "?", "h": "4", "u": "cm", "c": {"k": "A", "v": "36"}}, "q-u4-3-8": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "28"}}, "q-u4-3-9": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "A", "v": "64"}}, "q-u4-3-10": {"t": "rect", "w": "?", "h": "4", "u": "m", "c": {"k": "P", "v": "24"}}, "part-u4-4-1": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 8], [-2, 8], [-2, 4], [0, 4]], "labels": ["8", "8", "10", "4", "2", "4"], "u": "m"}, "chk-u4-4-1": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 8], [-2, 8], [-2, 4], [0, 4]], "labels": ["8", "8", "10", "4", "2", "4"], "u": "m"}, "part-u4-4-2": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 8], [-2, 8], [-2, 4], [0, 4]], "labels": ["8", "8", "10", "4", "2", "4"], "u": "m", "split": [[0, 4], [0, 8]]}, "chk-u4-4-2": {"t": "pair", "a": [8, 8], "b": [4, 2], "u": "m"}, "part-u4-4-3": {"t": "pairA", "a": "21", "b": "10", "u": "cm"}, "chk-u4-4-3": {"t": "pairA", "a": "27", "b": "5", "u": "m"}, "fp-u4-4-2": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 8], [-2, 8], [-2, 4], [0, 4]], "labels": ["8", "8", "10", "4", "2", "4"], "u": "m", "split": [[0, 4], [0, 8]], "note": "sq8+rect4x2"}, "fp-u4-4-3": {"t": "cut", "w": 10, "h": 8, "ca": "8", "u": "m"}, "fp-u4-4-4": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 9], [5, 9], [5, 2], [0, 2]], "labels": ["8", "9", "3", "7", "5", "2"], "u": "cm"}, "fp-u4-4-5": {"t": "cut", "w": null, "h": null, "ta": "72", "ca": "35", "u": "m"}, "fp-u4-4-6": {"t": "pairA", "a": "21", "b": "10", "u": "cm"}, "fp-u4-4-7": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 8], [-2, 8], [-2, 4], [0, 4]], "labels": ["8", "8", "10", "4", "2", "4"], "u": "m", "split": [[0, 4], [0, 8]]}, "fp-u4-4-8": {"t": "pairA", "a": "45", "b": "21", "u": "cm"}, "fp-u4-4-9": {"t": "pairA", "a": "27", "b": "5", "u": "m"}, "fp-u4-4-10": {"t": "pair", "a": [3, 3], "b": [9, 2], "u": "cm"}, "q-u4-4-1": {"t": "pair", "a": [10, 3], "b": [4, 2], "u": "cm"}, "q-u4-4-2": {"t": "pair", "a": [6, 5], "b": [3, 1], "u": "cm"}, "q-u4-4-3": {"t": "cut", "w": 10, "h": 8, "cw": 5, "ch": 3, "u": "m"}, "q-u4-4-4": {"t": "pair", "a": [7, 5], "b": [3, 2], "u": "cm"}, "q-u4-4-5": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 8], [-2, 8], [-2, 4], [0, 4]], "labels": ["8", "8", "10", "4", "2", "4"], "u": "m"}, "q-u4-4-6": {"t": "cut", "w": 9, "h": 8, "ca": "12", "u": "cm"}, "q-u4-4-7": {"t": "multi", "items": [{"t": "rect", "w": "5", "h": "4"}, {"t": "rect", "w": "7", "h": "4"}], "u": "m"}, "q-u4-4-8": {"t": "poly", "pts": [[0, 0], [15, 0], [15, 6], [6, 6], [6, 14], [0, 14]], "labels": ["15", "6", "9", "8", "6", "14"], "u": "m"}, "q-u4-4-9": {"t": "pair", "a": [4, 2], "b": [2, 1], "u": "cm"}, "q-u4-4-10": {"t": "pair", "a": [2, 3], "b": [2, 6], "u": "m"}, "u4t-2": {"t": "sq", "s": "S", "u": "cm"}, "u4t-3": {"t": "rect", "w": "9", "h": "8", "u": "cm"}, "u4t-4": {"t": "rect", "w": "?", "h": "3", "u": "cm", "c": {"k": "P", "v": "20"}}, "u4t-5": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "44"}}, "u4t-6": {"t": "rect", "w": "L", "h": "W", "u": "cm"}, "u4t-7": {"t": "pair", "a": [6, 6], "b": [5, 5], "u": "cm"}, "u4t-8": {"t": "sq", "s": "4", "u": "cm"}, "u4t-9": {"t": "poly", "pts": [[0, 0], [8, 0], [8, 2], [2, 2], [2, 7], [0, 7]], "labels": ["8", "", "?", "", "2", ""], "u": "cm"}, "u4t-10": {"t": "sq", "s": "40", "u": "cm"}, "u4t-11": {"t": "rect", "w": "10", "h": "?", "u": "cm", "c": {"k": "A", "v": "30"}}, "u4t-12": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "A", "v": "3600"}}, "u4t-13": {"t": "multi", "items": [{"t": "rect", "w": "7", "h": "3"}, {"t": "sq", "s": "5"}], "u": "cm"}, "u4t-14": {"t": "rect", "w": "5", "h": "11", "u": "cm"}, "u4t-15": {"t": "rect", "w": "8", "h": "6", "u": "cm"}, "cp-u4-c1-1": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "36"}}, "cp-u4-c1-2": {"t": "rect", "w": "L", "h": "W", "u": "cm"}, "cp-u4-c1-3": {"t": "rect", "w": "7", "h": "5", "u": "cm"}, "cp-u4-c1-4": {"t": "sq", "s": "5", "u": "cm"}, "cp-u4-c1-5": {"t": "rect", "w": "8", "h": "4", "u": "cm"}, "cp-u4-c1-6": {"t": "sq", "s": "7", "u": "m"}, "cp-u4-c1-7": {"t": "sq", "s": "8", "u": "cm"}, "cp-u4-c1-8": {"t": "rect", "w": "7", "h": "5", "u": "m"}, "cp-u4-c1-9": {"t": "rect", "w": "9", "h": "?", "u": "cm", "c": {"k": "A", "v": "54"}}, "cp-u4-c1-10": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "A", "v": "100"}}, "cp-u4-c1-11": {"t": "rect", "w": "?", "h": "4", "u": "cm", "c": {"k": "P", "v": "20"}}, "cp-u4-c1-12": {"t": "sq", "s": "?", "u": "cm", "c": {"k": "P", "v": "12"}}, "cp-u4-c1-13": {"t": "sq", "s": "?", "u": "m", "c": {"k": "P", "v": "16"}}, "cp-u4-c1-14": {"t": "rect", "w": "?", "h": "4", "u": "cm", "c": {"k": "A", "v": "36"}}, "cp-u4-c1-15": {"t": "pairA", "a": "21", "b": "10", "u": "cm"}, "part-u3-4-1": {"t": "clock", "h": 4, "m": 10}, "chk-u3-4-1": {"t": "clock", "h": 4, "m": 10}, "chk-u3-4-2": {"t": "clock", "h": 4, "m": 10}};
+window.FIGURES = {"part-u4-1-1":{"t":"rect","w":"6","h":"4","u":"m"},"chk-u4-1-1":{"t":"rect","w":"9","h":"4","u":"cm"},"part-u4-1-2":{"t":"sq","s":"5","u":"m"},"chk-u4-1-2":{"t":"sq","s":"11","u":"cm"},"part-u4-1-3":{"t":"rect","w":"100","h":"50","u":"m"},"chk-u4-1-3":{"t":"rect","w":"?","h":"?","u":"m","c":{"k":"P","v":"12"}},"fp-u4-1-3":{"t":"rect","w":"L","h":"W","u":"cm"},"fp-u4-1-4":{"t":"sq","s":"S","u":"cm"},"fp-u4-1-5":{"t":"sq","s":"11","u":"cm"},"fp-u4-1-6":{"t":"rect","w":"5","h":"2","u":"m"},"fp-u4-1-7":{"t":"sq","s":"12","u":"m"},"fp-u4-1-8":{"t":"rect","w":"9","h":"4","u":"cm"},"fp-u4-1-9":{"t":"multi","items":[{"t":"sq","s":"8"},{"t":"rect","w":"5","h":"4"}],"u":"cm"},"fp-u4-1-10":{"t":"rect","w":"50","h":"40","u":"cm"},"q-u4-1-1":{"t":"rect","w":"L","h":"W","u":"cm"},"q-u4-1-2":{"t":"sq","s":"S","u":"cm"},"q-u4-1-3":{"t":"rect","w":"7","h":"5","u":"cm"},"q-u4-1-4":{"t":"sq","s":"5","u":"cm"},"q-u4-1-5":{"t":"rect","w":"40","h":"10","u":"cm"},"q-u4-1-6":{"t":"rect","w":"5","h":"3","u":"cm"},"q-u4-1-7":{"t":"sq","s":"8","u":"unit"},"q-u4-1-8":{"t":"rect","w":"6","h":"4","u":"m"},"q-u4-1-9":{"t":"sq","s":"20","u":"m"},"q-u4-1-10":{"t":"rect","w":"7","h":"4","u":"m"},"part-u4-2-1":{"t":"rect","w":"5","h":"3","u":"unit","grid":true},"chk-u4-2-1":{"t":"rect","w":"9","h":"5","u":"cm"},"part-u4-2-2":{"t":"sq","s":"6","u":"m"},"chk-u4-2-2":{"t":"sq","s":"5","u":"dm"},"part-u4-2-3":{"t":"rect","w":"9","h":"2","u":"m"},"fp-u4-2-2":{"t":"rect","w":"L","h":"W","u":"cm"},"fp-u4-2-3":{"t":"sq","s":"6","u":"m"},"fp-u4-2-4":{"t":"rect","w":"5","h":"3","u":"m"},"fp-u4-2-5":{"t":"sq","s":"4","u":"m"},"fp-u4-2-6":{"t":"sq","s":"8","u":"cm"},"fp-u4-2-7":{"t":"rect","w":"8","h":"6","u":"m"},"fp-u4-2-8":{"t":"multi","items":[{"t":"sq","s":"30"},{"t":"rect","w":"40","h":"20"}],"u":"cm"},"fp-u4-2-9":{"t":"rect","w":"20","h":"10","u":"m"},"fp-u4-2-10":{"t":"cut","w":15,"h":10,"cw":8,"ch":8,"ca":"64","u":"cm","sqcut":true},"q-u4-2-2":{"t":"rect","w":"L","h":"W","u":"cm"},"q-u4-2-3":{"t":"sq","s":"3","u":"cm"},"q-u4-2-4":{"t":"rect","w":"8","h":"4","u":"cm"},"q-u4-2-5":{"t":"sq","s":"7","u":"m"},"q-u4-2-6":{"t":"rect","w":"6","h":"2","u":"cm"},"q-u4-2-7":{"t":"sq","s":"8","u":"cm"},"q-u4-2-8":{"t":"rect","w":"7","h":"5","u":"m"},"q-u4-2-9":{"t":"sq","s":"L","u":"cm"},"q-u4-2-10":{"t":"rect","w":"9","h":"5","u":"cm"},"part-u4-3-1":{"t":"rect","w":"?","h":"5","u":"m","c":{"k":"P","v":"22"}},"chk-u4-3-1":{"t":"rect","w":"?","h":"4","u":"cm","c":{"k":"P","v":"24"}},"part-u4-3-2":{"t":"rect","w":"?","h":"5","u":"cm","c":{"k":"A","v":"30"}},"chk-u4-3-2":{"t":"rect","w":"6","h":"?","u":"m","c":{"k":"A","v":"30"}},"part-u4-3-3":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"36"}},"chk-u4-3-3":{"t":"sq","s":"?","u":"m","c":{"k":"A","v":"64"}},"fp-u4-3-1":{"t":"rect","w":"?","h":"3","u":"cm","c":{"k":"P","v":"18"}},"fp-u4-3-2":{"t":"rect","w":"?","h":"3","u":"cm","c":{"k":"P","v":"18"}},"fp-u4-3-3":{"t":"rect","w":"?","h":"2","u":"cm","c":{"k":"A","v":"16"}},"fp-u4-3-4":{"t":"rect","w":"9","h":"?","u":"m","c":{"k":"A","v":"18"}},"fp-u4-3-5":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"12"}},"fp-u4-3-6":{"t":"sq","s":"?","u":"cm","c":{"k":"A","v":"25"}},"fp-u4-3-7":{"t":"rect","w":"?","h":"4","u":"cm","c":{"k":"A","v":"28"}},"fp-u4-3-8":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"36"}},"fp-u4-3-9":{"t":"rect","w":"6","h":"?","u":"cm","c":{"k":"A","v":"24"}},"fp-u4-3-10":{"t":"rect","w":"50","h":"?","u":"m","c":{"k":"P","v":"116"}},"q-u4-3-1":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"36"}},"q-u4-3-2":{"t":"rect","w":"9","h":"?","u":"cm","c":{"k":"A","v":"54"}},"q-u4-3-3":{"t":"sq","s":"?","u":"cm","c":{"k":"A","v":"100"}},"q-u4-3-4":{"t":"rect","w":"?","h":"4","u":"cm","c":{"k":"P","v":"20"}},"q-u4-3-5":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"12"}},"q-u4-3-6":{"t":"sq","s":"?","u":"m","c":{"k":"P","v":"16"}},"q-u4-3-7":{"t":"rect","w":"?","h":"4","u":"cm","c":{"k":"A","v":"36"}},"q-u4-3-8":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"28"}},"q-u4-3-9":{"t":"sq","s":"?","u":"cm","c":{"k":"A","v":"64"}},"q-u4-3-10":{"t":"rect","w":"?","h":"4","u":"m","c":{"k":"P","v":"24"}},"part-u4-4-1":{"t":"poly","pts":[[0,0],[8,0],[8,8],[-2,8],[-2,4],[0,4]],"labels":["8","8","10","4","2","4"],"u":"m"},"chk-u4-4-1":{"t":"poly","pts":[[0,0],[8,0],[8,8],[-2,8],[-2,4],[0,4]],"labels":["8","8","10","4","2","4"],"u":"m"},"part-u4-4-2":{"t":"poly","pts":[[0,0],[8,0],[8,8],[-2,8],[-2,4],[0,4]],"labels":["8","8","10","4","2","4"],"u":"m","split":[[0,4],[0,8]]},"chk-u4-4-2":{"t":"pair","a":[8,8],"b":[4,2],"u":"m"},"part-u4-4-3":{"t":"pairA","a":"21","b":"10","u":"cm"},"chk-u4-4-3":{"t":"pairA","a":"27","b":"5","u":"m"},"fp-u4-4-2":{"t":"poly","pts":[[0,0],[8,0],[8,8],[-2,8],[-2,4],[0,4]],"labels":["8","8","10","4","2","4"],"u":"m","split":[[0,4],[0,8]],"note":"sq8+rect4x2"},"fp-u4-4-3":{"t":"cut","w":10,"h":8,"ca":"8","u":"m"},"fp-u4-4-4":{"t":"poly","pts":[[0,0],[8,0],[8,9],[5,9],[5,2],[0,2]],"labels":["8","9","3","7","5","2"],"u":"cm"},"fp-u4-4-5":{"t":"cut","w":null,"h":null,"ta":"72","ca":"35","u":"m"},"fp-u4-4-6":{"t":"pairA","a":"21","b":"10","u":"cm"},"fp-u4-4-7":{"t":"poly","pts":[[0,0],[8,0],[8,8],[-2,8],[-2,4],[0,4]],"labels":["8","8","10","4","2","4"],"u":"m","split":[[0,4],[0,8]]},"fp-u4-4-8":{"t":"pairA","a":"45","b":"21","u":"cm"},"fp-u4-4-9":{"t":"pairA","a":"27","b":"5","u":"m"},"fp-u4-4-10":{"t":"pair","a":[3,3],"b":[9,2],"u":"cm"},"q-u4-4-1":{"t":"pair","a":[10,3],"b":[4,2],"u":"cm"},"q-u4-4-2":{"t":"pair","a":[6,5],"b":[3,1],"u":"cm"},"q-u4-4-3":{"t":"cut","w":10,"h":8,"cw":5,"ch":3,"u":"m"},"q-u4-4-4":{"t":"pair","a":[7,5],"b":[3,2],"u":"cm"},"q-u4-4-5":{"t":"poly","pts":[[0,0],[8,0],[8,8],[-2,8],[-2,4],[0,4]],"labels":["8","8","10","4","2","4"],"u":"m"},"q-u4-4-6":{"t":"cut","w":9,"h":8,"ca":"12","u":"cm"},"q-u4-4-7":{"t":"multi","items":[{"t":"rect","w":"5","h":"4"},{"t":"rect","w":"7","h":"4"}],"u":"m"},"q-u4-4-8":{"t":"poly","pts":[[0,0],[15,0],[15,6],[6,6],[6,14],[0,14]],"labels":["15","6","9","8","6","14"],"u":"m"},"q-u4-4-9":{"t":"pair","a":[4,2],"b":[2,1],"u":"cm"},"q-u4-4-10":{"t":"pair","a":[2,3],"b":[2,6],"u":"m"},"u4t-2":{"t":"sq","s":"S","u":"cm"},"u4t-3":{"t":"rect","w":"9","h":"8","u":"cm"},"u4t-4":{"t":"rect","w":"?","h":"3","u":"cm","c":{"k":"P","v":"20"}},"u4t-5":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"44"}},"u4t-6":{"t":"rect","w":"L","h":"W","u":"cm"},"u4t-7":{"t":"pair","a":[6,6],"b":[5,5],"u":"cm"},"u4t-8":{"t":"sq","s":"4","u":"cm"},"u4t-9":{"t":"poly","pts":[[0,0],[8,0],[8,2],[2,2],[2,7],[0,7]],"labels":["8","","?","","2",""],"u":"cm"},"u4t-10":{"t":"sq","s":"40","u":"cm"},"u4t-11":{"t":"rect","w":"10","h":"?","u":"cm","c":{"k":"A","v":"30"}},"u4t-12":{"t":"sq","s":"?","u":"cm","c":{"k":"A","v":"3600"}},"u4t-13":{"t":"multi","items":[{"t":"rect","w":"7","h":"3"},{"t":"sq","s":"5"}],"u":"cm"},"u4t-14":{"t":"rect","w":"5","h":"11","u":"cm"},"u4t-15":{"t":"rect","w":"8","h":"6","u":"cm"},"cp-u4-c1-1":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"36"}},"cp-u4-c1-2":{"t":"rect","w":"L","h":"W","u":"cm"},"cp-u4-c1-3":{"t":"rect","w":"7","h":"5","u":"cm"},"cp-u4-c1-4":{"t":"sq","s":"5","u":"cm"},"cp-u4-c1-5":{"t":"rect","w":"8","h":"4","u":"cm"},"cp-u4-c1-6":{"t":"sq","s":"7","u":"m"},"cp-u4-c1-7":{"t":"sq","s":"8","u":"cm"},"cp-u4-c1-8":{"t":"rect","w":"7","h":"5","u":"m"},"cp-u4-c1-9":{"t":"rect","w":"9","h":"?","u":"cm","c":{"k":"A","v":"54"}},"cp-u4-c1-10":{"t":"sq","s":"?","u":"cm","c":{"k":"A","v":"100"}},"cp-u4-c1-11":{"t":"rect","w":"?","h":"4","u":"cm","c":{"k":"P","v":"20"}},"cp-u4-c1-12":{"t":"sq","s":"?","u":"cm","c":{"k":"P","v":"12"}},"cp-u4-c1-13":{"t":"sq","s":"?","u":"m","c":{"k":"P","v":"16"}},"cp-u4-c1-14":{"t":"rect","w":"?","h":"4","u":"cm","c":{"k":"A","v":"36"}},"cp-u4-c1-15":{"t":"pairA","a":"21","b":"10","u":"cm"},"part-u3-4-1":{"t":"clock","h":4,"m":10},"chk-u3-4-1":{"t":"clock","h":4,"m":10},"chk-u3-4-2":{"t":"clock","h":4,"m":10},"part-u5-1-1":{"t":"bars","n":3,"v":5,"top":15},"part-u5-1-2":{"t":"bars","n":3,"v":8,"top":24},"part-u5-1-3":{"t":"bars","n":8,"v":7,"top":"?"},"fp-u5-1-7":{"t":"bars","n":5,"v":7,"top":35},"q-u5-1-10":{"t":"bars","n":4,"v":4,"top":16},"cp-u5-c1-7":{"t":"bars","n":3,"v":6,"top":"?"},"cp-u5-c1-10":{"t":"bars","n":4,"v":3,"top":""},"part-u5-4-1":{"t":"arr","arrs":[[3,4],[4,3]]},"part-u5-7-1":{"t":"tri","top":40,"a":4,"b":10}};
 /* Shape figures (SVG) for questions. Keyed by item id; language-neutral specs, labels localized at render time. */
 (function(){
   var UN={cm:{ar:'سم',en:'cm',a:{ar:'سم<tspan dy="-5" font-size="9">2</tspan>',en:'cm²'}},m:{ar:'م',en:'m',a:{ar:'م<tspan dy="-5" font-size="9">2</tspan>',en:'m²'}},dm:{ar:'دم',en:'dm',a:{ar:'دم<tspan dy="-5" font-size="9">2</tspan>',en:'dm²'}},unit:{ar:'وحدة',en:'units',a:{ar:'وحدة مربعة',en:'sq. units'}}};
@@ -3164,8 +3242,24 @@ window.FIGURES = {"part-u4-1-1": {"t": "rect", "w": "6", "h": "4", "u": "m"}, "c
     o+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+Math.sin(ha)*R*0.5)+'" y2="'+(cy-Math.cos(ha)*R*0.5)+'" stroke="'+C.stroke+'" stroke-width="5" stroke-linecap="round"/>';
     o+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+Math.sin(ma)*R*0.8)+'" y2="'+(cy-Math.cos(ma)*R*0.8)+'" stroke="'+C.stroke2+'" stroke-width="3" stroke-linecap="round"/><circle cx="'+cx+'" cy="'+cy+'" r="4" fill="'+C.txt+'"/>';
     return o;}
+  function drawBars(f,bw,bh,lang){
+    var n=f.n,v=f.v,mw=bw-40,bwid=Math.min(48,mw/n),W=bwid*n,x=(bw-W)/2,y=bh/2-6,H=44,o='';
+    for(var i=0;i<n;i++){o+='<rect x="'+(x+i*bwid)+'" y="'+y+'" width="'+bwid+'" height="'+H+'" fill="'+(i%2?C.fill2:C.fill)+'" stroke="'+C.stroke+'" stroke-width="2"/>'+T(x+i*bwid+bwid/2,y+H/2,String(v),{size:16});}
+    var yy=y-10; o+='<path d="M'+x+' '+(yy+6)+' L'+x+' '+yy+' L'+(x+W)+' '+yy+' L'+(x+W)+' '+(yy+6)+'" fill="none" stroke="'+C.stroke2+'" stroke-width="2"/>';
+    if(f.top!=null&&f.top!=='')o+=T(x+W/2,yy-12,String(f.top),{size:15});
+    return o;}
+  function drawArr(f,bw,bh,lang){
+    var arrs=f.arrs,k=arrs.length,sec=bw/k,o='';
+    arrs.forEach(function(a,idx){var r=a[0],c=a[1],cell=Math.min(26,(sec-40)/c,(bh-70)/r),W=cell*c,H=cell*r,x=idx*sec+(sec-W)/2,y=(bh-H)/2-6;
+      for(var i=0;i<r;i++)for(var j=0;j<c;j++)o+='<rect x="'+(x+j*cell)+'" y="'+(y+i*cell)+'" width="'+cell+'" height="'+cell+'" fill="'+C.fill+'" stroke="'+C.stroke+'" stroke-width="1.5"/>';
+      o+=T(x+W/2,y+H+16,'\u2066'+r+' × '+c+' = '+r*c+'\u2069',{size:13});});
+    return o;}
+  function drawTri(f,bw,bh,lang){
+    var cx=bw/2,top=26,base=bh-34,L=cx-70,R=cx+70,o='<path d="M'+cx+' '+top+' L'+L+' '+base+' L'+R+' '+base+' Z" fill="'+C.fill+'" stroke="'+C.stroke+'" stroke-width="2.5" stroke-linejoin="round"/>';
+    function circ(x,y,t){return '<circle cx="'+x+'" cy="'+y+'" r="17" fill="#fff" stroke="'+C.stroke2+'" stroke-width="2.5"/>'+T(x,y,String(t),{size:14});}
+    return o+circ(cx,top-2,f.top)+circ(L,base,f.a)+circ(R,base,f.b);}
   function draw(f,bw,bh,lang){
-    switch(f.t){case 'rect':return drawRect(f,bw,bh,lang,false);case 'sq':return drawRect(f,bw,bh,lang,true);case 'poly':return drawPoly(f,bw,bh,lang);case 'cut':return drawCut(f,bw,bh,lang);case 'pair':return drawPair(f,bw,bh,lang);case 'pairA':return drawPairA(f,bw,bh,lang);case 'clock':return drawClock(f,bw,bh,lang);} return '';}
+    switch(f.t){case 'bars':return drawBars(f,bw,bh,lang);case 'arr':return drawArr(f,bw,bh,lang);case 'tri':return drawTri(f,bw,bh,lang);case 'rect':return drawRect(f,bw,bh,lang,false);case 'sq':return drawRect(f,bw,bh,lang,true);case 'poly':return drawPoly(f,bw,bh,lang);case 'cut':return drawCut(f,bw,bh,lang);case 'pair':return drawPair(f,bw,bh,lang);case 'pairA':return drawPairA(f,bw,bh,lang);case 'clock':return drawClock(f,bw,bh,lang);} return '';}
   window.figureFor=function(id,lang){
     var f=window.FIGURES&&window.FIGURES[id]; if(!f)return ''; lang=lang==='ar'?'ar':'en'; window.__figLang=lang;
     var inner,vw=300,vh=190;
