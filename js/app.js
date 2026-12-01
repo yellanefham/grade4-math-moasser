@@ -57,7 +57,7 @@ const I18N = {
     navLesson: 'Lesson & Examples',
     navPractice: 'Formative Practice',
     navQuiz: 'Graded Lesson Quiz',
-    navAssessment: 'Unit 1 Assessment <span class="hidden md:inline font-normal text-[11px] text-purple-600">(30 Qs • 30 Min)</span>',
+    navAssessment: 'Unit Assessments <span class="hidden md:inline font-normal text-[11px] text-purple-600">(Units 1 & 2)</span>',
     navTeacher: 'Teacher Portal',
     pvBannerBadge: 'Interactive Manipulator',
     pvBannerSub: 'Grade 4 Math Tool',
@@ -99,7 +99,7 @@ const I18N = {
     quizHubTitle: 'El Moasser & Selah El Telmeez Graded Quizzes',
     quizHubSubtitle: 'Select a lesson quiz or concept checkpoint to test your mastery. Authentic governorate questions, scores sent directly to teacher Nabila.',
     takeQuizBtn: 'Take Quiz →',
-    startAssessmentBtn: '🚀 Start 30-Minute Assessment Now'
+    startAssessmentBtn: '🚀 Start Assessment Now'
   },
   ar: {
     brandTitle: '<span class="luxe-title-gradient">الصف الرابع الابتدائي</span>',
@@ -109,7 +109,7 @@ const I18N = {
     navLesson: 'الشرح والأمثلة المحلولة',
     navPractice: 'التمارين والتدريب المرحلي',
     navQuiz: 'اختبارات الدروس المعتمدة',
-    navAssessment: 'تقييم الوحدة الأولى <span class="hidden md:inline font-normal text-[11px] text-purple-600">(30 سؤالاً • 30 دقيقة)</span>',
+    navAssessment: 'تقييمات الوحدات <span class="hidden md:inline font-normal text-[11px] text-purple-600">(الأولى والثانية)</span>',
     navTeacher: 'بوابة المعلمة',
     pvBannerBadge: 'أداة تفاعلية تعليمية',
     pvBannerSub: 'رياضيات الصف الرابع',
@@ -151,7 +151,7 @@ const I18N = {
     quizHubTitle: 'اختبارات الدروس ونقاط التقييم المعتمدة',
     quizHubSubtitle: 'اختر اختبار أي درس أو تقييم المفهوم لاختبار مهاراتك. أسئلة امتحانات المحافظات الرسمية ترسل تلقائياً إلى المعلمة نبيلة.',
     takeQuizBtn: 'بدء الاختبار ←',
-    startAssessmentBtn: '🚀 بدء امتحان الوحدة الشامل (30 دقيقة) الآن'
+    startAssessmentBtn: '🚀 بدء امتحان الوحدة الآن'
   }
 };
 
@@ -1210,6 +1210,62 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
       accentBar: "bg-gradient-to-r from-amber-500 to-orange-600",
       activeBorder: "border-amber-500"
     },
+    // Unit 2 Curriculum Themes
+    "u2-l1": {
+      name: "rose",
+      icon: "➕",
+      activeBg: "bg-gradient-to-br from-rose-50/90 via-white to-pink-50/70 border-rose-500 shadow-rose-100",
+      activeRing: "ring-2 ring-rose-500",
+      activeIconBg: "bg-gradient-to-br from-rose-600 to-pink-600 text-white shadow-md shadow-rose-200",
+      inactiveIconBg: "bg-rose-50 text-rose-600 group-hover:bg-rose-600 group-hover:text-white",
+      badgeClass: "bg-rose-100 text-rose-800 border-rose-200",
+      accentBar: "bg-gradient-to-r from-rose-500 to-pink-600",
+      activeBorder: "border-rose-500"
+    },
+    "u2-l2": {
+      name: "cyan",
+      icon: "🧮",
+      activeBg: "bg-gradient-to-br from-cyan-50/90 via-white to-sky-50/70 border-cyan-500 shadow-cyan-100",
+      activeRing: "ring-2 ring-cyan-500",
+      activeIconBg: "bg-gradient-to-br from-cyan-600 to-sky-600 text-white shadow-md shadow-cyan-200",
+      inactiveIconBg: "bg-cyan-50 text-cyan-600 group-hover:bg-cyan-600 group-hover:text-white",
+      badgeClass: "bg-cyan-100 text-cyan-800 border-cyan-200",
+      accentBar: "bg-gradient-to-r from-cyan-500 to-sky-600",
+      activeBorder: "border-cyan-500"
+    },
+    "u2-l3": {
+      name: "orange",
+      icon: "➖",
+      activeBg: "bg-gradient-to-br from-orange-50/90 via-white to-amber-50/70 border-orange-500 shadow-orange-100",
+      activeRing: "ring-2 ring-orange-500",
+      activeIconBg: "bg-gradient-to-br from-orange-600 to-amber-600 text-white shadow-md shadow-orange-200",
+      inactiveIconBg: "bg-orange-50 text-orange-600 group-hover:bg-orange-600 group-hover:text-white",
+      badgeClass: "bg-orange-100 text-orange-800 border-orange-200",
+      accentBar: "bg-gradient-to-r from-orange-500 to-amber-600",
+      activeBorder: "border-orange-500"
+    },
+    "u2-l4": {
+      name: "violet",
+      icon: "📏",
+      activeBg: "bg-gradient-to-br from-violet-50/90 via-white to-purple-50/70 border-violet-500 shadow-violet-100",
+      activeRing: "ring-2 ring-violet-500",
+      activeIconBg: "bg-gradient-to-br from-violet-600 to-purple-600 text-white shadow-md shadow-violet-200",
+      inactiveIconBg: "bg-violet-50 text-violet-600 group-hover:bg-violet-600 group-hover:text-white",
+      badgeClass: "bg-violet-100 text-violet-800 border-violet-200",
+      accentBar: "bg-gradient-to-r from-violet-500 to-purple-600",
+      activeBorder: "border-violet-500"
+    },
+    "u2-l5": {
+      name: "lime",
+      icon: "🪜",
+      activeBg: "bg-gradient-to-br from-lime-50/90 via-white to-green-50/70 border-lime-500 shadow-lime-100",
+      activeRing: "ring-2 ring-lime-500",
+      activeIconBg: "bg-gradient-to-br from-lime-600 to-green-600 text-white shadow-md shadow-lime-200",
+      inactiveIconBg: "bg-lime-50 text-lime-600 group-hover:bg-lime-600 group-hover:text-white",
+      badgeClass: "bg-lime-100 text-lime-800 border-lime-200",
+      accentBar: "bg-gradient-to-r from-lime-500 to-green-600",
+      activeBorder: "border-lime-500"
+    },
     // Science Curriculum Themes
     "sci-u1-m1": {
       name: "emerald",
@@ -1306,7 +1362,7 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
                   ? (isAr ? 'وحدات منهج العلوم: الأجهزة الحية والتكيف' : 'Science Modules: Living Systems & Adaptations')
                   : (state.currentSubject === 'english'
                     ? (isAr ? 'وحدات منهج كونكت بلس 4: المجتمع والتكنولوجيا والقواعد' : 'Connect Plus 4 Units: Community, Tech & Grammar')
-                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدة الأولى)' : 'Unit 1 Math Curriculum Lesson Modules'))}
+                    : (isAr ? 'وحدات دروس منهج الرياضيات (الوحدتان الأولى والثانية)' : 'Math Curriculum Lesson Modules (Units 1 & 2)'))}
               </h3>
               <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-100">
                 ${lessons.length} ${isAr ? 'بطاقات تفاعلية' : 'Interactive Blocks'}
@@ -1373,7 +1429,7 @@ function renderLessonBlocksGrid(currentLessonId, activeView) {
                     ` 
                     : `
                       <span class="inline-block px-2.5 py-1 rounded-lg text-xs font-black border ${theme.badgeClass} font-lesson-block-num">
-                        ${index < 3 ? (isAr ? 'المفهوم 1' : 'Concept 1') : (isAr ? 'المفهوم 2' : 'Concept 2')}
+                        ${(l.concept && (l.concept.includes('Concept 2') || l.concept.includes('المفهوم الثاني'))) ? (isAr ? 'المفهوم 2' : 'Concept 2') : (isAr ? 'المفهوم 1' : 'Concept 1')}
                       </span>
                     `
                   }
@@ -2002,41 +2058,54 @@ function startAssessmentImmediately() {
   }
 }
 
-// 4. UNIT 1 COMPREHENSIVE ASSESSMENT LANDING SCREEN
+// 4. UNIT COMPREHENSIVE ASSESSMENT LANDING SCREEN (supports multiple units)
 function renderAssessmentLanding() {
   const container = document.getElementById("assessment-content-stage");
   if (!container) return;
 
   const curr = window.getCurriculumData(state.lang, state.currentSubject);
-  const u1 = curr.unit1Assessment;
   const dict = I18N[state.lang];
 
-  let html = `
-    <div class="max-w-3xl mx-auto space-y-6">
-      
-      <!-- Assessment Hero Card with Smile Kids Logo -->
+  // Collect available unit assessments in order
+  const unitLabels = {
+    unit1Assessment: state.lang === 'ar' ? 'تقييم الوحدة الأولى الشامل' : 'Unit 1 Comprehensive Assessment',
+    unit2Assessment: state.lang === 'ar' ? 'تقييم الوحدة الثانية الشامل' : 'Unit 2 Comprehensive Assessment'
+  };
+  const assessments = Object.keys(unitLabels)
+    .filter(key => curr[key] && curr[key].questions && curr[key].questions.length)
+    .map(key => ({ key, badge: unitLabels[key], data: curr[key] }));
+
+  const cardsHtml = assessments.map(({ key, badge, data }) => {
+    const mins = data.timeLimitMinutes || 30;
+    const qCount = data.questions.length;
+    const desc = data.description || (state.lang === 'ar'
+      ? `${qCount} سؤالاً تغطي دروس الوحدة. أسئلة معتمدة من امتحانات المحافظات الرسمية.`
+      : `${qCount} questions covering the unit's lessons. Official governorate exam questions.`);
+    const startCall = `startUnitAssessmentFlow('${key}')`;
+    const loginCall = `openLoginModal(true, function(){ startUnitAssessmentFlow('${key}') })`;
+    return `
       <div class="bg-gradient-to-br from-indigo-900 via-indigo-950 to-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl border border-indigo-800 text-center relative overflow-hidden">
         <div class="relative z-10 space-y-4">
           <img src="assets/img/smile_kids_logo.png" alt="Smile Kids" class="h-14 w-auto mx-auto object-contain bg-white/10 p-1.5 rounded-2xl border border-white/20">
-          
+
           <div class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-purple-500 text-white shadow-sm">
-            🏆 ${state.lang === 'ar' ? 'تقييم الوحدة الأولى الشامل' : 'Unit 1 Comprehensive Assessment'}
+            🏆 ${badge}
           </div>
 
-          <h2 class="text-2xl sm:text-4xl font-black font-fredoka">${escapeHtml(u1.title)}</h2>
+          <h2 class="text-2xl sm:text-4xl font-black font-fredoka">${escapeHtml(data.title)}</h2>
           <p class="text-xs sm:text-sm text-indigo-200 max-w-xl mx-auto leading-relaxed">
-            ${escapeHtml(u1.description || (state.lang === 'ar' ? '30 سؤالاً تغطي كافة دروس الوحدة الأولى (1 إلى 8). أسئلة معتمدة من امتحانات المحافظات الرسمية.' : '30 questions covering all 8 lessons of Unit 1. Official questions from Cairo, Giza, Alexandria, and other governorates.'))}
+            ${escapeHtml(desc)}
           </p>
 
           <!-- 4 Stat Highlight Pills -->
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3">
             <div class="bg-white/10 p-3 rounded-2xl backdrop-blur-sm border border-white/10">
               <span class="text-[10px] text-indigo-300 uppercase block font-bold">⏱️ ${state.lang === 'ar' ? 'الزمن' : 'Time'}</span>
-              <span class="text-lg font-black text-amber-300 font-mono">30 Min</span>
+              <span class="text-lg font-black text-amber-300 font-mono">${mins} ${state.lang === 'ar' ? 'دقيقة' : 'Min'}</span>
             </div>
             <div class="bg-white/10 p-3 rounded-2xl backdrop-blur-sm border border-white/10">
               <span class="text-[10px] text-indigo-300 uppercase block font-bold">📝 ${state.lang === 'ar' ? 'الأسئلة' : 'Questions'}</span>
-              <span class="text-lg font-black text-amber-300 font-mono">30 Qs</span>
+              <span class="text-lg font-black text-amber-300 font-mono">${qCount} ${state.lang === 'ar' ? 'سؤالاً' : 'Qs'}</span>
             </div>
             <div class="bg-white/10 p-3 rounded-2xl backdrop-blur-sm border border-white/10">
               <span class="text-[10px] text-indigo-300 uppercase block font-bold">🎯 ${state.lang === 'ar' ? 'النجاح' : 'Passing'}</span>
@@ -2047,8 +2116,28 @@ function renderAssessmentLanding() {
               <span class="text-xs font-bold text-indigo-200 block truncate">nabila...</span>
             </div>
           </div>
+
+          <div class="pt-2">
+            <button onclick="${state.student ? startCall : loginCall}" class="px-6 py-3 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all inline-flex items-center gap-2">
+              <span>${dict.startAssessmentBtn} (${mins} ${state.lang === 'ar' ? 'دقيقة' : 'Min'})</span>
+            </button>
+          </div>
         </div>
       </div>
+    `;
+  }).join('\n');
+
+  const studentHtml = state.student ? `
+      <h4 class="font-bold text-slate-900 text-sm">${escapeHtml(state.student.name)} <span class="text-xs text-emerald-600 font-normal font-mono">(${escapeHtml(state.student.username)})</span></h4>
+      <p class="text-xs text-slate-500">${state.lang === 'ar' ? 'جاهز للاختبار. سيتم تسجيل درجتك باسمك.' : 'Ready for test. Your score will be credited to your profile.'}</p>
+    ` : `
+      <h4 class="font-bold text-slate-900 text-sm">${state.lang === 'ar' ? 'لم تقم بتسجيل الدخول' : 'Not Logged In'}</h4>
+      <p class="text-xs text-slate-500">${state.lang === 'ar' ? 'سيطلب منك تسجيل الدخول لتسجيل النتيجة لدى المعلمة نبيلة.' : 'You will be prompted to log in before test begins.'}</p>
+    `;
+
+  let html = `
+    <div class="max-w-3xl mx-auto space-y-6">
+      ${cardsHtml}
 
       <!-- Student Status Box -->
       <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between gap-4">
@@ -2057,19 +2146,9 @@ function renderAssessmentLanding() {
             👤
           </div>
           <div>
-            ${state.student ? `
-              <h4 class="font-bold text-slate-900 text-sm">${escapeHtml(state.student.name)} <span class="text-xs text-emerald-600 font-normal font-mono">(${escapeHtml(state.student.username)})</span></h4>
-              <p class="text-xs text-slate-500">${state.lang === 'ar' ? 'جاهز للاختبار. سيتم تسجيل درجتك باسمك.' : 'Ready for test. Your score will be credited to your profile.'}</p>
-            ` : `
-              <h4 class="font-bold text-slate-900 text-sm">${state.lang === 'ar' ? 'لم تقم بتسجيل الدخول' : 'Not Logged In'}</h4>
-              <p class="text-xs text-slate-500">${state.lang === 'ar' ? 'سيطلب منك تسجيل الدخول لتسجيل النتيجة لدى المعلمة نبيلة.' : 'You will be prompted to log in before test begins.'}</p>
-            `}
+            ${studentHtml}
           </div>
         </div>
-
-        <button onclick="${state.student ? 'startUnitAssessmentFlow()' : 'openLoginModal(true, startUnitAssessmentFlow)'}" class="px-6 py-3 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg transition-all flex items-center gap-2">
-          <span>${dict.startAssessmentBtn}</span>
-        </button>
       </div>
 
     </div>
@@ -2078,9 +2157,10 @@ function renderAssessmentLanding() {
   container.innerHTML = html;
 }
 
-function startUnitAssessmentFlow() {
+function startUnitAssessmentFlow(assessmentKey) {
   const curr = window.getCurriculumData(state.lang, state.currentSubject);
-  startAssessment(curr.unit1Assessment, "assessment");
+  const assessment = (assessmentKey && curr[assessmentKey]) || curr.unit1Assessment;
+  startAssessment(assessment, "assessment");
 }
 
 // CORE ASSESSMENT & QUIZ ENGINE
@@ -2173,7 +2253,7 @@ function renderAssessmentScreen(viewType) {
         <div>
           <div class="flex items-center gap-2">
             <span class="px-3 py-1 rounded-full text-xs font-bold ${viewType === 'assessment' ? 'bg-purple-100 text-purple-800' : 'bg-rose-100 text-rose-800'}">
-              ${viewType === 'assessment' ? (state.lang === 'ar' ? `تقييم الوحدة الشامل (${questions.length} سؤالاً)` : `Unit 1 Comprehensive Assessment (${questions.length} Qs)`) : (state.lang === 'ar' ? `اختبار معتمد (${questions.length} أسئلة)` : `Graded Quiz (${questions.length} Qs)`)}
+              ${viewType === 'assessment' ? (state.lang === 'ar' ? `تقييم الوحدة الشامل (${questions.length} سؤالاً)` : `${state.activeAssessment && state.activeAssessment.title ? state.activeAssessment.title : 'Unit Comprehensive Assessment'} (${questions.length} Qs)`) : (state.lang === 'ar' ? `اختبار معتمد (${questions.length} أسئلة)` : `Graded Quiz (${questions.length} Qs)`)}
             </span>
             <span class="text-xs text-slate-500 font-semibold">
               ${state.student ? `👤 ${escapeHtml(state.student.name)}` : ''}
@@ -2361,7 +2441,7 @@ function submitAssessment() {
     studentName: state.student ? state.student.name : "Anonymous Student",
     studentContact: state.student ? state.student.contact : "Not provided",
     studentUsername: state.student ? state.student.username : "guest",
-    assessmentType: state.activeAssessmentType === "assessment" ? "Unit 1 Assessment (30 Questions)" : (assessment.title || "Graded Quiz"),
+    assessmentType: state.activeAssessmentType === "assessment" ? `${assessment.title} (${assessment.questions.length} Questions)` : (assessment.title || "Graded Quiz"),
     lessonId: state.currentLessonId,
     score: totalScore,
     totalQuestions: totalQuestions,
