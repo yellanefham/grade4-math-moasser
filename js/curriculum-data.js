@@ -1882,6 +1882,2027 @@ window.CURRICULUM_DATA_EN = {
         ],
         "totalQuestions": 10
       }
+    },
+{
+      "id": "u2-l1",
+      "number": "Lesson 1",
+      "title": "Properties of Addition",
+      "subtitle": "Commutative Property, Associative Property, and the Additive Identity",
+      "concept": "Unit 2 - Concept 1: Using Addition and Subtraction Strategies",
+      "parts": [
+        {
+          "id": "part-u2-1-1",
+          "title": "Part 1: The Three Properties of Addition",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Addition has three important properties that help us calculate quickly and accurately:</p><div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-lg mb-2\">1) Commutative Property</h4><p class=\"text-xs text-indigo-700 mb-2\">Changing the order of two addends does not change the sum.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-indigo-800 text-sm border border-indigo-100\" dir=\"ltr\">12 + 8 = 8 + 12 = 20</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-lg mb-2\">2) Associative Property</h4><p class=\"text-xs text-emerald-700 mb-2\">Changing the grouping (parentheses) of three addends does not change the sum.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-emerald-800 text-sm border border-emerald-100\" dir=\"ltr\">(10 + 8) + 5 = 10 + (8 + 5) = 23</div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-lg mb-2\">3) Additive Identity Property</h4><p class=\"text-xs text-amber-700 mb-2\">Adding zero to any number gives the same number. The additive identity is zero.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-amber-800 text-sm border border-amber-100\" dir=\"ltr\">12 + 0 = 12</div></div></div><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Remember:</p><p class=\"text-xs text-blue-800 mt-1\">Always perform the operations inside parentheses first.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example 1 (El Moasser p. 50)",
+            "problem": "Complete with the missing numbers, then write the name of the property used:",
+            "steps": [
+              {
+                "item": "32 + 41 = ..... + 32",
+                "explanation": "The missing number is 41 — property: Commutative."
+              },
+              {
+                "item": "98 + ..... = 98",
+                "explanation": "The missing number is 0 — property: Additive Identity."
+              },
+              {
+                "item": "(6 + .....) + 24 = 6 + (16 + 24)",
+                "explanation": "The missing number is 16 — property: Associative."
+              },
+              {
+                "item": "22 + 0 = ..... ",
+                "explanation": "The result is 22 — property: Additive Identity."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-1-1",
+              "question": "Complete: 64 + ..... = 24 + 64",
+              "options": [
+                "24",
+                "64",
+                "0",
+                "88"
+              ],
+              "correctIndex": 0,
+              "explanation": "By the Commutative Property, the missing number is 24."
+            },
+            {
+              "id": "chk-u2-1-2",
+              "question": "Complete: 35 + 0 = ..... ",
+              "options": [
+                "0",
+                "35",
+                "350",
+                "305"
+              ],
+              "correctIndex": 1,
+              "explanation": "By the Additive Identity Property, adding zero keeps the number: 35."
+            }
+          ]
+        },
+        {
+          "id": "part-u2-1-2",
+          "title": "Part 2: Using the Properties to Find Sums Smartly",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">When you use the Associative Property, always look for <span class=\"font-bold text-indigo-700\">\"friendly numbers\"</span> that are easy to add inside the parentheses (like pairs that make 10 or 100) to reach the sum quickly and accurately.</p></div>",
+          "workedExample": {
+            "title": "Worked Example 2 (El Moasser p. 51)",
+            "problem": "Using the properties of addition, find the result and name the property used:",
+            "steps": [
+              {
+                "item": "8 + 55 + 12",
+                "explanation": "= 8 + 12 + 55 (Commutative) = (8 + 12) + 55 (Associative) = 20 + 55 = 75"
+              },
+              {
+                "item": "85 + 3 + 15 + 7",
+                "explanation": "= 85 + 15 + 3 + 7 (Commutative) = (85 + 15) + (3 + 7) (Associative) = 100 + 10 = 110"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-1-3",
+              "question": "Use the properties to find: 7 + 30 + 13",
+              "options": [
+                "40",
+                "43",
+                "50",
+                "53"
+              ],
+              "correctIndex": 2,
+              "explanation": "= 7 + 13 + 30 (Commutative) = (7 + 13) + 30 (Associative) = 20 + 30 = 50"
+            },
+            {
+              "id": "chk-u2-1-4",
+              "question": "Use the properties to find: 56 + 21 + 44 + 9",
+              "options": [
+                "120",
+                "130",
+                "129",
+                "140"
+              ],
+              "correctIndex": 1,
+              "explanation": "= (56 + 44) + (21 + 9) = 100 + 30 = 130"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-1-3",
+          "title": "Part 3: Do the Addition Properties Apply to Subtraction?",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-2\">❌ The addition properties do NOT apply to subtraction!</h4><ul class=\"list-disc list-inside text-xs text-rose-800 space-y-2\"><li><strong>Commutative:</strong> <span dir=\"ltr\" class=\"font-mono\">4 - 2 = 2</span> but <span dir=\"ltr\" class=\"font-mono\">2 - 4</span> is less than zero (you will study numbers less than zero in later years) — so subtraction is <strong>not commutative</strong>.</li><li><strong>Associative:</strong> <span dir=\"ltr\" class=\"font-mono\">(12 - 5) - 4 = 7 - 4 = 3</span> but <span dir=\"ltr\" class=\"font-mono\">12 - (5 - 4) = 12 - 1 = 11</span> — so subtraction is <strong>not associative</strong>.</li><li><strong>Identity:</strong> <span dir=\"ltr\" class=\"font-mono\">3 - 0 = 3</span> but <span dir=\"ltr\" class=\"font-mono\">0 - 3</span> is less than zero — so subtraction <strong>has no identity element</strong>.</li></ul></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 51)",
+            "problem": "Is subtraction commutative? Is it associative?",
+            "steps": [
+              {
+                "item": "Commutative",
+                "explanation": "Notice: 2 - 4 ≠ 4 - 2, so subtraction is not commutative."
+              },
+              {
+                "item": "Associative",
+                "explanation": "Notice: (12 - 5) - 4 ≠ 12 - (5 - 4), so subtraction is not associative."
+              },
+              {
+                "item": "Identity",
+                "explanation": "Notice: 3 - 0 ≠ 0 - 3, so subtraction has no identity element."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-1-5",
+              "question": "Which addition properties do NOT apply to subtraction?",
+              "options": [
+                "Commutative only",
+                "Associative only",
+                "Identity only",
+                "All three properties"
+              ],
+              "correctIndex": 3,
+              "explanation": "All three addition properties (Commutative, Associative, Identity) do not apply to subtraction."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 1 (Properties of Addition)",
+        "description": "Practice on the properties of addition — from the El Moasser Lesson 1 exercises.",
+        "questions": [
+          {
+            "id": "fp-u2-1-1",
+            "question": "The additive identity is ..... ",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "correctIndex": 0,
+            "explanation": "The additive identity is zero."
+          },
+          {
+            "id": "fp-u2-1-2",
+            "question": "79 + 16 = 16 + 79 is called the ..... property.",
+            "options": [
+              "Associative",
+              "Commutative",
+              "Additive Identity",
+              "Other"
+            ],
+            "correctIndex": 1,
+            "explanation": "Switching the order of the addends = Commutative Property."
+          },
+          {
+            "id": "fp-u2-1-3",
+            "question": "5 + (45 + 10) = (5 + 45) + 10 is called the ..... property.",
+            "options": [
+              "Associative",
+              "Commutative",
+              "Additive Identity",
+              "Other"
+            ],
+            "correctIndex": 0,
+            "explanation": "Changing the grouping = Associative Property."
+          },
+          {
+            "id": "fp-u2-1-4",
+            "question": "34 + 66 = ..... + 34",
+            "options": [
+              "66",
+              "43",
+              "34",
+              "32"
+            ],
+            "correctIndex": 0,
+            "explanation": "By the Commutative Property, the missing number is 66."
+          },
+          {
+            "id": "fp-u2-1-5",
+            "question": "(9 + .....) + 23 = 9 + (15 + 23)",
+            "options": [
+              "38",
+              "32",
+              "24",
+              "15"
+            ],
+            "correctIndex": 3,
+            "explanation": "By the Associative Property, the missing number is 15."
+          },
+          {
+            "id": "fp-u2-1-6",
+            "question": "All of the following are properties of addition EXCEPT ..... ",
+            "options": [
+              "Commutative",
+              "Associative",
+              "Additive Identity",
+              "Distributive"
+            ],
+            "correctIndex": 3,
+            "explanation": "The Distributive Property is not an addition property."
+          },
+          {
+            "id": "fp-u2-1-7",
+            "question": "The additive identity plus 6 equals ..... ",
+            "options": [
+              "5",
+              "6",
+              "7",
+              "16"
+            ],
+            "correctIndex": 1,
+            "explanation": "0 + 6 = 6."
+          },
+          {
+            "id": "fp-u2-1-8",
+            "question": "Which of the following shows the Additive Identity Property?",
+            "options": [
+              "800 + 67 = 67 + 800",
+              "867 = 1 + 866",
+              "867 = 67 + (300 + 500)",
+              "867 = 0 + 867"
+            ],
+            "correctIndex": 3,
+            "explanation": "Adding zero to a number gives the same number."
+          },
+          {
+            "id": "fp-u2-1-9",
+            "question": "Complete and name the property: 2,345 + 0 = ..... ",
+            "options": [
+              "0",
+              "2,345",
+              "2,346",
+              "23,450"
+            ],
+            "correctIndex": 1,
+            "explanation": "By the Additive Identity Property, the result is 2,345."
+          },
+          {
+            "id": "fp-u2-1-10",
+            "question": "Complete: 23 + (153 + 67) = (23 + .....) + 67",
+            "options": [
+              "23",
+              "67",
+              "153",
+              "220"
+            ],
+            "correctIndex": 2,
+            "explanation": "By the Associative Property, the missing number is 153."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 1 Quiz (Properties of Addition)",
+        "description": "Governorate exam questions — El Moasser pp. 54-55.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-1-1",
+            "number": 1,
+            "governorate": "Suez 2026",
+            "question": "The additive identity is ..... ",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "5"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "The additive identity is zero."
+          },
+          {
+            "id": "q-u2-1-2",
+            "number": 2,
+            "governorate": "Damietta 2026",
+            "question": "316 + 8 = 8 + 316 is called the ..... property.",
+            "options": [
+              "Commutative",
+              "Associative",
+              "Distributive",
+              "Additive Identity"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "Switching the order = Commutative."
+          },
+          {
+            "id": "q-u2-1-3",
+            "number": 3,
+            "governorate": "Assiut 2025",
+            "question": "All of the following are properties of addition EXCEPT ..... ",
+            "options": [
+              "Associative",
+              "Commutative",
+              "Additive Identity",
+              "Distributive"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "Distributive is not an addition property."
+          },
+          {
+            "id": "q-u2-1-4",
+            "number": 4,
+            "governorate": "Qalyubia 2026",
+            "question": "15 + 0 = 15 uses the property called ..... ",
+            "options": [
+              "Distributive",
+              "Additive Identity",
+              "Commutative",
+              "Associative"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "Adding zero = Additive Identity."
+          },
+          {
+            "id": "q-u2-1-5",
+            "number": 5,
+            "governorate": "Port Said 2026",
+            "question": "(7 + 5) + 2 = 7 + (5 + 2) uses the ..... property.",
+            "options": [
+              "Commutative",
+              "Associative",
+              "Distributive",
+              "Additive Identity"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "Changing the grouping = Associative."
+          },
+          {
+            "id": "q-u2-1-6",
+            "number": 6,
+            "governorate": "Assiut 2026",
+            "question": "24 + 77 = 77 + ..... ",
+            "options": [
+              "77",
+              "43",
+              "34",
+              "24"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "By the Commutative Property, the missing number is 24."
+          },
+          {
+            "id": "q-u2-1-7",
+            "number": 7,
+            "governorate": "Dakahlia 2026",
+            "question": "0 + 95 = ..... ",
+            "options": [
+              "950",
+              "590",
+              "95",
+              "5"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "By the Additive Identity: 0 + 95 = 95."
+          },
+          {
+            "id": "q-u2-1-8",
+            "number": 8,
+            "governorate": "Cairo 2026",
+            "question": "142 + (..... + 253) = (142 + 226) + 253",
+            "options": [
+              "368",
+              "253",
+              "226",
+              "142"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "By the Associative Property, the missing number is 226."
+          },
+          {
+            "id": "q-u2-1-9",
+            "number": 9,
+            "governorate": "Minya 2026",
+            "question": "The additive identity + 100 = ..... ",
+            "options": [
+              "101",
+              "100",
+              "99",
+              "90"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "0 + 100 = 100."
+          },
+          {
+            "id": "q-u2-1-10",
+            "number": 10,
+            "governorate": "Ismailia 2026",
+            "question": "Use the properties to find: 19 + 45 + 11",
+            "options": [
+              "65",
+              "75",
+              "85",
+              "74"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "= (19 + 11) + 45 = 30 + 45 = 75."
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l2",
+      "number": "Lesson 2",
+      "title": "Addition with Renaming",
+      "subtitle": "Vertical addition with regrouping and estimating sums by rounding",
+      "concept": "Unit 2 - Concept 1: Using Addition and Subtraction Strategies",
+      "parts": [
+        {
+          "id": "part-u2-2-1",
+          "title": "Part 1: Adding with Renaming (Regrouping)",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">To add large numbers we use <strong>vertical addition</strong>: line up the digits so ones are under ones, tens under tens, and so on. Add each column, and when a column's sum is 10 or more we rename (write the ones digit and carry the tens to the next column).</p><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Remember:</p><p class=\"text-xs text-blue-800 mt-1\">Always start adding from the ones place and move left, column by column.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser pp. 56-57)",
+            "problem": "Find the sum: 3,269 + 1,925",
+            "steps": [
+              {
+                "item": "Step 1: Add the ones",
+                "explanation": "9 + 5 = 14 ones = 1 ten and 4 ones. Write 4, carry 1."
+              },
+              {
+                "item": "Step 2: Add the tens",
+                "explanation": "1 + 6 + 2 = 9 tens. Write 9."
+              },
+              {
+                "item": "Step 3: Add the hundreds",
+                "explanation": "2 + 9 = 11 hundreds = 1 thousand and 1 hundred. Write 1, carry 1."
+              },
+              {
+                "item": "Step 4: Add the thousands",
+                "explanation": "1 + 3 + 1 = 5 thousands."
+              },
+              {
+                "item": "The result",
+                "explanation": "3,269 + 1,925 = 5,194"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-2-1",
+              "question": "Find the sum: 4,861 + 3,728",
+              "options": [
+                "8,589",
+                "7,589",
+                "8,489",
+                "7,133"
+              ],
+              "correctIndex": 0,
+              "explanation": "Ones: 1+8=9, tens: 6+2=8, hundreds: 8+7=15 (carry 1), thousands: 1+4+3=8 → 8,589"
+            },
+            {
+              "id": "chk-u2-2-2",
+              "question": "Find the sum: 22,654 + 7,346",
+              "options": [
+                "29,900",
+                "30,000",
+                "30,010",
+                "29,000"
+              ],
+              "correctIndex": 1,
+              "explanation": "Each column carries 1 → 30,000"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-2-2",
+          "title": "Part 2: Estimating Sums by Rounding",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">To estimate a sum we use <strong>rounding</strong>: round both numbers to the same place (nearest ten, hundred, thousand...) then add.</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-amber-900\">⚠️ Very important:</p><p class=\"text-xs text-amber-800 mt-1\">When estimating a sum, <strong>round both numbers to the same place</strong> (for example, both to the nearest hundred).</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser pp. 57-58)",
+            "problem": "Estimate the sum: 3,728 + 4,861",
+            "steps": [
+              {
+                "item": "Round to the nearest hundred",
+                "explanation": "3,728 ≈ 3,700 and 4,861 ≈ 4,900"
+              },
+              {
+                "item": "Add",
+                "explanation": "3,700 + 4,900 = 8,600, so the estimate is 8,600"
+              },
+              {
+                "item": "Check reasonableness",
+                "explanation": "The actual sum 8,589 is close to the estimate 8,600, so the answer is reasonable."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-2-3",
+              "question": "Estimate 293 + 566 by rounding to the nearest hundred:",
+              "options": [
+                "800",
+                "860",
+                "900",
+                "1,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "293 ≈ 300 and 566 ≈ 600 → 300 + 600 = 900"
+            },
+            {
+              "id": "chk-u2-2-4",
+              "question": "Estimate 1,684 + 23,178 by rounding to the nearest thousand:",
+              "options": [
+                "24,000",
+                "25,000",
+                "26,000",
+                "24,900"
+              ],
+              "correctIndex": 1,
+              "explanation": "1,684 ≈ 2,000 and 23,178 ≈ 23,000 → 2,000 + 23,000 = 25,000"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 2 (Addition with Renaming)",
+        "description": "Practice on vertical addition and estimation — from the El Moasser Lesson 2 exercises.",
+        "questions": [
+          {
+            "id": "fp-u2-2-1",
+            "question": "Find the sum: 3,429 + 15,630",
+            "options": [
+              "19,059",
+              "18,959",
+              "19,159",
+              "18,059"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,429 + 15,630 = 19,059"
+          },
+          {
+            "id": "fp-u2-2-2",
+            "question": "Find the sum: 16,523 + 38,372",
+            "options": [
+              "54,795",
+              "54,895",
+              "55,895",
+              "44,895"
+            ],
+            "correctIndex": 1,
+            "explanation": "16,523 + 38,372 = 54,895"
+          },
+          {
+            "id": "fp-u2-2-3",
+            "question": "Find the sum: 68,325 + 45,812",
+            "options": [
+              "114,137",
+              "113,137",
+              "104,137",
+              "114,037"
+            ],
+            "correctIndex": 0,
+            "explanation": "68,325 + 45,812 = 114,137"
+          },
+          {
+            "id": "fp-u2-2-4",
+            "question": "Find the sum: 358,000 + 342,000",
+            "options": [
+              "690,000",
+              "600,000",
+              "700,000",
+              "701,000"
+            ],
+            "correctIndex": 2,
+            "explanation": "358,000 + 342,000 = 700,000"
+          },
+          {
+            "id": "fp-u2-2-5",
+            "question": "Find the sum: 235,461 + 104,523",
+            "options": [
+              "339,984",
+              "340,984",
+              "339,884",
+              "329,984"
+            ],
+            "correctIndex": 0,
+            "explanation": "235,461 + 104,523 = 339,984"
+          },
+          {
+            "id": "fp-u2-2-6",
+            "question": "Find the sum: 311,579 + 285,324",
+            "options": [
+              "596,803",
+              "597,903",
+              "596,993",
+              "596,903"
+            ],
+            "correctIndex": 3,
+            "explanation": "311,579 + 285,324 = 596,903"
+          },
+          {
+            "id": "fp-u2-2-7",
+            "question": "Estimate 379 + 435 by rounding to the nearest ten:",
+            "options": [
+              "800",
+              "810",
+              "820",
+              "830"
+            ],
+            "correctIndex": 2,
+            "explanation": "379 ≈ 380 and 435 ≈ 440 → 380 + 440 = 820"
+          },
+          {
+            "id": "fp-u2-2-8",
+            "question": "Estimate 6,049 + 4,199 by rounding to the nearest hundred:",
+            "options": [
+              "10,000",
+              "10,100",
+              "10,200",
+              "10,300"
+            ],
+            "correctIndex": 2,
+            "explanation": "6,049 ≈ 6,000 and 4,199 ≈ 4,200 → 6,000 + 4,200 = 10,200"
+          },
+          {
+            "id": "fp-u2-2-9",
+            "question": "6,892 + 157 = ..... ",
+            "options": [
+              "7,049",
+              "8,462",
+              "7,139",
+              "6,949"
+            ],
+            "correctIndex": 0,
+            "explanation": "Ones: 2+7=9, tens: 9+5=14 (carry 1), hundreds: 1+8+1=10 (carry 1), thousands: 1+6=7 → 7,049"
+          },
+          {
+            "id": "fp-u2-2-10",
+            "question": "Hoda has 31,200 pounds and her father gave her 8,950 pounds. How much does she have now?",
+            "options": [
+              "40,150",
+              "39,150",
+              "40,050",
+              "41,150"
+            ],
+            "correctIndex": 0,
+            "explanation": "31,200 + 8,950 = 40,150 pounds"
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 2 Quiz (Addition with Renaming)",
+        "description": "Governorate exam questions — El Moasser pp. 59-61.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-2-1",
+            "number": 1,
+            "governorate": "Sohag 2026",
+            "question": "1,234 + 8,643 = ..... ",
+            "options": [
+              "9,877",
+              "8,977",
+              "9,767",
+              "9,787"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "1,234 + 8,643 = 9,877"
+          },
+          {
+            "id": "q-u2-2-2",
+            "number": 2,
+            "governorate": "Giza 2026",
+            "question": "67,548 + 84,329 = ..... ",
+            "options": [
+              "141,877",
+              "151,877",
+              "152,877",
+              "151,777"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "67,548 + 84,329 = 151,877"
+          },
+          {
+            "id": "q-u2-2-3",
+            "number": 3,
+            "governorate": "Ismailia 2026",
+            "question": "Estimate 235 + 174 by rounding to the nearest hundred:",
+            "options": [
+              "300",
+              "400",
+              "500",
+              "410"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "235 ≈ 200 and 174 ≈ 200 → 400"
+          },
+          {
+            "id": "q-u2-2-4",
+            "number": 4,
+            "governorate": "Menoufia 2026",
+            "question": "Estimate 6,194 + 8,049 by rounding to the nearest thousand:",
+            "options": [
+              "14,000",
+              "15,000",
+              "13,000",
+              "14,100"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "6,194 ≈ 6,000 and 8,049 ≈ 8,000 → 14,000"
+          },
+          {
+            "id": "q-u2-2-5",
+            "number": 5,
+            "governorate": "Dakahlia 2026",
+            "question": "126 + 745 = ..... ",
+            "options": [
+              "861",
+              "871",
+              "971",
+              "771"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "126 + 745 = 871"
+          },
+          {
+            "id": "q-u2-2-6",
+            "number": 6,
+            "governorate": "Luxor 2026",
+            "question": "2,063 + 4,851 = ..... ",
+            "options": [
+              "6,814",
+              "6,914",
+              "7,914",
+              "6,924"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "2,063 + 4,851 = 6,914"
+          },
+          {
+            "id": "q-u2-2-7",
+            "number": 7,
+            "governorate": "Alexandria 2026",
+            "question": "22,168 + 14,308 = ..... ",
+            "options": [
+              "36,476",
+              "36,466",
+              "37,476",
+              "36,576"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "22,168 + 14,308 = 36,476"
+          },
+          {
+            "id": "q-u2-2-8",
+            "number": 8,
+            "governorate": "Assiut 2026",
+            "question": "553,101 + 423,444 = ..... ",
+            "options": [
+              "976,545",
+              "976,445",
+              "977,545",
+              "966,545"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "553,101 + 423,444 = 976,545"
+          },
+          {
+            "id": "q-u2-2-9",
+            "number": 9,
+            "governorate": "Cairo 2026",
+            "question": "642 + 257 = ..... ",
+            "options": [
+              "889",
+              "899",
+              "999",
+              "790"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "642 + 257 = 899"
+          },
+          {
+            "id": "q-u2-2-10",
+            "number": 10,
+            "governorate": "Kafr El-Sheikh 2026",
+            "question": "26,356 + 34,901 = ..... ",
+            "options": [
+              "61,257",
+              "60,257",
+              "61,157",
+              "51,257"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "26,356 + 34,901 = 61,257"
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l3",
+      "number": "Lesson 3",
+      "title": "Subtraction with Renaming",
+      "subtitle": "Vertical subtraction with regrouping and estimating differences by rounding",
+      "concept": "Unit 2 - Concept 1: Using Addition and Subtraction Strategies",
+      "parts": [
+        {
+          "id": "part-u2-3-1",
+          "title": "Part 1: Subtracting with Renaming (Regrouping)",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">To subtract large numbers we use <strong>vertical subtraction</strong>: line up the digits by place value and start from the ones. If the digit being subtracted is larger than the digit above it, we borrow 1 from the next column and rename it as 10 in the current column.</p><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Remember:</p><p class=\"text-xs text-blue-800 mt-1\">Check a subtraction by adding: minuend = subtrahend + difference.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser pp. 63-64)",
+            "problem": "Find the difference: 9,515 - 5,281",
+            "steps": [
+              {
+                "item": "Step 1: Subtract the ones",
+                "explanation": "5 - 1 = 4 ones."
+              },
+              {
+                "item": "Step 2: Subtract the tens",
+                "explanation": "1 is smaller than 8, so borrow 1 hundred and rename it as 10 tens: 11 - 8 = 3 tens."
+              },
+              {
+                "item": "Step 3: Subtract the hundreds",
+                "explanation": "4 hundreds remain (after borrowing), 4 - 2 = 2 hundreds."
+              },
+              {
+                "item": "Step 4: Subtract the thousands",
+                "explanation": "9 - 5 = 4 thousands."
+              },
+              {
+                "item": "The result",
+                "explanation": "9,515 - 5,281 = 4,234"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-3-1",
+              "question": "Find the difference: 6,421 - 5,381",
+              "options": [
+                "1,040",
+                "1,140",
+                "140",
+                "960"
+              ],
+              "correctIndex": 0,
+              "explanation": "6,421 - 5,381 = 1,040"
+            },
+            {
+              "id": "chk-u2-3-2",
+              "question": "Find the difference: 56,224 - 12,240",
+              "options": [
+                "44,084",
+                "43,984",
+                "43,884",
+                "53,984"
+              ],
+              "correctIndex": 1,
+              "explanation": "56,224 - 12,240 = 43,984"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-3-2",
+          "title": "Part 2: Estimating Differences by Rounding",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">To estimate a difference, round both numbers <strong>to the same place</strong> (nearest ten, hundred, thousand...) then subtract. Estimating helps us check that the actual answer is reasonable.</p></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 64)",
+            "problem": "Estimate 8,415 - 2,282 by rounding to the nearest ten",
+            "steps": [
+              {
+                "item": "Round",
+                "explanation": "8,415 ≈ 8,420 and 2,282 ≈ 2,280"
+              },
+              {
+                "item": "Subtract",
+                "explanation": "8,420 - 2,280 = 6,140, so the estimate is 6,140"
+              },
+              {
+                "item": "Real-life example",
+                "explanation": "199,854 fans attended a football match, 23,235 of them Al-Ahly fans. Estimate: 200,000 - 20,000 = 180,000; actual: 199,854 - 23,235 = 176,619 fans of the other teams."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-3-3",
+              "question": "Find the difference: 5,673 - 2,735",
+              "options": [
+                "2,938",
+                "2,838",
+                "3,938",
+                "2,948"
+              ],
+              "correctIndex": 0,
+              "explanation": "5,673 - 2,735 = 2,938"
+            },
+            {
+              "id": "chk-u2-3-4",
+              "question": "Find the difference: 65,001 - 14,570",
+              "options": [
+                "50,431",
+                "51,431",
+                "50,331",
+                "49,431"
+              ],
+              "correctIndex": 0,
+              "explanation": "65,001 - 14,570 = 50,431"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 3 (Subtraction with Renaming)",
+        "description": "Practice on vertical subtraction and estimation — from the El Moasser Lesson 3 exercises.",
+        "questions": [
+          {
+            "id": "fp-u2-3-1",
+            "question": "Find the difference: 1,816 - 1,066",
+            "options": [
+              "750",
+              "850",
+              "760",
+              "650"
+            ],
+            "correctIndex": 0,
+            "explanation": "1,816 - 1,066 = 750"
+          },
+          {
+            "id": "fp-u2-3-2",
+            "question": "Find the difference: 5,921 - 3,088",
+            "options": [
+              "2,833",
+              "2,933",
+              "3,833",
+              "2,843"
+            ],
+            "correctIndex": 0,
+            "explanation": "5,921 - 3,088 = 2,833"
+          },
+          {
+            "id": "fp-u2-3-3",
+            "question": "Find the difference: 13,526 - 2,834",
+            "options": [
+              "10,692",
+              "11,692",
+              "10,682",
+              "10,792"
+            ],
+            "correctIndex": 0,
+            "explanation": "13,526 - 2,834 = 10,692"
+          },
+          {
+            "id": "fp-u2-3-4",
+            "question": "Find the difference: 49,659 - 28,284",
+            "options": [
+              "21,375",
+              "21,475",
+              "22,375",
+              "21,365"
+            ],
+            "correctIndex": 0,
+            "explanation": "49,659 - 28,284 = 21,375"
+          },
+          {
+            "id": "fp-u2-3-5",
+            "question": "Find the difference: 685,371 - 469,291",
+            "options": [
+              "216,080",
+              "216,180",
+              "226,080",
+              "215,080"
+            ],
+            "correctIndex": 0,
+            "explanation": "685,371 - 469,291 = 216,080"
+          },
+          {
+            "id": "fp-u2-3-6",
+            "question": "Find the difference: 842,338 - 725,321",
+            "options": [
+              "117,017",
+              "127,017",
+              "117,107",
+              "116,917"
+            ],
+            "correctIndex": 0,
+            "explanation": "842,338 - 725,321 = 117,017"
+          },
+          {
+            "id": "fp-u2-3-7",
+            "question": "7,325 - 2,276 = ..... ",
+            "options": [
+              "9,405",
+              "9,045",
+              "5,409",
+              "5,049"
+            ],
+            "correctIndex": 3,
+            "explanation": "7,325 - 2,276 = 5,049"
+          },
+          {
+            "id": "fp-u2-3-8",
+            "question": "The difference between 4,592 and 3,428 is ..... ",
+            "options": [
+              "1,164",
+              "1,174",
+              "1,264",
+              "1,064"
+            ],
+            "correctIndex": 0,
+            "explanation": "4,592 - 3,428 = 1,164"
+          },
+          {
+            "id": "fp-u2-3-9",
+            "question": "Estimate 832 - 387 by rounding to the nearest ten:",
+            "options": [
+              "430",
+              "440",
+              "450",
+              "420"
+            ],
+            "correctIndex": 1,
+            "explanation": "832 ≈ 830 and 387 ≈ 390 → 830 - 390 = 440"
+          },
+          {
+            "id": "fp-u2-3-10",
+            "question": "Estimate 6,399 - 2,849 by rounding to the nearest hundred:",
+            "options": [
+              "3,400",
+              "3,500",
+              "3,600",
+              "3,700"
+            ],
+            "correctIndex": 2,
+            "explanation": "6,399 ≈ 6,400 and 2,849 ≈ 2,800 → 6,400 - 2,800 = 3,600"
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 3 Quiz (Subtraction with Renaming)",
+        "description": "Governorate exam questions — El Moasser pp. 66-68.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-3-1",
+            "number": 1,
+            "governorate": "Giza 2024",
+            "question": "5,682 - 2,647 = ..... ",
+            "options": [
+              "3,035",
+              "3,045",
+              "2,935",
+              "3,135"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,682 - 2,647 = 3,035"
+          },
+          {
+            "id": "q-u2-3-2",
+            "number": 2,
+            "governorate": "Luxor 2026",
+            "question": "8,875 - 3,672 = ..... ",
+            "options": [
+              "5,203",
+              "5,213",
+              "5,103",
+              "4,203"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8,875 - 3,672 = 5,203"
+          },
+          {
+            "id": "q-u2-3-3",
+            "number": 3,
+            "governorate": "Cairo 2024",
+            "question": "2,617 - 1,716 = ..... ",
+            "options": [
+              "901",
+              "911",
+              "801",
+              "991"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2,617 - 1,716 = 901"
+          },
+          {
+            "id": "q-u2-3-4",
+            "number": 4,
+            "governorate": "Suez 2024",
+            "question": "142,344 - 43,302 = ..... ",
+            "options": [
+              "99,042",
+              "98,042",
+              "99,142",
+              "99,032"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "142,344 - 43,302 = 99,042"
+          },
+          {
+            "id": "q-u2-3-5",
+            "number": 5,
+            "governorate": "Cairo 2024",
+            "question": "708,611 - 208,411 = ..... ",
+            "options": [
+              "500,200",
+              "500,100",
+              "510,200",
+              "500,210"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "708,611 - 208,411 = 500,200"
+          },
+          {
+            "id": "q-u2-3-6",
+            "number": 6,
+            "governorate": "Dakahlia 2026",
+            "question": "675 - 239 = ..... ",
+            "options": [
+              "436",
+              "446",
+              "434",
+              "426"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "675 - 239 = 436"
+          },
+          {
+            "id": "q-u2-3-7",
+            "number": 7,
+            "governorate": "Cairo 2026",
+            "question": "5,415 - 1,223 = ..... ",
+            "options": [
+              "4,192",
+              "4,182",
+              "4,292",
+              "3,192"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,415 - 1,223 = 4,192"
+          },
+          {
+            "id": "q-u2-3-8",
+            "number": 8,
+            "governorate": "Dakahlia 2026",
+            "question": "5,128 - 1,200 = ..... ",
+            "options": [
+              "3,928",
+              "3,828",
+              "4,928",
+              "3,918"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,128 - 1,200 = 3,928"
+          },
+          {
+            "id": "q-u2-3-9",
+            "number": 9,
+            "governorate": "Giza 2026",
+            "question": "2,600 - 1,859 = ..... ",
+            "options": [
+              "741",
+              "751",
+              "641",
+              "739"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2,600 - 1,859 = 741"
+          },
+          {
+            "id": "q-u2-3-10",
+            "number": 10,
+            "governorate": "Qalyubia 2024",
+            "question": "85,340 - 59,000 = ..... ",
+            "options": [
+              "26,340",
+              "26,440",
+              "25,340",
+              "36,340"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "85,340 - 59,000 = 26,340"
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l4",
+      "number": "Lesson 4",
+      "title": "Tape Diagrams and Variables",
+      "subtitle": "Representing addition and subtraction problems with tape diagrams and finding the value of a variable",
+      "concept": "Unit 2 - Concept 2: Using Tape Diagrams to Solve Addition and Subtraction Problems",
+      "parts": [
+        {
+          "id": "part-u2-4-1",
+          "title": "Part 1: Building a Tape Diagram",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">A <strong>tape diagram</strong> is a drawing that shows the relationship between the parts and the whole in an addition or subtraction problem:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-2\">The Basic Rule</h4><div class=\"bg-white rounded-lg p-3 text-center font-bold text-indigo-800 border border-indigo-100\">Whole = Part + Part</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-2\">Where is the whole?</h4><ul class=\"list-disc list-inside text-xs text-emerald-800 space-y-1\"><li>In <strong>addition</strong> problems: the sum is the <strong>whole</strong>.</li><li>In <strong>subtraction</strong> problems: the minuend (starting number) is the <strong>whole</strong>.</li></ul></div></div><p class=\"text-xs text-gray-600\">We use a <strong>variable</strong> (a letter like x, y, m) to represent the unknown number in the problem.</p></div>",
+          "workedExample": {
+            "title": "Worked Example 1 (El Moasser p. 71)",
+            "problem": "There are 180 animals in the zoo: 120 lions and the rest are tigers. How many tigers are there?",
+            "steps": [
+              {
+                "item": "Understand",
+                "explanation": "Whole = 180 animals, known part = 120 lions, unknown part = tigers (call it x)."
+              },
+              {
+                "item": "Draw the tape diagram",
+                "explanation": "One long bar for the whole (180) split into two parts: 120 and x."
+              },
+              {
+                "item": "Write the equation",
+                "explanation": "120 + x = 180"
+              },
+              {
+                "item": "Solve",
+                "explanation": "x = 180 - 120 = 60 tigers."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-4-1",
+              "question": "In the equation m + 200 = 300, what is m?",
+              "options": [
+                "100",
+                "200",
+                "500",
+                "300"
+              ],
+              "correctIndex": 0,
+              "explanation": "m = 300 - 200 = 100"
+            },
+            {
+              "id": "chk-u2-4-2",
+              "question": "In the equation 1,530 = 530 + x, what is x?",
+              "options": [
+                "1,000",
+                "900",
+                "2,060",
+                "1,060"
+              ],
+              "correctIndex": 0,
+              "explanation": "x = 1,530 - 530 = 1,000"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-4-2",
+          "title": "Part 2: Solving Equations with Tape Diagrams",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Draw the tape diagram to decide where the variable is: is it the <strong>whole</strong> or <strong>one of the parts</strong>?</p><div class=\"bg-teal-50 border-2 border-teal-200 rounded-xl p-4 shadow-sm\"><ul class=\"list-disc list-inside text-xs text-teal-900 space-y-1\"><li>If the variable is the <strong>whole</strong> → add the two parts.</li><li>If the variable is <strong>one part</strong> → subtract the known part from the whole.</li></ul></div></div>",
+          "workedExample": {
+            "title": "Worked Example 2 (El Moasser pp. 72-73)",
+            "problem": "Find the value of the variable in each equation:",
+            "steps": [
+              {
+                "item": "x + 300 = 500",
+                "explanation": "x is a part → x = 500 - 300 = 200"
+              },
+              {
+                "item": "y - 200 = 400",
+                "explanation": "y is the minuend (the whole) → y = 400 + 200 = 600"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-4-3",
+              "question": "In the equation b + 2,519 = 5,736, what is b?",
+              "options": [
+                "3,217",
+                "3,117",
+                "8,255",
+                "3,227"
+              ],
+              "correctIndex": 0,
+              "explanation": "b = 5,736 - 2,519 = 3,217"
+            },
+            {
+              "id": "chk-u2-4-4",
+              "question": "In the equation l + 4,310 = 7,620, what is l?",
+              "options": [
+                "3,310",
+                "3,210",
+                "11,930",
+                "3,410"
+              ],
+              "correctIndex": 0,
+              "explanation": "l = 7,620 - 4,310 = 3,310"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-4-3",
+          "title": "Part 3: Solving Real-Life Problems with Tape Diagrams",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Steps: <strong>Understand</strong> the problem and identify the whole and parts → <strong>draw</strong> the tape diagram → <strong>write</strong> the equation → <strong>solve</strong> for the variable → <strong>check</strong> your answer.</p></div>",
+          "workedExample": {
+            "title": "Worked Example 3 (El Moasser p. 74)",
+            "problem": "Ahmed has 7,932 pounds. He bought a mobile phone for 5,420 pounds and a camera. How much did the camera cost?",
+            "steps": [
+              {
+                "item": "Understand",
+                "explanation": "Whole = 7,932 pounds, known part = 5,420 (the phone), unknown part = camera price (c)."
+              },
+              {
+                "item": "Equation",
+                "explanation": "5,420 + c = 7,932"
+              },
+              {
+                "item": "Solve",
+                "explanation": "c = 7,932 - 5,420 = 2,512 pounds for the camera."
+              },
+              {
+                "item": "Another example",
+                "explanation": "A school has 425 girls and 618 boys. Total students = 425 + 618 = 1,043 (the sum is the whole)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-4-5",
+              "question": "Omar bought shoes for 317 pounds and had 508 pounds left. How much did he have at first?",
+              "options": [
+                "825",
+                "191",
+                "915",
+                "725"
+              ],
+              "correctIndex": 0,
+              "explanation": "The unknown is the whole (minuend): 508 + 317 = 825 pounds"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 4 (Tape Diagrams and Variables)",
+        "description": "Practice on tape diagrams and solving equations — from the El Moasser Lesson 4 exercises.",
+        "questions": [
+          {
+            "id": "fp-u2-4-1",
+            "question": "In the equation a + 506 = 912, a = ..... ",
+            "options": [
+              "406",
+              "416",
+              "1,418",
+              "306"
+            ],
+            "correctIndex": 0,
+            "explanation": "a = 912 - 506 = 406"
+          },
+          {
+            "id": "fp-u2-4-2",
+            "question": "If m = 5,053 - 2,348, then m = ..... ",
+            "options": [
+              "2,705",
+              "2,715",
+              "7,401",
+              "2,605"
+            ],
+            "correctIndex": 0,
+            "explanation": "5,053 - 2,348 = 2,705"
+          },
+          {
+            "id": "fp-u2-4-3",
+            "question": "In the equation m + 6,000 = 14,000, m = ..... ",
+            "options": [
+              "8,000",
+              "20,000",
+              "7,000",
+              "9,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "m = 14,000 - 6,000 = 8,000"
+          },
+          {
+            "id": "fp-u2-4-4",
+            "question": "In the equation m = 15,000 - 425, m = ..... ",
+            "options": [
+              "14,575",
+              "14,675",
+              "15,425",
+              "14,525"
+            ],
+            "correctIndex": 0,
+            "explanation": "15,000 - 425 = 14,575"
+          },
+          {
+            "id": "fp-u2-4-5",
+            "question": "In the equation m = 75,200 - 53,500, m = ..... ",
+            "options": [
+              "21,700",
+              "22,700",
+              "21,600",
+              "128,700"
+            ],
+            "correctIndex": 0,
+            "explanation": "75,200 - 53,500 = 21,700"
+          },
+          {
+            "id": "fp-u2-4-6",
+            "question": "In the equation 935,075 - 725,625 = x, x = ..... ",
+            "options": [
+              "209,450",
+              "210,450",
+              "209,350",
+              "199,450"
+            ],
+            "correctIndex": 0,
+            "explanation": "935,075 - 725,625 = 209,450"
+          },
+          {
+            "id": "fp-u2-4-7",
+            "question": "In the equation m + 2,000 = 5,050, m = ..... ",
+            "options": [
+              "3,050",
+              "7,050",
+              "3,150",
+              "3,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "m = 5,050 - 2,000 = 3,050"
+          },
+          {
+            "id": "fp-u2-4-8",
+            "question": "Sarah has 544 pounds and Mazen has 367 pounds. How much do they have together?",
+            "options": [
+              "911",
+              "901",
+              "177",
+              "921"
+            ],
+            "correctIndex": 0,
+            "explanation": "544 + 367 = 911 pounds (the whole is the sum of the parts)"
+          },
+          {
+            "id": "fp-u2-4-9",
+            "question": "A shop had 1,619 lamps and sold 179. How many lamps are left?",
+            "options": [
+              "1,440",
+              "1,798",
+              "1,450",
+              "1,540"
+            ],
+            "correctIndex": 0,
+            "explanation": "1,619 - 179 = 1,440 lamps"
+          },
+          {
+            "id": "fp-u2-4-10",
+            "question": "Adel computed 5,000 - 4,800 and wrote 9,880. What mistake did he make?",
+            "options": [
+              "He added instead of subtracting",
+              "He used the wrong place",
+              "He forgot to regroup",
+              "He rounded the numbers"
+            ],
+            "correctIndex": 0,
+            "explanation": "The correct result is 200; he added the numbers instead of subtracting."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 4 Quiz (Tape Diagrams and Variables)",
+        "description": "Governorate exam questions — El Moasser pp. 75-77.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-4-1",
+            "number": 1,
+            "governorate": "Dakahlia 2026",
+            "question": "In the equation a - 3,400 = 1,600, a = ..... ",
+            "options": [
+              "1,800",
+              "4,000",
+              "5,000",
+              "6,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "The variable is the whole (minuend): a = 3,400 + 1,600 = 5,000"
+          },
+          {
+            "id": "q-u2-4-2",
+            "number": 2,
+            "governorate": "Assiut 2026",
+            "question": "In the equation x + 125 = 300, x = ..... ",
+            "options": [
+              "175",
+              "425",
+              "185",
+              "125"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "x = 300 - 125 = 175"
+          },
+          {
+            "id": "q-u2-4-3",
+            "number": 3,
+            "governorate": "Ismailia 2026",
+            "question": "In the equation 900 - y = 500, y = ..... ",
+            "options": [
+              "1,400",
+              "400",
+              "500",
+              "300"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "y = 900 - 500 = 400"
+          },
+          {
+            "id": "q-u2-4-4",
+            "number": 4,
+            "governorate": "Qalyubia 2025",
+            "question": "In the equation 950 - l = 750, l = ..... ",
+            "options": [
+              "200",
+              "1,700",
+              "300",
+              "250"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "l = 950 - 750 = 200"
+          },
+          {
+            "id": "q-u2-4-5",
+            "number": 5,
+            "governorate": "Menoufia 2025",
+            "question": "Which equation matches a tape diagram with whole 730 and parts x and 300?",
+            "options": [
+              "730 + x = 300",
+              "x - 300 = 730",
+              "x + 300 = 730",
+              "730 - x = 730"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "Whole = part + part: x + 300 = 730"
+          },
+          {
+            "id": "q-u2-4-6",
+            "number": 6,
+            "governorate": "Dakahlia 2026",
+            "question": "In the equation k - 450 = 300, k = ..... ",
+            "options": [
+              "150",
+              "250",
+              "500",
+              "750"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "The variable is the whole (minuend): k = 450 + 300 = 750"
+          },
+          {
+            "id": "q-u2-4-7",
+            "number": 7,
+            "governorate": "Giza 2025",
+            "question": "Marwa had 15,300 pounds and bought a gift for 6,400 pounds. How much is left?",
+            "options": [
+              "8,900",
+              "9,900",
+              "21,700",
+              "8,800"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "15,300 - 6,400 = 8,900 pounds"
+          },
+          {
+            "id": "q-u2-4-8",
+            "number": 8,
+            "governorate": "Cairo 2025",
+            "question": "In a tape diagram for a subtraction problem, the minuend represents ..... ",
+            "options": [
+              "the known part",
+              "the unknown part",
+              "the whole",
+              "always the variable"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "In subtraction problems, the minuend is the whole."
+          },
+          {
+            "id": "q-u2-4-9",
+            "number": 9,
+            "governorate": "Sharqia 2025",
+            "question": "In the equation 16,925 - 14,243 = x, x = ..... ",
+            "options": [
+              "2,682",
+              "2,582",
+              "31,168",
+              "2,782"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "16,925 - 14,243 = 2,682"
+          },
+          {
+            "id": "q-u2-4-10",
+            "number": 10,
+            "governorate": "Fayoum 2026",
+            "question": "A farmer harvested 332,403 kg of wheat one month and 345,600 kg the next. How much did he harvest in both months?",
+            "options": [
+              "678,003",
+              "677,903",
+              "688,003",
+              "13,197"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "332,403 + 345,600 = 678,003 kg"
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l5",
+      "number": "Lesson 5",
+      "title": "Multi-Step Word Problems",
+      "subtitle": "Solving real-life problems in two or more steps using addition and subtraction",
+      "concept": "Unit 2 - Concept 2: Solving Multi-Step Problems",
+      "parts": [
+        {
+          "id": "part-u2-5-1",
+          "title": "Part 1: Solving in Two Steps",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Some problems cannot be solved with a single operation. They need <strong>two or more steps</strong>: decide what to find first (Step 1), then use its result in Step 2.</p><div class=\"bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 Steps to solve:</p><p class=\"text-xs text-blue-800 mt-1\">Understand → Plan (choose the operations and their order) → Solve step by step → Check that the answer is reasonable.</p></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 78)",
+            "problem": "A library has 8,921 books: 1,500 science books and 2,350 story books, and the rest are Arabic books. How many Arabic books are there?",
+            "steps": [
+              {
+                "item": "Step 1",
+                "explanation": "Science and story books together = 1,500 + 2,350 = 3,850 books."
+              },
+              {
+                "item": "Step 2",
+                "explanation": "Arabic books = 8,921 - 3,850 = 5,071 books."
+              },
+              {
+                "item": "Another example",
+                "explanation": "A warehouse had 15,600 kg of rice; 6,400 kg were given out, then 8,200 kg arrived. Amount now = 15,600 - 6,400 + 8,200 = 17,400 kg."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-5-1",
+              "question": "A train carried 3,680 passengers; 1,300 got off at the first station and 586 at the second. How many passengers remained?",
+              "options": [
+                "1,794",
+                "2,380",
+                "1,894",
+                "5,566"
+              ],
+              "correctIndex": 0,
+              "explanation": "3,680 - 1,300 - 586 = 1,794 passengers"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-5-2",
+          "title": "Part 2: Words That Tell You to Add or Subtract",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"ltr\"><p class=\"text-base text-gray-700 leading-relaxed\">Certain words in a problem help you choose the right operation:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-2\">Words for addition ➕</h4><p class=\"text-xs text-emerald-800\">total, sum, together, in all, added, increased, arrived</p></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-2\">Words for subtraction ➖</h4><p class=\"text-xs text-rose-800\">remaining, left, more than, less than, difference, got off, spent, sold</p></div></div></div>",
+          "workedExample": {
+            "title": "Worked Example (El Moasser p. 79)",
+            "problem": "The school library had 345 books; 128 books were added, then 77 books were borrowed. How many books are in the library now?",
+            "steps": [
+              {
+                "item": "Step 1 (add)",
+                "explanation": "After adding: 345 + 128 = 473 books."
+              },
+              {
+                "item": "Step 2 (subtract)",
+                "explanation": "After borrowing: 473 - 77 = 396 books."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-5-2",
+              "question": "A poultry farm had 415 chickens; 238 chicks hatched, then 512 birds were sold. How many birds remain?",
+              "options": [
+                "141",
+                "653",
+                "131",
+                "1,165"
+              ],
+              "correctIndex": 0,
+              "explanation": "415 + 238 - 512 = 141 birds"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "Formative Practice: Lesson 5 (Multi-Step Word Problems)",
+        "description": "Two-step problems from the El Moasser Lesson 5 exercises.",
+        "questions": [
+          {
+            "id": "fp-u2-5-1",
+            "question": "A farmer planted 4,300 trees; 800 died, then he planted 1,200 more. How many trees does he have now?",
+            "options": [
+              "4,700",
+              "3,500",
+              "6,300",
+              "4,600"
+            ],
+            "correctIndex": 0,
+            "explanation": "4,300 - 800 + 1,200 = 4,700 trees"
+          },
+          {
+            "id": "fp-u2-5-2",
+            "question": "An ant colony had 173,500 ants; 27,385 left, then 6,890 more left. How many ants remain?",
+            "options": [
+              "139,225",
+              "146,115",
+              "138,225",
+              "140,225"
+            ],
+            "correctIndex": 0,
+            "explanation": "173,500 - 27,385 - 6,890 = 139,225 ants"
+          },
+          {
+            "id": "fp-u2-5-3",
+            "question": "A city had 429,999 people; 108,951 babies were born and 256,088 people moved away. What is the population now?",
+            "options": [
+              "282,862",
+              "538,950",
+              "173,911",
+              "282,762"
+            ],
+            "correctIndex": 0,
+            "explanation": "429,999 + 108,951 - 256,088 = 282,862 people"
+          },
+          {
+            "id": "fp-u2-5-4",
+            "question": "A contractor had 48,000 pounds; he paid 17,500 pounds in wages and bought 3 bags of cement at 6,500 pounds each. How much is left?",
+            "options": [
+              "11,000",
+              "30,500",
+              "10,000",
+              "24,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "Cement = 3 × 6,500 = 19,500; left = 48,000 - 17,500 - 19,500 = 11,000 pounds"
+          },
+          {
+            "id": "fp-u2-5-5",
+            "question": "Anas collected 250 stamps, his brother gave him 120, then he bought 190 more. How many stamps does he have now?",
+            "options": [
+              "560",
+              "370",
+              "440",
+              "660"
+            ],
+            "correctIndex": 0,
+            "explanation": "250 + 120 + 190 = 560 stamps"
+          },
+          {
+            "id": "fp-u2-5-6",
+            "question": "Hoor had 6,850 pounds; she bought a bag for 5,450 pounds and shoes for 550 pounds. How much is left?",
+            "options": [
+              "850",
+              "1,400",
+              "950",
+              "750"
+            ],
+            "correctIndex": 0,
+            "explanation": "6,850 - 5,450 - 550 = 850 pounds"
+          },
+          {
+            "id": "fp-u2-5-7",
+            "question": "Ahmed had 7,000 pounds; he bought a TV for 3,250 pounds and a washing machine for 1,750 pounds. How much is left?",
+            "options": [
+              "2,000",
+              "3,750",
+              "1,000",
+              "2,250"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,000 - 3,250 - 1,750 = 2,000 pounds"
+          },
+          {
+            "id": "fp-u2-5-8",
+            "question": "Salma's piggy bank had 3,500 pounds; she took 750 pounds, then 720 pounds. How much remains?",
+            "options": [
+              "2,030",
+              "2,750",
+              "2,130",
+              "1,030"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,500 - 750 - 720 = 2,030 pounds"
+          },
+          {
+            "id": "fp-u2-5-9",
+            "question": "Hamza scored 4,450 points in a game; his brother scored 3,600 points more than him. How many points did they score together?",
+            "options": [
+              "12,500",
+              "8,050",
+              "12,400",
+              "8,100"
+            ],
+            "correctIndex": 0,
+            "explanation": "Brother = 4,450 + 3,600 = 8,050; together = 4,450 + 8,050 = 12,500 points"
+          },
+          {
+            "id": "fp-u2-5-10",
+            "question": "Maha saved 14,000 pounds a month for two months, then added a 56,000-pound bonus. What are her total savings?",
+            "options": [
+              "84,000",
+              "70,000",
+              "28,000",
+              "70,500"
+            ],
+            "correctIndex": 0,
+            "explanation": "14,000 + 14,000 + 56,000 = 84,000 pounds"
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "Lesson 5 Quiz (Multi-Step Word Problems)",
+        "description": "Governorate exam questions — El Moasser pp. 79-80.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-5-1",
+            "number": 1,
+            "governorate": "Cairo 2026",
+            "question": "A bus carried 2,350 passengers; 875 got off and 1,200 got on. How many passengers are on the bus now?",
+            "options": [
+              "2,675",
+              "1,475",
+              "2,765",
+              "3,550"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2,350 - 875 + 1,200 = 2,675 passengers"
+          },
+          {
+            "id": "q-u2-5-2",
+            "number": 2,
+            "governorate": "Giza 2026",
+            "question": "A factory had 1,619 workers; 519 left and 350 new workers were hired. How many workers are there now?",
+            "options": [
+              "1,450",
+              "1,100",
+              "1,550",
+              "1,350"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "1,619 - 519 + 350 = 1,450 workers"
+          },
+          {
+            "id": "q-u2-5-3",
+            "number": 3,
+            "governorate": "Alexandria 2026",
+            "question": "The word “remaining” in a problem usually tells you to use ..... ",
+            "options": [
+              "addition",
+              "subtraction",
+              "multiplication",
+              "division"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "“Remaining” is a subtraction word."
+          },
+          {
+            "id": "q-u2-5-4",
+            "number": 4,
+            "governorate": "Dakahlia 2026",
+            "question": "The word “total” in a problem usually tells you to use ..... ",
+            "options": [
+              "addition",
+              "subtraction",
+              "comparison",
+              "rounding"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "“Total” is an addition word."
+          },
+          {
+            "id": "q-u2-5-5",
+            "number": 5,
+            "governorate": "Minya 2026",
+            "question": "An exhibition had 5,400 visitors in the morning and 2,750 in the evening; 3,600 left. How many visitors remained?",
+            "options": [
+              "4,550",
+              "8,150",
+              "4,650",
+              "5,550"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,400 + 2,750 - 3,600 = 4,550 visitors"
+          },
+          {
+            "id": "q-u2-5-6",
+            "number": 6,
+            "governorate": "Port Said 2026",
+            "question": "Khaled had 950 pounds; he bought a ball for 275 pounds and a net for 180 pounds. How much is left?",
+            "options": [
+              "495",
+              "675",
+              "595",
+              "500"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "950 - 275 - 180 = 495 pounds"
+          },
+          {
+            "id": "q-u2-5-7",
+            "number": 7,
+            "governorate": "Suez 2026",
+            "question": "A factory made 12,000 toys; 2,500 were defective and 7,000 good toys were sold. How many good toys remain?",
+            "options": [
+              "2,500",
+              "9,500",
+              "5,000",
+              "2,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "12,000 - 2,500 - 7,000 = 2,500 toys"
+          },
+          {
+            "id": "q-u2-5-8",
+            "number": 8,
+            "governorate": "Assiut 2026",
+            "question": "Sara read 145 pages on Saturday and 168 pages on Sunday; 87 pages remain. How many pages are in the book?",
+            "options": [
+              "400",
+              "313",
+              "226",
+              "410"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "145 + 168 + 87 = 400 pages"
+          },
+          {
+            "id": "q-u2-5-9",
+            "number": 9,
+            "governorate": "Qalyubia 2026",
+            "question": "A tank held 8,000 liters of water; 3,450 liters were drained, then 2,100 liters were added. How many liters are in the tank now?",
+            "options": [
+              "6,650",
+              "4,550",
+              "6,550",
+              "7,650"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8,000 - 3,450 + 2,100 = 6,650 liters"
+          },
+          {
+            "id": "q-u2-5-10",
+            "number": 10,
+            "governorate": "Sharqia 2026",
+            "question": "A team collected 1,275 kg of paper for recycling in week one and 1,580 kg in week two; 2,000 kg were sent to the factory. How much is left?",
+            "options": [
+              "855",
+              "2,855",
+              "755",
+              "4,855"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "1,275 + 1,580 - 2,000 = 855 kg"
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -2368,6 +4389,228 @@ window.CURRICULUM_DATA_EN = {
       }
     ]
   },
+  "unit2Assessment": {
+    "id": "unit2Assessment",
+    "title": "Unit 2 Assessment (Addition & Subtraction Strategies)",
+    "subtitle": "Full Unit 2 test — from the El Moasser unit tests, pp. 82-83",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u2t-1",
+        "number": 1,
+        "governorate": "Damietta 2026",
+        "question": "12,368 + 17,184 = ..... ",
+        "options": [
+          "29,552",
+          "29,452",
+          "29,542",
+          "19,552"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "12,368 + 17,184 = 29,552"
+      },
+      {
+        "id": "u2t-2",
+        "number": 2,
+        "governorate": "Luxor 2026",
+        "question": "9,789 - 4,654 = ..... ",
+        "options": [
+          "5,135",
+          "5,235",
+          "5,035",
+          "4,135"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "9,789 - 4,654 = 5,135"
+      },
+      {
+        "id": "u2t-3",
+        "number": 3,
+        "governorate": "Damietta 2026",
+        "question": "In the equation m = 35,000 - 34,000, m = ..... ",
+        "options": [
+          "1,000",
+          "10,000",
+          "100",
+          "69,000"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "m = 35,000 - 34,000 = 1,000"
+      },
+      {
+        "id": "u2t-4",
+        "number": 4,
+        "question": "A factory has 1,619 workers; 519 workers left. How many remain?",
+        "options": [
+          "1,100",
+          "1,000",
+          "1,200",
+          "2,138"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "1,619 - 519 = 1,100 workers"
+      },
+      {
+        "id": "u2t-5",
+        "number": 5,
+        "question": "Estimate 25,355 + 36,183 by rounding to the nearest thousand:",
+        "options": [
+          "61,000",
+          "62,000",
+          "60,000",
+          "61,500"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "25,355 ≈ 25,000 and 36,183 ≈ 36,000 → 61,000 (actual 61,538 is reasonable)"
+      },
+      {
+        "id": "u2t-6",
+        "number": 6,
+        "question": "Ahmed had 5,850 pounds; he bought a phone for 4,250 pounds and headphones for 500 pounds. How much is left?",
+        "options": [
+          "1,100",
+          "1,600",
+          "1,000",
+          "2,100"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "5,850 - 4,250 - 500 = 1,100 pounds"
+      },
+      {
+        "id": "u2t-7",
+        "number": 7,
+        "question": "54 + 46 = 46 + 54 is called the ..... property.",
+        "options": [
+          "Commutative",
+          "Associative",
+          "Additive Identity",
+          "Distributive"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "Switching the order = Commutative."
+      },
+      {
+        "id": "u2t-8",
+        "number": 8,
+        "question": "The additive identity + 78 = ..... ",
+        "options": [
+          "78",
+          "0",
+          "87",
+          "780"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "0 + 78 = 78"
+      },
+      {
+        "id": "u2t-9",
+        "number": 9,
+        "question": "In the equation x + 250 = 700, x = ..... ",
+        "options": [
+          "450",
+          "950",
+          "350",
+          "550"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "x = 700 - 250 = 450"
+      },
+      {
+        "id": "u2t-10",
+        "number": 10,
+        "question": "In the equation y - 1,200 = 3,400, y = ..... ",
+        "options": [
+          "4,600",
+          "2,200",
+          "4,500",
+          "3,600"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "y = 3,400 + 1,200 = 4,600"
+      },
+      {
+        "id": "u2t-11",
+        "number": 11,
+        "question": "7,000 - 3,456 = ..... ",
+        "options": [
+          "3,544",
+          "3,654",
+          "3,444",
+          "4,544"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "7,000 - 3,456 = 3,544"
+      },
+      {
+        "id": "u2t-12",
+        "number": 12,
+        "question": "Estimate 8,325 - 4,710 by rounding to the nearest hundred:",
+        "options": [
+          "3,600",
+          "3,700",
+          "3,500",
+          "4,600"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "8,325 ≈ 8,300 and 4,710 ≈ 4,700 → 8,300 - 4,700 = 3,600"
+      },
+      {
+        "id": "u2t-13",
+        "number": 13,
+        "question": "In a subtraction problem, the minuend represents ..... in the tape diagram.",
+        "options": [
+          "the whole",
+          "the known part",
+          "the unknown part",
+          "the difference"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "In subtraction, the minuend is the whole."
+      },
+      {
+        "id": "u2t-14",
+        "number": 14,
+        "question": "A warehouse had 15,600 kg of rice; 6,400 kg were given out, then 8,200 kg arrived. How many kg are there now?",
+        "options": [
+          "17,400",
+          "9,200",
+          "30,200",
+          "16,400"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "15,600 - 6,400 + 8,200 = 17,400 kg"
+      },
+      {
+        "id": "u2t-15",
+        "number": 15,
+        "question": "Which addition property also applies to subtraction?",
+        "options": [
+          "None of them",
+          "Commutative",
+          "Associative",
+          "Identity"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "None of the three addition properties apply to subtraction."
+      }
+    ]
+  },
   "checkpoints": [
     {
       "id": "cp-concept-1",
@@ -2804,6 +5047,447 @@ window.CURRICULUM_DATA_EN = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "Descending decreases from greatest to least."
+        }
+      ]
+    },
+{
+      "id": "cp-u2-concept-1",
+      "title": "Concept 1 Checkpoint (Addition & Subtraction Strategies)",
+      "subtitle": "Lessons 1 to 3: Properties of Addition, Addition and Subtraction with Renaming & Estimation",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u2-c1-1",
+          "number": 1,
+          "question": "25 + 75 = 75 + 25 is called the ..... property.",
+          "options": [
+            "Commutative",
+            "Associative",
+            "Additive Identity",
+            "Distributive"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "Switching the order = Commutative."
+        },
+        {
+          "id": "cp-u2-c1-2",
+          "number": 2,
+          "question": "0 + 450 = 450 is called the ..... property.",
+          "options": [
+            "Commutative",
+            "Associative",
+            "Additive Identity",
+            "Distributive"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "Adding zero = Additive Identity."
+        },
+        {
+          "id": "cp-u2-c1-3",
+          "number": 3,
+          "question": "18 + (22 + 35) = (18 + 22) + 35 is called the ..... property.",
+          "options": [
+            "Commutative",
+            "Associative",
+            "Additive Identity",
+            "Distributive"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "Changing the grouping = Associative."
+        },
+        {
+          "id": "cp-u2-c1-4",
+          "number": 4,
+          "question": "The number that, when added to any number, gives that same number is ..... ",
+          "options": [
+            "1",
+            "0",
+            "10",
+            "100"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "The additive identity is zero."
+        },
+        {
+          "id": "cp-u2-c1-5",
+          "number": 5,
+          "question": "Which addition properties apply to subtraction?",
+          "options": [
+            "Commutative",
+            "Associative",
+            "Identity",
+            "None of them"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "The addition properties do not apply to subtraction."
+        },
+        {
+          "id": "cp-u2-c1-6",
+          "number": 6,
+          "governorate": "Cairo 2026",
+          "question": "3,456 + 2,175 = ..... ",
+          "options": [
+            "5,631",
+            "5,521",
+            "5,621",
+            "4,631"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "3,456 + 2,175 = 5,631"
+        },
+        {
+          "id": "cp-u2-c1-7",
+          "number": 7,
+          "question": "48,253 + 6,947 = ..... ",
+          "options": [
+            "55,200",
+            "55,190",
+            "54,200",
+            "55,210"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "48,253 + 6,947 = 55,200"
+        },
+        {
+          "id": "cp-u2-c1-8",
+          "number": 8,
+          "question": "Estimate 4,563 + 2,148 by rounding to the nearest thousand:",
+          "options": [
+            "6,000",
+            "7,000",
+            "6,700",
+            "5,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "4,563 ≈ 5,000 and 2,148 ≈ 2,000 → 7,000"
+        },
+        {
+          "id": "cp-u2-c1-9",
+          "number": 9,
+          "question": "7,204 - 3,618 = ..... ",
+          "options": [
+            "3,586",
+            "3,596",
+            "3,486",
+            "4,586"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "7,204 - 3,618 = 3,586"
+        },
+        {
+          "id": "cp-u2-c1-10",
+          "number": 10,
+          "question": "60,000 - 24,375 = ..... ",
+          "options": [
+            "35,625",
+            "36,625",
+            "35,725",
+            "44,375"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "60,000 - 24,375 = 35,625"
+        },
+        {
+          "id": "cp-u2-c1-11",
+          "number": 11,
+          "question": "Estimate 5,741 - 2,356 by rounding to the nearest thousand:",
+          "options": [
+            "3,000",
+            "4,000",
+            "3,400",
+            "2,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "5,741 ≈ 6,000 and 2,356 ≈ 2,000 → 4,000"
+        },
+        {
+          "id": "cp-u2-c1-12",
+          "number": 12,
+          "governorate": "Giza 2026",
+          "question": "36,815 + 10,525 = ..... ",
+          "options": [
+            "47,340",
+            "47,240",
+            "46,340",
+            "47,330"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "36,815 + 10,525 = 47,340"
+        },
+        {
+          "id": "cp-u2-c1-13",
+          "number": 13,
+          "question": "6,069 - 3,182 = ..... ",
+          "options": [
+            "2,887",
+            "2,977",
+            "2,787",
+            "3,887"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "6,069 - 3,182 = 2,887"
+        },
+        {
+          "id": "cp-u2-c1-14",
+          "number": 14,
+          "question": "886,009 - 153,672 = ..... ",
+          "options": [
+            "732,337",
+            "733,337",
+            "732,237",
+            "731,337"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "886,009 - 153,672 = 732,337"
+        },
+        {
+          "id": "cp-u2-c1-15",
+          "number": 15,
+          "question": "Use the properties to find: 80 + 12 + 20",
+          "options": [
+            "112",
+            "102",
+            "110",
+            "92"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "= (80 + 20) + 12 = 100 + 12 = 112"
+        }
+      ]
+    },
+{
+      "id": "cp-u2-concept-2",
+      "title": "Concept 2 Checkpoint (Tape Diagrams & Multi-Step Problems)",
+      "subtitle": "Lessons 4 and 5: Tape Diagrams and Variables, Multi-Step Word Problems",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u2-c2-1",
+          "number": 1,
+          "question": "In addition problems, the sum is the ..... ",
+          "options": [
+            "part",
+            "whole",
+            "always the variable",
+            "minuend"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "The sum is the whole."
+        },
+        {
+          "id": "cp-u2-c2-2",
+          "number": 2,
+          "question": "In subtraction problems, the minuend is the ..... ",
+          "options": [
+            "part",
+            "whole",
+            "difference",
+            "always the variable"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "The minuend is the whole."
+        },
+        {
+          "id": "cp-u2-c2-3",
+          "number": 3,
+          "question": "In the equation x + 400 = 900, x = ..... ",
+          "options": [
+            "500",
+            "1,300",
+            "400",
+            "600"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "x = 900 - 400 = 500"
+        },
+        {
+          "id": "cp-u2-c2-4",
+          "number": 4,
+          "question": "In the equation y - 350 = 250, y = ..... ",
+          "options": [
+            "100",
+            "600",
+            "500",
+            "150"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "y = 250 + 350 = 600"
+        },
+        {
+          "id": "cp-u2-c2-5",
+          "number": 5,
+          "question": "In the equation 1,000 - m = 650, m = ..... ",
+          "options": [
+            "350",
+            "1,650",
+            "450",
+            "250"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "m = 1,000 - 650 = 350"
+        },
+        {
+          "id": "cp-u2-c2-6",
+          "number": 6,
+          "governorate": "Dakahlia 2026",
+          "question": "In the equation a - 3,400 = 1,600, a = ..... ",
+          "options": [
+            "1,800",
+            "4,000",
+            "5,000",
+            "6,000"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "a = 3,400 + 1,600 = 5,000"
+        },
+        {
+          "id": "cp-u2-c2-7",
+          "number": 7,
+          "question": "Samir had 900 pounds and bought a toy for 375 pounds. How much is left?",
+          "options": [
+            "525",
+            "625",
+            "1,275",
+            "475"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "900 - 375 = 525 pounds"
+        },
+        {
+          "id": "cp-u2-c2-8",
+          "number": 8,
+          "question": "A class has 28 boys and 24 girls; 5 students were absent today. How many attended?",
+          "options": [
+            "47",
+            "52",
+            "57",
+            "42"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "28 + 24 - 5 = 47 students"
+        },
+        {
+          "id": "cp-u2-c2-9",
+          "number": 9,
+          "question": "Rania had 2,400 pounds; her mother gave her 800 pounds, then she bought shoes for 1,250 pounds. How much is left?",
+          "options": [
+            "1,950",
+            "3,200",
+            "2,050",
+            "1,850"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "2,400 + 800 - 1,250 = 1,950 pounds"
+        },
+        {
+          "id": "cp-u2-c2-10",
+          "number": 10,
+          "question": "In the equation b + 2,519 = 5,736, b = ..... ",
+          "options": [
+            "3,217",
+            "8,255",
+            "3,117",
+            "3,227"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "b = 5,736 - 2,519 = 3,217"
+        },
+        {
+          "id": "cp-u2-c2-11",
+          "number": 11,
+          "question": "A train carried 3,680 passengers; 1,300 got off, then 586 got off. How many remained?",
+          "options": [
+            "1,794",
+            "2,380",
+            "1,894",
+            "5,566"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "3,680 - 1,300 - 586 = 1,794 passengers"
+        },
+        {
+          "id": "cp-u2-c2-12",
+          "number": 12,
+          "question": "The phrase \"the difference between\" in a problem usually tells you to use ..... ",
+          "options": [
+            "addition",
+            "subtraction",
+            "add then subtract",
+            "rounding"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "\"Difference\" is a subtraction word."
+        },
+        {
+          "id": "cp-u2-c2-13",
+          "number": 13,
+          "question": "A library has 8,921 books: 1,500 science and 2,350 story books; the rest are Arabic. How many Arabic books?",
+          "options": [
+            "5,071",
+            "7,421",
+            "3,850",
+            "6,571"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "8,921 - (1,500 + 2,350) = 5,071 books"
+        },
+        {
+          "id": "cp-u2-c2-14",
+          "number": 14,
+          "question": "In the equation 950 - l = 750, l = ..... ",
+          "options": [
+            "200",
+            "1,700",
+            "300",
+            "250"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "l = 950 - 750 = 200"
+        },
+        {
+          "id": "cp-u2-c2-15",
+          "number": 15,
+          "question": "Marwa had 15,300 pounds and bought a gift for 6,400 pounds. How much is left?",
+          "options": [
+            "8,900",
+            "9,900",
+            "21,700",
+            "8,800"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "15,300 - 6,400 = 8,900 pounds"
         }
       ]
     }
@@ -4686,6 +7370,2027 @@ window.CURRICULUM_DATA_AR = {
         ],
         "totalQuestions": 10
       }
+    },
+{
+      "id": "u2-l1",
+      "number": "الدرس 1",
+      "title": "خواص عملية الجمع",
+      "subtitle": "خاصية الإبدال، خاصية الدمج، وخاصية العنصر المحايد الجمعي",
+      "concept": "الوحدة الثانية - المفهوم الأول: استخدام إستراتيجيات عمليتي الجمع والطرح",
+      "parts": [
+        {
+          "id": "part-u2-1-1",
+          "title": "الجزء 1: خواص الجمع الثلاث",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لعملية الجمع ثلاث خواص مهمة تساعدنا على الحساب بسرعة ودقة:</p><div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-lg mb-2\">1) خاصية الإبدال</h4><p class=\"text-xs text-indigo-700 mb-2\">عند جمع عددين بأي ترتيب، فإن ناتج الجمع لا يتغير.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-indigo-800 text-sm border border-indigo-100\" dir=\"ltr\">12 + 8 = 8 + 12 = 20</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-lg mb-2\">2) خاصية الدمج</h4><p class=\"text-xs text-emerald-700 mb-2\">عند جمع أي 3 أعداد، فإن ناتج الجمع لا يتغير بتغيير مكان الأقواس.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-emerald-800 text-sm border border-emerald-100\" dir=\"ltr\">(10 + 8) + 5 = 10 + (8 + 5) = 23</div></div><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-amber-900 text-lg mb-2\">3) خاصية العنصر المحايد الجمعي</h4><p class=\"text-xs text-amber-700 mb-2\">عندما نجمع الصفر مع أي عدد، فإن ناتج الجمع يكون هو نفس العدد. العنصر المحايد الجمعي هو الصفر.</p><div class=\"bg-white rounded-lg p-2 text-center font-mono font-bold text-amber-800 text-sm border border-amber-100\" dir=\"ltr\">12 + 0 = 12</div></div></div><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">ابدأ دائمًا بإجراء العمليات الحسابية الموجودة داخل الأقواس أولًا.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 1 (سلاح التلميذ ص 50)",
+            "problem": "أكمل بكتابة الأعداد الناقصة، ثم اكتب اسم الخاصية المستخدمة:",
+            "steps": [
+              {
+                "item": "32 + 41 = ..... + 32",
+                "explanation": "العدد الناقص 41 — اسم الخاصية: الإبدال."
+              },
+              {
+                "item": "98 + ..... = 98",
+                "explanation": "العدد الناقص 0 — اسم الخاصية: العنصر المحايد الجمعي."
+              },
+              {
+                "item": "(6 + .....) + 24 = 6 + (16 + 24)",
+                "explanation": "العدد الناقص 16 — اسم الخاصية: الدمج."
+              },
+              {
+                "item": "22 + 0 = ..... ",
+                "explanation": "الناتج 22 — اسم الخاصية: العنصر المحايد الجمعي."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-1-1",
+              "question": "أكمل: 64 + ..... = 24 + 64",
+              "options": [
+                "24",
+                "64",
+                "0",
+                "88"
+              ],
+              "correctIndex": 0,
+              "explanation": "بخاصية الإبدال: العدد الناقص هو 24."
+            },
+            {
+              "id": "chk-u2-1-2",
+              "question": "أكمل: 35 + 0 = ..... ",
+              "options": [
+                "0",
+                "35",
+                "350",
+                "305"
+              ],
+              "correctIndex": 1,
+              "explanation": "بخاصية العنصر المحايد الجمعي: جمع الصفر لا يغيّر العدد، فالناتج 35."
+            }
+          ]
+        },
+        {
+          "id": "part-u2-1-2",
+          "title": "الجزء 2: استخدام الخواص لإيجاد الناتج بذكاء",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند استخدام خاصية الدمج ابحث دائمًا عن الأعداد <span class=\"font-bold text-indigo-700\">\"المتناغمة\"</span> التي يسهل جمعها معًا داخل الأقواس (مثل الأعداد التي ناتجها 10 أو 100) لتصل للناتج بسهولة ودقة.</p></div>",
+          "workedExample": {
+            "title": "مثال محلول 2 (سلاح التلميذ ص 51)",
+            "problem": "باستخدام خواص عملية الجمع، أوجد الناتج مع ذكر اسم الخاصية المستخدمة:",
+            "steps": [
+              {
+                "item": "8 + 55 + 12",
+                "explanation": "= 8 + 12 + 55 (خاصية الإبدال) = (8 + 12) + 55 (خاصية الدمج) = 20 + 55 = 75"
+              },
+              {
+                "item": "85 + 3 + 15 + 7",
+                "explanation": "= 85 + 15 + 3 + 7 (خاصية الإبدال) = (85 + 15) + (3 + 7) (خاصية الدمج) = 100 + 10 = 110"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-1-3",
+              "question": "استخدم الخواص لإيجاد ناتج: 7 + 30 + 13",
+              "options": [
+                "40",
+                "43",
+                "50",
+                "53"
+              ],
+              "correctIndex": 2,
+              "explanation": "= 7 + 13 + 30 (إبدال) = (7 + 13) + 30 (دمج) = 20 + 30 = 50"
+            },
+            {
+              "id": "chk-u2-1-4",
+              "question": "استخدم الخواص لإيجاد ناتج: 56 + 21 + 44 + 9",
+              "options": [
+                "120",
+                "130",
+                "129",
+                "140"
+              ],
+              "correctIndex": 1,
+              "explanation": "= (56 + 44) + (21 + 9) = 100 + 30 = 130"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-1-3",
+          "title": "الجزء 3: هل تنطبق خواص الجمع على عملية الطرح؟",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-2\">❌ خواص الجمع لا تنطبق على الطرح!</h4><ul class=\"list-disc list-inside text-xs text-rose-800 space-y-2\"><li><strong>الإبدال:</strong> <span dir=\"ltr\" class=\"font-mono\">4 - 2 = 2</span> لكن <span dir=\"ltr\" class=\"font-mono\">2 - 4</span> عدد أصغر من صفر (سندرس الأعداد الأقل من صفر في السنوات القادمة) — إذن الطرح <strong>ليست إبدالية</strong>.</li><li><strong>الدمج:</strong> <span dir=\"ltr\" class=\"font-mono\">(12 - 5) - 4 = 7 - 4 = 3</span> لكن <span dir=\"ltr\" class=\"font-mono\">12 - (5 - 4) = 12 - 1 = 11</span> — إذن الطرح <strong>ليست دامجة</strong>.</li><li><strong>المحايد:</strong> <span dir=\"ltr\" class=\"font-mono\">3 - 0 = 3</span> لكن <span dir=\"ltr\" class=\"font-mono\">0 - 3</span> عدد أصغر من صفر — إذن الطرح <strong>ليس لها عنصر محايد</strong>.</li></ul></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 51)",
+            "problem": "هل عملية الطرح إبدالية؟ وهل هي دامجة؟",
+            "steps": [
+              {
+                "item": "الإبدال",
+                "explanation": "نلاحظ أن: 2 - 4 ≠ 4 - 2، وبالتالي فإن عملية الطرح ليست إبدالية."
+              },
+              {
+                "item": "الدمج",
+                "explanation": "نلاحظ أن: (12 - 5) - 4 ≠ 12 - (5 - 4)، وبالتالي فإن عملية الطرح ليست دامجة."
+              },
+              {
+                "item": "العنصر المحايد",
+                "explanation": "نلاحظ أن: 3 - 0 ≠ 0 - 3، وبالتالي فإن عملية الطرح ليس لها عنصر محايد."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-1-5",
+              "question": "أي خاصية من خواص الجمع لا تنطبق على عملية الطرح؟",
+              "options": [
+                "الإبدال فقط",
+                "الدمج فقط",
+                "العنصر المحايد فقط",
+                "كل الخواص الثلاث"
+              ],
+              "correctIndex": 3,
+              "explanation": "خواص الجمع الثلاث (الإبدال والدمج والعنصر المحايد) لا تنطبق على عملية الطرح."
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 1 (خواص عملية الجمع)",
+        "description": "تدريبات على خواص الجمع — من تدريبات سلاح التلميذ على الدرس 1.",
+        "questions": [
+          {
+            "id": "fp-u2-1-1",
+            "question": "العنصر المحايد الجمعي هو ..... ",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "3"
+            ],
+            "correctIndex": 0,
+            "explanation": "العنصر المحايد الجمعي هو الصفر."
+          },
+          {
+            "id": "fp-u2-1-2",
+            "question": "79 + 16 = 16 + 79 تُسمّى خاصية ..... ",
+            "options": [
+              "الدمج",
+              "الإبدال",
+              "العنصر المحايد الجمعي",
+              "غير ذلك"
+            ],
+            "correctIndex": 1,
+            "explanation": "تبادل مكان العددين = خاصية الإبدال."
+          },
+          {
+            "id": "fp-u2-1-3",
+            "question": "5 + (45 + 10) = (5 + 45) + 10 تُسمّى خاصية ..... ",
+            "options": [
+              "الدمج",
+              "الإبدال",
+              "العنصر المحايد الجمعي",
+              "غير ذلك"
+            ],
+            "correctIndex": 0,
+            "explanation": "تغيير مكان الأقواس = خاصية الدمج."
+          },
+          {
+            "id": "fp-u2-1-4",
+            "question": "34 + 66 = ..... + 34",
+            "options": [
+              "66",
+              "43",
+              "34",
+              "32"
+            ],
+            "correctIndex": 0,
+            "explanation": "بخاصية الإبدال: العدد الناقص 66."
+          },
+          {
+            "id": "fp-u2-1-5",
+            "question": "(9 + .....) + 23 = 9 + (15 + 23)",
+            "options": [
+              "38",
+              "32",
+              "24",
+              "15"
+            ],
+            "correctIndex": 3,
+            "explanation": "بخاصية الدمج: العدد الناقص 15."
+          },
+          {
+            "id": "fp-u2-1-6",
+            "question": "كل مما يلي من خواص عملية الجمع، ما عدا ..... ",
+            "options": [
+              "الإبدال",
+              "الدمج",
+              "العنصر المحايد الجمعي",
+              "التوزيع"
+            ],
+            "correctIndex": 3,
+            "explanation": "التوزيع ليس من خواص الجمع."
+          },
+          {
+            "id": "fp-u2-1-7",
+            "question": "العنصر المحايد الجمعي مضافًا إليه 6 يساوي ..... ",
+            "options": [
+              "5",
+              "6",
+              "7",
+              "16"
+            ],
+            "correctIndex": 1,
+            "explanation": "0 + 6 = 6."
+          },
+          {
+            "id": "fp-u2-1-8",
+            "question": "أي مما يلي يمثل خاصية العنصر المحايد الجمعي؟",
+            "options": [
+              "800 + 67 = 67 + 800",
+              "867 = 1 + 866",
+              "867 = 67 + (300 + 500)",
+              "867 = 0 + 867"
+            ],
+            "correctIndex": 3,
+            "explanation": "جمع الصفر مع العدد يعطي نفس العدد."
+          },
+          {
+            "id": "fp-u2-1-9",
+            "question": "أكمل مع ذكر الخاصية: 2,345 + 0 = ..... ",
+            "options": [
+              "0",
+              "2,345",
+              "2,346",
+              "23,450"
+            ],
+            "correctIndex": 1,
+            "explanation": "بخاصية العنصر المحايد الجمعي: الناتج 2,345."
+          },
+          {
+            "id": "fp-u2-1-10",
+            "question": "أكمل: 23 + (153 + 67) = (23 + .....) + 67",
+            "options": [
+              "23",
+              "67",
+              "153",
+              "220"
+            ],
+            "correctIndex": 2,
+            "explanation": "بخاصية الدمج: العدد الناقص 153."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 1 (خواص عملية الجمع)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 54-55.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-1-1",
+            "number": 1,
+            "governorate": "السويس 2026",
+            "question": "العنصر المحايد الجمعي هو ..... ",
+            "options": [
+              "0",
+              "1",
+              "2",
+              "5"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "العنصر المحايد الجمعي هو الصفر."
+          },
+          {
+            "id": "q-u2-1-2",
+            "number": 2,
+            "governorate": "دمياط 2026",
+            "question": "316 + 8 = 8 + 316 تُسمّى خاصية ..... ",
+            "options": [
+              "الإبدال",
+              "الدمج",
+              "التوزيع",
+              "العنصر المحايد الجمعي"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "تبادل مكان العددين = الإبدال."
+          },
+          {
+            "id": "q-u2-1-3",
+            "number": 3,
+            "governorate": "أسيوط 2025",
+            "question": "كل مما يلي من خواص عملية الجمع، ما عدا ..... ",
+            "options": [
+              "الدمج",
+              "الإبدال",
+              "العنصر المحايد الجمعي",
+              "التوزيع"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "التوزيع ليس من خواص الجمع."
+          },
+          {
+            "id": "q-u2-1-4",
+            "number": 4,
+            "governorate": "القليوبية 2026",
+            "question": "15 + 0 = 15 الخاصية المستخدمة تُسمّى ..... ",
+            "options": [
+              "التوزيع",
+              "العنصر المحايد الجمعي",
+              "الإبدال",
+              "الدمج"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "جمع الصفر = العنصر المحايد الجمعي."
+          },
+          {
+            "id": "q-u2-1-5",
+            "number": 5,
+            "governorate": "بورسعيد 2026",
+            "question": "(7 + 5) + 2 = 7 + (5 + 2) الخاصية المستخدمة هي ..... ",
+            "options": [
+              "الإبدال",
+              "الدمج",
+              "التوزيع",
+              "العنصر المحايد الجمعي"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "تغيير مكان الأقواس = الدمج."
+          },
+          {
+            "id": "q-u2-1-6",
+            "number": 6,
+            "governorate": "أسيوط 2026",
+            "question": "24 + 77 = 77 + ..... ",
+            "options": [
+              "77",
+              "43",
+              "34",
+              "24"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "بخاصية الإبدال: العدد الناقص 24."
+          },
+          {
+            "id": "q-u2-1-7",
+            "number": 7,
+            "governorate": "الدقهلية 2026",
+            "question": "0 + 95 = ..... ",
+            "options": [
+              "950",
+              "590",
+              "95",
+              "5"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "بالعنصر المحايد الجمعي: 0 + 95 = 95."
+          },
+          {
+            "id": "q-u2-1-8",
+            "number": 8,
+            "governorate": "القاهرة 2026",
+            "question": "142 + (..... + 253) = (142 + 226) + 253",
+            "options": [
+              "368",
+              "253",
+              "226",
+              "142"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "بخاصية الدمج: العدد الناقص 226."
+          },
+          {
+            "id": "q-u2-1-9",
+            "number": 9,
+            "governorate": "المنيا 2026",
+            "question": "العنصر المحايد الجمعي + 100 = ..... ",
+            "options": [
+              "101",
+              "100",
+              "99",
+              "90"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "0 + 100 = 100."
+          },
+          {
+            "id": "q-u2-1-10",
+            "number": 10,
+            "governorate": "الإسماعيلية 2026",
+            "question": "استخدم الخواص لإيجاد ناتج: 19 + 45 + 11",
+            "options": [
+              "65",
+              "75",
+              "85",
+              "74"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "= (19 + 11) + 45 = 30 + 45 = 75."
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l2",
+      "number": "الدرس 2",
+      "title": "الجمع مع إعادة التسمية",
+      "subtitle": "الجمع الرأسي بإعادة التسمية وتقدير ناتج الجمع بالتقريب",
+      "concept": "الوحدة الثانية - المفهوم الأول: استخدام إستراتيجيات عمليتي الجمع والطرح",
+      "parts": [
+        {
+          "id": "part-u2-2-1",
+          "title": "الجزء 1: الجمع بإعادة التسمية",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند جمع الأعداد الكبيرة نستخدم <strong>الجمع الرأسي</strong>: نرتّب العددين بحيث تكون الآحاد تحت الآحاد والعشرات تحت العشرات... ثم نجمع كل خانة، وعندما يكون ناتج جمع الخانة 10 أو أكثر نعيد التسمية (نكتب الآحاد ونرفع العشرات للخانة التالية).</p><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">ابدأ الجمع من خانة الآحاد دائمًا، وتحرّك إلى اليسار خانة بخانة.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 56-57)",
+            "problem": "أوجد ناتج جمع: 3,269 + 1,925",
+            "steps": [
+              {
+                "item": "الخطوة 1: جمع الآحاد",
+                "explanation": "9 + 5 = 14 آحاد = 1 عشرات و 4 آحاد. نكتب 4 ونرفع 1 للعشرات."
+              },
+              {
+                "item": "الخطوة 2: جمع العشرات",
+                "explanation": "1 + 6 + 2 = 9 عشرات. نكتب 9."
+              },
+              {
+                "item": "الخطوة 3: جمع المئات",
+                "explanation": "2 + 9 = 11 مئة = 1 ألف و 1 مئة. نكتب 1 ونرفع 1 للألوف."
+              },
+              {
+                "item": "الخطوة 4: جمع الألوف",
+                "explanation": "1 + 3 + 1 = 5 ألوف."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "3,269 + 1,925 = 5,194"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-2-1",
+              "question": "أوجد ناتج: 4,861 + 3,728",
+              "options": [
+                "8,589",
+                "7,589",
+                "8,489",
+                "7,133"
+              ],
+              "correctIndex": 0,
+              "explanation": "الآحاد: 1+8=9، العشرات: 6+2=8، المئات: 8+7=15 (نرفع 1)، الألوف: 1+4+3=8 → 8,589"
+            },
+            {
+              "id": "chk-u2-2-2",
+              "question": "أوجد ناتج: 22,654 + 7,346",
+              "options": [
+                "29,900",
+                "30,000",
+                "30,010",
+                "29,000"
+              ],
+              "correctIndex": 1,
+              "explanation": "الآحاد: 4+6=10 (نرفع 1)، العشرات: 1+5+4=10 (نرفع 1)، المئات: 1+6+3=10 (نرفع 1)، الألوف: 1+2+7=10 (نرفع 1)، عشرات الألوف: 1+2=3 → 30,000"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-2-2",
+          "title": "الجزء 2: تقدير ناتج الجمع بالتقريب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لتقدير ناتج الجمع نستخدم <strong>التقريب</strong>: نقرّب كل عدد لنفس الخانة (أقرب عشرة، أقرب مئة، أقرب ألف...) ثم نجمع.</p><div class=\"bg-amber-50 border-2 border-amber-200 rounded-xl p-4 shadow-sm\"><p class=\"text-sm font-bold text-amber-900\">⚠️ مهم جدًا:</p><p class=\"text-xs text-amber-800 mt-1\">عند تقدير ناتج جمع عددين بالتقريب يجب <strong>توحيد نوع التقريب</strong>: نقرّب العددين لنفس الخانة (مثلًا كلاهما لأقرب مئة).</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 57-58)",
+            "problem": "قدّر ناتج جمع: 3,728 + 4,861",
+            "steps": [
+              {
+                "item": "التقريب لأقرب مئة",
+                "explanation": "3,728 ≈ 3,700 و 4,861 ≈ 4,900"
+              },
+              {
+                "item": "الجمع",
+                "explanation": "3,700 + 4,900 = 8,600، إذن التقدير 8,600"
+              },
+              {
+                "item": "التحقق من المعقولية",
+                "explanation": "الناتج الفعلي 8,589 قريب من التقدير 8,600، فالإجابة معقولة."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-2-3",
+              "question": "قدّر ناتج جمع 293 + 566 بالتقريب لأقرب مئة:",
+              "options": [
+                "800",
+                "860",
+                "900",
+                "1,000"
+              ],
+              "correctIndex": 2,
+              "explanation": "293 ≈ 300 و 566 ≈ 600 → 300 + 600 = 900"
+            },
+            {
+              "id": "chk-u2-2-4",
+              "question": "قدّر ناتج جمع 1,684 + 23,178 بالتقريب لأقرب ألف:",
+              "options": [
+                "24,000",
+                "25,000",
+                "26,000",
+                "24,900"
+              ],
+              "correctIndex": 1,
+              "explanation": "1,684 ≈ 2,000 و 23,178 ≈ 23,000 → 2,000 + 23,000 = 25,000"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 2 (الجمع مع إعادة التسمية)",
+        "description": "تدريبات على الجمع الرأسي والتقدير — من تدريبات سلاح التلميذ على الدرس 2.",
+        "questions": [
+          {
+            "id": "fp-u2-2-1",
+            "question": "أوجد ناتج: 3,429 + 15,630",
+            "options": [
+              "19,059",
+              "18,959",
+              "19,159",
+              "18,059"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,429 + 15,630 = 19,059"
+          },
+          {
+            "id": "fp-u2-2-2",
+            "question": "أوجد ناتج: 16,523 + 38,372",
+            "options": [
+              "54,795",
+              "54,895",
+              "55,895",
+              "44,895"
+            ],
+            "correctIndex": 1,
+            "explanation": "16,523 + 38,372 = 54,895"
+          },
+          {
+            "id": "fp-u2-2-3",
+            "question": "أوجد ناتج: 68,325 + 45,812",
+            "options": [
+              "114,137",
+              "113,137",
+              "104,137",
+              "114,037"
+            ],
+            "correctIndex": 0,
+            "explanation": "68,325 + 45,812 = 114,137"
+          },
+          {
+            "id": "fp-u2-2-4",
+            "question": "أوجد ناتج: 358,000 + 342,000",
+            "options": [
+              "690,000",
+              "600,000",
+              "700,000",
+              "701,000"
+            ],
+            "correctIndex": 2,
+            "explanation": "358,000 + 342,000 = 700,000"
+          },
+          {
+            "id": "fp-u2-2-5",
+            "question": "أوجد ناتج: 235,461 + 104,523",
+            "options": [
+              "339,984",
+              "340,984",
+              "339,884",
+              "329,984"
+            ],
+            "correctIndex": 0,
+            "explanation": "235,461 + 104,523 = 339,984"
+          },
+          {
+            "id": "fp-u2-2-6",
+            "question": "أوجد ناتج: 311,579 + 285,324",
+            "options": [
+              "596,803",
+              "597,903",
+              "596,993",
+              "596,903"
+            ],
+            "correctIndex": 3,
+            "explanation": "311,579 + 285,324 = 596,903"
+          },
+          {
+            "id": "fp-u2-2-7",
+            "question": "قدّر ناتج جمع 379 + 435 بالتقريب لأقرب عشرة:",
+            "options": [
+              "800",
+              "810",
+              "820",
+              "830"
+            ],
+            "correctIndex": 2,
+            "explanation": "379 ≈ 380 و 435 ≈ 440 → 380 + 440 = 820"
+          },
+          {
+            "id": "fp-u2-2-8",
+            "question": "قدّر ناتج جمع 6,049 + 4,199 بالتقريب لأقرب مئة:",
+            "options": [
+              "10,000",
+              "10,100",
+              "10,200",
+              "10,300"
+            ],
+            "correctIndex": 2,
+            "explanation": "6,049 ≈ 6,000 و 4,199 ≈ 4,200 → 6,000 + 4,200 = 10,200"
+          },
+          {
+            "id": "fp-u2-2-9",
+            "question": "ناتج جمع 6,892 + 157 = ..... ",
+            "options": [
+              "7,049",
+              "8,462",
+              "7,139",
+              "6,949"
+            ],
+            "correctIndex": 0,
+            "explanation": "الآحاد: 2+7=9، العشرات: 9+5=14 (نرفع 1)، المئات: 1+8+1=10 (نرفع 1)، الألوف: 1+6=7 → 7,049"
+          },
+          {
+            "id": "fp-u2-2-10",
+            "question": "مع هدى 31,200 جنيه وأعطاها أبوها 8,950 جنيهًا. كم جنيهًا معها الآن؟",
+            "options": [
+              "40,150",
+              "39,150",
+              "40,050",
+              "41,150"
+            ],
+            "correctIndex": 0,
+            "explanation": "31,200 + 8,950 = 40,150 جنيه"
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 2 (الجمع مع إعادة التسمية)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 59-61.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-2-1",
+            "number": 1,
+            "governorate": "سوهاج 2026",
+            "question": "1,234 + 8,643 = ..... ",
+            "options": [
+              "9,877",
+              "8,977",
+              "9,767",
+              "9,787"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "1,234 + 8,643 = 9,877"
+          },
+          {
+            "id": "q-u2-2-2",
+            "number": 2,
+            "governorate": "الجيزة 2026",
+            "question": "67,548 + 84,329 = ..... ",
+            "options": [
+              "141,877",
+              "151,877",
+              "152,877",
+              "151,777"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "67,548 + 84,329 = 151,877"
+          },
+          {
+            "id": "q-u2-2-3",
+            "number": 3,
+            "governorate": "الإسماعيلية 2026",
+            "question": "قدّر ناتج جمع 235 + 174 بالتقريب لأقرب مئة:",
+            "options": [
+              "300",
+              "400",
+              "500",
+              "410"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "235 ≈ 200 و 174 ≈ 200 → 400"
+          },
+          {
+            "id": "q-u2-2-4",
+            "number": 4,
+            "governorate": "المنوفية 2026",
+            "question": "قدّر ناتج جمع 6,194 + 8,049 بالتقريب لأقرب ألف:",
+            "options": [
+              "14,000",
+              "15,000",
+              "13,000",
+              "14,100"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "6,194 ≈ 6,000 و 8,049 ≈ 8,000 → 14,000"
+          },
+          {
+            "id": "q-u2-2-5",
+            "number": 5,
+            "governorate": "الدقهلية 2026",
+            "question": "126 + 745 = ..... ",
+            "options": [
+              "861",
+              "871",
+              "971",
+              "771"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "126 + 745 = 871"
+          },
+          {
+            "id": "q-u2-2-6",
+            "number": 6,
+            "governorate": "الأقصر 2026",
+            "question": "2,063 + 4,851 = ..... ",
+            "options": [
+              "6,814",
+              "6,914",
+              "7,914",
+              "6,924"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "2,063 + 4,851 = 6,914"
+          },
+          {
+            "id": "q-u2-2-7",
+            "number": 7,
+            "governorate": "الإسكندرية 2026",
+            "question": "22,168 + 14,308 = ..... ",
+            "options": [
+              "36,476",
+              "36,466",
+              "37,476",
+              "36,576"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "22,168 + 14,308 = 36,476"
+          },
+          {
+            "id": "q-u2-2-8",
+            "number": 8,
+            "governorate": "أسيوط 2026",
+            "question": "553,101 + 423,444 = ..... ",
+            "options": [
+              "976,545",
+              "976,445",
+              "977,545",
+              "966,545"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "553,101 + 423,444 = 976,545"
+          },
+          {
+            "id": "q-u2-2-9",
+            "number": 9,
+            "governorate": "القاهرة 2026",
+            "question": "642 + 257 = ..... ",
+            "options": [
+              "889",
+              "899",
+              "999",
+              "790"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "642 + 257 = 899"
+          },
+          {
+            "id": "q-u2-2-10",
+            "number": 10,
+            "governorate": "كفر الشيخ 2026",
+            "question": "26,356 + 34,901 = ..... ",
+            "options": [
+              "61,257",
+              "60,257",
+              "61,157",
+              "51,257"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "26,356 + 34,901 = 61,257"
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l3",
+      "number": "الدرس 3",
+      "title": "الطرح مع إعادة التسمية",
+      "subtitle": "الطرح الرأسي بإعادة التسمية وتقدير ناتج الطرح بالتقريب",
+      "concept": "الوحدة الثانية - المفهوم الأول: استخدام إستراتيجيات عمليتي الجمع والطرح",
+      "parts": [
+        {
+          "id": "part-u2-3-1",
+          "title": "الجزء 1: الطرح بإعادة التسمية",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">عند طرح الأعداد الكبيرة نستخدم <strong>الطرح الرأسي</strong>: نرتّب العددين بمحاذاة الخانات، ونبدأ من الآحاد. إذا كان رقم العدد المطروح في خانة أكبر من رقم العدد المطروح منه، نستلف 1 من الخانة التالية ونعيد تسميته (10 في الخانة الحالية).</p><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 تذكّر:</p><p class=\"text-xs text-blue-800 mt-1\">يمكن التحقق من ناتج الطرح بالجمع: المطروح منه = المطروح + ناتج الطرح.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 63-64)",
+            "problem": "أوجد ناتج طرح: 9,515 - 5,281",
+            "steps": [
+              {
+                "item": "الخطوة 1: طرح الآحاد",
+                "explanation": "5 - 1 = 4 آحاد."
+              },
+              {
+                "item": "الخطوة 2: طرح العشرات",
+                "explanation": "1 أصغر من 8، فنستلف 1 مئة ونعيد تسميتها 10 عشرات: 11 - 8 = 3 عشرات."
+              },
+              {
+                "item": "الخطوة 3: طرح المئات",
+                "explanation": "بقي 4 مئات (بعد الاستلاف)، 4 - 2 = 2 مئة."
+              },
+              {
+                "item": "الخطوة 4: طرح الألوف",
+                "explanation": "9 - 5 = 4 ألوف."
+              },
+              {
+                "item": "الناتج",
+                "explanation": "9,515 - 5,281 = 4,234"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-3-1",
+              "question": "أوجد ناتج: 6,421 - 5,381",
+              "options": [
+                "1,040",
+                "1,140",
+                "140",
+                "960"
+              ],
+              "correctIndex": 0,
+              "explanation": "6,421 - 5,381 = 1,040"
+            },
+            {
+              "id": "chk-u2-3-2",
+              "question": "أوجد ناتج: 56,224 - 12,240",
+              "options": [
+                "44,084",
+                "43,984",
+                "43,884",
+                "53,984"
+              ],
+              "correctIndex": 1,
+              "explanation": "56,224 - 12,240 = 43,984"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-3-2",
+          "title": "الجزء 2: تقدير ناتج الطرح بالتقريب",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">لتقدير ناتج الطرح نقرّب العددين <strong>لنفس الخانة</strong> (أقرب عشرة، أقرب مئة، أقرب ألف...) ثم نطرح. التقدير يساعدنا على التحقق من معقولية الإجابة الفعلية.</p></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 64)",
+            "problem": "قدّر ناتج طرح: 8,415 - 2,282 بالتقريب لأقرب عشرة",
+            "steps": [
+              {
+                "item": "التقريب",
+                "explanation": "8,415 ≈ 8,420 و 2,282 ≈ 2,280"
+              },
+              {
+                "item": "الطرح",
+                "explanation": "8,420 - 2,280 = 6,140، إذن التقدير 6,140"
+              },
+              {
+                "item": "مثال واقعي",
+                "explanation": "حضر مباراة كرة قدم 199,854 مشجعًا، منهم 23,235 من مشجعي فريق الأهلي. التقدير: 200,000 - 20,000 = 180,000، والناتج الفعلي: 199,854 - 23,235 = 176,619 مشجعًا من باقي الفرق."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-3-3",
+              "question": "أوجد ناتج: 5,673 - 2,735",
+              "options": [
+                "2,938",
+                "2,838",
+                "3,938",
+                "2,948"
+              ],
+              "correctIndex": 0,
+              "explanation": "5,673 - 2,735 = 2,938"
+            },
+            {
+              "id": "chk-u2-3-4",
+              "question": "أوجد ناتج: 65,001 - 14,570",
+              "options": [
+                "50,431",
+                "51,431",
+                "50,331",
+                "49,431"
+              ],
+              "correctIndex": 0,
+              "explanation": "65,001 - 14,570 = 50,431"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 3 (الطرح مع إعادة التسمية)",
+        "description": "تدريبات على الطرح الرأسي والتقدير — من تدريبات سلاح التلميذ على الدرس 3.",
+        "questions": [
+          {
+            "id": "fp-u2-3-1",
+            "question": "أوجد ناتج: 1,816 - 1,066",
+            "options": [
+              "750",
+              "850",
+              "760",
+              "650"
+            ],
+            "correctIndex": 0,
+            "explanation": "1,816 - 1,066 = 750"
+          },
+          {
+            "id": "fp-u2-3-2",
+            "question": "أوجد ناتج: 5,921 - 3,088",
+            "options": [
+              "2,833",
+              "2,933",
+              "3,833",
+              "2,843"
+            ],
+            "correctIndex": 0,
+            "explanation": "5,921 - 3,088 = 2,833"
+          },
+          {
+            "id": "fp-u2-3-3",
+            "question": "أوجد ناتج: 13,526 - 2,834",
+            "options": [
+              "10,692",
+              "11,692",
+              "10,682",
+              "10,792"
+            ],
+            "correctIndex": 0,
+            "explanation": "13,526 - 2,834 = 10,692"
+          },
+          {
+            "id": "fp-u2-3-4",
+            "question": "أوجد ناتج: 49,659 - 28,284",
+            "options": [
+              "21,375",
+              "21,475",
+              "22,375",
+              "21,365"
+            ],
+            "correctIndex": 0,
+            "explanation": "49,659 - 28,284 = 21,375"
+          },
+          {
+            "id": "fp-u2-3-5",
+            "question": "أوجد ناتج: 685,371 - 469,291",
+            "options": [
+              "216,080",
+              "216,180",
+              "226,080",
+              "215,080"
+            ],
+            "correctIndex": 0,
+            "explanation": "685,371 - 469,291 = 216,080"
+          },
+          {
+            "id": "fp-u2-3-6",
+            "question": "أوجد ناتج: 842,338 - 725,321",
+            "options": [
+              "117,017",
+              "127,017",
+              "117,017",
+              "116,917"
+            ],
+            "correctIndex": 0,
+            "explanation": "842,338 - 725,321 = 117,017"
+          },
+          {
+            "id": "fp-u2-3-7",
+            "question": "7,325 - 2,276 = ..... ",
+            "options": [
+              "9,405",
+              "9,045",
+              "5,409",
+              "5,049"
+            ],
+            "correctIndex": 3,
+            "explanation": "7,325 - 2,276 = 5,049"
+          },
+          {
+            "id": "fp-u2-3-8",
+            "question": "الفرق بين العددين 4,592 و 3,428 هو ..... ",
+            "options": [
+              "1,164",
+              "1,174",
+              "1,164",
+              "1,064"
+            ],
+            "correctIndex": 0,
+            "explanation": "4,592 - 3,428 = 1,164"
+          },
+          {
+            "id": "fp-u2-3-9",
+            "question": "قدّر ناتج طرح 832 - 387 بالتقريب لأقرب عشرة:",
+            "options": [
+              "430",
+              "440",
+              "450",
+              "420"
+            ],
+            "correctIndex": 1,
+            "explanation": "832 ≈ 830 و 387 ≈ 390 → 830 - 390 = 440"
+          },
+          {
+            "id": "fp-u2-3-10",
+            "question": "قدّر ناتج طرح 6,399 - 2,849 بالتقريب لأقرب مئة:",
+            "options": [
+              "3,400",
+              "3,500",
+              "3,600",
+              "3,700"
+            ],
+            "correctIndex": 2,
+            "explanation": "6,399 ≈ 6,400 و 2,849 ≈ 2,800 → 6,400 - 2,800 = 3,600"
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 3 (الطرح مع إعادة التسمية)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 66-68.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-3-1",
+            "number": 1,
+            "governorate": "الجيزة 2024",
+            "question": "5,682 - 2,647 = ..... ",
+            "options": [
+              "3,035",
+              "3,045",
+              "2,935",
+              "3,135"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,682 - 2,647 = 3,035"
+          },
+          {
+            "id": "q-u2-3-2",
+            "number": 2,
+            "governorate": "الأقصر 2026",
+            "question": "8,875 - 3,672 = ..... ",
+            "options": [
+              "5,203",
+              "5,213",
+              "5,103",
+              "4,203"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8,875 - 3,672 = 5,203"
+          },
+          {
+            "id": "q-u2-3-3",
+            "number": 3,
+            "governorate": "القاهرة 2024",
+            "question": "2,617 - 1,716 = ..... ",
+            "options": [
+              "901",
+              "911",
+              "801",
+              "991"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2,617 - 1,716 = 901"
+          },
+          {
+            "id": "q-u2-3-4",
+            "number": 4,
+            "governorate": "السويس 2024",
+            "question": "142,344 - 43,302 = ..... ",
+            "options": [
+              "99,042",
+              "98,042",
+              "99,142",
+              "99,032"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "142,344 - 43,302 = 99,042"
+          },
+          {
+            "id": "q-u2-3-5",
+            "number": 5,
+            "governorate": "القاهرة 2024",
+            "question": "708,611 - 208,411 = ..... ",
+            "options": [
+              "500,200",
+              "500,100",
+              "510,200",
+              "500,210"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "708,611 - 208,411 = 500,200"
+          },
+          {
+            "id": "q-u2-3-6",
+            "number": 6,
+            "governorate": "الدقهلية 2026",
+            "question": "675 - 239 = ..... ",
+            "options": [
+              "436",
+              "446",
+              "434",
+              "426"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "675 - 239 = 436"
+          },
+          {
+            "id": "q-u2-3-7",
+            "number": 7,
+            "governorate": "القاهرة 2026",
+            "question": "5,415 - 1,223 = ..... ",
+            "options": [
+              "4,192",
+              "4,182",
+              "4,292",
+              "3,192"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,415 - 1,223 = 4,192"
+          },
+          {
+            "id": "q-u2-3-8",
+            "number": 8,
+            "governorate": "الدقهلية 2026",
+            "question": "5,128 - 1,200 = ..... ",
+            "options": [
+              "3,928",
+              "3,828",
+              "4,928",
+              "3,918"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,128 - 1,200 = 3,928"
+          },
+          {
+            "id": "q-u2-3-9",
+            "number": 9,
+            "governorate": "الجيزة 2026",
+            "question": "2,600 - 1,859 = ..... ",
+            "options": [
+              "741",
+              "751",
+              "641",
+              "739"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2,600 - 1,859 = 741"
+          },
+          {
+            "id": "q-u2-3-10",
+            "number": 10,
+            "governorate": "القليوبية 2024",
+            "question": "85,340 - 59,000 = ..... ",
+            "options": [
+              "26,340",
+              "26,440",
+              "25,340",
+              "36,340"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "85,340 - 59,000 = 26,340"
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l4",
+      "number": "الدرس 4",
+      "title": "النماذج الشريطية والمتغيرات",
+      "subtitle": "تمثيل مسائل الجمع والطرح بالنموذج الشريطي وإيجاد قيمة المتغير",
+      "concept": "الوحدة الثانية - المفهوم الثاني: استخدام النماذج الشريطية لحل مسائل الجمع والطرح",
+      "parts": [
+        {
+          "id": "part-u2-4-1",
+          "title": "الجزء 1: تكوين النموذج الشريطي",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\"><strong>النموذج الشريطي</strong> رسم يوضّح العلاقة بين الأجزاء والكل في مسألة جمع أو طرح:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\"><div class=\"bg-indigo-50 border-2 border-indigo-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-indigo-900 text-base mb-2\">القاعدة الأساسية</h4><div class=\"bg-white rounded-lg p-3 text-center font-bold text-indigo-800 border border-indigo-100\">الكل = الجزء + الجزء</div></div><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-2\">أين يكون الكل؟</h4><ul class=\"list-disc list-inside text-xs text-emerald-800 space-y-1\"><li>في مسائل <strong>الجمع</strong>: ناتج الجمع هو <strong>الكل</strong>.</li><li>في مسائل <strong>الطرح</strong>: المطروح منه هو <strong>الكل</strong>.</li></ul></div></div><p class=\"text-xs text-gray-600\">نستخدم <strong>المتغير</strong> (رمز مثل س، ص، م، x، y) لتمثيل العدد المجهول في المسألة.</p></div>",
+          "workedExample": {
+            "title": "مثال محلول 1 (سلاح التلميذ ص 71)",
+            "problem": "في حديقة الحيوانات 180 حيوانًا، منها 120 أسدًا والباقي نمور. كم عدد النمور؟",
+            "steps": [
+              {
+                "item": "فهم المسألة",
+                "explanation": "الكل = 180 حيوانًا، الجزء المعلوم = 120 أسدًا، الجزء المجهول = عدد النمور (نرمز له بالرمز س)."
+              },
+              {
+                "item": "رسم النموذج الشريطي",
+                "explanation": "شريط كبير يمثل الكل (180) مقسّم إلى جزأين: 120 و س."
+              },
+              {
+                "item": "كتابة المعادلة",
+                "explanation": "120 + س = 180"
+              },
+              {
+                "item": "الحل",
+                "explanation": "س = 180 - 120 = 60 نمرًا."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-4-1",
+              "question": "في المعادلة م + 200 = 300، ما قيمة م؟",
+              "options": [
+                "100",
+                "200",
+                "500",
+                "300"
+              ],
+              "correctIndex": 0,
+              "explanation": "م = 300 - 200 = 100"
+            },
+            {
+              "id": "chk-u2-4-2",
+              "question": "في المعادلة 1,530 = 530 + س، ما قيمة س؟",
+              "options": [
+                "1,000",
+                "900",
+                "2,060",
+                "1,060"
+              ],
+              "correctIndex": 0,
+              "explanation": "س = 1,530 - 530 = 1,000"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-4-2",
+          "title": "الجزء 2: حل المعادلات باستخدام النموذج الشريطي",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">نرسم النموذج الشريطي لتحديد مكان المتغير: هل هو <strong>الكل</strong> أم <strong>أحد الأجزاء</strong>؟</p><div class=\"bg-teal-50 border-2 border-teal-200 rounded-xl p-4 shadow-sm\"><ul class=\"list-disc list-inside text-xs text-teal-900 space-y-1\"><li>إذا كان المتغير هو <strong>الكل</strong> → نجمع الجزأين.</li><li>إذا كان المتغير <strong>أحد الأجزاء</strong> → نطرح الجزء المعلوم من الكل.</li></ul></div></div>",
+          "workedExample": {
+            "title": "مثال محلول 2 (سلاح التلميذ ص 72-73)",
+            "problem": "أوجد قيمة المتغير في كل مما يلي:",
+            "steps": [
+              {
+                "item": "س + 300 = 500",
+                "explanation": "المتغير س جزء → س = 500 - 300 = 200"
+              },
+              {
+                "item": "ص - 200 = 400",
+                "explanation": "المتغير ص هو المطروح منه (الكل) → ص = 400 + 200 = 600"
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-4-3",
+              "question": "في المعادلة ب + 2,519 = 5,736، ما قيمة ب؟",
+              "options": [
+                "3,217",
+                "3,217",
+                "8,255",
+                "3,227"
+              ],
+              "correctIndex": 0,
+              "explanation": "ب = 5,736 - 2,519 = 3,217"
+            },
+            {
+              "id": "chk-u2-4-4",
+              "question": "في المعادلة ل + 4,310 = 7,620، ما قيمة ل؟",
+              "options": [
+                "3,310",
+                "3,210",
+                "11,930",
+                "3,410"
+              ],
+              "correctIndex": 0,
+              "explanation": "ل = 7,620 - 4,310 = 3,310"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-4-3",
+          "title": "الجزء 3: حل مسائل واقعية بالنموذج الشريطي",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">خطوات الحل: <strong>افهم</strong> المسألة وحدد الكل والأجزاء → <strong>ارسم</strong> النموذج الشريطي → <strong>اكتب</strong> المعادلة → <strong>حُلّ</strong> لتجد قيمة المتغير → <strong>تحقق</strong> من الإجابة.</p></div>",
+          "workedExample": {
+            "title": "مثال محلول 3 (سلاح التلميذ ص 74)",
+            "problem": "مع أحمد 7,932 جنيهًا، اشترى موبايلًا بـ 5,420 جنيهًا وكاميرا. كم جنيهًا ثمن الكاميرا؟",
+            "steps": [
+              {
+                "item": "فهم المسألة",
+                "explanation": "الكل = 7,932 جنيهًا، الجزء المعلوم = 5,420 (الموبايل)، الجزء المجهول = ثمن الكاميرا (ك)."
+              },
+              {
+                "item": "المعادلة",
+                "explanation": "5,420 + ك = 7,932"
+              },
+              {
+                "item": "الحل",
+                "explanation": "ك = 7,932 - 5,420 = 2,512 جنيهًا ثمن الكاميرا."
+              },
+              {
+                "item": "مثال آخر",
+                "explanation": "في مدرسة 425 بنتًا و 618 ولدًا. إجمالي التلاميذ = 425 + 618 = 1,043 تلميذًا (المجموع هو الكل)."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-4-5",
+              "question": "اشترى عمر حذاءً بـ 317 جنيهًا، وتبقّى معه 508 جنيهات. كم كان معه في البداية؟",
+              "options": [
+                "825",
+                "191",
+                "915",
+                "725"
+              ],
+              "correctIndex": 0,
+              "explanation": "المجهول هو الكل (المطروح منه): 508 + 317 = 825 جنيهًا"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 4 (النماذج الشريطية والمتغيرات)",
+        "description": "تدريبات على النماذج الشريطية وحل المعادلات — من تدريبات سلاح التلميذ على الدرس 4.",
+        "questions": [
+          {
+            "id": "fp-u2-4-1",
+            "question": "في المعادلة ا + 506 = 912، قيمة ا = ..... ",
+            "options": [
+              "406",
+              "416",
+              "1,418",
+              "306"
+            ],
+            "correctIndex": 0,
+            "explanation": "ا = 912 - 506 = 406"
+          },
+          {
+            "id": "fp-u2-4-2",
+            "question": "إذا كان م = 5,053 - 2,348، فإن م = ..... ",
+            "options": [
+              "2,705",
+              "2,715",
+              "7,401",
+              "2,605"
+            ],
+            "correctIndex": 0,
+            "explanation": "5,053 - 2,348 = 2,705"
+          },
+          {
+            "id": "fp-u2-4-3",
+            "question": "في المعادلة م + 6,000 = 14,000، قيمة م = ..... ",
+            "options": [
+              "8,000",
+              "20,000",
+              "7,000",
+              "9,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "م = 14,000 - 6,000 = 8,000"
+          },
+          {
+            "id": "fp-u2-4-4",
+            "question": "في المعادلة م = 15,000 - 425، قيمة م = ..... ",
+            "options": [
+              "14,575",
+              "14,675",
+              "15,425",
+              "14,525"
+            ],
+            "correctIndex": 0,
+            "explanation": "15,000 - 425 = 14,575"
+          },
+          {
+            "id": "fp-u2-4-5",
+            "question": "في المعادلة م = 75,200 - 53,500، قيمة م = ..... ",
+            "options": [
+              "21,700",
+              "22,700",
+              "21,600",
+              "128,700"
+            ],
+            "correctIndex": 0,
+            "explanation": "75,200 - 53,500 = 21,700"
+          },
+          {
+            "id": "fp-u2-4-6",
+            "question": "في المعادلة 935,075 - 725,625 = س، قيمة س = ..... ",
+            "options": [
+              "209,450",
+              "210,450",
+              "209,350",
+              "199,450"
+            ],
+            "correctIndex": 0,
+            "explanation": "935,075 - 725,625 = 209,450"
+          },
+          {
+            "id": "fp-u2-4-7",
+            "question": "في المعادلة م + 2,000 = 5,050، قيمة م = ..... ",
+            "options": [
+              "3,050",
+              "7,050",
+              "3,150",
+              "3,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "م = 5,050 - 2,000 = 3,050"
+          },
+          {
+            "id": "fp-u2-4-8",
+            "question": "مع سارة 544 جنيهًا ومع مازن 367 جنيهًا. كم جنيهًا معهما معًا؟",
+            "options": [
+              "911",
+              "901",
+              "177",
+              "921"
+            ],
+            "correctIndex": 0,
+            "explanation": "544 + 367 = 911 جنيهًا (الكل = مجموع الجزأين)"
+          },
+          {
+            "id": "fp-u2-4-9",
+            "question": "في محل 1,619 مصباحًا، بيع 179 مصباحًا. كم مصباحًا تبقّى؟",
+            "options": [
+              "1,440",
+              "1,798",
+              "1,450",
+              "1,540"
+            ],
+            "correctIndex": 0,
+            "explanation": "1,619 - 179 = 1,440 مصباحًا"
+          },
+          {
+            "id": "fp-u2-4-10",
+            "question": "حسّب عادل ناتج 5,000 - 4,800 فكتب 9,880. ما الخطأ الذي وقع فيه؟",
+            "options": [
+              "جمع بدل أن يطرح",
+              "طرح من الخانة الخطأ",
+              "نسي إعادة التسمية",
+              "قرّب الأعداد"
+            ],
+            "correctIndex": 0,
+            "explanation": "الناتج الصحيح 200؛ لقد جمع العددين بدلًا من طرحهما."
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 4 (النماذج الشريطية والمتغيرات)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 75-77.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-4-1",
+            "number": 1,
+            "governorate": "الدقهلية 2026",
+            "question": "في المعادلة ع - 3,400 = 1,600، قيمة ع = ..... ",
+            "options": [
+              "1,800",
+              "4,000",
+              "5,000",
+              "6,000"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "المتغير هو الكل (المطروح منه): ع = 3,400 + 1,600 = 5,000"
+          },
+          {
+            "id": "q-u2-4-2",
+            "number": 2,
+            "governorate": "أسيوط 2026",
+            "question": "في المعادلة س + 125 = 300، قيمة س = ..... ",
+            "options": [
+              "175",
+              "425",
+              "185",
+              "125"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "س = 300 - 125 = 175"
+          },
+          {
+            "id": "q-u2-4-3",
+            "number": 3,
+            "governorate": "الإسماعيلية 2026",
+            "question": "في المعادلة 900 - ص = 500، قيمة ص = ..... ",
+            "options": [
+              "1,400",
+              "400",
+              "500",
+              "300"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "ص = 900 - 500 = 400"
+          },
+          {
+            "id": "q-u2-4-4",
+            "number": 4,
+            "governorate": "القليوبية 2025",
+            "question": "في المعادلة 950 - ل = 750، قيمة ل = ..... ",
+            "options": [
+              "200",
+              "1,700",
+              "300",
+              "250"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "ل = 950 - 750 = 200"
+          },
+          {
+            "id": "q-u2-4-5",
+            "number": 5,
+            "governorate": "المنوفية 2025",
+            "question": "أي معادلة تعبّر عن نموذج شريطي فيه الكل 730 والجزء المجهول س والجزء الآخر 300؟",
+            "options": [
+              "730 + س = 300",
+              "س - 300 = 730",
+              "س + 300 = 730",
+              "730 - س = 730"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "الكل = الجزء + الجزء: س + 300 = 730"
+          },
+          {
+            "id": "q-u2-4-6",
+            "number": 6,
+            "governorate": "الدقهلية 2026",
+            "question": "في المعادلة ك - 450 = 300، قيمة ك = ..... ",
+            "options": [
+              "150",
+              "250",
+              "500",
+              "750"
+            ],
+            "correctIndex": 3,
+            "points": 1,
+            "explanation": "المتغير هو الكل (المطروح منه): ك = 450 + 300 = 750"
+          },
+          {
+            "id": "q-u2-4-7",
+            "number": 7,
+            "governorate": "الجيزة 2025",
+            "question": "مع مروة 15,300 جنيهًا اشترت هدية بـ 6,400 جنيه. كم جنيهًا بقي معها؟",
+            "options": [
+              "8,900",
+              "9,900",
+              "21,700",
+              "8,800"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "15,300 - 6,400 = 8,900 جنيه"
+          },
+          {
+            "id": "q-u2-4-8",
+            "number": 8,
+            "governorate": "القاهرة 2025",
+            "question": "في نموذج شريطي لمسألة طرح، يمثل المطروح منه ..... ",
+            "options": [
+              "الجزء المعلوم",
+              "الجزء المجهول",
+              "الكل",
+              "المتغير دائمًا"
+            ],
+            "correctIndex": 2,
+            "points": 1,
+            "explanation": "في مسائل الطرح: المطروح منه هو الكل."
+          },
+          {
+            "id": "q-u2-4-9",
+            "number": 9,
+            "governorate": "الشرقية 2025",
+            "question": "في المعادلة 16,925 - 14,243 = س، قيمة س = ..... ",
+            "options": [
+              "2,682",
+              "2,682",
+              "31,168",
+              "2,782"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "16,925 - 14,243 = 2,682"
+          },
+          {
+            "id": "q-u2-4-10",
+            "number": 10,
+            "governorate": "الفيوم 2026",
+            "question": "جمع مزارع 332,403 كجم قمحًا في شهر و 345,600 كجم في الشهر التالي. كم كجم جمع في الشهرين؟",
+            "options": [
+              "678,003",
+              "677,903",
+              "678,003",
+              "13,197"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "332,403 + 345,600 = 678,003 كجم"
+          }
+        ]
+      }
+    },
+{
+      "id": "u2-l5",
+      "number": "الدرس 5",
+      "title": "مسائل متعددة الخطوات",
+      "subtitle": "حل مسائل واقعية بخطوتين أو أكثر باستخدام الجمع والطرح",
+      "concept": "الوحدة الثانية - المفهوم الثاني: حل مسائل متعددة الخطوات",
+      "parts": [
+        {
+          "id": "part-u2-5-1",
+          "title": "الجزء 1: الحل بخطوتين",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">بعض المسائل لا تُحل بعملية واحدة، بل تحتاج <strong>خطوتين أو أكثر</strong>: نحدد ما نجده أولًا (الخطوة الأولى) ثم نستخدم ناتجها في الخطوة الثانية.</p><div class=\"bg-blue-50 border-r-4 border-blue-500 p-4 rounded-l-xl\"><p class=\"text-sm font-semibold text-blue-900\">💡 خطوات الحل:</p><p class=\"text-xs text-blue-800 mt-1\">افهم → خطط (حدد العمليات وترتيبها) → حُلّ خطوة بخطوة → تحقق من معقولية الإجابة.</p></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 78)",
+            "problem": "في مكتبة 8,921 كتابًا، منها 1,500 كتاب علوم و 2,350 كتاب قصص، والباقي كتب لغة عربية. كم عدد كتب اللغة العربية؟",
+            "steps": [
+              {
+                "item": "الخطوة 1",
+                "explanation": "عدد كتب العلوم والقصص معًا = 1,500 + 2,350 = 3,850 كتابًا."
+              },
+              {
+                "item": "الخطوة 2",
+                "explanation": "كتب اللغة العربية = 8,921 - 3,850 = 5,071 كتابًا."
+              },
+              {
+                "item": "مثال آخر",
+                "explanation": "في مخزن 15,600 كجم أرز، صُرف 6,400 كجم ثم ورد 8,200 كجم. الكمية الآن = 15,600 - 6,400 + 8,200 = 17,400 كجم."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-5-1",
+              "question": "ركب قطارًا 3,680 راكبًا، نزل منهم 1,300 في المحطة الأولى و 586 في المحطة الثانية. كم راكبًا بقي في القطار؟",
+              "options": [
+                "1,794",
+                "2,380",
+                "1,894",
+                "5,566"
+              ],
+              "correctIndex": 0,
+              "explanation": "3,680 - 1,300 - 586 = 1,794 راكبًا"
+            }
+          ]
+        },
+        {
+          "id": "part-u2-5-2",
+          "title": "الجزء 2: الكلمات الدالة على الجمع والطرح",
+          "conceptExplanation": "<div class=\"space-y-4\" dir=\"rtl\"><p class=\"text-base text-gray-700 leading-relaxed\">تساعدك بعض الكلمات في المسألة على اختيار العملية المناسبة:</p><div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 my-3\"><div class=\"bg-emerald-50 border-2 border-emerald-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-emerald-900 text-base mb-2\">كلمات تدل على الجمع ➕</h4><p class=\"text-xs text-emerald-800\">إجمالي، مجموع، معًا، إضافية، زاد، أُضيف، ورد</p></div><div class=\"bg-rose-50 border-2 border-rose-200 rounded-xl p-4 shadow-sm\"><h4 class=\"font-bold text-rose-900 text-base mb-2\">كلمات تدل على الطرح ➖</h4><p class=\"text-xs text-rose-800\">متبقية، الباقي، يزيد عن، يقل عن، الفرق، نزل، صُرف، بيع</p></div></div></div>",
+          "workedExample": {
+            "title": "مثال محلول (سلاح التلميذ ص 79)",
+            "problem": "في مكتبة المدرسة 345 كتابًا، أُضيف إليها 128 كتابًا، ثم استعير 77 كتابًا. كم كتابًا في المكتبة الآن؟",
+            "steps": [
+              {
+                "item": "الخطوة 1 (جمع)",
+                "explanation": "بعد الإضافة: 345 + 128 = 473 كتابًا."
+              },
+              {
+                "item": "الخطوة 2 (طرح)",
+                "explanation": "بعد الاستعارة: 473 - 77 = 396 كتابًا."
+              }
+            ]
+          },
+          "immediateCheck": [
+            {
+              "id": "chk-u2-5-2",
+              "question": "في مزرعة دواجن 415 دجاجة، وُلد 238 كتكوتًا، ثم بيع 512 طائرًا. كم طائرًا بقي؟",
+              "options": [
+                "141",
+                "653",
+                "131",
+                "1,165"
+              ],
+              "correctIndex": 0,
+              "explanation": "415 + 238 - 512 = 141 طائرًا"
+            }
+          ]
+        }
+      ],
+      "formativePractice": {
+        "title": "تدريب تكويني: الدرس 5 (مسائل متعددة الخطوات)",
+        "description": "مسائل بخطوتين من تدريبات سلاح التلميذ على الدرس 5.",
+        "questions": [
+          {
+            "id": "fp-u2-5-1",
+            "question": "زرع فلاح 4,300 شجرة، مات منها 800، ثم زرع 1,200 شجرة أخرى. كم شجرة لديه الآن؟",
+            "options": [
+              "4,700",
+              "3,500",
+              "6,300",
+              "4,600"
+            ],
+            "correctIndex": 0,
+            "explanation": "4,300 - 800 + 1,200 = 4,700 شجرة"
+          },
+          {
+            "id": "fp-u2-5-2",
+            "question": "في مستعمرة نمل 173,500 نملة، خرج 27,385 ثم خرج 6,890 أخرى. كم نملة بقيت؟",
+            "options": [
+              "139,225",
+              "146,115",
+              "138,225",
+              "140,225"
+            ],
+            "correctIndex": 0,
+            "explanation": "173,500 - 27,385 - 6,890 = 139,225 نملة"
+          },
+          {
+            "id": "fp-u2-5-3",
+            "question": "عدد سكان مدينة 429,999 نسمة، وُلد 108,951 مولودًا ورحل 256,088 شخصًا. كم عدد السكان الآن؟",
+            "options": [
+              "282,862",
+              "538,950",
+              "173,911",
+              "282,762"
+            ],
+            "correctIndex": 0,
+            "explanation": "429,999 + 108,951 - 256,088 = 282,862 نسمة"
+          },
+          {
+            "id": "fp-u2-5-4",
+            "question": "مع مقاول 48,000 جنيه، دفع 17,500 جنيه أجورًا واشترى 3 أكياس أسمنت بـ 6,500 جنيه للكيس. كم بقي معه؟",
+            "options": [
+              "11,000",
+              "30,500",
+              "10,000",
+              "24,000"
+            ],
+            "correctIndex": 0,
+            "explanation": "ثمن الأسمنت = 3 × 6,500 = 19,500؛ الباقي = 48,000 - 17,500 - 19,500 = 11,000 جنيه"
+          },
+          {
+            "id": "fp-u2-5-5",
+            "question": "جمع أنس 250 طابعًا، وأعطاه أخوه 120 طابعًا، ثم اشترى 190 طابعًا. كم طابعًا معه الآن؟",
+            "options": [
+              "560",
+              "370",
+              "440",
+              "660"
+            ],
+            "correctIndex": 0,
+            "explanation": "250 + 120 + 190 = 560 طابعًا"
+          },
+          {
+            "id": "fp-u2-5-6",
+            "question": "مع حور 6,850 جنيهًا، اشترت حقيبة بـ 5,450 جنيهًا وحذاءً بـ 550 جنيهًا. كم بقي معها؟",
+            "options": [
+              "850",
+              "1,400",
+              "950",
+              "750"
+            ],
+            "correctIndex": 0,
+            "explanation": "6,850 - 5,450 - 550 = 850 جنيهًا"
+          },
+          {
+            "id": "fp-u2-5-7",
+            "question": "مع أحمد 7,000 جنيه، اشترى تليفزيونًا بـ 3,250 جنيهًا وغسالة بـ 1,750 جنيهًا. كم بقي معه؟",
+            "options": [
+              "2,000",
+              "3,750",
+              "1,000",
+              "2,250"
+            ],
+            "correctIndex": 0,
+            "explanation": "7,000 - 3,250 - 1,750 = 2,000 جنيه"
+          },
+          {
+            "id": "fp-u2-5-8",
+            "question": "في حصالة سلمى 3,500 جنيه، أخذت 750 جنيهًا ثم 720 جنيهًا. كم بقي في الحصالة؟",
+            "options": [
+              "2,030",
+              "2,750",
+              "2,130",
+              "1,030"
+            ],
+            "correctIndex": 0,
+            "explanation": "3,500 - 750 - 720 = 2,030 جنيهًا"
+          },
+          {
+            "id": "fp-u2-5-9",
+            "question": "جمع حمزة 4,450 نقطة في لعبة، وجمع أخوه 3,600 نقطة أكثر منه. كم نقطة جمعا معًا؟",
+            "options": [
+              "12,500",
+              "8,050",
+              "12,400",
+              "8,100"
+            ],
+            "correctIndex": 0,
+            "explanation": "نقاط الأخ = 4,450 + 3,600 = 8,050؛ المجموع = 4,450 + 8,050 = 12,500 نقطة"
+          },
+          {
+            "id": "fp-u2-5-10",
+            "question": "ادّخرت مها 14,000 جنيه شهريًا لمدة شهرين، ثم أضافت 56,000 جنيهًا من مكافأتها. كم إجمالي مدخراتها؟",
+            "options": [
+              "84,000",
+              "70,000",
+              "28,000",
+              "70,500"
+            ],
+            "correctIndex": 0,
+            "explanation": "14,000 + 14,000 + 56,000 = 84,000 جنيه"
+          }
+        ]
+      },
+      "gradedQuiz": {
+        "title": "اختبار الدرس 5 (مسائل متعددة الخطوات)",
+        "description": "أسئلة من امتحانات الإدارات — سلاح التلميذ ص 79-80.",
+        "timeLimitMinutes": 10,
+        "totalPoints": 10,
+        "questions": [
+          {
+            "id": "q-u2-5-1",
+            "number": 1,
+            "governorate": "القاهرة 2026",
+            "question": "ركب حافلة 2,350 راكبًا، نزل 875 ثم ركب 1,200. كم راكبًا في الحافلة الآن؟",
+            "options": [
+              "2,675",
+              "1,475",
+              "2,765",
+              "3,550"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "2,350 - 875 + 1,200 = 2,675 راكبًا"
+          },
+          {
+            "id": "q-u2-5-2",
+            "number": 2,
+            "governorate": "الجيزة 2026",
+            "question": "في مصنع 1,619 عاملًا، استقال 519 وعُيّن 350 جديدًا. كم عاملًا الآن؟",
+            "options": [
+              "1,450",
+              "1,100",
+              "1,550",
+              "1,350"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "1,619 - 519 + 350 = 1,450 عاملًا"
+          },
+          {
+            "id": "q-u2-5-3",
+            "number": 3,
+            "governorate": "الإسكندرية 2026",
+            "question": "كلمة «الباقي» في المسألة تدل غالبًا على عملية ..... ",
+            "options": [
+              "الجمع",
+              "الطرح",
+              "الضرب",
+              "القسمة"
+            ],
+            "correctIndex": 1,
+            "points": 1,
+            "explanation": "«الباقي» من الكلمات الدالة على الطرح."
+          },
+          {
+            "id": "q-u2-5-4",
+            "number": 4,
+            "governorate": "الدقهلية 2026",
+            "question": "كلمة «إجمالي» في المسألة تدل غالبًا على عملية ..... ",
+            "options": [
+              "الجمع",
+              "الطرح",
+              "المقارنة",
+              "التقريب"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "«إجمالي» من الكلمات الدالة على الجمع."
+          },
+          {
+            "id": "q-u2-5-5",
+            "number": 5,
+            "governorate": "المنيا 2026",
+            "question": "في معرض 5,400 زائر صباحًا و 2,750 زائرًا مساءً، غادر منهم 3,600. كم زائرًا بقي؟",
+            "options": [
+              "4,550",
+              "8,150",
+              "4,650",
+              "5,550"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "5,400 + 2,750 - 3,600 = 4,550 زائرًا"
+          },
+          {
+            "id": "q-u2-5-6",
+            "number": 6,
+            "governorate": "بورسعيد 2026",
+            "question": "مع خالد 950 جنيهًا، اشترى كرة بـ 275 جنيهًا وشبكة بـ 180 جنيهًا. كم بقي معه؟",
+            "options": [
+              "495",
+              "675",
+              "595",
+              "500"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "950 - 275 - 180 = 495 جنيهًا"
+          },
+          {
+            "id": "q-u2-5-7",
+            "number": 7,
+            "governorate": "السويس 2026",
+            "question": "أنتج مصنع 12,000 لعبة، تبين أن 2,500 منها معيبة وبِيع 7,000 لعبة سليمة. كم لعبة سليمة بقيت؟",
+            "options": [
+              "2,500",
+              "9,500",
+              "5,000",
+              "2,000"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "12,000 - 2,500 - 7,000 = 2,500 لعبة"
+          },
+          {
+            "id": "q-u2-5-8",
+            "number": 8,
+            "governorate": "أسيوط 2026",
+            "question": "قرأت سارة 145 صفحة من كتاب يوم السبت و 168 صفحة يوم الأحد، وبقي 87 صفحة. كم صفحة في الكتاب؟",
+            "options": [
+              "400",
+              "313",
+              "226",
+              "410"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "145 + 168 + 87 = 400 صفحة"
+          },
+          {
+            "id": "q-u2-5-9",
+            "number": 9,
+            "governorate": "القليوبية 2026",
+            "question": "في خزان 8,000 لتر ماء، صُرف 3,450 لترًا ثم أُضيف 2,100 لتر. كم لترًا في الخزان الآن؟",
+            "options": [
+              "6,650",
+              "4,550",
+              "6,550",
+              "7,650"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "8,000 - 3,450 + 2,100 = 6,650 لترًا"
+          },
+          {
+            "id": "q-u2-5-10",
+            "number": 10,
+            "governorate": "الشرقية 2026",
+            "question": "جمع فريق 1,275 كجم ورقًا للتدوير في الأسبوع الأول و 1,580 كجم في الثاني، وأُرسل للمصنع 2,000 كجم. كم بقي؟",
+            "options": [
+              "855",
+              "2,855",
+              "755",
+              "4,855"
+            ],
+            "correctIndex": 0,
+            "points": 1,
+            "explanation": "1,275 + 1,580 - 2,000 = 855 كجم"
+          }
+        ]
+      }
     }
   ],
   "unit1Assessment": {
@@ -5170,6 +9875,228 @@ window.CURRICULUM_DATA_AR = {
       }
     ]
   },
+  "unit2Assessment": {
+    "id": "unit2Assessment",
+    "title": "اختبار الوحدة الثانية (إستراتيجيات عمليتي الجمع والطرح)",
+    "subtitle": "اختبار شامل على الوحدة الثانية — من اختبارات سلاح التلميذ ص 82-83",
+    "timeLimitMinutes": 20,
+    "totalPoints": 15,
+    "questions": [
+      {
+        "id": "u2t-1",
+        "number": 1,
+        "governorate": "دمياط 2026",
+        "question": "12,368 + 17,184 = ..... ",
+        "options": [
+          "29,552",
+          "29,452",
+          "29,542",
+          "19,552"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "12,368 + 17,184 = 29,552"
+      },
+      {
+        "id": "u2t-2",
+        "number": 2,
+        "governorate": "الأقصر 2026",
+        "question": "9,789 - 4,654 = ..... ",
+        "options": [
+          "5,135",
+          "5,235",
+          "5,035",
+          "4,135"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "9,789 - 4,654 = 5,135"
+      },
+      {
+        "id": "u2t-3",
+        "number": 3,
+        "governorate": "دمياط 2026",
+        "question": "في المعادلة م = 35,000 - 34,000، قيمة م = ..... ",
+        "options": [
+          "1,000",
+          "10,000",
+          "100",
+          "69,000"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "م = 35,000 - 34,000 = 1,000"
+      },
+      {
+        "id": "u2t-4",
+        "number": 4,
+        "question": "مصنع به 1,619 عاملًا، ترك 519 عاملًا. كم عاملًا بقي؟",
+        "options": [
+          "1,100",
+          "1,000",
+          "1,200",
+          "2,138"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "1,619 - 519 = 1,100 عامل"
+      },
+      {
+        "id": "u2t-5",
+        "number": 5,
+        "question": "قدّر ناتج 25,355 + 36,183 بالتقريب لأقرب ألف:",
+        "options": [
+          "61,000",
+          "62,000",
+          "60,000",
+          "61,500"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "25,355 ≈ 25,000 و 36,183 ≈ 36,000 → 61,000 (الناتج الفعلي 61,538 معقول)"
+      },
+      {
+        "id": "u2t-6",
+        "number": 6,
+        "question": "مع أحمد 5,850 جنيهًا، اشترى موبايلًا بـ 4,250 جنيهًا وسماعة بـ 500 جنيه. كم بقي معه؟",
+        "options": [
+          "1,100",
+          "1,600",
+          "1,000",
+          "2,100"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "5,850 - 4,250 - 500 = 1,100 جنيه"
+      },
+      {
+        "id": "u2t-7",
+        "number": 7,
+        "question": "54 + 46 = 46 + 54 تُسمّى خاصية ..... ",
+        "options": [
+          "الإبدال",
+          "الدمج",
+          "العنصر المحايد الجمعي",
+          "التوزيع"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "تبادل مكان العددين = الإبدال."
+      },
+      {
+        "id": "u2t-8",
+        "number": 8,
+        "question": "العنصر المحايد الجمعي + 78 = ..... ",
+        "options": [
+          "78",
+          "0",
+          "87",
+          "780"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "0 + 78 = 78"
+      },
+      {
+        "id": "u2t-9",
+        "number": 9,
+        "question": "في المعادلة س + 250 = 700، قيمة س = ..... ",
+        "options": [
+          "450",
+          "950",
+          "350",
+          "550"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "س = 700 - 250 = 450"
+      },
+      {
+        "id": "u2t-10",
+        "number": 10,
+        "question": "في المعادلة ص - 1,200 = 3,400، قيمة ص = ..... ",
+        "options": [
+          "4,600",
+          "2,200",
+          "4,500",
+          "3,600"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "ص = 3,400 + 1,200 = 4,600"
+      },
+      {
+        "id": "u2t-11",
+        "number": 11,
+        "question": "ناتج 7,000 - 3,456 = ..... ",
+        "options": [
+          "3,544",
+          "3,654",
+          "3,444",
+          "4,544"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "7,000 - 3,456 = 3,544"
+      },
+      {
+        "id": "u2t-12",
+        "number": 12,
+        "question": "قدّر ناتج 8,325 - 4,710 بالتقريب لأقرب مئة:",
+        "options": [
+          "3,600",
+          "3,700",
+          "3,500",
+          "4,600"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "8,325 ≈ 8,300 و 4,710 ≈ 4,700 → 8,300 - 4,700 = 3,600"
+      },
+      {
+        "id": "u2t-13",
+        "number": 13,
+        "question": "في مسألة طرح، المطروح منه يمثل في النموذج الشريطي ..... ",
+        "options": [
+          "الكل",
+          "الجزء المعلوم",
+          "الجزء المجهول",
+          "ناتج الطرح"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "في الطرح: المطروح منه هو الكل."
+      },
+      {
+        "id": "u2t-14",
+        "number": 14,
+        "question": "مخزن به 15,600 كجم أرز، صُرف 6,400 كجم ثم ورد 8,200 كجم. كم كجم في المخزن الآن؟",
+        "options": [
+          "17,400",
+          "9,200",
+          "30,200",
+          "16,400"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "15,600 - 6,400 + 8,200 = 17,400 كجم"
+      },
+      {
+        "id": "u2t-15",
+        "number": 15,
+        "question": "أي خاصية من خواص الجمع تنطبق أيضًا على عملية الطرح؟",
+        "options": [
+          "لا شيء منها",
+          "الإبدال",
+          "الدمج",
+          "العنصر المحايد"
+        ],
+        "correctIndex": 0,
+        "points": 1,
+        "explanation": "خواص الجمع الثلاث لا تنطبق على الطرح."
+      }
+    ]
+  },
   "checkpoints": [
     {
       "id": "cp-concept-1-ar",
@@ -5606,6 +10533,447 @@ window.CURRICULUM_DATA_AR = {
           "correctIndex": 0,
           "points": 1,
           "explanation": "التنازلي يبدأ بالأكبر وينخفض."
+        }
+      ]
+    },
+{
+      "id": "cp-u2-concept-1",
+      "title": "تقييم المفهوم الأول (إستراتيجيات الجمع والطرح)",
+      "subtitle": "الدروس 1 إلى 3: خواص الجمع، الجمع والطرح مع إعادة التسمية والتقدير",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u2-c1-1",
+          "number": 1,
+          "question": "25 + 75 = 75 + 25 تُسمّى خاصية ..... ",
+          "options": [
+            "الإبدال",
+            "الدمج",
+            "العنصر المحايد الجمعي",
+            "التوزيع"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "تبادل مكان العددين = الإبدال."
+        },
+        {
+          "id": "cp-u2-c1-2",
+          "number": 2,
+          "question": "0 + 450 = 450 تُسمّى خاصية ..... ",
+          "options": [
+            "الإبدال",
+            "الدمج",
+            "العنصر المحايد الجمعي",
+            "التوزيع"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "جمع الصفر = العنصر المحايد الجمعي."
+        },
+        {
+          "id": "cp-u2-c1-3",
+          "number": 3,
+          "question": "18 + (22 + 35) = (18 + 22) + 35 تُسمّى خاصية ..... ",
+          "options": [
+            "الإبدال",
+            "الدمج",
+            "العنصر المحايد الجمعي",
+            "التوزيع"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "تغيير مكان الأقواس = الدمج."
+        },
+        {
+          "id": "cp-u2-c1-4",
+          "number": 4,
+          "question": "العدد الذي إذا أُضيف إلى أي عدد كان الناتج العدد نفسه هو ..... ",
+          "options": [
+            "1",
+            "0",
+            "10",
+            "100"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "العنصر المحايد الجمعي هو الصفر."
+        },
+        {
+          "id": "cp-u2-c1-5",
+          "number": 5,
+          "question": "أي خواص الجمع التالية تنطبق على عملية الطرح؟",
+          "options": [
+            "الإبدال",
+            "الدمج",
+            "العنصر المحايد",
+            "لا شيء منها"
+          ],
+          "correctIndex": 3,
+          "points": 1,
+          "explanation": "خواص الجمع لا تنطبق على الطرح."
+        },
+        {
+          "id": "cp-u2-c1-6",
+          "number": 6,
+          "governorate": "القاهرة 2026",
+          "question": "3,456 + 2,175 = ..... ",
+          "options": [
+            "5,631",
+            "5,521",
+            "5,621",
+            "4,631"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "3,456 + 2,175 = 5,631"
+        },
+        {
+          "id": "cp-u2-c1-7",
+          "number": 7,
+          "question": "48,253 + 6,947 = ..... ",
+          "options": [
+            "55,200",
+            "55,190",
+            "54,200",
+            "55,210"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "48,253 + 6,947 = 55,200"
+        },
+        {
+          "id": "cp-u2-c1-8",
+          "number": 8,
+          "question": "قدّر ناتج 4,563 + 2,148 بالتقريب لأقرب ألف:",
+          "options": [
+            "6,000",
+            "7,000",
+            "6,700",
+            "5,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "4,563 ≈ 5,000 و 2,148 ≈ 2,000 → 7,000"
+        },
+        {
+          "id": "cp-u2-c1-9",
+          "number": 9,
+          "question": "7,204 - 3,618 = ..... ",
+          "options": [
+            "3,586",
+            "3,596",
+            "3,486",
+            "4,586"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "7,204 - 3,618 = 3,586"
+        },
+        {
+          "id": "cp-u2-c1-10",
+          "number": 10,
+          "question": "60,000 - 24,375 = ..... ",
+          "options": [
+            "35,625",
+            "36,625",
+            "35,725",
+            "44,375"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "60,000 - 24,375 = 35,625"
+        },
+        {
+          "id": "cp-u2-c1-11",
+          "number": 11,
+          "question": "قدّر ناتج 5,741 - 2,356 بالتقريب لأقرب ألف:",
+          "options": [
+            "3,000",
+            "4,000",
+            "3,400",
+            "2,000"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "5,741 ≈ 6,000 و 2,356 ≈ 2,000 → 4,000"
+        },
+        {
+          "id": "cp-u2-c1-12",
+          "number": 12,
+          "governorate": "الجيزة 2026",
+          "question": "ناتج 36,815 + 10,525 = ..... ",
+          "options": [
+            "47,340",
+            "47,240",
+            "46,340",
+            "47,330"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "36,815 + 10,525 = 47,340"
+        },
+        {
+          "id": "cp-u2-c1-13",
+          "number": 13,
+          "question": "ناتج 6,069 - 3,182 = ..... ",
+          "options": [
+            "2,887",
+            "2,977",
+            "2,787",
+            "3,887"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "6,069 - 3,182 = 2,887"
+        },
+        {
+          "id": "cp-u2-c1-14",
+          "number": 14,
+          "question": "ناتج 886,009 - 153,672 = ..... ",
+          "options": [
+            "732,337",
+            "733,337",
+            "732,237",
+            "731,337"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "886,009 - 153,672 = 732,337"
+        },
+        {
+          "id": "cp-u2-c1-15",
+          "number": 15,
+          "question": "استخدم الخواص لإيجاد ناتج: 80 + 12 + 20",
+          "options": [
+            "112",
+            "102",
+            "110",
+            "92"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "= (80 + 20) + 12 = 100 + 12 = 112"
+        }
+      ]
+    },
+{
+      "id": "cp-u2-concept-2",
+      "title": "تقييم المفهوم الثاني (النماذج الشريطية والمسائل متعددة الخطوات)",
+      "subtitle": "الدروس 4 و 5: النماذج الشريطية والمتغيرات، مسائل متعددة الخطوات",
+      "timeLimitMinutes": 15,
+      "totalPoints": 15,
+      "questions": [
+        {
+          "id": "cp-u2-c2-1",
+          "number": 1,
+          "question": "في مسائل الجمع، يكون ناتج الجمع هو ..... ",
+          "options": [
+            "الجزء",
+            "الكل",
+            "المتغير دائمًا",
+            "المطروح منه"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "ناتج الجمع هو الكل."
+        },
+        {
+          "id": "cp-u2-c2-2",
+          "number": 2,
+          "question": "في مسائل الطرح، يكون المطروح منه هو ..... ",
+          "options": [
+            "الجزء",
+            "الكل",
+            "ناتج الطرح",
+            "المتغير دائمًا"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "المطروح منه هو الكل."
+        },
+        {
+          "id": "cp-u2-c2-3",
+          "number": 3,
+          "question": "في المعادلة س + 400 = 900، قيمة س = ..... ",
+          "options": [
+            "500",
+            "1,300",
+            "400",
+            "600"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "س = 900 - 400 = 500"
+        },
+        {
+          "id": "cp-u2-c2-4",
+          "number": 4,
+          "question": "في المعادلة ص - 350 = 250، قيمة ص = ..... ",
+          "options": [
+            "100",
+            "600",
+            "500",
+            "150"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "ص = 250 + 350 = 600"
+        },
+        {
+          "id": "cp-u2-c2-5",
+          "number": 5,
+          "question": "في المعادلة 1,000 - م = 650، قيمة م = ..... ",
+          "options": [
+            "350",
+            "1,650",
+            "450",
+            "250"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "م = 1,000 - 650 = 350"
+        },
+        {
+          "id": "cp-u2-c2-6",
+          "number": 6,
+          "governorate": "الدقهلية 2026",
+          "question": "في المعادلة ع - 3,400 = 1,600، قيمة ع = ..... ",
+          "options": [
+            "1,800",
+            "4,000",
+            "5,000",
+            "6,000"
+          ],
+          "correctIndex": 2,
+          "points": 1,
+          "explanation": "ع = 3,400 + 1,600 = 5,000"
+        },
+        {
+          "id": "cp-u2-c2-7",
+          "number": 7,
+          "question": "مع سمير 900 جنيه اشترى لعبة بـ 375 جنيهًا. كم بقي معه؟",
+          "options": [
+            "525",
+            "625",
+            "1,275",
+            "475"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "900 - 375 = 525 جنيهًا"
+        },
+        {
+          "id": "cp-u2-c2-8",
+          "number": 8,
+          "question": "في فصل 28 ولدًا و 24 بنتًا، غاب اليوم 5 تلاميذ. كم تلميذًا حضر؟",
+          "options": [
+            "47",
+            "52",
+            "57",
+            "42"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "28 + 24 - 5 = 47 تلميذًا"
+        },
+        {
+          "id": "cp-u2-c2-9",
+          "number": 9,
+          "question": "مع رانيا 2,400 جنيه، أعطتها أمها 800 جنيه، ثم اشترت حذاءً بـ 1,250 جنيهًا. كم بقي معها؟",
+          "options": [
+            "1,950",
+            "3,200",
+            "2,050",
+            "1,850"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "2,400 + 800 - 1,250 = 1,950 جنيهًا"
+        },
+        {
+          "id": "cp-u2-c2-10",
+          "number": 10,
+          "question": "في المعادلة ب + 2,519 = 5,736، قيمة ب = ..... ",
+          "options": [
+            "3,217",
+            "8,255",
+            "3,117",
+            "3,227"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "ب = 5,736 - 2,519 = 3,217"
+        },
+        {
+          "id": "cp-u2-c2-11",
+          "number": 11,
+          "question": "قطار به 3,680 راكبًا، نزل 1,300 ثم نزل 586. كم راكبًا بقي؟",
+          "options": [
+            "1,794",
+            "2,380",
+            "1,894",
+            "5,566"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "3,680 - 1,300 - 586 = 1,794 راكبًا"
+        },
+        {
+          "id": "cp-u2-c2-12",
+          "number": 12,
+          "question": "كلمة «الفرق بين» في المسألة تدل غالبًا على عملية ..... ",
+          "options": [
+            "الجمع",
+            "الطرح",
+            "الجمع ثم الطرح",
+            "التقريب"
+          ],
+          "correctIndex": 1,
+          "points": 1,
+          "explanation": "«الفرق» من الكلمات الدالة على الطرح."
+        },
+        {
+          "id": "cp-u2-c2-13",
+          "number": 13,
+          "question": "مكتبة بها 8,921 كتابًا، منها 1,500 علوم و 2,350 قصص والباقي لغة عربية. كم كتاب لغة عربية؟",
+          "options": [
+            "5,071",
+            "7,421",
+            "3,850",
+            "6,571"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "8,921 - (1,500 + 2,350) = 5,071 كتابًا"
+        },
+        {
+          "id": "cp-u2-c2-14",
+          "number": 14,
+          "question": "في المعادلة 950 - ل = 750، قيمة ل = ..... ",
+          "options": [
+            "200",
+            "1,700",
+            "300",
+            "250"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "ل = 950 - 750 = 200"
+        },
+        {
+          "id": "cp-u2-c2-15",
+          "number": 15,
+          "question": "مع مروة 15,300 جنيه اشترت هدية بـ 6,400 جنيه. كم بقي معها؟",
+          "options": [
+            "8,900",
+            "9,900",
+            "21,700",
+            "8,800"
+          ],
+          "correctIndex": 0,
+          "points": 1,
+          "explanation": "15,300 - 6,400 = 8,900 جنيه"
         }
       ]
     }
